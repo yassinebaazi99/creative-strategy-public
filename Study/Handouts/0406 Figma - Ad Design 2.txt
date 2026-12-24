@@ -1,0 +1,3 @@
+Figma - Ad Design 2
+
+Extension of the intermediate walkthrough that covers additional details and best practices of designing a static ad.

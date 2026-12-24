@@ -1,0 +1,274 @@
+How To Set Up Naming Templates
+
+18.How To Set Up Naming Templates - Evolve Start Here Evolve.docx
+
+00:00 --> 00:04
+
+All right, so in this video, we're going to be talking about how to set up naming templates.
+00:04 --> 00:09
+
+Now, I do not want to have this be something that slows you down in the process as really
+00:09 --> 00:14
+
+they're not that important in regards to how you really name things.
+00:15 --> 00:22
+
+But with that said, it is important if you ask me to actually have it as a safety check
+00:22 --> 00:26
+
+with what I'm about to show you in order to know that you are targeting the right places
+00:26 --> 00:32
+
+and everything is essentially aligned properly and you know what is what.
+00:32 --> 00:37
+
+So that way you do not turn off things that are not supposed to be turned off and vice versa.
+00:37 --> 00:40
+
+So what we actually do is we will go into Facebook.
+00:40 --> 00:46
+
+So there's two ways to basically name campaigns or name anything that you set up instead of Facebook.
+00:46 --> 00:49
+
+Number one is you can just type it in here.
+00:49 --> 00:52
+
+Or number two is you can use something called a template.
+00:52 --> 00:57
+
+Now, templates are really, really good because it kind of fills everything out for you already.
+00:58 --> 01:02
+
+And then, for example, all you have to do is fill in specific spaces depending on the template.
+01:03 --> 01:10
+
+And from there, you'll be able to see that it makes it very easy for you to essentially create ads,
+01:10 --> 01:13
+
+set things up and do so very, very organized.
+01:13 --> 01:18
+
+Okay, so with that said, if you want to set up these templates, that's what I'm going to show you how to do in this video.
+01:19 --> 01:24
+
+Otherwise, just make sure that when you name your campaigns, you make sure that you know what they mean.
+01:25 --> 01:26
+
+For example, you can call us an act.
+01:26 --> 01:29
+
+We always call our DCT campaigns an acquisition campaign.
+01:30 --> 01:33
+
+If you just want to call it the DCT campaign, you can.
+01:33 --> 01:35
+
+EAM obviously means EZA Media.
+01:35 --> 01:37
+
+You don't really have to do any of your own tags there.
+01:37 --> 01:39
+
+So just so you know what that means.
+01:40 --> 01:45
+
+And again, if we go down to the ad set level, champions is basically what our winner's ad set is.
+01:46 --> 01:52
+
+Post IDs lets us know that obviously we are only putting post IDs in there, which again, this will all make sense to you very shortly.
+01:53 --> 02:00
+
+But in our ad level, we also have a specific naming scheme as well, where we will essentially name the ad.
+02:00 --> 02:05
+
+So this ad was focusing on moon hoops, which is basically a type of jewelry.
+02:05 --> 02:17
+
+And we're actually, as you can see here, have a TXT underscore two, which means that we are testing messaging for this ad, messaging on the actual creative itself.
+02:17 --> 02:19
+
+And we're sending HP to the homepage.
+02:20 --> 02:23
+
+And then C1H1 just means copy one, headline one.
+02:23 --> 02:27
+
+Now, if you want to get granular with this, you can ask me about this on the call.
+02:27 --> 02:32
+
+But just so you know, basically the way that our templates work can sometimes confuse people.
+02:32 --> 02:34
+
+So I do not want to do that in this video.
+02:34 --> 02:37
+
+But if you want to set up these templates, you're going to go to your ads manager.
+02:38 --> 02:41
+
+You're going to go to the left and you're going to go down to add account settings.
+02:41 --> 02:46
+
+And then in add account settings, you're going to see an option called name templates.
+02:46 --> 02:49
+
+OK, and when you select name templates, you're then going to be able to.
+02:50 --> 02:54
+
+Yours is going to be blank, but you will then be able to set these up inside of here.
+02:54 --> 02:59
+
+So just to give you an idea of how we set these up, you won't even need the EZA media here.
+03:00 --> 03:01
+
+You can just essentially leave that blank.
+03:01 --> 03:04
+
+We set these up as campaign type.
+03:04 --> 03:06
+
+We actually have three types of campaigns.
+03:06 --> 03:08
+
+We will do an acquisition campaign.
+03:08 --> 03:12
+
+We will do a testing campaign if we need to test different landing pages.
+03:12 --> 03:15
+
+So most of you probably won't even need this campaign.
+03:15 --> 03:16
+
+So you don't have to worry about it.
+03:16 --> 03:19
+
+And then we have a promo campaign, which is something that I will showcase later.
+03:20 --> 03:25
+
+And then instead of here, we have an objective just to clarify like, hey, what is the objective of this campaign?
+03:25 --> 03:30
+
+Are we going after a specific product selection or are we just going after all products?
+03:30 --> 03:33
+
+So again, this will be explained a little bit later.
+03:33 --> 03:39
+
+And then the advantage campaign budget just means are we running CBO, which all of you should be, or are we running AVO?
+03:39 --> 03:44
+
+Okay, then we just go to this field separator here and we set it as a double slash.
+03:45 --> 03:50
+
+And the way that you can actually set these up is if you click campaign fields, you'll be able to see there's the advantage campaign budget.
+03:51 --> 03:54
+
+So these campaign fields will be dynamically populated.
+03:54 --> 04:04
+
+So for example, if I go inside of Facebook and I turn on CBO, this will dynamically basically fill.
+04:04 --> 04:12
+
+So that way I know it's actually on rather than I just put CBO in there, but then I check in CBO actually isn't on.
+04:12 --> 04:24
+
+Okay, obviously CBO is one that's more obvious, but one that is not as obvious is, for example, the ad set level here where you can see we dynamically fill country, gender, age and custom audiences.
+04:24 --> 04:31
+
+So if you actually go to ad set fields now down here, you can see all the different types of things that we can add inside of here.
+04:31 --> 04:31
+
+Okay.
+04:32 --> 04:40
+
+And the reason why, again, we do this is because this will let us know what country we're actually targeting in.
+04:40 --> 04:53
+
+If we put that we're targeting USA, but then we don't target the USA or vice versa, if you're trying to target Australia and you don't put Australia, this will actually let you know in the Facebook name.
+04:53 --> 04:55
+
+And I'll actually pull up the account to show you.
+04:56 --> 04:58
+
+You can see it says CA right here.
+04:58 --> 05:02
+
+And the reason why it says CA is because I am actually targeting in Canada.
+05:03 --> 05:11
+
+But if I change this to United States or United Kingdom even, and I go to next, you'll notice it now says CAGB.
+05:11 --> 05:12
+
+And I didn't even update the name.
+05:12 --> 05:14
+
+It just automatically populated that.
+05:14 --> 05:17
+
+You can see it also says all.
+05:17 --> 05:23
+
+So if I go in here and I change this from, let me switch to original audience options.
+05:23 --> 05:24
+
+Yeah, yeah, yeah.
+05:24 --> 05:24
+
+Get out of here.
+05:25 --> 05:31
+
+If I change this to woman, you'll notice that now it will say woman.
+05:32 --> 05:32
+
+Okay.
+05:32 --> 05:42
+
+So it's a very, very helpful way to be able to better keep, you know, just keep yourself honest and know that the audiences that you're going after are actually a dynamic.
+05:42 --> 05:55
+
+And now, again, when we name our ads, as I mentioned, we will either have the DCT number in this first spot and then the name of the DCT, or we will have champions in this first spot and post IDs.
+05:55 --> 06:01
+
+So, for example, if I was to do a DCT campaign, and again, I will explain how all this works in later videos.
+06:01 --> 06:09
+
+For example, I would say this is, you know, DCT number one, and the DCT is actually, you know, Moonhoops because that's the ad that's in here.
+06:09 --> 06:16
+
+And again, just so you can better understand what that looks like, this is how your acquisition campaign should start to look as you fill it out.
+06:16 --> 06:16
+
+Okay.
+06:16 --> 06:17
+
+It's just, it's nice.
+06:17 --> 06:18
+
+It's organized.
+06:18 --> 06:18
+
+It's clean.
+06:19 --> 06:20
+
+The templates really help.
+06:20 --> 06:23
+
+In regards to the ad scheme level, you don't really have to worry too much about ads.
+06:23 --> 06:28
+
+Obviously, what I would just say is when you're naming your DCTs, you can even just name the DCT in here as well.
+06:28 --> 06:34
+
+So, if you just want to name this, basically, you know, DC number one, Moonhoops, if you want to name that, that, then that's totally fine as well.
+06:35 --> 06:35
+
+Okay.
+06:35 --> 06:37
+
+So, that's how we use naming templates.
+06:37 --> 06:38
+
+If you have any questions around this, let me know.
+06:38 --> 06:45
+
+Again, this is not crazy mandatory, but it is definitely helpful in regards to just keeping the ad count clean.

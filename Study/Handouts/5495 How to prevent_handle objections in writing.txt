@@ -1,0 +1,105 @@
+How to prevent_handle objections in writing
+
+How to identify objections:
+Product Market Objections ("Tried before, didn't work" / "Category doesn't work")
+Reassigning - Blame the real villain, not the category
+Facts - Specific differentiation from what failed
+Because - Explain why this time is different
+Reversals - Position as the reason you made it
+What are customers objections about the products?
+Claim Objections ("Don't believe your promise" / "Sounds too good to be true")
+Facts - Visual, falsifiable, ownable proof
+Because - Mechanism that validates the claim
+Reassigning - Only if explaining why past claims failed
+Reversals - ❌ Doesn't address skepticism
+What are the objections on your claims?
+Avatar Objections ("I'm not X enough" / "This won't work for ME")
+Reversals - "You don't have to be X"
+Because - "Works because it doesn't require X"
+Reassigning - "You're not broken, the villain is Y"
+Facts - ❌ Doesn't address internal belief
+What are their personal objections? (their own beliefs)
+How to handle objections:
+Writing To Sophistication (Eugene)
+Stage 1-2: "Does this even work?"
+Due to the infancy of the market, you'll need to handle objections with direct proof and clear mechanism explanation.
+Stage 3-4: "How is yours different?"
+They've tried shit before. The objection is no longer if the product will work, it's "I don't believe these types of products work". You handle this with new mechanism & authority to reframe why past failures weren't their fault (See below)
+Stage 5: "This isn't for me"
+They're skeptical of everyone. The objection is no longer if the product does the job, it's about if this product aligns with their identity. Make the copy about WHO they are, not what you're selling. Describe them so accurately they can't object.
+#1 - Writing With Facts (Harry + Hopkins)
+People can deny claims. But when you simply state facts that imply the claim, you allow the prospect to conclude you're better.
+When you write with matters of facts over matters of opinion, a lot of objections die because you're not making arguable claims.
+Questions to Ask:
+Can they prove you wrong?
+"Delicious cookies" --> Yes they can (Says who? You? Ofcourse they are delicious)
+"Cookies that have sold out 43 times" --> Those must be some damn good cookies
+#2 - Writing Reversals (Caples)
+Whatever their biggest objections are, make THAT your selling point. You're not fighting the objection, you're agreeing with them and then solving it. You show how your product was designed specifically for people with that objection.
+Example: Grüns
+Your claim: The easiest way to get your kids to take their greens
+Their Objection: My kids will know their greens and won't like them (Avatar)
+Your response: Kids know their greens and still love them!
+Example: Red light therapy mask
+Your claim: This mask will tighten your skin
+Their objection: My skin is too damaged (Avatar)
+Your response: Tightens even the most damaged skin.
+#3 - Writing With Because (Cialdini)
+People are more open to believing claims with reasons attached. If you've made a claim, provide a reason for it. The "because" creates a mini proof-bridge.
+Example: Mushroom Coffee
+Your claim: Our Mushroom Coffee tastes like real coffee
+Their Objection: I've tried mushroom alternatives, they don't taste like real coffee (Product)
+Your response: This coffee actually taste like the real thing because we use decaf java bean extract. It has all the same coffee flavor, without the caffeinated crash.
+Example: Easy to clean humidifier
+Your claim: This is the world's easiest-to-clean humidifier
+Their Objection: It can't be that easy to clean? (Claim)
+Your response: It's so easy to clean because it's made of stainless steel so you can just and you can just throw it right in the dishwasher.
+#4 - Reassigning The Objection
+With this technique you're giving them permission to try again by reassigning or redirecting the objection and putting the blame elsewhere. You are removing the blame from the original thing that created the objection & placing it on a different target.
+Example: Gut Health Supplement
+Your claim: This probiotic actually works
+Their objection: I've taken probiotics before and nothing changed (Product)
+Your response: Most probiotics fail because they die in your stomach acid before reaching your intestines. These survive because of the delayed-release capsule, which is why clinical studies show 8x better colonization rates.
+New Target = The capsules were the issue, not the probiotics
+Example: Premium Dog Food
+Your claim: Your dog will actually eat this
+Their objection: I've tried premium dog foods. My dog still had digestive issues (Product)
+Your response: If you check the ingredients on other premium dog brands, a lot still use grain fillers that dogs can't digest. This is 80% real meat with zero grain fillers.
+New Target = Grain fillers were the issue, not premium dog food
+#5 - Writing With Gradualization (Eugene)
+"The best objection handling is preventing the objection from ever forming in the prospect's mind."
+Build a "stream of acceptances" so the reader never has breathing space to question.
+Techniques:
+After you make a promise, provide proof.
+Paragraph Parallelism (PP): Use accepted statement structure to borrow acceptance for fresh claims
+When you get someone to agree to a statement, you can leverage that statement to take a step closer to your next one.
+Repetition of Proof (RP): "These experts found... These experts found..."
+This is where authority, facts, and data come into play. Leverage them to pull away the bias from you and act as the one sharing the information.
+Example: Grüns
+You know greens are good for you. (Accepted truth - no objection )
+You also know you should be taking them daily. (Building on acceptance)
+But here's what stops you: the taste. The texture. The 30 seconds of shaking that still leaves clumps. (Naming their real objection before they think it)
+That's why 74% of greens buyers quit within 3 weeks. (Proof - not their fault, it's the product category)
+We fixed all three problems. (Promise - now they're ready to hear how)
+These greens are in gummy form. (Mechanism - specific, falsifiable)
+The taste? Actual freeze-dried strawberries and monk fruit. Not "natural flavors." (Proof through specificity)
+In 60-day tests, 89% took them every single day. (Proof at moment they're wondering "will I actually stick with this?")
+That's 3x the adherence rate of leading greens powders.
+Because the best greens formula in the world is worthless if it's sitting in your cabinet. (Restating the problem they now believe you've solved)
+Example Carepod:
+How to Handle Price Objections:
+Never defend price. Reframe what they're buying.
+Method 1: Daily Breakdown + Comparison
+Structure: "Not $X, it's $Y per day" or "Not $X, it's the same as a cup of coffee"
+Gut Health: "$59/month = [link removed] Less than a bottle of kombucha.
+Weight Loss: "$47/month = [link removed] Your Starbucks habit costs $6/day and adds pounds. This removes them."
+Method 2: Expensive Cost Comparison
+Structure: "Compared to [expensive alternative], this is nothing"
+Hair Loss: "Transplants cost $15,000 and don't stop future loss. This is $49/month and addresses the enzyme causing it."
+Dog Food: "$80/month for proper nutrition VS $1,000s later in supplements & vet bills"
+Method 3: Desire Reframe
+Structure: You're not selling the product, you're selling the outcome/identity.
+Weight Loss: "You're not buying a powder. You're buying the ability to wear the clothes in the back of your closet again."
+Hair Loss: "You're not buying a treatment. You're buying confidence in photos. You're buying the ability to finally leave the house without your hat"
+
+External links have been removed from this handout.

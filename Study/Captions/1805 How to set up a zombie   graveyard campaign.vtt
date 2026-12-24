@@ -1,0 +1,523 @@
+WEBVTT
+
+00:00:00.000 --> 00:00:03.966
+All right, guys, so in this video, we&#x27;re going to be talking about the zombie slash graveyard campaign
+
+00:00:03.966 --> 00:00:08.373
+that I have discussed briefly on Discord, but I&#x27;m actually going to show you guys how to set this up,
+
+00:00:08.373 --> 00:00:12.780
+just so I can show kind of where I originally saw this from and some things that we have just
+
+00:00:12.780 --> 00:00:13.000
+discussed.
+
+00:00:13.000 --> 00:00:17.000
+Opal is actually not allowing me to show you guys the tweets, but I&#x27;ll link the tweets below.
+
+00:00:18.000 --> 00:00:23.231
+Basically, Nick Shackleford, shout out to Nick, and J4Jacob, two guys in the space that are obviously,
+
+00:00:23.231 --> 00:00:26.000
+you know, savage dudes, have talked about this before.
+
+00:00:26.000 --> 00:00:31.783
+But basically what the graveyard or zombie campaign is, is a CBO cost gap campaign for ads that have,
+
+00:00:31.783 --> 00:00:33.000
+in quotations, failed, okay?
+
+00:00:34.000 --> 00:00:38.610
+And I want to make it very clear right away, and I&#x27;m probably going to have to go full screen for
+
+00:00:38.610 --> 00:00:43.000
+this, but this is not a coping mechanism for you to be like, oh, this is going to scale me.
+
+00:00:43.000 --> 00:00:44.000
+Like, I knew my ads were good.
+
+00:00:44.000 --> 00:00:49.000
+Like, no, like, guys, trust me, like, this is not going, at least from what we&#x27;ve seen, this is not
+
+00:00:49.000 --> 00:00:51.000
+going to, like, scale the account 200K days.
+
+00:00:51.000 --> 00:00:54.000
+But what this can do is this can help you get some extra spend.
+
+00:00:54.000 --> 00:00:55.000
+Now, how incremental is it?
+
+00:00:55.000 --> 00:00:58.938
+We&#x27;re still kind of doing tests to figure that out, and we&#x27;re testing this a lot more right now as you
+
+00:00:58.938 --> 00:01:01.000
+watch this video to see, like, how incremental it actually is.
+
+00:01:01.000 --> 00:01:05.130
+But for the most part, like, this is just an extra campaign that can essentially help you get more
+
+00:01:05.130 --> 00:01:06.000
+from each creative test.
+
+00:01:06.000 --> 00:01:10.154
+Because in case you guys forgot, there is a cost per creative, you know, however much your creative
+
+00:01:10.154 --> 00:01:12.000
+team costs versus how many creatives they make.
+
+00:01:12.000 --> 00:01:16.846
+If you divide how many creatives they make by your team&#x27;s cost, or even if you value your own time by
+
+00:01:16.846 --> 00:01:21.000
+how much time you spend and whatever your hourly rate is, you have a certain cost per creative.
+
+00:01:21.000 --> 00:01:24.000
+And the goal is to try to be ROI positive from each creative test.
+
+00:01:24.000 --> 00:01:25.000
+Now, you won&#x27;t always be it that way.
+
+00:01:26.000 --> 00:01:31.500
+But back to the point here, as you can see, again, we want to try to acquire purchases at the best CPA
+
+00:01:31.500 --> 00:01:37.000
+we can, and not in the account, but just the best CPA we can, and try to milk these creatives or wait
+
+00:01:37.000 --> 00:01:39.000
+until Meta sees an opportunity to push them.
+
+00:01:39.000 --> 00:01:41.000
+Okay? So the way to set this up is it&#x27;s very simple.
+
+00:01:41.000 --> 00:01:46.000
+You just have a CBO campaign for the cost per result goal, and I&#x27;ll show you guys how to do this too.
+
+00:01:46.000 --> 00:01:50.000
+And then we have an ad set level where we set the cost cap just, like, tightly.
+
+00:01:50.000 --> 00:01:53.000
+So usually below whatever your target CPA is, about 20% below.
+
+00:01:54.000 --> 00:01:55.000
+And you can play with this if you want.
+
+00:01:55.000 --> 00:01:57.000
+But again, don&#x27;t spend a whole day playing with cost caps.
+
+00:01:57.000 --> 00:02:00.000
+Like, if you notice it&#x27;s not spending anything, maybe try to adjust it.
+
+00:02:00.000 --> 00:02:02.000
+But again, this is a graveyard zombie campaign.
+
+00:02:02.000 --> 00:02:06.000
+This is just supposed to be something that gets a little bit of extra spend.
+
+00:02:06.000 --> 00:02:08.000
+Okay? And I&#x27;ve got some data that I&#x27;ll show you guys as well.
+
+00:02:08.000 --> 00:02:13.000
+And then we have the ad level where we just put all the ads inside of one ad set.
+
+00:02:13.000 --> 00:02:15.000
+I believe Meta still has a rule.
+
+00:02:15.000 --> 00:02:19.783
+We didn&#x27;t max it up for this client specifically, but you can only put a max of, like, 50 ads per ad
+
+00:02:19.783 --> 00:02:20.000
+set.
+
+00:02:20.000 --> 00:02:23.000
+So if that&#x27;s the case, then just start a new ad set and keep uploading ads in there.
+
+00:02:24.000 --> 00:02:25.000
+And again, the steps are very simple.
+
+00:02:25.000 --> 00:02:30.478
+So once the ad tests for seven days, if it is a loser, again, it&#x27;s not hitting KPI and it&#x27;s not
+
+00:02:30.478 --> 00:02:31.000
+getting spent,
+
+00:02:31.000 --> 00:02:36.000
+you can turn the ad set off in the main testing campaign and duplicate just the ad.
+
+00:02:36.000 --> 00:02:40.750
+So whatever ad got the most amount of spend in the instance when our media buyers were actually doing
+
+00:02:40.750 --> 00:02:41.000
+this,
+
+00:02:42.000 --> 00:02:45.519
+they were just duplicating whatever ad in the ad set, like, got the most amount of spend because most
+
+00:02:45.519 --> 00:02:47.000
+of our ads will always get spent now.
+
+00:02:48.000 --> 00:02:51.000
+But essentially, it&#x27;s just like, it&#x27;s not scaling.
+
+00:02:52.000 --> 00:02:56.000
+But if you want to duplicate all three of your variations from the 2-2, you can.
+
+00:02:57.000 --> 00:02:58.000
+But we&#x27;re just kind of duplicating over one.
+
+00:02:59.000 --> 00:03:00.000
+Again, that&#x27;s up to you.
+
+00:03:00.000 --> 00:03:01.000
+That&#x27;s just how our media buyers are doing it.
+
+00:03:01.000 --> 00:03:04.000
+Again, we&#x27;re testing whether or not it makes sense to duplicate all three versus just one.
+
+00:03:05.000 --> 00:03:07.000
+But it doesn&#x27;t matter if you want to be, like, super safe.
+
+00:03:07.000 --> 00:03:11.722
+Like, I want to make sure every single creative gets, you know, inside the zombie or graveyard
+
+00:03:11.722 --> 00:03:12.000
+campaign.
+
+00:03:12.000 --> 00:03:19.000
+Then just duplicate all three from the ad level into this ad set that is in the graveyard campaign.
+
+00:03:19.000 --> 00:03:20.000
+And again, I&#x27;ll show you guys how to do that.
+
+00:03:20.000 --> 00:03:24.000
+And then again, you&#x27;re going to basically just let it rip and let it do its thing.
+
+00:03:25.000 --> 00:03:26.000
+So here&#x27;s actually some data.
+
+00:03:26.000 --> 00:03:27.000
+So this is from August.
+
+00:03:27.000 --> 00:03:28.000
+And I&#x27;m just zoomed in.
+
+00:03:29.000 --> 00:03:30.000
+So I don&#x27;t, like, show this client&#x27;s data.
+
+00:03:30.000 --> 00:03:33.000
+But this is from, like, August 1st to August 31st.
+
+00:03:33.000 --> 00:03:38.000
+And you can see here this account in total spent around, it was $67,000.
+
+00:03:39.000 --> 00:03:42.000
+And you can see our losers campaign here spent $9,000.
+
+00:03:42.000 --> 00:03:44.000
+So it added a little bit of extra spend.
+
+00:03:44.000 --> 00:03:49.000
+And if we actually, like, zoom over just a little bit here, you can see that the ROAS was 1.22.
+
+00:03:49.000 --> 00:03:51.000
+And the main campaign was at 1.9.
+
+00:03:51.000 --> 00:03:53.000
+Overall account, this was actually below.
+
+00:03:53.000 --> 00:03:55.000
+I think we actually hijacked this.
+
+00:03:55.000 --> 00:03:59.000
+So this might have been not the entire month of it being a loser campaign.
+
+00:03:59.000 --> 00:04:00.000
+It might have been something else.
+
+00:04:00.000 --> 00:04:05.400
+But essentially here, you can see the frequency is quite high, which is, again, what we usually expect
+
+00:04:05.400 --> 00:04:06.000
+with this.
+
+00:04:06.000 --> 00:04:11.000
+Just because the fact that, again, like, these are ads that are not really doing much.
+
+00:04:11.000 --> 00:04:13.000
+Okay. I&#x27;m going to try to update this without breaking things here.
+
+00:04:14.000 --> 00:04:17.000
+These are ads that, like, aren&#x27;t scalable, really, right?
+
+00:04:17.000 --> 00:04:20.000
+And so the thing is here, and now I&#x27;ve messed it up even more.
+
+00:04:20.000 --> 00:04:22.000
+But you can see losers campaign is still here.
+
+00:04:22.000 --> 00:04:24.000
+You can see this month we spent $66,000.
+
+00:04:24.000 --> 00:04:26.000
+And then it had $6,300 in spend.
+
+00:04:27.000 --> 00:04:29.000
+So again, about 10% of the account spend, which is not terrible.
+
+00:04:30.000 --> 00:04:31.000
+And the CPA was much better here.
+
+00:04:31.000 --> 00:04:34.000
+So I believe we tightened it up because we were playing with different bids.
+
+00:04:34.000 --> 00:04:37.000
+And as you can see, this had a $1.62 versus a $1.44.
+
+00:04:38.000 --> 00:04:40.000
+And you can see the conversion rate here is very, very high.
+
+00:04:41.000 --> 00:04:44.619
+This campaign here, by the way, is a promo campaign, which is why the conversion rate in ROAS is
+
+00:04:44.619 --> 00:04:45.000
+really good.
+
+00:04:46.000 --> 00:04:51.115
+And then if we go into October, you can see this month, again, losers campaign spent about, where is
+
+00:04:51.115 --> 00:04:53.000
+the spend here, if I go back?
+
+00:04:54.000 --> 00:04:56.000
+About $2,000 out of $40,000 in total spend.
+
+00:04:56.000 --> 00:04:57.000
+So now we&#x27;re down to, like, 5%.
+
+00:04:57.000 --> 00:04:59.000
+And you can see the budget here is not that high.
+
+00:04:59.000 --> 00:05:01.000
+And by the way, these campaigns are now turned off.
+
+00:05:02.000 --> 00:05:04.000
+You can see the campaigns that are actually running here.
+
+00:05:04.000 --> 00:05:07.000
+And this client now actually has a different team managing things.
+
+00:05:07.000 --> 00:05:10.000
+But basically, they&#x27;re running a ROAS goal campaign.
+
+00:05:10.000 --> 00:05:12.000
+And they&#x27;re also running a cost per result campaign.
+
+00:05:12.000 --> 00:05:15.000
+So you can play with how much budget you want to put on it.
+
+00:05:15.000 --> 00:05:21.000
+We weren&#x27;t putting an insane amount of budget because our cost cap wasn&#x27;t sent extremely high.
+
+00:05:21.000 --> 00:05:24.000
+Or our CPA wasn&#x27;t set extremely low.
+
+00:05:25.000 --> 00:05:29.750
+So basically, here, what we&#x27;re doing is we&#x27;re just telling Meta, like, hey, max you can spend is like
+
+00:05:29.750 --> 00:05:32.000
+$200 a day and letting it do its thing.
+
+00:05:32.000 --> 00:05:34.000
+And again, you can see the overall ROAS was higher.
+
+00:05:35.000 --> 00:05:38.000
+But again, the frequency here is at a 6, right?
+
+00:05:38.000 --> 00:05:41.000
+So you can tell this is very much a retargeting campaign.
+
+00:05:41.000 --> 00:05:44.000
+I mean, overall, the frequency was quite high here in October, to be fair.
+
+00:05:44.000 --> 00:05:46.000
+But it&#x27;s going to be a little bit higher than the average.
+
+00:05:46.000 --> 00:05:49.000
+But again, the CPA is relatively good, okay?
+
+00:05:49.000 --> 00:05:51.000
+And so this is one account that we have data in.
+
+00:05:51.000 --> 00:05:55.968
+The other account that we did this in that had a little bit more spend, maybe it got up to one month
+
+00:05:55.968 --> 00:05:58.000
+where it had like 13% or 14% of spend.
+
+00:05:59.000 --> 00:06:02.000
+We don&#x27;t have access to the ad accounting more, so I can&#x27;t show it to you guys.
+
+00:06:02.000 --> 00:06:03.000
+We parted ways with them.
+
+00:06:03.000 --> 00:06:06.000
+And so anyways, my point is, like, we have been testing this.
+
+00:06:06.000 --> 00:06:07.000
+You know, I always try to show data.
+
+00:06:07.000 --> 00:06:10.000
+But to show you guys how to set this up, all you&#x27;re going to do is click Create.
+
+00:06:10.000 --> 00:06:11.000
+You&#x27;re going to go Sales Campaign.
+
+00:06:11.000 --> 00:06:13.000
+And again, we set this as a CBO.
+
+00:06:13.000 --> 00:06:16.000
+We&#x27;re going to turn Advantage Catalog off.
+
+00:06:17.000 --> 00:06:18.000
+This is going to be Campaign Budget.
+
+00:06:18.000 --> 00:06:23.000
+And then down here, we&#x27;re going to change the bid strategy to just Cost Per Result Goal.
+
+00:06:23.000 --> 00:06:26.000
+So down here, once you set that up, you&#x27;re basically good to go.
+
+00:06:26.000 --> 00:06:30.000
+And then where you do all of the actual setting is on the ad set level.
+
+00:06:30.000 --> 00:06:32.000
+So again, maximize number of conversions.
+
+00:06:32.000 --> 00:06:34.000
+Again, I&#x27;ve just got random pixels here.
+
+00:06:34.000 --> 00:06:35.000
+So this is my data set.
+
+00:06:36.000 --> 00:06:38.000
+Again, we&#x27;re going to go for purchases, as always.
+
+00:06:38.000 --> 00:06:39.000
+Hopefully, you guys know that by now.
+
+00:06:39.000 --> 00:06:43.000
+And then again, the Cost Per Result Goal is going to be based off of where you&#x27;re at.
+
+00:06:43.000 --> 00:06:49.000
+So for example, if your target CPA is $100, we just would recommend a minimum of setting it 20% below.
+
+00:06:50.000 --> 00:06:54.000
+So if our cost per result was $100, well, then here, we would set it at $80.
+
+00:06:54.000 --> 00:06:58.000
+And that would be the CPA goal that we set.
+
+00:06:58.000 --> 00:07:02.606
+We personally, again, like we have played around if we go to the campaign level, we have played around
+
+00:07:02.606 --> 00:07:06.000
+with the different types of bid strategies where you could do a ROAS goal.
+
+00:07:06.000 --> 00:07:10.000
+There&#x27;s obviously bid caps that we haven&#x27;t really gotten into and bid caps can have some issues.
+
+00:07:10.000 --> 00:07:13.938
+But as long as you&#x27;re using Cost Per Result or ROAS, I mean, for the most part, I&#x27;ve noticed that Cost
+
+00:07:13.938 --> 00:07:16.000
+Per Result is usually a little bit better than ROAS goal.
+
+00:07:17.000 --> 00:07:19.000
+But for the most part, that&#x27;s how we set it.
+
+00:07:19.000 --> 00:07:22.000
+Again, we just have the one ad set and then we just dupe a bunch of ads in here.
+
+00:07:22.000 --> 00:07:24.000
+So for example, I&#x27;m just going to go ahead and close this.
+
+00:07:24.000 --> 00:07:28.667
+If whatever, you know, if this ad set specifically wasn&#x27;t getting spanned, wasn&#x27;t hitting our KPI,
+
+00:07:28.667 --> 00:07:31.000
+well, very simply, we would turn this off.
+
+00:07:31.000 --> 00:07:35.615
+Once we turn that off, we would then just come in here and we would duplicate, say these were the
+
+00:07:35.615 --> 00:07:37.000
+three ads that were in there.
+
+00:07:38.000 --> 00:07:43.000
+We would just duplicate these into the Cost Per Result or the zombie campaign, right?
+
+00:07:43.000 --> 00:07:50.556
+So this would, again, be called the EAM zombie, you know, whatever, if it&#x27;s worldwide CBO campaign,
+
+00:07:50.556 --> 00:07:51.000
+right?
+
+00:07:51.000 --> 00:07:52.000
+You call it graveyard, whatever you want.
+
+00:07:52.000 --> 00:07:54.000
+But essentially, that&#x27;s what that is, okay?
+
+00:07:54.000 --> 00:07:57.000
+And again, you can set this budget to, you know, whatever budget you&#x27;re comfortable with.
+
+00:07:57.000 --> 00:08:02.000
+In that instance of that brand specifically, I think we&#x27;re spending like $2,000 a day on the account.
+
+00:08:03.000 --> 00:08:06.000
+So we set our zombie campaign to like 200 bucks, okay?
+
+00:08:06.000 --> 00:08:08.000
+So we just did like a 10% rule there.
+
+00:08:08.000 --> 00:08:11.778
+Obviously, the more budget that you&#x27;re at, you can go up or down with whatever you&#x27;re comfortable
+
+00:08:11.778 --> 00:08:12.000
+with.
+
+00:08:12.000 --> 00:08:14.000
+And if you are noticing good performance, then again, scale it up.
+
+00:08:15.000 --> 00:08:18.000
+Same as everything else with our scaling protocol, nothing really changes.
+
+00:08:18.000 --> 00:08:21.600
+It&#x27;s like, okay, if you have two good days of performance in your zombie campaign, just start scaling
+
+00:08:21.600 --> 00:08:22.000
+it up.
+
+00:08:22.000 --> 00:08:24.000
+And again, it&#x27;s just to help get a little bit more spend.
+
+00:08:24.000 --> 00:08:30.000
+Now, again, we&#x27;re not 100% sure on how incremental it is because it is kind of more retargeting,
+
+00:08:30.000 --> 00:08:33.966
+but it is a way for you guys to get a little bit more scale, a little bit more out of each creative
+
+00:08:33.966 --> 00:08:35.000
+without blowing a budget on it.
+
+00:08:36.000 --> 00:08:38.000
+How we set up the zombie campaign, it&#x27;s pretty simple.
+
+00:08:38.000 --> 00:08:39.000
+It&#x27;s pretty straightforward.
+
+00:08:39.000 --> 00:08:41.000
+So if you have a question about the zombie campaign, let us know.
+
+00:08:41.000 --> 00:08:42.000
+But that is how you set it up.

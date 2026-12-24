@@ -1,0 +1,871 @@
+Understanding Your Product - Part 2
+
+1.2 Understanding Your Product - Part 2 - Evolve Evolve.docx
+
+00:00 --> 00:03
+
+All right, so now in this video, we're going to talk about how to manually fill this out.
+00:03 --> 00:08
+
+If you haven't done any research and you really are just trying to understand your product,
+00:08 --> 00:12
+
+okay, now obviously the module below this is going to talk about how to do it with AI,
+00:12 --> 00:15
+
+but that's really for people who have already done some kind of research and have been through
+00:15 --> 00:21
+
+the process and are trying to come back and really understand their avatars. This is going
+00:21 --> 00:25
+
+to be for the people that don't really have any information at all and are filling this out for
+00:25 --> 00:29
+
+the first time. So let's go ahead and jump in. So how do we manually fill this out? Now,
+00:29 --> 00:34
+
+this is going to be painful for me, but we're going to go through and do it live together. Okay,
+00:34 --> 00:38
+
+so let's go ahead. Let's fill out this document. I don't have any research. I don't have anything
+00:38 --> 00:42
+
+but a product. You might even have a bare bones product page here. So I kind of have a bit of
+00:42 --> 00:46
+
+advantage on you. But here, let's just go ahead and fill this out for this brand called Dog Friendly
+00:46 --> 00:51
+
+Coat. So let's go ahead. Product name, Dog Harness. What is the price point? Well, if we take a look at
+00:51 --> 00:57
+
+this, the price point is $42 and might even throw in the little slash action here as well. So 52
+00:57 --> 01:02
+
+slashed out. Actually, it looks like it's not going to be fun, but let's go ahead and do that.
+01:03 --> 01:09
+
+So $42 is the actual price point. And then over here, we have our product in action. So how does
+01:09 --> 01:15
+
+your product work? Describe the process and method of what it does and the outcome it provides,
+01:15 --> 01:21
+
+then provide a sixth grade reading level version. Now, if you don't know why we say sixth grade reading
+01:21 --> 01:27
+
+level, it's because the Hemingway or basically most people actually only can read at a sixth grade
+01:27 --> 01:33
+
+level. So basically, whatever you type, you want to put it inside of here just to make sure that it
+01:33 --> 01:38
+
+actually works. So this is [link removed] So over here, what we're going to say is like, how does your
+01:38 --> 01:42
+
+product work? Well, let's go ahead. And again, these are all assumptions, right? So how does the product
+01:42 --> 01:54
+
+work work? Well, the product is a harness that goes on top of the dog and is used for walking it more
+01:54 --> 02:07
+
+or walking it better than a traditional collar. The dog friendly harness specifically.
+02:08 --> 02:12
+
+Let's take a look is the most comfortable. Look at this is great. So here's all the benefits,
+02:12 --> 02:18
+
+right? So this is going to suck is the most comfortable. We're going to have to type all of
+02:18 --> 02:24
+
+this out. An easy to use dog harness back by 60 day perfect fit guarantee is very comfortable,
+02:24 --> 02:28
+
+chafe resistant. So it can be put on in two seconds. So that's great. So dark friendly harness
+02:28 --> 02:41
+
+is one of the fastest harnesses to put on and can be put on in only two to three seconds.
+02:42 --> 02:49
+
+Okay, it's chafe resistant has lightweight strap. So it is chafe resistant, which makes it more
+02:49 --> 02:57
+
+comfortable for your dog and is lightweight. And let's see we have personalized with custom name
+02:57 --> 03:01
+
+patch and choke free design for comfortable walks. And so here we have personalized with custom name
+03:01 --> 03:12
+
+patches. So it can also be personalized with custom name patches and has a choke free design.
+03:12 --> 03:21
+
+For more comfortable walks. Okay. And so again, this is just me kind of throwing in using the product
+03:21 --> 03:24
+
+page like, hey, what does this do? How does your product work? So describe the process method of what
+03:24 --> 03:28
+
+it does and the outcome it provides. So that's just me kind of explaining the product. So now if I try to
+03:28 --> 03:40
+
+like, just say, hey, what does this actually do? It helps owners or dog owners put their dog's harness on
+03:40 --> 04:08
+
+and easier and cute for the dog. So there we go. I would say this is probably like my sixth grade level. Let's see if we pop this into Hemingway. Ah, grade eight. This is tough. Custom name patches. So this says zero four cents are very hard to read. One of four sentences are hard to read. So it can be personalized with custom name. So it can be customized. You can actually do if you use Claude, because we're going to be smart here. We're going to go to our good old friend Claude. Claude AI. We're going to say, hey, Claude.
+04:08 --> 04:27
+
+Claude. We're going to rewrite this at a sixth grade level. For context. Here is the original question. I am answering. And so here, we can now still use Claude. So question.
+04:27 --> 04:55
+
+Here is what I wrote. And now we can just let Claude cook. And now ideally, we have a project, but this is the sixth grade version. So we can see if Claude actually cooked with this. So let's see. Let's go to Hemingway. Let's paste this in grade four. Claude. Unreal. Look at that actually doing some work. So now, we can actually paste this back in. So if we go back over here.
+04:55 --> 05:25
+
+We can add a little sixth grade level. And again, this is important for marketing, right? We want to make sure that we're communicating in a way that is easy to understand. Because sometimes as business owners and as people who run our own product, we like to like sound cool and sound fancy. Like even for me, like choke free. That makes sense to me, but it might not make sense to a lot of people. So it's important to run it through. So for example, the hardest wraps around your dog's chest and back. This spreads out the pole when your dog walks. So it doesn't hurt their neck. Like a collar.
+05:25 --> 05:41
+
+It does. You can put it on super fast, just two or three seconds. The soft material won't rub your dog's skin the wrong way. It's also really lightweight. So your dog won't feel heavy. You can add your dog's name to make it special. And your dog will be more comfortable and happy on walks because the harness doesn't squeeze their throat. Fantastic. Now.
+05:42 --> 06:06
+
+So let's talk about the actual features. So what are the products main features. So again, we can use AI to support with this, but I'm trying to be like anti AI on this stuff to actually just be like clear on the features. So here we have like product details. So for example, now we're going to get into some of the actual materials and stuff like that too. And depending on whether or not you know the materials here, we need to try to find.
+06:06 --> 06:32
+
+So this is a ITW unbreakable secure bundle. So that's one of the features and I'm going to pop in there right away. Okay. And then from here, they have premium shape resistant webbing. That's kind of like a benefit kind of call out. I would say one click on and off. That's kind of a feature. That's kind of a benefit. Let's see what else we got here for actual features. So adjustable straps.
+06:32 --> 06:52
+
+So again, you can see this brand does a good job of saying feature and then benefit. So why do adjustable straps matter? Well, it gives you the perfect fit. And then here we have easy one click button. We have sturdy grab handle for added control. So again, so we have sturdy grab handle. So let's just add that in.
+06:53 --> 07:19
+
+Sturdy grab handle. What else do we have? Heavy duty D ring again. This brand has learned a lot from R0 about tying mechanisms or tying features into benefits and available and exclusive custom design colors. So customizable, right? That's a feature. Customizable. I could spell it. I think that's I'm terrible at spelling. So bear with me. I've probably already made 13 spelling mistakes.
+07:20 --> 07:37
+
+What else do we have here? Two seconds on and off. What materials is made with? Don't actually know. So that's one thing as well. We're like, okay, well, what is this made with? Because I don't know. We probably should know. Perfect fix 60 day guarantee size guide. Cool. Doesn't say like we have any other material.
+07:38 --> 07:59
+
+I guess it's a premium shape resistant. So we could just say like premium webbing might be the feature, but overall that's, that's good. We got five here. Okay. And so let's take a look at the benefits. So feature one we have, and sometimes what I like doing here is I actually like putting it here. So ITW unbreakable secure buckle.
+07:59 --> 08:22
+
+Okay. And let's see if we can paste this in without breaking it. So why, why does this matter? Why would an ITW unbreakable secure buckle matter? And honestly, I don't even know what an ITW buckle is. And so sometimes if you are like reading this stuff and you're an idiot like me, you could also just go into Claude again and you could say, okay, Hey, Claude, what is this?
+08:24 --> 08:54
+
+And again, you should always double check this, but it's going to go ahead and search elsewhere. So look at that. It even corrected me because I pasted it wrong. So based on my research, the ITW unbreakable secure buckle appears to refer to a heavy duty buckles made by ITW Nexus, Illinois tool works. ITW is a major manufacturer of high quality plastic buckles and fastening hardware. So ITW Nexus makes various types of side release buckles that are designed for durability and reliability, including super strong versions that are built for extreme impact resistance.
+08:54 --> 09:23
+
+And high tensile loads. These buckles are commonly used in military and tactical gear, outdoor equipment and backpacks, pet harnesses, medical equipment, marine applications, life saving equipment. The buckles are made in the USA. Good to know and designed to withstand extreme loads, making them ideal for application where durability is required. They feature blah, blah, blah, blah, blah, without seeing the exact blah, blah, blah. Okay, cool. So now we know what this is. Okay, so what is the benefit of the ITW secure buckle? Well, number one, the dog
+09:23 --> 09:32
+
+uh you know won't get out of the harness right because the buckles are so secure and sometimes
+09:32 --> 09:38
+
+when things are also like benefits uh or have multiple benefits you just copy it over like this
+09:38 --> 09:44
+
+so uh this is something that claude won't do if you just do ai only by the way um but itw unbreakable
+09:44 --> 09:48
+
+secure buckle will benefit here let's just say another one is uh it's made in the usa
+09:48 --> 09:55
+
+right that's actually actually a benefit and we'll explain why why that matters as well and then
+09:55 --> 10:00
+
+what we can also do is we can also ask claude to again use ai to your advantage guys uh what would
+10:00 --> 10:11
+
+be the benefits of a dog harness that has the feature itw secure buckle let's just see what it says
+10:11 --> 10:17
+
+no breaking during emergencies your dog suddenly bolts after school the buckle won't break okay so
+10:17 --> 10:22
+
+your dog won't run away so there we go me and claude are on the same page uh right here we have
+10:22 --> 10:27
+
+reliable commitment so you can trust it won't fail if your dog pulls hard well that's the same thing
+10:27 --> 10:32
+
+peace of mind strong pullers so we're finding a commonality here right durability so long lasting
+10:32 --> 10:40
+
+is a benefit right so it's it's kind of long lasting other resistant maintain strength um quick one-handed
+10:40 --> 10:45
+
+release secure hold under retention professional grade um for dog owners it means confidence and so
+10:45 --> 10:49
+
+here we go now we're starting to get to desires which we're going to see in a second but there we go so
+10:49 --> 10:54
+
+we've got you know at least two benefits for this one the next one we have here is adjustable straps
+10:54 --> 11:01
+
+okay now again why do adjustable straps matter well it helps make sure that it is
+11:01 --> 11:04
+
+the perfect fit
+11:04 --> 11:10
+
+for the dog okay and we're just going to kind of go through the rest of these you guys can kind of get
+11:10 --> 11:15
+
+the point but allow yourself to go down rabbit holes right because again these are all ad ideas right
+11:15 --> 11:18
+
+here guys like these are all things that when you're just understanding your product you're going to get
+11:18 --> 11:23
+
+new ideas so like no breaking no break it's during emergencies so if your dog bolts after a squirrel
+11:23 --> 11:30
+
+it's not going to snap because we have this mechanism right you're you can trust your dog if it pulls hard
+11:30 --> 11:33
+
+to get in a scuffle with another dog it's not going to go you know like rip another dog's face off that's
+11:33 --> 11:39
+
+kind of crazy but you get the point okay um over here we have sturdy grab handle i don't actually really
+11:39 --> 11:42
+
+like this feature i don't really know why i put that down as a feature it's kind of a weird feature
+11:42 --> 11:52
+
+let's go heavy duty d-ring feature okay uh what does a heavy duty d-ring do well it actually allows
+11:53 --> 11:56
+
+you to attach the leash to the front
+11:58 --> 12:06
+
+for um less pulling and again we can actually ask claude this as well if you guys are struggling uh what
+12:06 --> 12:13
+
+would be the benefit of a heavy duty d-ring on a dog harness see if claude actually cooks
+12:15 --> 12:20
+
+won't break under pressure long lasting handles high force uh can withstand the full pulling power
+12:21 --> 12:25
+
+secure leash attachment emergency reliability it's really going off here practical advantage better
+12:25 --> 12:33
+
+control um multiple leash options versatility active ready suitable for hikers okay so the benefit is
+12:33 --> 12:37
+
+over here is like it allows you to attach your leash from the front for last pulling down and that's
+12:37 --> 12:41
+
+just kind of the main benefit if you wanted to pull some from these as well like you know maybe
+12:41 --> 12:48
+
+you can support dog backpacks a reliable anchor point for trainers um won't break under pressure
+12:49 --> 12:55
+
+handles high force so this this is the main thing it's just it handles strong pullers the benefit is
+12:55 --> 13:00
+
+uh can handle strong pullers or stop your dog from pulling uh the other feature that we have here is
+13:00 --> 13:09
+
+customizable now why would customizable matter well let's go ahead and pop this in it allows um
+13:11 --> 13:18
+
+people to show their personality it's kind of the benefit but we can also ask claude again why would
+13:19 --> 13:27
+
+customizable feature be a benefit or a dog harness name tag quick identification
+13:28 --> 13:34
+
+it's kind of funny faster reunions uh always visible emergency situations uh no jingling won't get
+13:34 --> 13:42
+
+caught uh professionals cool training social benefits helps others interact right so that's a good one um
+13:42 --> 13:48
+
+training reinforcement reduces anxiety when strangers use their name uh peace of mind or your dog is
+13:48 --> 13:52
+
+always identified right so it allows people to show their personality that's kind of where i went but i'll just
+13:52 --> 13:59
+
+say it also uh makes it easy so here one less thing to remember replace professional appearance for photos
+13:59 --> 14:04
+
+better chance of quick recovery uh peace of mind knowing your dog is always properly identified okay
+14:05 --> 14:11
+
+it's kind of like the benefit all right and now once we have these benefits with the help of claude and
+14:11 --> 14:15
+
+again as i've mentioned before i'm very over leveraged on claude i love using claude to help me brainstorm
+14:15 --> 14:20
+
+things uh because a lot of times i know what it is i just kind of like my brain can't really put it
+14:20 --> 14:25
+
+together um but over here and a lot of you guys may be in the same boat but let's take a look at the
+14:25 --> 14:29
+
+assumed desires okay so for each of the benefits that we just went through um what are the deeper
+14:29 --> 14:34
+
+desires that you're assuming it attends to so simply ask yourself why does someone want that just and
+14:34 --> 14:41
+
+insurers like why okay and now again these are going to be assumptions these are not things that we've
+14:41 --> 14:46
+
+actually validated and gone out and done research and found we're just kind of going we're just winging
+14:46 --> 14:51
+
+it right now right like we're just assuming that hey we think this is why people would care right uh
+14:51 --> 14:56
+
+and again claude kind of helps with that as well so for this first desire here of like the dog won't
+14:56 --> 15:01
+
+get out of the harness we can kind of copy this over and we can kind of paste this in here and let's see
+15:01 --> 15:07
+
+if it likes us there we go the dog won't get out of the harness well why like why is that important
+15:07 --> 15:15
+
+why does that matter um because then they know their dog is safe right
+15:17 --> 15:22
+
+again better put you can go down actually a long ways on this and i just i just thought for a second
+15:22 --> 15:25
+
+of like if we should go down this rabbit hole but i don't think we will um but what you really need
+15:25 --> 15:32
+
+to be thinking is like why does someone want that it's like well they want their dog to be safe big
+15:32 --> 15:38
+
+biggest desire that we could talk about here is like their dog actually being safe okay uh let's
+15:38 --> 15:42
+
+talk about this let's talk about another benefit so it's made in the usa miracle baby and for all my
+15:42 --> 15:50
+
+americans we'd love to see it um so now benefit it's made in the usa why does that matter okay what does
+15:50 --> 15:58
+
+it matter like why why would someone want it to be made in the usa right they want american-made products
+16:00 --> 16:06
+
+very simple right they want something that is american-made or they want to support their country
+16:06 --> 16:10
+
+right these are more patriotic desires that we can start to tap into and that's why when you see people
+16:10 --> 16:18
+
+say made in america it's because they want to kind of tap into that desire of you know patriotism and and
+16:18 --> 16:25
+
+people wanting to you know support their country uh support local essentially and you know they want
+16:25 --> 16:30
+
+they they know that americans sometimes people associate american-made with good right and so
+16:30 --> 16:36
+
+america has this brand uh depending on who you ask it could be good or bad but they want american-made
+16:36 --> 16:40
+
+products that would be the desire okay we're actually going to run this through claude as well
+16:40 --> 16:47
+
+another benefit here is it helps make sure it's the perfect fit okay so why does that desire matter well
+16:47 --> 16:55
+
+they want their dog to feel uh comfortable right they or maybe they want their dog to if i don't lose my
+16:55 --> 17:03
+
+headphone uh they might want their dog to um overall not get hurt right they might not want they want
+17:03 --> 17:10
+
+their dog to stay stay safe again but they want their dog to ultimately um not be in any sort of pain
+17:10 --> 17:14
+
+right um so overall they want their dog to be comfortable and so you can think of positive or negative
+17:14 --> 17:19
+
+emotions on this but they want their dog uh to feel comfortable in the harness okay uh now we have a
+17:19 --> 17:25
+
+benefit over here from the heavy duty d-ring right and so now if we get over here it allows you to attach
+17:25 --> 17:32
+
+at least the front for less pulling now why why does someone want their dog to pull less well they want to
+17:33 --> 17:41
+
+um you know feel in more control on walks right or maybe if you have another desire for this as well
+17:41 --> 17:45
+
+um you know again you can do the same thing as we did last time you know maybe they want
+17:46 --> 17:52
+
+to be less embarrassed when they go on walks in front of others
+17:55 --> 18:00
+
+potential social thing there right like oh there's that girl who you know takes that her
+18:00 --> 18:06
+
+dog takes her for a walk right um so let's jump over here to the final one which is like the benefit
+18:07 --> 18:12
+
+of like uh again peace of mind of knowing your dog is always properly identified let's go ahead and pop
+18:12 --> 18:17
+
+this in here and why why would someone want that why would someone want their dog to be identified well
+18:17 --> 18:25
+
+they want to make sure their dog is safe very very similar to this one up here is what i would say
+18:26 --> 18:30
+
+now you could go different one where it's like they want to make sure their dog never gets lost or they
+18:30 --> 18:35
+
+want to make sure uh people know their dog in that instance right and you can keep asking why that was
+18:35 --> 18:39
+
+a rabbit hole again that was going to go down i was like you can keep asking like why does this matter
+18:39 --> 18:43
+
+and you might get down to what they actually want but at the end of the day we're trying to identify
+18:43 --> 18:49
+
+some of these desires here okay so what i would also do is i would copy the same thing here and i again
+18:49 --> 18:57
+
+i would go into claude and i would say hey claude can you then turn these benefits into desires and i
+18:57 --> 19:02
+
+know a lot of you guys don't even know what desires are yet um so you might have to watch the desires
+19:02 --> 19:06
+
+video as well as we go through this but just i want you you don't even really need to understand
+19:06 --> 19:11
+
+desires to go through this because this is what desires are it's what people want okay very simply
+19:11 --> 19:15
+
+put and we're going to go a lot deeper to how you guys can actually identify the desires because
+19:15 --> 19:19
+
+that's what matters most but at the end of the day we want to go through and we just want to assume
+19:19 --> 19:24
+
+and so we're just going to follow this exercise uh and you'll understand why desires are important in
+19:24 --> 19:29
+
+a little bit but hey claude can you turn these benefits into desires let's see what it does so benefit
+19:29 --> 19:33
+
+the dog won't get the harness desire i want to feel confident my dog will stay safe and secure no
+19:33 --> 19:38
+
+matter how excited or strong they get pretty solid one there right benefits man you say i want smart
+19:38 --> 19:44
+
+american jobs and buy quality products i can trust there you go adjustable straps it helps make sure
+19:44 --> 19:48
+
+that uh it is the perfect fit the dog i want my dog to be comfortable and happy on every walk
+19:48 --> 19:53
+
+right have you do a d-ring i want enjoyable stress-free rocks where i'm in control kind of what i said
+19:53 --> 19:58
+
+right i think i said that i want to feel in control aha look at me cooking guys come on now told you i'm
+19:58 --> 20:05
+
+i'm decent at this stuff i've won my dog's gear this is crazy uh customizable um it's just and i love
+20:05 --> 20:09
+
+this stuff by the way guys because going back through and doing this stuff is it's just really
+20:09 --> 20:12
+
+good even every now and then if this is just like basic stuff for you maybe you're re-watching this
+20:12 --> 20:16
+
+and you're not uh you know someone that's in origins or if you are in origins i hope you're liking this
+20:16 --> 20:20
+
+stuff but it's good to come back and do this stuff and go back and and really sit in the fundamentals
+20:20 --> 20:25
+
+because this is where a lot of growth has happened sometimes you just need to be reminded more they need
+20:25 --> 20:29
+
+to be taught you know big alex mostly saying uh customizable it allows people to show their
+20:29 --> 20:34
+
+personality so desire i want my dog's gear to reflect how special and unique they are to me
+20:34 --> 20:37
+
+right and then customizable peace of mind knowing your dog is properly identified i want to know that
+20:37 --> 20:42
+
+if something happens my dog will find their way back to me okay so there you go really good one right
+20:42 --> 20:45
+
+so now we could create this angle my mind's already running with a bunch of angles just from doing
+20:45 --> 20:50
+
+this stuff where it's like okay we've got this name tag here uh what if we you know create a story
+20:50 --> 20:55
+
+but like how this name tag saved a dog right and we could actually go out and ask customers and find
+20:55 --> 20:58
+
+out if you have enough customers like hey has that ever happened has anybody ever like returned your
+20:58 --> 21:02
+
+dog home after seeing the name you know potentially people have their address on the other side or
+21:02 --> 21:07
+
+whatever it is um you know would be would be pretty awesome but obviously people aren't breaking out of
+21:07 --> 21:13
+
+this but you know if they're off the leash running around get the idea okay so there we go now the final part
+21:13 --> 21:20
+
+down here but that i love most is new mechanisms okay so these are going to be usps so usps are unique
+21:20 --> 21:26
+
+selling propositions aka what makes your product unique and again this is assumed i need to add another
+21:26 --> 21:33
+
+assumed here assumed uh new mechanisms uh what do you or what are you assuming is a unique mechanism
+21:33 --> 21:37
+
+because a lot of you guys think you have a unique mechanism that's actually not that unique it's a
+21:37 --> 21:42
+
+lot of people that have it um but does your product have any new mechanisms that separate it from
+21:42 --> 21:49
+
+the market i would say one thing that stands out to me is the customizable name tag i haven't really seen
+21:49 --> 21:54
+
+that a lot of harnesses before uh another thing that i would say as well just from like outside looking
+21:54 --> 22:01
+
+in of like potential new mechanisms is uh the d-ring as well so like this front not the back one but
+22:01 --> 22:08
+
+there's this d-ring here i don't know if it's even on here let's get how she shows it heavy duty d-ring yeah
+22:08 --> 22:13
+
+it's actually not even included so that should be in there but i would say like that d-ring is definitely
+22:13 --> 22:20
+
+a a new mechanism so the front d-ring um it's not something that i've really seen on harnesses
+22:20 --> 22:24
+
+before i didn't really know those things so that could also be a new mechanism okay and again you can
+22:24 --> 22:29
+
+add as many as you want but just understand that these new mechanisms a lot of the time are going to
+22:29 --> 22:33
+
+be hard if you just have a basic product that is the same as everyone else's okay and so we're going to
+22:33 --> 22:36
+
+get into other ways about how you can differentiate yourself if you don't have new mechanisms but new
+22:36 --> 22:41
+
+mechanisms are literally the most powerful things so you really want to think deep and so what you
+22:41 --> 22:47
+
+could also do is now that we've done this we can customize this and or we can just copy this and you
+22:47 --> 22:54
+
+could even in your same chat if you've been doing this based on what you know about the dog harness
+22:56 --> 22:59
+
+what how would you answer this
+23:03 --> 23:07
+
+and now what we're going to do is see if claude can come up with any other mechanisms for us
+23:10 --> 23:14
+
+based on what i know about the dark harness the one two three quick clip system so new mechanism
+23:14 --> 23:20
+
+ultra fast application um itw military grade unbreakable buckle uses the same buckle system
+23:20 --> 23:25
+
+trusted by military and life-saving equipment uh front clip anti-pull heavy duty so new mechanism
+23:25 --> 23:31
+
+strategic d-ring placement that redirects pulling force to naturally discourage behavior uh integrated
+23:31 --> 23:38
+
+customizable id system built-in id patch um and chafe resistant comfort engineering so new mechanism
+23:38 --> 23:42
+
+lightweight materials uh specifically designed to prevent rubbing and skin iteration so those could
+23:42 --> 23:49
+
+all be potential new mechanisms actually really like this chafe resistant one as well um but i also do
+23:49 --> 23:55
+
+like the uh military grade i think this is awesome this is really great for us to also put in here so we
+23:55 --> 24:18
+
+could just say the um military grade unbreakable technology is a pretty solid uh new mechanism for us to leverage a hundred percent um so there we go so there is the new mechanisms and then the final one down here is hidden mechanism analysis um and so you can use ai for this if you've been going through this and this is step five so say step seven
+24:18 --> 24:26
+
+but here is to help the ai identify mechanisms that you might be blind to and so the most important thing here to understand
+24:26 --> 24:38
+
+sorry i had to take a quick drink out of my sting the steel uh stanley cup there but uh basically here with the ai uh analysis this will be something that we actually give to the ai so the ai can actually do some research for us but at the end of the day
+24:38 --> 24:45
+
+what does your product do that you don't advertise okay so this really helps you think through and now
+24:45 --> 24:50
+
+you should know your advertising if you have not really advertised yet which maybe a lot of you haven't
+24:50 --> 24:55
+
+uh then you can just kind of leave this blank but for people who have really been pushing this this is about
+24:55 --> 25:01
+
+trying to figure out like okay what are some angles that i haven't been advertising right and now just to show
+25:01 --> 25:07
+
+you that claude and for a lot of you guys that like rely too much on ai um claude might answer this question
+25:07 --> 25:13
+
+um and it's going to say like based on what i know right here's things that you likely don't advertise it
+25:13 --> 25:20
+
+doesn't know what we're advertising it has no idea i haven't like literally shown him what we're saying
+25:20 --> 25:25
+
+okay um but here's something that's kind of cool is it just like gave us a bunch of ad ideas anyways
+25:25 --> 25:30
+
+and so claude is kind of good for that but again like claude is giving you answers to like it it should not
+25:30 --> 25:36
+
+and like in reality claude should say honestly spencer i don't know what you're advertising so what are you
+25:36 --> 25:40
+
+advertising and then i can tell you and so he just says here like in benefits that you're not
+25:41 --> 25:46
+
+promoting which is reduces uh vet bills saves your back and shoulders improves the dog's confidence
+25:46 --> 25:51
+
+protects your investment makes training easier increases daily exercise reduces escape uh related
+25:51 --> 25:58
+
+liability and builds stronger human dog bond right and so these indirect benefits that are harder to prove
+25:58 --> 26:01
+
+focus on problems they might seem like over promising but they're long-term benefits rather than
+26:01 --> 26:06
+
+instagramification okay and so those are some things that we want to jot them down again you have to
+26:06 --> 26:10
+
+really look at your marketing now for this brand specifically i'm not going to go into that um but
+26:10 --> 26:14
+
+essentially just like think about like what does your product do that you don't advertise okay i'd say
+26:14 --> 26:20
+
+one thing that we actually i actually know for a fact that we're not advertising is this itdw uh military
+26:20 --> 26:26
+
+grade this is something that we're not advertising i i know that as a fact so i'm actually gonna put that there
+26:26 --> 26:32
+
+is actually a good thing uh for me to chat with the team about as we are going through and managing this
+26:32 --> 26:39
+
+brand um so here what ingredients and components do you include that competitors don't so again here
+26:39 --> 26:42
+
+we're getting into some of these unique things that we do name tags it's basically these these new
+26:42 --> 26:48
+
+mechanisms right here right um again the front d ring some competitors do this but not as much
+26:49 --> 26:56
+
+maybe we get into the same thing here d i t d w buckle right so what are again ingredients components
+26:56 --> 27:02
+
+what do you include that competitors don't and then here we get to if your product worked too well
+27:02 --> 27:09
+
+what would be the problem that customers would complain about so it's like dog walks are so boring
+27:09 --> 27:17
+
+the dog never pulls anymore what else would uh people complain this is just a fun way to think about
+27:17 --> 27:21
+
+things guys because like this helps get your creative juices flowing for new ad ideas and trying to think
+27:21 --> 27:31
+
+of you know new mechanisms um so what else um the dog um doesn't the dog is confused on how i put the harness on
+27:33 --> 27:46
+
+so fast the dog is you know the dog uh never has to use uh or never chafes anymore if it worked
+27:46 --> 27:53
+
+too well it's like uh the dog what else go to or it's like your you don't get a you know a shoulder
+27:53 --> 27:58
+
+workout you're you actually have to go and work out shoulders again something ridiculous but you kind
+27:58 --> 28:02
+
+of get the point um i'm actually gonna take this because because claude's pretty creative as well
+28:02 --> 28:05
+
+and uh again we're gonna give us a claude and let's just uh see what he can come up with
+28:06 --> 28:12
+
+and uh see if he gives us anything fun uh it's too easy to put on like i just said it's too secure
+28:12 --> 28:17
+
+right it stops pulling too well it's too durable uh the id feature i don't like this so i'm gonna
+28:17 --> 28:28
+
+probably stop called uh i'm not a fan of the two i just want you to think more creatively around
+28:30 --> 28:34
+
+what customers would complain about in general
+28:36 --> 28:43
+
+so let's see my dog is addicted to walks now you know my dog my dog loves walks even more that's a
+28:43 --> 28:48
+
+good one right uh my dog somehow likes
+28:53 --> 28:59
+
+or for example this would be a funny one it's like now even i look forward to walks now right and
+28:59 --> 29:06
+
+this is what i love about ai can also just spark ideation as well um now i even get excited for walks
+29:06 --> 29:09
+
+or now i get as excited as my dog
+29:12 --> 29:17
+
+right pretty funny concept there uh what else do we have here it makes other owners feel bad everyone
+29:17 --> 29:22
+
+stops and asks me about it right i can't have a quick walk anymore every dog owner wants to know where i get it
+29:23 --> 29:29
+
+really good one there as well right kind of like that third party um validation my dog becomes a show
+29:29 --> 29:34
+
+off i can't use walking as an exercise anymore uh there we go that's one i kind of talked about
+29:34 --> 29:40
+
+the name tag creates too much social interaction it spoiled my dog um i have nothing to complain about
+29:41 --> 29:45
+
+my go-to conversation starter is now gone so kind of some stuff but some good stuff as well and then
+29:45 --> 29:49
+
+here if someone was explaining this product to their friend what would they say and this is one that i love
+29:49 --> 29:53
+
+to use with ai as well um or even if you want what you guys can do as well it's like text a friend
+29:54 --> 29:57
+
+and ask the friend be like hey can you explain this product to me and they'd be like it's a dog
+29:57 --> 30:02
+
+harness that looks like it does xyz or have like a family member do it as well it's kind of a fun way
+30:02 --> 30:09
+
+to go through and do it you can also use ai as well um so here's a decent one as well uh that we can just
+30:09 --> 30:15
+
+pop in here and it's really important that we read this obviously um so oh my god you need to get this
+30:15 --> 30:19
+
+harness so you know i was complaining about max blowing me down the street well i found this harness
+30:19 --> 30:24
+
+and it's like a miracle first of all and i might even ask claude to make this less salesy uh can we
+30:24 --> 30:35
+
+make this less salesy and cheesy and more just focus like you're telling a friend about it and again this is
+30:35 --> 30:41
+
+where it takes some experience like communicate or communicating with ai and understanding when it's like
+30:41 --> 30:47
+
+being dumb and when it's being good um so i got it because jake's old one broke the plastic buckle
+30:47 --> 30:52
+
+just snapped so here we go this is casual right so now we can paste this in uh i got it because jake's
+30:52 --> 30:57
+
+old one broke and the plastic buckle just snapped one day when he lunged after something uh this one has
+30:57 --> 31:01
+
+some heavy duty buckle that's supposed to be on rake or whatever you know the thing i actually like
+31:01 --> 31:06
+
+about it is how fast it goes on you know how jake used to hate getting his harness on and we try to back
+31:06 --> 31:12
+
+away uh this one clip clips on super quick so there's less drama and it has his name on it which
+31:12 --> 31:15
+
+is kind of nice uh again i love this kind of nice like name's cool i was always worried about losing
+31:15 --> 31:20
+
+those little id tags that jingle around uh but honestly the biggest difference is he doesn't pull
+31:20 --> 31:25
+
+much anymore uh the leash clips to the front uh instead of the back so when he tries before it just
+31:25 --> 31:29
+
+kind of redirects him i love that uh i don't know if it's the harness or if he's just getting older but
+31:29 --> 31:33
+
+our walks are way less stressful now i love this as well because it's like saying like yeah it could be the
+31:33 --> 31:37
+
+harness but maybe not um it's all that pretty well too i think i've had it for like eight months no
+31:37 --> 31:43
+
+issues so far why is uh is buddy giving you trouble on walks yeah you might want to try something like
+31:43 --> 31:47
+
+this i think i got online let me see if i can find the link love it right super casual super fine like
+31:47 --> 31:53
+
+this is so telling a friend about it right and this is like language that you guys can use as well uh so
+31:53 --> 31:58
+
+there you go that is the product overview we filled this out live in action uh for you guys and it's
+31:58 --> 32:02
+
+been a while since i've done manual stuff and even then i still cheated with claude uh but it's very very
+32:02 --> 32:06
+
+good to go through uh and fill this out and take the time to actually this because again like your your
+32:06 --> 32:10
+
+work works more on you and i've explained this to you guys lots of times but this is the first most
+32:10 --> 32:16
+
+important part step one basics what the heck are we selling step two what does the product do step
+32:16 --> 32:21
+
+three and then obviously dumbing it down to sixth grade version step three where the features step four
+32:21 --> 32:24
+
+what are those assumed benefits what those features do step five assumed desires again i know you guys
+32:24 --> 32:29
+
+haven't learned fully about desires yet uh but you know for each benefit what are those deeper desires and then from there step six

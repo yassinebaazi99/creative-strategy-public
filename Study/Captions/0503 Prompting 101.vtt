@@ -1,0 +1,499 @@
+WEBVTT
+
+00:00:00.000 --> 00:00:04.673
+Welcome to prompting one one. This is arguably one of the most important videos that
+
+00:00:04.673 --> 00:00:09.400
+I will make in this whole section because everything comes down to fucking prompting.
+
+00:00:09.720 --> 00:00:16.071
+And when I mean this is the most important or one of the most important videos, then I mean it
+
+00:00:16.071 --> 00:00:22.222
+because if you don&#x27;t know how to communicate with an AI, you will fail and I can promise it
+
+00:00:22.222 --> 00:00:28.840
+because I know a lot of guys that work with AI daily, but they don&#x27;t know how to speak with an AI,
+
+00:00:29.000 --> 00:00:34.269
+how to give questions, how to give instructions, give restrictions, and just basically
+
+00:00:34.269 --> 00:00:39.720
+get the results that they want as fast and as cheap as possible with the highest quality.
+
+00:00:39.760 --> 00:00:43.475
+So by the end of this video, I promise you will know exactly how to
+
+00:00:43.475 --> 00:00:47.080
+speak with an AI, how to give instructions, how to ask questions.
+
+00:00:47.080 --> 00:00:52.285
+So you will always be ahead of those people that don&#x27;t actually understand how to
+
+00:00:52.285 --> 00:00:57.680
+speak with an AI, how AI basically reasons and how to get the results that you want.
+
+00:00:57.720 --> 00:01:02.435
+And the first question in your mind maybe is what the fuck is even prompting?
+
+00:01:02.435 --> 00:01:08.480
+And very simply explained, prompting is just speaking and communicating with the AI in plain words.
+
+00:01:08.600 --> 00:01:13.080
+You can see on the screen is like a little mock up of what a simple prompt could look like.
+
+00:01:13.200 --> 00:01:18.044
+For example, you asked AI model, JGPT Claude Gemini, what the fuck you want to use?
+
+00:01:18.044 --> 00:01:22.600
+I mostly recommend Claude, but what is like the biggest country by population?
+
+00:01:22.800 --> 00:01:25.883
+And based on your request, it thinks reasons gets you
+
+00:01:25.883 --> 00:01:29.080
+the answer and this is like the core idea of prompting.
+
+00:01:29.360 --> 00:01:35.200
+But there are many layers going into this because this is like a very, very simple prompt.
+
+00:01:35.200 --> 00:01:38.842
+And if you prompt your AI like that all the time, you will lose because
+
+00:01:38.842 --> 00:01:42.080
+most people have a common belief that actually makes them fail.
+
+00:01:42.360 --> 00:01:46.190
+And it is that they think the better the model is the lazy
+
+00:01:46.190 --> 00:01:50.280
+that they can get with their input, which is completely wrong.
+
+00:01:50.320 --> 00:01:55.260
+Better models reward people that know what they actually want and know how
+
+00:01:55.260 --> 00:02:00.069
+to communicate it to the AI to get the best result in the fastest amount
+
+00:02:00.069 --> 00:02:04.680
+of time or like as fast as possible, basically with less token usage,
+
+00:02:04.720 --> 00:02:09.396
+which basically means with less money and with the highest quality that the AI can
+
+00:02:09.396 --> 00:02:13.960
+provide because it doesn&#x27;t just create random shit because your input was wrong.
+
+00:02:14.000 --> 00:02:18.665
+And at the other side, it punishes people that just talk shit, doesn&#x27;t know what they
+
+00:02:18.665 --> 00:02:23.547
+actually want, doesn&#x27;t know how to communicate what they want, if they actually know what
+
+00:02:23.547 --> 00:02:28.320
+they want in the first place, because then it just spits out what people call AI slope.
+
+00:02:28.360 --> 00:02:32.645
+And to give you a brief brief overview, what people are actually getting wrong
+
+00:02:32.645 --> 00:02:36.984
+or what the biggest myths about prompting are that people think there are magic
+
+00:02:36.984 --> 00:02:41.160
+templates, magic words that you can tell the AI to basically do better work.
+
+00:02:41.320 --> 00:02:47.889
+I mean, to a certain extent, there is something like that, but not in the way that most people think,
+
+00:02:47.889 --> 00:02:53.492
+because most people think that if they use some sort of magic word or use some sort of
+
+00:02:53.492 --> 00:02:59.160
+one preset template or tell the AI to act as an expert, they will get the best results,
+
+00:02:59.200 --> 00:03:01.160
+which is mostly not true.
+
+00:03:01.480 --> 00:03:07.629
+You get the best results if you know what you want, if you provide the right amount of context,
+
+00:03:07.629 --> 00:03:13.587
+if you are specific with your goal, if you have examples, and if you just basically said the
+
+00:03:13.587 --> 00:03:19.480
+sharper you can word your idea to the AI in plain language, the better your result will be.
+
+00:03:19.520 --> 00:03:22.760
+That said, it is very, very important to iterate.
+
+00:03:23.160 --> 00:03:27.433
+And what I mean by that is if you have given the AI a specific request
+
+00:03:27.433 --> 00:03:31.647
+and it gets something wrong, you don&#x27;t just sit there and type like a
+
+00:03:31.647 --> 00:03:35.920
+monkey like, this is wrong, do it again, this is wrong, this is wrong.
+
+00:03:36.120 --> 00:03:39.954
+No, you go into your prompt, you see where the context error was,
+
+00:03:39.954 --> 00:03:44.601
+why the issue happened and iterate based on that prompt and give it again clear
+
+00:03:44.601 --> 00:03:49.480
+instructions, a clear goal, and tell it how it should look like in the first place.
+
+00:03:49.520 --> 00:03:52.648
+And basically improve yourself by rereading your prompts,
+
+00:03:52.648 --> 00:03:56.800
+understanding where you went wrong and what you can do better the next time.
+
+00:03:56.840 --> 00:04:00.725
+This is how you actually improve as a operator, not just in prompting,
+
+00:04:00.725 --> 00:04:03.680
+but overall in life and whatever you&#x27;re trying to do.
+
+00:04:03.760 --> 00:04:09.868
+And taking this over to AI ads, you basically need to give enough context like who you&#x27;re creating,
+
+00:04:09.868 --> 00:04:16.160
+what it is it for, what is the goal, what is the lighting, what is the environment, what is the style.
+
+00:04:16.280 --> 00:04:20.811
+You just give the right amount of context, you provide examples like you
+
+00:04:20.811 --> 00:04:25.280
+can attach reference images and based on the results, you then iterate.
+
+00:04:25.320 --> 00:04:29.280
+Right, so why do we actually have to provide all of this context in the first place?
+
+00:04:29.480 --> 00:04:31.480
+I&#x27;m going to show you exactly why.
+
+00:04:31.520 --> 00:04:35.935
+So if you don&#x27;t provide all of this context that the AI needs,
+
+00:04:35.935 --> 00:04:40.280
+then you basically have to give it, it fills the gaps itself.
+
+00:04:40.320 --> 00:04:43.740
+And most of the time, it fills the gaps with information
+
+00:04:43.740 --> 00:04:46.920
+that you don&#x27;t actually want to see in your results.
+
+00:04:46.960 --> 00:04:51.677
+All right, so what does a good prompt actually look like and what kind of results you get with it versus
+
+00:04:51.677 --> 00:04:56.080
+what does a bad prompt look like and how do the results look like that you get from a bad prompt.
+
+00:04:56.120 --> 00:05:01.194
+So very simply, we have a prompt that is bad right here just because
+
+00:05:01.194 --> 00:05:06.120
+it doesn&#x27;t provide as much context as needed to get a good result.
+
+00:05:06.160 --> 00:05:12.764
+So the AI model actually has to guess a lot of information by itself, which then takes away of
+
+00:05:12.764 --> 00:05:19.160
+the quality and of the intent that you get behind the images or the videos that you create.
+
+00:05:19.200 --> 00:05:22.600
+So for example, we have a prompt that says a portrait of a woman.
+
+00:05:22.800 --> 00:05:27.309
+So the model has to guess the age, the lighting, the framing, the mood,
+
+00:05:27.309 --> 00:05:31.880
+the background, basically everything else beside a woman and a portrait.
+
+00:05:31.920 --> 00:05:39.080
+So if we go down the line and use or show another bad prompt, which is a woman using a skin card product.
+
+00:05:39.120 --> 00:05:46.030
+So as you can see, the image itself, if you were creating a normal ad like we do, like for e-commerce,
+
+00:05:46.030 --> 00:05:51.800
+like a UGC ad, then this is a very bad result, just because it looks almost too good.
+
+00:05:51.840 --> 00:05:54.960
+It looks like a real commercial and this just screams AI.
+
+00:05:55.400 --> 00:05:58.894
+And besides that, we see that the product itself is a bit glitchy
+
+00:05:58.894 --> 00:06:02.600
+because she&#x27;s not really holding it, it&#x27;s just like floating mid-air.
+
+00:06:02.640 --> 00:06:08.120
+The text also looks a bit weird and just doesn&#x27;t look right to the eye.
+
+00:06:08.320 --> 00:06:11.150
+But then if you go down and use a really good prompt,
+
+00:06:11.150 --> 00:06:14.400
+for example, right here, this is a more sophisticated prompt.
+
+00:06:14.600 --> 00:06:20.453
+And we can see like the image looks like an actual person, like a woman that is recording herself,
+
+00:06:20.453 --> 00:06:25.360
+putting up, putting on some makeup or just basically looks natural, which is good.
+
+00:06:25.400 --> 00:06:29.960
+And what this prompt actually does really well, it has a lot of context.
+
+00:06:30.000 --> 00:06:36.720
+So it gives the AI model a clear set of instructions, what the user is actually looking for.
+
+00:06:36.760 --> 00:06:40.717
+For example, a woman in the early 30s applying makeup, we have the setting
+
+00:06:40.717 --> 00:06:44.200
+and lighting, soft morning light from the window, lens and depth.
+
+00:06:44.240 --> 00:06:47.557
+We have the color in the mood and of course, and of course,
+
+00:06:47.557 --> 00:06:51.040
+like the format, like a UGC style image, shadow and iPhone 15.
+
+00:06:51.080 --> 00:06:58.120
+So the image does actually look like what you would need in order to make an AI UGC ad.
+
+00:06:58.160 --> 00:07:01.920
+Alright, so we have now learned that context is very important when prompting.
+
+00:07:01.960 --> 00:07:07.200
+But what kind of context do you actually have to give and is more context good?
+
+00:07:07.240 --> 00:07:12.240
+I would say that the right amount of context beats more context always.
+
+00:07:12.280 --> 00:07:16.046
+So it is very important to understand that you don&#x27;t just like provide
+
+00:07:16.046 --> 00:07:19.440
+infinite amount of context or like as much context as possible.
+
+00:07:19.480 --> 00:07:25.000
+It is always important to find out the right amount of context that you need to give the AI
+
+00:07:25.040 --> 00:07:30.920
+and how you figure out what context to give is actually the skill of itself.
+
+00:07:30.960 --> 00:07:36.200
+And this is something that you learn by, like I said, iterating and learning from your mistakes.
+
+00:07:36.240 --> 00:07:42.120
+But to give you guys a ballpark is if you are looking to get a certain result,
+
+00:07:42.160 --> 00:07:45.480
+you need to first figure out how the result should look like.
+
+00:07:45.520 --> 00:07:49.800
+And then based on the result that you actually want, you give context that is needed.
+
+00:07:49.840 --> 00:07:54.240
+And this itself is a skill that you develop by time by learning from your mistakes.
+
+00:07:54.280 --> 00:07:59.680
+Like I said, iterating and just figuring out how much context you need to give to your project
+
+00:07:59.720 --> 00:08:02.240
+or based on what you&#x27;re trying to create better set.
+
+00:08:02.280 --> 00:08:05.681
+But what important for you to now understand is that you
+
+00:08:05.681 --> 00:08:09.320
+just don&#x27;t have to give it like an insane amount of context.
+
+00:08:09.360 --> 00:08:11.800
+Like just give like everything that you have.
+
+00:08:11.840 --> 00:08:18.320
+Just find out your goal and what it needs, what the AI actually needs to make this goal happen.
+
+00:08:18.360 --> 00:08:18.640
+All right.
+
+00:08:18.680 --> 00:08:21.240
+Now we know how to prompt an AI and generate images,
+
+00:08:21.280 --> 00:08:24.840
+but how do we actually turn these images into videos?
+
+00:08:24.880 --> 00:08:27.280
+And the process is basically the same.
+
+00:08:27.320 --> 00:08:32.560
+You use the same skill set, again, prompting to describe the movement,
+
+00:08:32.600 --> 00:08:35.920
+the motion, the camera and the timing on the video.
+
+00:08:35.960 --> 00:08:40.440
+Your goal is to give the AI a clear picture of what you want to see in this video,
+
+00:08:40.480 --> 00:08:43.440
+what is happening, what the character says, what he does,
+
+00:08:43.480 --> 00:08:47.600
+from which angle the camera basically moves to or stays.
+
+00:08:47.640 --> 00:08:52.440
+You basically give again enough context so the AI knows what to actually create for you.
+
+00:08:52.480 --> 00:08:58.000
+And this is what a prompt could look like for a AI UGC video.
+
+00:08:58.040 --> 00:09:01.240
+Again, we see this is a close up shot of a woman in her 30s,
+
+00:09:01.280 --> 00:09:05.680
+like holding a serum to the camera, the camera then pushes away,
+
+00:09:05.720 --> 00:09:09.120
+then she smiles, the hair is moving slightly, soft wind,
+
+00:09:09.160 --> 00:09:14.600
+and just give it a bit of a instruction, what you&#x27;re basically doing.
+
+00:09:14.640 --> 00:09:18.720
+And then just give a description of what you want to see.
+
+00:09:18.760 --> 00:09:22.480
+And if you have text or a copy that the woman needs to speak,
+
+00:09:22.520 --> 00:09:25.640
+you just say she speaks or the woman speaks,
+
+00:09:25.680 --> 00:09:27.280
+and then you just copy and paste the copy.
+
+00:09:27.320 --> 00:09:27.600
+All right.
+
+00:09:27.640 --> 00:09:31.160
+With that said, I want to circle back on the most important part
+
+00:09:31.200 --> 00:09:33.120
+when it comes to AI in general,
+
+00:09:33.160 --> 00:09:37.440
+but also when generating images, videos and ads overall.
+
+00:09:37.480 --> 00:09:39.800
+And this is the feedback loop.
+
+00:09:39.840 --> 00:09:43.240
+Sometimes the AI just fucks up or you write a bad prompt,
+
+00:09:43.280 --> 00:09:45.600
+and that&#x27;s not the end of the world.
+
+00:09:45.640 --> 00:09:49.120
+You learn by that and how you do it is you read the output
+
+00:09:49.160 --> 00:09:54.120
+and you compare it to what you want to see or what your result should look like.
+
+00:09:54.160 --> 00:09:58.440
+You find the gap, you fill the gap and identify the mistake that you did.
+
+00:09:58.480 --> 00:09:59.720
+And just learn from that.
+
+00:09:59.760 --> 00:10:03.760
+And so now, summon it up, the skill of prompting is clarity.
+
+00:10:03.800 --> 00:10:09.720
+If you actually know how to speak to an AI, give it clarity, give it context,
+
+00:10:09.760 --> 00:10:13.200
+the right amount of context, then you will outperform everybody
+
+00:10:13.240 --> 00:10:18.200
+that doesn&#x27;t actually know or is just to lazy to talk to an AI in the right way.
+
+00:10:18.240 --> 00:10:23.760
+Because intrinsically, we all understand that AI is not some magical weapon
+
+00:10:23.800 --> 00:10:26.880
+that will just do everything for you with the press or button,
+
+00:10:26.920 --> 00:10:30.200
+but you need to set it right, give it the right goals,
+
+00:10:30.240 --> 00:10:33.920
+and just put in a little bit more effort than everybody else
+
+00:10:33.960 --> 00:10:37.720
+and your result will be 10 times better than the person
+
+00:10:37.760 --> 00:10:40.440
+that is just too lazy to do all of this stuff.
+
+00:10:40.480 --> 00:10:44.360
+And that&#x27;s exactly how I created a million dollar workflow
+
+00:10:44.400 --> 00:10:48.720
+or a million dollar software that has helped us to generate a lot of money
+
+00:10:48.760 --> 00:10:51.880
+for our clients, but just putting in the time, putting in the effort
+
+00:10:51.920 --> 00:10:55.960
+and actually making sure that the prompts that I give this AI
+
+00:10:56.000 --> 00:10:58.880
+or that I gave today AI to create me the system,
+
+00:10:58.920 --> 00:11:02.280
+to create me the software were clear, detailed,
+
+00:11:02.320 --> 00:11:05.360
+and I really pulled a lot of thought behind them.
+
+00:11:05.400 --> 00:11:09.720
+And here&#x27;s an additional action item if you have already done a prompt.
+
+00:11:09.760 --> 00:11:12.320
+Take it, reread it, find a gap, improve it,
+
+00:11:12.360 --> 00:11:14.080
+and see how your results improve.
+
+00:11:14.120 --> 00:11:18.560
+If you by now haven&#x27;t had the opportunity to write a prompt
+
+00:11:18.600 --> 00:11:22.040
+or to generate an image, let&#x27;s completely find this is just for somebody
+
+00:11:22.080 --> 00:11:25.560
+that has done it before and wants to improve right now.
+
+00:11:25.600 --> 00:11:28.880
+And to sum it up, clarity is the skill that you need to train
+
+00:11:28.920 --> 00:11:31.720
+in order to get good results from the AI.
+
+00:11:31.760 --> 00:11:33.280
+All right, that&#x27;s it to prompting.
+
+00:11:33.320 --> 00:11:38.440
+Now it is up to you to actually learn and repeat what I just told you,
+
+00:11:38.480 --> 00:11:42.200
+write the prompts, find the gaps, learn from it, iterate.
+
+00:11:42.240 --> 00:11:43.560
+All right, see you guys in the next one.

@@ -1,0 +1,1309 @@
+WEBVTT
+
+00:00:00.000 --> 00:00:02.454
+Alright, so what we&#x27;re going to do today is going to
+
+00:00:02.454 --> 00:00:05.000
+be a little bit different from what we did previously.
+
+00:00:05.000 --> 00:00:09.800
+So we&#x27;re going to look at some real hooks from real ads and tear it down piece by piece.
+
+00:00:09.800 --> 00:00:12.293
+And how we&#x27;re going to do that is we&#x27;re going to make use
+
+00:00:12.293 --> 00:00:14.700
+of the questions that we learned in the previous video.
+
+00:00:14.700 --> 00:00:17.100
+And we&#x27;re going to use them to break down some hooks.
+
+00:00:17.100 --> 00:00:19.872
+So the reason why we&#x27;re doing this is I want to give
+
+00:00:19.872 --> 00:00:22.800
+you like a hands-on experience in like analyzing books.
+
+00:00:22.800 --> 00:00:26.100
+And the idea of outcome from this is where you&#x27;ll be able to
+
+00:00:26.100 --> 00:00:29.400
+like watch any hook and understand like what makes it great.
+
+00:00:29.400 --> 00:00:31.100
+And like why is that happening?
+
+00:00:31.100 --> 00:00:33.400
+So with that said, let&#x27;s jump right into it.
+
+00:00:33.400 --> 00:00:36.322
+So the approach that we&#x27;re going to take is we&#x27;re going to have a
+
+00:00:36.322 --> 00:00:39.200
+look at the 10 hooks and we&#x27;ll be breaking them down one by one.
+
+00:00:39.200 --> 00:00:42.168
+So here&#x27;s a flash of the questions to refresh your mind
+
+00:00:42.168 --> 00:00:45.400
+and we&#x27;ll be using this on each and every hooks that we see.
+
+00:00:45.400 --> 00:00:50.400
+But before we get into that, there is something that I really want to address and that is...
+
+00:00:50.400 --> 00:00:54.800
+Does that mean that a really good hook answers all of these questions?
+
+00:00:54.800 --> 00:00:56.700
+I can answer that in like two words.
+
+00:00:56.700 --> 00:01:00.625
+Hell no, that&#x27;s not how it works. So what you need to understand is there can
+
+00:01:00.625 --> 00:01:04.400
+be like great hooks that you know fails to answer some of these questions.
+
+00:01:04.400 --> 00:01:07.200
+But still it can be like a successful ad.
+
+00:01:07.200 --> 00:01:10.727
+The reason for that is because all of this depends on the type of ad
+
+00:01:10.727 --> 00:01:14.100
+that you&#x27;re making and like the avatar that you&#x27;re like pursuing.
+
+00:01:14.100 --> 00:01:17.000
+So now that you have a clearer idea, let&#x27;s jump right into it.
+
+00:01:17.000 --> 00:01:21.100
+So here we have hook number one and we have the questions right beside it.
+
+00:01:21.100 --> 00:01:23.300
+So let me just play to get started.
+
+00:01:24.500 --> 00:01:27.300
+&quot;I&#x27;m gonna make you want to like raise.&quot;
+
+00:01:27.300 --> 00:01:30.800
+&quot;This doesn&#x27;t make you want to like raise.&quot;
+
+00:01:30.800 --> 00:01:34.000
+&quot;This gonna make you want to like raise.&quot;
+
+00:01:35.300 --> 00:01:37.000
+Okay, great start.
+
+00:01:37.000 --> 00:01:43.600
+So when you have a look at this hook, can you answer like who is this ad for?
+
+00:01:43.600 --> 00:01:46.198
+So when I think about it, I&#x27;m thinking of like, you know,
+
+00:01:46.198 --> 00:01:49.200
+like women who want to like spice things up in their relationship.
+
+00:01:49.200 --> 00:01:52.022
+The reason behind that is this is like a very direct call
+
+00:01:52.022 --> 00:01:54.600
+out for like women who want to like fuck like crazy.
+
+00:01:54.600 --> 00:01:57.200
+So question number two is like why would they care?
+
+00:01:57.600 --> 00:02:01.236
+So when you have a look at this hook, you can see like it&#x27;s coming
+
+00:02:01.236 --> 00:02:04.600
+from like a women who&#x27;s kind of like an authoritative figure,
+
+00:02:04.600 --> 00:02:07.600
+which I feel like, you know, women would like to listen to.
+
+00:02:07.600 --> 00:02:10.700
+So it&#x27;s kind of like an advice from a woman with authority.
+
+00:02:10.700 --> 00:02:13.200
+Next up, we have what is the copy promising?
+
+00:02:13.200 --> 00:02:16.800
+And when you look at the hook, it&#x27;s like promising something like huge.
+
+00:02:16.800 --> 00:02:20.000
+It&#x27;s like it&#x27;s saying that it&#x27;s going to make you want to
+
+00:02:20.000 --> 00:02:23.200
+fuck like crazy, which is a pretty strong claim, I guess.
+
+00:02:23.200 --> 00:02:25.700
+And then does the visuals show that?
+
+00:02:25.700 --> 00:02:27.300
+No, thank God.
+
+00:02:27.300 --> 00:02:32.200
+And when you think about it, are we like giving the context or is it like withholding the context?
+
+00:02:32.200 --> 00:02:33.600
+I think it&#x27;s withholding.
+
+00:02:33.600 --> 00:02:38.500
+And the reason why I&#x27;m saying that is we are not saying them what makes them, you know, fuck like crazy.
+
+00:02:38.500 --> 00:02:43.600
+It can even be something like something absurd, but this is like a product for, I think, Primal Queen.
+
+00:02:43.600 --> 00:02:49.300
+So yeah, I know it, but for people who are like watching it for the first time, they might not.
+
+00:02:49.300 --> 00:02:52.900
+So do you get what the ad is about in like three seconds?
+
+00:02:52.900 --> 00:02:54.100
+Yes.
+
+00:02:54.100 --> 00:02:57.100
+You know that it&#x27;s going to be like something that&#x27;s going to make you want to fuck.
+
+00:02:57.100 --> 00:03:00.100
+Is it all there like in frame one, which is like pretty simple?
+
+00:03:00.100 --> 00:03:01.100
+It&#x27;s yes.
+
+00:03:01.100 --> 00:03:05.100
+And then anything that&#x27;s not earning its place.
+
+00:03:05.100 --> 00:03:08.404
+I would say yes, like everything is earning its place like
+
+00:03:08.404 --> 00:03:12.100
+there&#x27;s like nothing, you know, hindering with the communication.
+
+00:03:12.100 --> 00:03:14.400
+So I&#x27;ll go down that front.
+
+00:03:14.400 --> 00:03:18.300
+So based on this analysis, I can say that this is a pretty solid hook.
+
+00:03:18.300 --> 00:03:22.600
+And the reason for that is it&#x27;s pretty easy to digest.
+
+00:03:22.600 --> 00:03:27.400
+That&#x27;s the one big thing that I see and it&#x27;s coming from like an authoritative figure.
+
+00:03:27.400 --> 00:03:30.100
+And the way she delivers is like pretty nice.
+
+00:03:30.100 --> 00:03:35.700
+The way she senses the word fuck is pretty cool is pretty cool.
+
+00:03:35.700 --> 00:03:38.300
+So this is a pass in my books.
+
+00:03:38.300 --> 00:03:40.000
+So here&#x27;s hook number two.
+
+00:03:41.000 --> 00:03:42.500
+This isn&#x27;t a phone case.
+
+00:03:42.500 --> 00:03:47.300
+It&#x27;s a 30 cent child manufacturer shipped 5000 miles ocean polluting toxic weight.
+
+00:03:48.300 --> 00:03:49.300
+Okay.
+
+00:03:49.300 --> 00:03:50.800
+This is an interesting one.
+
+00:03:50.800 --> 00:03:53.300
+So who is this for?
+
+00:03:54.300 --> 00:03:57.991
+To think about it, I&#x27;m thinking more of like, you know,
+
+00:03:57.991 --> 00:04:03.000
+it&#x27;s a very broad hook, which is like anyone who&#x27;s like using a phone case.
+
+00:04:03.000 --> 00:04:05.600
+And why would they care when you look at the hook?
+
+00:04:05.600 --> 00:04:12.900
+I think it&#x27;s saying more on like, you know, how damaging it is like to the environment and the society.
+
+00:04:12.900 --> 00:04:17.680
+I think that&#x27;s kind of like the reason why people would like care that a simple
+
+00:04:17.680 --> 00:04:22.400
+thing like a phone case can, you know, impact the environment and our society.
+
+00:04:22.400 --> 00:04:24.400
+And then what is the copy promising?
+
+00:04:24.400 --> 00:04:27.452
+So when you look at this, it&#x27;s kind of like saying that this is
+
+00:04:27.452 --> 00:04:30.600
+not a phone case and that kind of like opens a loop in your head.
+
+00:04:30.600 --> 00:04:33.878
+So I can say that the copy is promising that something as
+
+00:04:33.878 --> 00:04:37.100
+ordinary as like a phone case is not what it seems like.
+
+00:04:37.100 --> 00:04:38.800
+And does the visual show that?
+
+00:04:38.800 --> 00:04:40.100
+Yes, it does.
+
+00:04:40.100 --> 00:04:44.530
+It simply shows like a phone case at the start, which kind of like helps
+
+00:04:44.530 --> 00:04:48.900
+us open the loop is the context given or withheld with health for sure.
+
+00:04:48.900 --> 00:04:51.400
+So do you get it in under three seconds?
+
+00:04:51.400 --> 00:04:54.837
+When you look at it, I can say yes, because the first line
+
+00:04:54.837 --> 00:04:58.100
+itself is like very intriguing and the way it&#x27;s edited.
+
+00:04:58.100 --> 00:05:03.500
+I think it&#x27;s like pretty neat and it&#x27;s kind of like showing the impact on like every single scene.
+
+00:05:03.500 --> 00:05:05.943
+And so when you&#x27;re talking about this, that is and child
+
+00:05:05.943 --> 00:05:08.300
+manufacturing thing, we are kind of like showing that.
+
+00:05:08.300 --> 00:05:11.600
+So yeah, all of this is like under three seconds.
+
+00:05:11.600 --> 00:05:13.400
+Is it all there in frame one?
+
+00:05:13.400 --> 00:05:16.500
+Well, I think that&#x27;s kind of like what&#x27;s lacking.
+
+00:05:16.500 --> 00:05:20.632
+We are not like being very clear in the very first frame, but still we have
+
+00:05:20.632 --> 00:05:24.600
+this split screen over here, but I still feel like it&#x27;s getting cropped.
+
+00:05:24.600 --> 00:05:27.500
+So yeah, I think that&#x27;s something that can be improved.
+
+00:05:27.500 --> 00:05:31.384
+And yeah, when I think about it, this type of edit makes
+
+00:05:31.384 --> 00:05:35.200
+sense for like a expose a type of ad that we have here.
+
+00:05:35.200 --> 00:05:37.400
+So yeah, I think it&#x27;ll pass though.
+
+00:05:37.400 --> 00:05:40.700
+So is anything not earning its place?
+
+00:05:40.700 --> 00:05:41.700
+I don&#x27;t think so.
+
+00:05:41.700 --> 00:05:46.300
+Like everything feels deliberate and all of them kind of contribute to something.
+
+00:05:46.300 --> 00:05:48.800
+So I feel like this is like a really well done hook.
+
+00:05:48.800 --> 00:05:52.000
+So with all of this answer do I think like this is a good hook?
+
+00:05:52.000 --> 00:05:52.800
+Of course it is.
+
+00:05:52.800 --> 00:05:56.920
+I think it&#x27;s doing a very good job in like attracting a big set of people,
+
+00:05:56.920 --> 00:06:01.700
+which is like pretty crazy and the visuals are like pretty neat straight to the point.
+
+00:06:01.700 --> 00:06:03.300
+Yeah, I love it.
+
+00:06:03.300 --> 00:06:06.300
+All right, so hook number three and let&#x27;s have a look at it.
+
+00:06:06.300 --> 00:06:11.300
+Drink this every day in 200 milliliters of water and this is what will happen to your body.
+
+00:06:11.300 --> 00:06:12.300
+Well, do you know?
+
+00:06:12.300 --> 00:06:14.300
+Okay, so who is this for?
+
+00:06:14.300 --> 00:06:16.800
+I think it&#x27;s a bit unclear.
+
+00:06:16.800 --> 00:06:22.300
+Like I can&#x27;t like really say that this is going to like help kid an old person is pretty broad.
+
+00:06:22.300 --> 00:06:27.573
+And like in the previous case we had this, you know, the phone cover ad in that, you know,
+
+00:06:27.573 --> 00:06:33.600
+like people who use phone cases, but in this like I can&#x27;t like really say it looks like a vitamin bill.
+
+00:06:33.600 --> 00:06:37.800
+So I can&#x27;t like picture it as clearly as I did before.
+
+00:06:37.800 --> 00:06:40.300
+I&#x27;m guessing it&#x27;s like old people.
+
+00:06:40.300 --> 00:06:42.300
+And why would they care?
+
+00:06:42.300 --> 00:06:46.700
+So when I think about that, I think it&#x27;s going to do something to their body.
+
+00:06:46.700 --> 00:06:48.200
+It&#x27;s going to make them feel better, I guess.
+
+00:06:48.200 --> 00:06:50.100
+And what is the copy promising?
+
+00:06:50.100 --> 00:06:56.100
+So here they&#x27;re saying that if you drink this bill, yeah, every day if you drink this bill every day.
+
+00:06:56.100 --> 00:06:59.100
+I mean, this will happen to your body still.
+
+00:06:59.100 --> 00:07:00.100
+It&#x27;s pretty vague to me.
+
+00:07:00.100 --> 00:07:03.600
+So I can&#x27;t like clearly say like what this is about.
+
+00:07:03.600 --> 00:07:05.100
+Does the visual show that?
+
+00:07:05.100 --> 00:07:06.100
+Yes, it does.
+
+00:07:06.100 --> 00:07:09.100
+It shows the product and it kind of like hints to like what happens in your body.
+
+00:07:09.100 --> 00:07:14.100
+I&#x27;m not able to understand it, but yeah, is the context given or withheld?
+
+00:07:14.100 --> 00:07:18.100
+I would say it&#x27;s withheld because like you really don&#x27;t know what&#x27;s happening.
+
+00:07:18.100 --> 00:07:20.100
+So probably that&#x27;s one reason to be hooked.
+
+00:07:20.100 --> 00:07:22.100
+Do you get it in under three seconds?
+
+00:07:22.100 --> 00:07:24.100
+Yes, I do.
+
+00:07:24.100 --> 00:07:27.100
+Is it all there in frame one?
+
+00:07:27.100 --> 00:07:30.100
+It&#x27;s just a pill and then animated captions.
+
+00:07:30.100 --> 00:07:35.100
+So not really, but it&#x27;s not a deal breaker.
+
+00:07:35.100 --> 00:07:37.100
+So is there anything that&#x27;s not earning its place?
+
+00:07:37.100 --> 00:07:40.100
+So for that, I can say like it&#x27;s all good.
+
+00:07:40.100 --> 00:07:43.100
+Like I don&#x27;t see anything that&#x27;s, you know, like fighting for tension.
+
+00:07:43.100 --> 00:07:46.100
+So I think that&#x27;s all good on that end.
+
+00:07:46.100 --> 00:07:51.100
+So overall, I would say like the circus like kind of mid because it&#x27;s pretty congruent,
+
+00:07:51.100 --> 00:07:56.100
+but still it&#x27;s not like clear like who you&#x27;re going to hook and like what you&#x27;re trying to say.
+
+00:07:56.100 --> 00:08:03.100
+It&#x27;s just kind of like making a claim and yeah, I mean, soon after the hook,
+
+00:08:03.100 --> 00:08:05.100
+we&#x27;re kind of like seeing a fat person.
+
+00:08:05.100 --> 00:08:08.100
+So I think this is going to be like related to fat people.
+
+00:08:08.100 --> 00:08:13.100
+Maybe what they could have done better is they could have shown this like fat person in front.
+
+00:08:13.100 --> 00:08:18.100
+This is a little extra exaggerated. So yeah, just want to show that out.
+
+00:08:18.100 --> 00:08:21.100
+Okay. So here&#x27;s hook four and let&#x27;s take a peek.
+
+00:08:21.100 --> 00:08:26.100
+I could tell you from my, I could tell you from my own experience.
+
+00:08:26.100 --> 00:08:30.100
+You start supplementing with cacao.
+
+00:08:30.100 --> 00:08:31.100
+Okay.
+
+00:08:31.100 --> 00:08:34.100
+I could tell you from my own experience.
+
+00:08:34.100 --> 00:08:38.100
+All right. Interesting. So who is this for?
+
+00:08:38.100 --> 00:08:43.100
+I would say old people, I guess.
+
+00:08:43.100 --> 00:08:48.100
+And then why would they care?
+
+00:08:48.100 --> 00:08:51.100
+I mean, he&#x27;s saying something out of his experience.
+
+00:08:51.100 --> 00:08:54.100
+So maybe that&#x27;s one reason they would care.
+
+00:08:54.100 --> 00:08:57.100
+But other than that, I don&#x27;t think there&#x27;s like anything much to it.
+
+00:08:57.100 --> 00:09:02.100
+So what is the copy promising? So if you have a look at it,
+
+00:09:02.100 --> 00:09:07.100
+he&#x27;s just saying, I can tell you from my own experience.
+
+00:09:07.100 --> 00:09:14.100
+There&#x27;s the visual show that when I look at it, I feel like it&#x27;s just an old man talking to the screen.
+
+00:09:14.100 --> 00:09:18.100
+It can resonate with like old people if you like got that part right.
+
+00:09:18.100 --> 00:09:23.100
+But still I feel like there&#x27;s like something missing when it comes to the hook.
+
+00:09:23.100 --> 00:09:26.100
+And the part that&#x27;s missing is context.
+
+00:09:26.100 --> 00:09:29.600
+Like we really don&#x27;t know like what is he saying like
+
+00:09:29.600 --> 00:09:33.100
+there&#x27;s no context given and there&#x27;s like no context.
+
+00:09:33.100 --> 00:09:34.100
+That&#x27;s like at least withheld.
+
+00:09:34.100 --> 00:09:39.100
+None of it is like teased at least. So I feel like there&#x27;s like no context.
+
+00:09:39.100 --> 00:09:43.100
+And that&#x27;s kind of like what&#x27;s making the ad pretty weak.
+
+00:09:43.100 --> 00:09:46.100
+And do you get the context in like three seconds? Well, nope.
+
+00:09:46.100 --> 00:09:50.100
+I think you have to like watch more to like kind of understand what the context is about.
+
+00:09:50.100 --> 00:09:55.100
+And then is everything in frame one? Well, we just have a person talking into the screen.
+
+00:09:55.100 --> 00:09:58.100
+So simple. But yes.
+
+00:09:58.100 --> 00:10:02.100
+And then finally, is there anything that&#x27;s not earning its place?
+
+00:10:02.100 --> 00:10:07.100
+When I look back at it, I feel like this zoom in at the start.
+
+00:10:07.100 --> 00:10:10.100
+Let me just play it.
+
+00:10:10.100 --> 00:10:13.100
+Yeah, that bit, I feel like it&#x27;s unnecessary.
+
+00:10:13.100 --> 00:10:17.100
+Like it can just be like a straight person talking to like what&#x27;s happening.
+
+00:10:17.100 --> 00:10:22.100
+Maybe it can be a little subtle, but this one I feel like it&#x27;s zoomed into like, I don&#x27;t know what.
+
+00:10:22.100 --> 00:10:27.100
+Okay. So in my opinion, I feel like this is not the strongest of folks.
+
+00:10:27.100 --> 00:10:30.504
+So the reason why I&#x27;m thinking that this is not like
+
+00:10:30.504 --> 00:10:34.100
+the greatest hook is because like it&#x27;s lacking context,
+
+00:10:34.100 --> 00:10:38.100
+like people who are watching this might not get like what this is about at all.
+
+00:10:38.100 --> 00:10:42.100
+So in order to fix that, maybe visually, certain things could have changed.
+
+00:10:42.100 --> 00:10:45.567
+Like the editor could have at least had like a split
+
+00:10:45.567 --> 00:10:49.100
+screen to kind of like show the outcome of, you know,
+
+00:10:49.100 --> 00:10:51.100
+the thing that is having in his hand.
+
+00:10:51.100 --> 00:10:54.977
+Or even like in the previous video, we saw that there&#x27;s like a
+
+00:10:54.977 --> 00:10:59.100
+skeleton visual, like what&#x27;s happening to the insides of the body.
+
+00:10:59.100 --> 00:11:02.693
+Maybe we could have had that as split screen just to kind
+
+00:11:02.693 --> 00:11:06.100
+of like, he is like, what is and is going to be about.
+
+00:11:06.100 --> 00:11:09.100
+So there&#x27;s like zero context. It&#x27;s just a person talking to the screen.
+
+00:11:09.100 --> 00:11:13.100
+And one important thing when like a person is talking to the screen is there should be like
+
+00:11:13.100 --> 00:11:17.100
+a really good, you know, conversation that&#x27;s happening so that people want to like join in.
+
+00:11:17.100 --> 00:11:21.100
+So over here, it&#x27;s just him saying that he&#x27;s talking in his experience.
+
+00:11:21.100 --> 00:11:25.100
+So I feel like that&#x27;s not so valuable for like most people.
+
+00:11:25.100 --> 00:11:28.100
+So that&#x27;s my take on this and let&#x27;s move on to the next one.
+
+00:11:28.100 --> 00:11:31.100
+Here&#x27;s hook number five and let&#x27;s have a peek.
+
+00:11:33.100 --> 00:11:35.100
+Don&#x27;t touch your face for five seconds. Seriously.
+
+00:11:35.100 --> 00:11:36.100
+Oh.
+
+00:11:39.100 --> 00:11:41.100
+Don&#x27;t touch your face for five seconds. Seriously.
+
+00:11:41.100 --> 00:11:42.100
+Oh.
+
+00:11:43.100 --> 00:11:44.100
+Okay.
+
+00:11:44.100 --> 00:11:45.100
+So that is interesting.
+
+00:11:46.100 --> 00:11:50.100
+So when you have a look at the questions like question number one, who is this for?
+
+00:11:51.100 --> 00:11:56.100
+So when I think about that, I feel like it&#x27;s for like a broad set of people.
+
+00:11:56.100 --> 00:11:58.155
+And the reason why I&#x27;m saying that gets for people like
+
+00:11:58.155 --> 00:12:00.100
+who don&#x27;t want to get like sneezed on in their face.
+
+00:12:00.100 --> 00:12:02.100
+Like that&#x27;s pretty much everybody.
+
+00:12:02.100 --> 00:12:04.100
+So that is who I think this is for.
+
+00:12:04.100 --> 00:12:09.100
+And if I have to go deeper, I can say like this is for people who really care about their hygiene.
+
+00:12:09.100 --> 00:12:13.100
+And this kind of thing, like this kind of incident is nuclear to them.
+
+00:12:13.100 --> 00:12:16.100
+Okay. And that leads us to question number two.
+
+00:12:16.100 --> 00:12:17.100
+Why would they care?
+
+00:12:17.100 --> 00:12:20.100
+So the reason why they would care is like nobody wants to get sneezed on.
+
+00:12:20.100 --> 00:12:27.100
+And then another thing is like when you look at the hook, it kind of like poses a question like.
+
+00:12:28.100 --> 00:12:31.100
+It says don&#x27;t touch your face for five seconds.
+
+00:12:32.100 --> 00:12:36.100
+So that kind of like opens a loop and that might give them a reason to care.
+
+00:12:36.100 --> 00:12:38.100
+And what is the copy promising?
+
+00:12:38.100 --> 00:12:43.100
+So the copy, it&#x27;s kind of like working as a viral clip at a start.
+
+00:12:43.100 --> 00:12:48.100
+And then it&#x27;s moving into kind of like a DSL style ad over here.
+
+00:12:48.100 --> 00:12:52.827
+So I find that very interesting because it starts with like a completely
+
+00:12:52.827 --> 00:12:57.100
+native content with the text that says no way this just happened.
+
+00:12:57.100 --> 00:13:02.100
+So again, that opens like another loop for them to keep watching like what the fuck happens.
+
+00:13:02.100 --> 00:13:06.100
+And the next question is does the visual show that hell.
+
+00:13:06.100 --> 00:13:11.100
+Yeah, it shows a person literally like sneezing on them, which is crazy.
+
+00:13:11.100 --> 00:13:14.100
+And then it&#x27;s the context given orbit health.
+
+00:13:14.100 --> 00:13:17.100
+Of course, it is with health because we don&#x27;t know like what it&#x27;s going to be about.
+
+00:13:17.100 --> 00:13:20.100
+And that too, it&#x27;s like done in a great way.
+
+00:13:20.100 --> 00:13:23.100
+Next do you think they get it in under three seconds?
+
+00:13:23.100 --> 00:13:27.100
+I would say yes, because it kind of like nails the viral part.
+
+00:13:27.100 --> 00:13:29.100
+So yes, in my books.
+
+00:13:29.100 --> 00:13:31.100
+And is it all there in the first frame?
+
+00:13:32.100 --> 00:13:36.236
+Partially, because it kind of like sets up a viral scene and
+
+00:13:36.236 --> 00:13:40.100
+then the way that text is laid out is like pretty smart.
+
+00:13:40.100 --> 00:13:42.100
+It&#x27;s not like going through anything.
+
+00:13:42.100 --> 00:13:48.100
+It&#x27;s kind of using this Snapchat type of text, which makes it like much more believable as a native ad.
+
+00:13:48.100 --> 00:13:51.100
+And then finally, is anything not burning its place?
+
+00:13:51.100 --> 00:13:57.100
+If I think about it, there&#x27;s nothing much that I would got to be honest.
+
+00:13:57.100 --> 00:14:00.128
+Everything is like placed deliberately, which is also
+
+00:14:00.128 --> 00:14:03.100
+like crafted pretty well in terms of like execution.
+
+00:14:03.100 --> 00:14:07.600
+Like even like the animated text here, this is what I told earlier in one of
+
+00:14:07.600 --> 00:14:12.100
+my videos where like there are instances that you can like animate the text.
+
+00:14:12.100 --> 00:14:14.100
+And this is definitely one.
+
+00:14:14.100 --> 00:14:18.225
+And the reason why I say that is because you can see like the dramatic shift
+
+00:14:18.225 --> 00:14:21.654
+between like this organic content to this VSL style of editing,
+
+00:14:21.654 --> 00:14:26.100
+which is like doing a great job in like, you know, creating contrast and contrast.
+
+00:14:26.100 --> 00:14:29.100
+And kind of like, you know, opening the loop bigger.
+
+00:14:29.100 --> 00:14:32.100
+So hats off to the person who edited this, like I love it.
+
+00:14:32.100 --> 00:14:36.100
+All right, so number six and let&#x27;s have a look.
+
+00:14:52.100 --> 00:14:56.100
+Okay, I might have to zoom on this one.
+
+00:14:56.100 --> 00:14:59.100
+Okay, so who is this for?
+
+00:14:59.100 --> 00:15:04.985
+Well, to be honest, like I can&#x27;t really say I&#x27;m just as confused as you are,
+
+00:15:04.985 --> 00:15:11.100
+because it&#x27;s kind of like a woman who&#x27;s just talking about the British weather.
+
+00:15:11.100 --> 00:15:17.835
+So based on that, like I can&#x27;t really say, but if I have a close and look at the copy,
+
+00:15:17.835 --> 00:15:23.100
+it says a viral bugs away, Candlestback, and she&#x27;s brought friends.
+
+00:15:23.100 --> 00:15:27.148
+Yeah, so probably people who are like interested in candles and who like have a card
+
+00:15:27.148 --> 00:15:31.100
+and yeah, that&#x27;s what I can like basically pull from like the first three seconds.
+
+00:15:31.100 --> 00:15:34.100
+Number two, why would they care.
+
+00:15:34.100 --> 00:15:39.279
+So is this ad giving like a reason for them to care is the hook doing its job, not really.
+
+00:15:39.279 --> 00:15:43.718
+It&#x27;s kind of like, you know, it&#x27;s falling into the horseman that we discussed
+
+00:15:43.718 --> 00:15:48.100
+earlier where, you know, it&#x27;s all the gap and there&#x27;s like no context given.
+
+00:15:48.100 --> 00:15:50.100
+So I feel like it&#x27;s falling into that pit.
+
+00:15:50.100 --> 00:15:53.377
+I would say like, you&#x27;re not like giving them a strong reason to care,
+
+00:15:53.377 --> 00:15:56.100
+especially when they&#x27;re like scrolling in their free time.
+
+00:15:56.100 --> 00:15:58.100
+And what is the copy promising.
+
+00:15:58.100 --> 00:16:04.136
+So over here, like I said, the boxer were cattle brought friends, probably it&#x27;s like
+
+00:16:04.136 --> 00:16:10.100
+a candle that you use outside so that the bugs are like crippled and flowers bloom.
+
+00:16:10.100 --> 00:16:12.100
+That&#x27;s what I can like understand.
+
+00:16:12.100 --> 00:16:14.100
+There&#x27;s the visuals show that.
+
+00:16:14.100 --> 00:16:19.555
+I would say partially because one, you can see like a garden, but it&#x27;s not like clearly showing like,
+
+00:16:19.555 --> 00:16:24.100
+okay, this is about a candle and this is about like, you know, having a good garden.
+
+00:16:24.100 --> 00:16:28.869
+So that&#x27;s kind of a stretch that I&#x27;m making there. So I was partially,
+
+00:16:28.869 --> 00:16:33.100
+but can definitely be better is the context given or withheld.
+
+00:16:33.100 --> 00:16:38.100
+So in terms of voiceover, no, it&#x27;s just talking about the British weather.
+
+00:16:38.100 --> 00:16:44.100
+And then in terms of copy, we can say it, but it&#x27;s like barely visible.
+
+00:16:44.100 --> 00:16:47.078
+Like, let&#x27;s be honest, like nobody can like read that when they&#x27;re
+
+00:16:47.078 --> 00:16:50.100
+like scrolling under there like really, really looking at the copy.
+
+00:16:50.100 --> 00:16:54.100
+And then again, it&#x27;s just a random garden. There&#x27;s no movement. There&#x27;s nothing.
+
+00:16:54.100 --> 00:16:59.100
+The only thing that&#x27;s catching my eye individual is like this purple flowers, I guess.
+
+00:16:59.100 --> 00:17:03.100
+Yeah, so I would say like the context is pretty much not given.
+
+00:17:03.100 --> 00:17:07.100
+Like there&#x27;s no context at all. Do you get it in under three seconds? Nope.
+
+00:17:07.100 --> 00:17:12.100
+Like I had to do some mental gymnastics to like get here is everything there in frame one.
+
+00:17:12.100 --> 00:17:15.100
+Well, you have the elements, but they&#x27;re not like visual enough
+
+00:17:15.100 --> 00:17:18.100
+for people to understand anything that&#x27;s not earning its place.
+
+00:17:18.100 --> 00:17:22.100
+If I&#x27;m to rework this, I would like pretty much change more stuff.
+
+00:17:22.100 --> 00:17:27.100
+One, I would make the text as visible as I can in terms of visuals.
+
+00:17:27.100 --> 00:17:30.272
+Like, of course, this might look like a beautiful garden,
+
+00:17:30.272 --> 00:17:34.100
+but I feel like we can just show them a bunch of flowers in like POV.
+
+00:17:34.100 --> 00:17:39.100
+Maybe that can help if they have the visuals for that, but these days you can even AI generate them.
+
+00:17:39.100 --> 00:17:43.178
+And then of course, like I would cut on the app and I would try to talk about
+
+00:17:43.178 --> 00:17:47.100
+something that is about their fears, their problems or even their desires.
+
+00:17:47.100 --> 00:17:52.100
+Like I want to like poke at some of the emotions instead of just being like bland here.
+
+00:17:52.100 --> 00:17:56.738
+So those are the things that I&#x27;ll do to change. To answer a question, anything that
+
+00:17:56.738 --> 00:18:01.100
+is not earning its place, I would say there&#x27;s nothing much in the first place.
+
+00:18:01.100 --> 00:18:06.100
+Like that&#x27;s like the biggest problem in this. So we might have to completely rework this.
+
+00:18:06.100 --> 00:18:11.100
+All right. Number seven, you know who the court is and let&#x27;s take a peek.
+
+00:18:11.100 --> 00:18:15.100
+Not to be rude, but it kind of smells in here.
+
+00:18:15.100 --> 00:18:18.100
+Away. What?
+
+00:18:18.100 --> 00:18:22.100
+Not to be rude, but it kind of smells in here.
+
+00:18:22.100 --> 00:18:24.100
+Away. What?
+
+00:18:24.100 --> 00:18:27.100
+Not to be rude, but it kind of smells in here.
+
+00:18:27.100 --> 00:18:31.100
+Away. What? Really?
+
+00:18:31.100 --> 00:18:39.100
+Okay. So interesting book. And let&#x27;s ask our first question, which is who is this for?
+
+00:18:39.100 --> 00:18:43.207
+It&#x27;s pretty clear. It&#x27;s for like dog owners whose house kind of smell.
+
+00:18:43.207 --> 00:18:46.100
+I never had a dog, so I don&#x27;t know how it smells.
+
+00:18:46.100 --> 00:18:52.100
+I&#x27;m just taking it off the text that&#x27;s there. So, and question number two, why would they care?
+
+00:18:52.100 --> 00:18:55.507
+So the reason why they would care is because we have like a guest coming
+
+00:18:55.507 --> 00:18:59.100
+and saying that, hey, your house kind of smells and I don&#x27;t want to be rude.
+
+00:18:59.100 --> 00:19:03.517
+So that&#x27;s one reason to like give a shit about this ad. Like if a person who is
+
+00:19:03.517 --> 00:19:08.100
+having a dog and if they have like a house that kind of like smells because of it.
+
+00:19:08.100 --> 00:19:13.100
+That should like hook the right type of people into this ad. And what is the copy promising?
+
+00:19:13.100 --> 00:19:18.358
+So over here the hook text is saying POV your house smells like dog and people notice.
+
+00:19:18.358 --> 00:19:24.100
+Again, it&#x27;s doing a good job on like, you know, connecting it with like why people would care.
+
+00:19:24.100 --> 00:19:29.128
+The next question is does the visuals show that? Not literally, but it kind of shows the
+
+00:19:29.128 --> 00:19:34.100
+reaction of the dog owner, especially when like a guest comes and addresses this issue.
+
+00:19:34.100 --> 00:19:38.600
+And then is the context given or withheld in this case the context is given is
+
+00:19:38.600 --> 00:19:43.100
+going to be about dog owners who&#x27;s having a problem with their house smelling.
+
+00:19:43.100 --> 00:19:47.567
+Do you get it in under three seconds? Yes, you do, especially given
+
+00:19:47.567 --> 00:19:52.100
+that there&#x27;s voiceover and then there&#x27;s like captions to support it.
+
+00:19:52.100 --> 00:19:55.647
+Like for people who are watching it muted, they still will be able to like
+
+00:19:55.647 --> 00:19:59.100
+create a hook text and also read what&#x27;s being said through the captions.
+
+00:19:59.100 --> 00:20:04.070
+Is it all there in the first frame? Yes, again, like the hook text is there to give
+
+00:20:04.070 --> 00:20:09.100
+you like the context of this ad. So is there anything that is not earning its place?
+
+00:20:09.100 --> 00:20:14.062
+Well, to be honest, I don&#x27;t think so. The reason why I&#x27;m saying that is like this hook
+
+00:20:14.062 --> 00:20:19.081
+is like crafted pretty well because like even the hook text, it kind of like, you know,
+
+00:20:19.081 --> 00:20:24.100
+resonates with like why people would care like everything is like placed intentionally.
+
+00:20:24.100 --> 00:20:26.670
+And the reaction is also like doing the salon.
+
+00:20:26.670 --> 00:20:31.100
+So yeah, I would say like this is a good hook and let&#x27;s move on to the next one.
+
+00:20:31.100 --> 00:20:41.100
+Okay, here we have hook number eight and let&#x27;s have a look.
+
+00:20:53.100 --> 00:21:06.100
+Anyways, yeah, so who is this for? Well, by the looks of it is for couples, I guess.
+
+00:21:06.100 --> 00:21:11.100
+In like a long term relationship to expand.
+
+00:21:11.100 --> 00:21:15.100
+And why would they care?
+
+00:21:15.100 --> 00:21:21.013
+So within like the three seconds, I could not like get it at first.
+
+00:21:21.013 --> 00:21:29.100
+But let&#x27;s have a look at the hook text husband is this just a new song you found on Spotify.
+
+00:21:29.100 --> 00:21:33.031
+But just listen to the lyrics Jeff. It&#x27;s about us. Okay.
+
+00:21:33.031 --> 00:21:39.100
+So I think it&#x27;s a song about them. And that&#x27;s kind of like the reason for them to care.
+
+00:21:39.100 --> 00:21:44.885
+And what is the copy promising. So over here when we have a look here,
+
+00:21:44.885 --> 00:21:50.100
+we say like it&#x27;s a song about them and this want you to listen.
+
+00:21:50.100 --> 00:21:55.100
+So that&#x27;s kind of like what&#x27;s being shared. Yeah. So it&#x27;s kind of like
+
+00:21:55.100 --> 00:22:00.100
+related to like why they would care and it&#x27;s their end a copy as well.
+
+00:22:00.100 --> 00:22:03.100
+And those the visuals show that.
+
+00:22:03.100 --> 00:22:10.477
+So over here we have this guy kind of doing like the mating dance. So, yeah, I think he&#x27;s
+
+00:22:10.477 --> 00:22:18.100
+dancing for the song is the vibing. So I would say, yes, it shows. And is the context given.
+
+00:22:18.100 --> 00:22:23.401
+And if I just you know, just scrub through it. I think after some time,
+
+00:22:23.401 --> 00:22:30.100
+I just saw this thing, which is like this song is so specific about the first time we met.
+
+00:22:30.100 --> 00:22:38.100
+That&#x27;s actually a better context than what we have here. So, yeah, that&#x27;s fucking crazy.
+
+00:22:38.100 --> 00:22:44.029
+I would say given but a better one is given later. So do you get it in under three
+
+00:22:44.029 --> 00:22:50.029
+seconds debatable because if a person is just scrolling, there&#x27;s like no reason for
+
+00:22:50.029 --> 00:22:56.100
+a person to like stop unless they&#x27;re like creating this like as a meme or something.
+
+00:22:56.100 --> 00:23:03.848
+So I would say 5050 that&#x27;s fair, I guess. Is it all there in like the very first frame.
+
+00:23:03.848 --> 00:23:10.100
+So, there&#x27;s nothing like visually at least we do have the text though.
+
+00:23:10.100 --> 00:23:17.916
+So I would say not really. And yeah, the final question is anything not earning its place.
+
+00:23:17.916 --> 00:23:24.100
+I think the thing that is like not earning its place is this text here.
+
+00:23:24.100 --> 00:23:30.282
+So the reason why is like so much is like happening in like the first three seconds.
+
+00:23:30.282 --> 00:23:36.100
+Like over here we have a music playing and then we have this huge wall of text.
+
+00:23:36.100 --> 00:23:43.100
+And then we have this person, you know, just dancing. Maybe we should have like started with him dancing.
+
+00:23:43.100 --> 00:23:50.399
+Kind of like show this one. I would much prefer to have this copy inside as the hook text.
+
+00:23:50.399 --> 00:23:58.100
+But again, that kind of like doesn&#x27;t give people enough reason to care because it&#x27;s about them.
+
+00:23:58.100 --> 00:24:03.767
+It has nothing to do with like what the audience would feel. I&#x27;m saying is like have
+
+00:24:03.767 --> 00:24:09.100
+the text in this way, but make it much more relevant to what people would want.
+
+00:24:09.100 --> 00:24:14.661
+So I&#x27;m not like my speed on this. Yes, so this can definitely be better. What we have here
+
+00:24:14.661 --> 00:24:20.100
+is not like the worst of worst. But yeah, still, there&#x27;s like huge room for improvement.
+
+00:24:20.100 --> 00:24:28.100
+With that said, let&#x27;s hop on to the next one. Okay, let&#x27;s have a look at hook nine.
+
+00:24:28.100 --> 00:24:29.100
+Yeah.
+
+00:24:29.100 --> 00:24:34.100
+All right, so question number one, who is this for the best on this, we can see
+
+00:24:34.100 --> 00:24:39.100
+like two bros just having a chat on like an incident that happened in the room.
+
+00:24:39.100 --> 00:24:44.573
+So I can say this is for like, you know, young people with roommates. Of course, it can be like much
+
+00:24:44.573 --> 00:24:50.100
+more broader than that. It can even be like a person who&#x27;s like living with his parents or something.
+
+00:24:50.100 --> 00:24:55.016
+But I think for this ad, according to the copy, it&#x27;s kind of like, you know, creating a
+
+00:24:55.016 --> 00:25:00.100
+scene where it&#x27;s about like, you know, two roommates. So that&#x27;s the reason why I put that.
+
+00:25:00.100 --> 00:25:03.438
+And on the next question, what we have is why would they care.
+
+00:25:03.438 --> 00:25:08.100
+So the reason why I think they would care is we kind of like mentioned special gummies.
+
+00:25:08.100 --> 00:25:12.227
+So people might be intrigued on like what special gummies are.
+
+00:25:12.227 --> 00:25:17.991
+And on top of that, it&#x27;s kind of like a CCT footage. Like, there&#x27;s like a lot of memes,
+
+00:25:17.991 --> 00:25:23.100
+news incidents that kind of like, you know, showcase this CCTV type of clips.
+
+00:25:23.100 --> 00:25:28.450
+And I feel like that is like a very smart visual direction, especially to show something like this.
+
+00:25:28.450 --> 00:25:32.409
+So what is the copy promising? It&#x27;s kind of like saying that his roommate
+
+00:25:32.409 --> 00:25:36.100
+ate the special gummies and this is kind of like the reaction to it.
+
+00:25:36.100 --> 00:25:40.429
+Yeah, so it has like the crying emojis and the skull emojis.
+
+00:25:40.429 --> 00:25:47.100
+So people might think it&#x27;s like fucked up or funny. Good choice of like emoji selection here.
+
+00:25:47.100 --> 00:25:52.199
+And does the visual show that exactly? It does a very good job in showing it
+
+00:25:52.199 --> 00:25:57.100
+through a CCTV clip is the context given or is the context like bit held.
+
+00:25:57.100 --> 00:26:02.740
+So it&#x27;s a tricky one here because we&#x27;re kind of like giving a context that saying that this is about
+
+00:26:02.740 --> 00:26:08.100
+special gummies. And at the same time, you&#x27;re not saying like what is like the special gummies.
+
+00:26:08.100 --> 00:26:13.383
+So I would say it&#x27;s withheld because that&#x27;s kind of like the gist of it.
+
+00:26:13.383 --> 00:26:19.100
+So do you get the idea in like under three seconds? Well, yes, I can say that.
+
+00:26:19.100 --> 00:26:24.100
+Like is all of it like they&#x27;re in frame one. Again, yes, because we have the
+
+00:26:24.100 --> 00:26:29.100
+text like right in our face and it&#x27;s like, you know, properly sized as well.
+
+00:26:29.100 --> 00:26:34.034
+And on top of that, it&#x27;s starting with like the CCD footage right from the get go.
+
+00:26:34.034 --> 00:26:39.918
+And is there anything that is like not earning its place. So if you just came through, I would say
+
+00:26:39.918 --> 00:26:46.100
+nothing much like it&#x27;s kind of like all good in my opinion, like nothing is like fighting for attention
+
+00:26:46.100 --> 00:26:52.100
+and it&#x27;s doing a very good job in like, you know, blending as like an organic content. Yeah,
+
+00:26:52.100 --> 00:26:58.100
+so it comes up for that. All right, the final hook for the day and let&#x27;s jump right into it.
+
+00:26:58.100 --> 00:27:04.100
+I&#x27;m Josh Allen and I&#x27;m here to clear the air once and for all.
+
+00:27:10.100 --> 00:27:16.063
+All right, so first question, who is this for? So over here, I can say that it&#x27;s
+
+00:27:16.063 --> 00:27:22.100
+for people who are like Josh Allen fans or like people who care about that space.
+
+00:27:22.100 --> 00:27:27.797
+So I&#x27;ll just put it like that. And why would they care. So this is the interesting part here.
+
+00:27:27.797 --> 00:27:31.797
+So this one feels like kind of like an apology video or like he&#x27;s
+
+00:27:31.797 --> 00:27:36.100
+there to like, you know, say something, which I find like interesting.
+
+00:27:36.100 --> 00:27:41.100
+And what is the copy promising. So over here, we have Josh Allen announcement.
+
+00:27:41.100 --> 00:27:50.390
+So that&#x27;s kind of like, you know, an open ended thing. We like to know what the announcement is
+
+00:27:50.390 --> 00:27:59.100
+or what it&#x27;s about. So people who are like into gossip, they might be interested in this.
+
+00:27:59.100 --> 00:28:04.504
+Because it&#x27;s set up in a way like it kind of like shouts that it&#x27;s going to be like
+
+00:28:04.504 --> 00:28:10.100
+something controversial. Yeah, and I think that&#x27;s kind of like what&#x27;s being done here.
+
+00:28:10.100 --> 00:28:14.571
+So I would say, yes, it kind of like shows it is the context given or we tell
+
+00:28:14.571 --> 00:28:19.100
+I would say it help because we don&#x27;t know like what the announcement is about.
+
+00:28:19.100 --> 00:28:23.662
+And do you get it in under three seconds. Yes, we understand that this is
+
+00:28:23.662 --> 00:28:28.100
+going to be something about Josh Allen in like the first three seconds.
+
+00:28:28.100 --> 00:28:32.635
+So it&#x27;s everything there in frame one. So I would say not really
+
+00:28:32.635 --> 00:28:37.100
+because like when you have a look at the very first frame here.
+
+00:28:37.100 --> 00:28:42.460
+Like he&#x27;s out of the screen, we just have the hook text, which is kind of like blended with the
+
+00:28:42.460 --> 00:28:48.100
+background, like especially when you&#x27;re like looking through a phone, it&#x27;ll be like, somewhat small.
+
+00:28:48.100 --> 00:28:56.100
+Anyhow, I feel like we can just like got shot to the moment he&#x27;s speaking.
+
+00:28:56.100 --> 00:29:01.194
+Yeah, I would say can be improved. So is there anything that&#x27;s not like
+
+00:29:01.194 --> 00:29:06.289
+earning its place? I would say not really like everything is there like
+
+00:29:06.289 --> 00:29:11.100
+intentionally, but certain things can be better like the hook text.
+
+00:29:11.100 --> 00:29:16.100
+But the problem that I foresee in this one is, I don&#x27;t know like what the product is about.
+
+00:29:16.100 --> 00:29:22.320
+And over here we have this person. I don&#x27;t know if it&#x27;s like affiliated with the brand in any way.
+
+00:29:22.320 --> 00:29:28.100
+When we do a hook like this, I think it falls into the category of like click weighty hook.
+
+00:29:28.100 --> 00:29:34.850
+It&#x27;s kind of like implying that there&#x27;s something controversial, but in the end,
+
+00:29:34.850 --> 00:29:43.100
+I feel like it&#x27;s going to be a product. So how they spin that it completely depends on the entire.
+
+00:29:43.100 --> 00:29:47.100
+But I think we can like have a look at it and see for ourselves.
+
+00:29:47.100 --> 00:29:55.100
+I&#x27;m Josh Allen, and I&#x27;m here to clear the air once and for all. For up to 90 days. Thanks, Azuna.
+
+00:29:55.100 --> 00:29:57.100
+Okay, Azuna.
+
+00:29:57.100 --> 00:30:02.100
+Yeah, so now that we saw that it kind of like just jumps right into the product.
+
+00:30:02.100 --> 00:30:07.679
+So unless like he&#x27;s like really mediated and he&#x27;s like the brand ambassador. Yeah, that would make sense.
+
+00:30:07.679 --> 00:30:12.100
+But again, I feel like it kind of falls into like the click weighty side of things.
+
+00:30:12.100 --> 00:30:16.600
+But most likely the whole would have taken a nose dive. But because it&#x27;s a very
+
+00:30:16.600 --> 00:30:21.100
+short ad, I don&#x27;t think that would have happened. So, so it&#x27;s pretty good. Yep.
+
+00:30:21.100 --> 00:30:26.100
+So that&#x27;s all the 10 hooks that we had to discuss. And I&#x27;ll see you on the next one.

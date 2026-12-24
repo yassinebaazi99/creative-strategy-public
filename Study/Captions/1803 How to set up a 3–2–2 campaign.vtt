@@ -1,0 +1,2101 @@
+WEBVTT
+
+00:00:00.000 --> 00:00:04.000
+Hello gang, so here is how we set up our 322 campaign.
+
+00:00:05.000 --> 00:00:08.000
+What it basically is, is our main method of media buying.
+
+00:00:09.000 --> 00:00:13.000
+So it&#x27;s covered in the previous template of how we run our media buying.
+
+00:00:14.000 --> 00:00:16.000
+This is going to be the main campaign we run.
+
+00:00:16.000 --> 00:00:22.000
+So just to show you how we set it up, and this might have changed since the last time
+
+00:00:22.000 --> 00:00:23.000
+you saw the previous video or what you&#x27;ve heard.
+
+00:00:24.000 --> 00:00:29.000
+Basically what it is, it&#x27;s one campaign, CBO, we test ads inside.
+
+00:00:29.000 --> 00:00:32.000
+Previously we would call it a DCT campaign.
+
+00:00:32.000 --> 00:00:36.000
+Now instead of DCTs, we run it with manual ads instead.
+
+00:00:36.000 --> 00:00:38.000
+Let me show you how to set it up.
+
+00:00:38.000 --> 00:00:39.000
+Pretty straightforward.
+
+00:00:39.000 --> 00:00:41.000
+Create, of course.
+
+00:00:42.000 --> 00:00:44.000
+Sales, and you set it up as usual.
+
+00:00:45.000 --> 00:00:46.000
+So manual sales campaign.
+
+00:00:47.000 --> 00:00:54.556
+Continue. Alright, and you guys should have our naming templates as well of how to name your
+
+00:00:54.556 --> 00:00:55.000
+campaigns.
+
+00:00:56.000 --> 00:00:59.000
+Let&#x27;s say for this purpose, let&#x27;s say I&#x27;m targeting US.
+
+00:00:59.000 --> 00:01:01.000
+US is going to be my main acquisition campaign.
+
+00:01:02.000 --> 00:01:04.000
+You want to turn off these ad sets over here.
+
+00:01:05.000 --> 00:01:09.000
+Facebook has added a lot of different AI stuff since we last updated the videos.
+
+00:01:10.000 --> 00:01:12.000
+So CBO as well.
+
+00:01:12.000 --> 00:01:13.000
+$100 minimum.
+
+00:01:14.000 --> 00:01:17.000
+Of course you can set it as high as you want it to.
+
+00:01:17.000 --> 00:01:19.000
+Minimum you will set this campaign at $100.
+
+00:01:20.000 --> 00:01:21.000
+Besides that.
+
+00:01:23.000 --> 00:01:24.000
+So set up your naming as well.
+
+00:01:25.000 --> 00:01:26.000
+You want to drive it to websites only.
+
+00:01:26.000 --> 00:01:28.000
+You hardly drive it to websites and shops anymore.
+
+00:01:29.000 --> 00:01:31.000
+There&#x27;s a lot of issues with shoppac that come up.
+
+00:01:31.000 --> 00:01:33.000
+Discount issues, AI features, etc.
+
+00:01:34.000 --> 00:01:36.000
+Website maximize number of conversions.
+
+00:01:37.000 --> 00:01:38.000
+We don&#x27;t do anything else.
+
+00:01:38.000 --> 00:01:39.000
+We tested value before.
+
+00:01:40.000 --> 00:01:41.000
+Not everything else.
+
+00:01:41.000 --> 00:01:42.000
+The regular one works fine.
+
+00:01:43.000 --> 00:01:45.000
+Touch your pixel. Besides that.
+
+00:01:45.000 --> 00:01:47.000
+Okay, we used to toggle this on.
+
+00:01:47.000 --> 00:01:48.000
+Dynamic creative.
+
+00:01:48.000 --> 00:01:50.000
+The reason we don&#x27;t toggle it on anymore.
+
+00:01:51.000 --> 00:01:53.000
+Is dynamic creative is not a thing anymore.
+
+00:01:54.000 --> 00:01:55.000
+It&#x27;s only flexible ads.
+
+00:01:55.000 --> 00:01:56.000
+Once you see it. Flexible ads over here.
+
+00:01:57.000 --> 00:01:58.000
+And the problem with flexible ads.
+
+00:01:59.000 --> 00:02:02.000
+Is you can put in a bunch of images and videos over here.
+
+00:02:02.000 --> 00:02:05.000
+But you are not able to break down that data anymore.
+
+00:02:06.000 --> 00:02:08.000
+Previously, you can go to your campaigns.
+
+00:02:08.000 --> 00:02:10.000
+Back then with dynamic creative.
+
+00:02:10.000 --> 00:02:12.000
+You could go to break down an image and see.
+
+00:02:12.000 --> 00:02:15.000
+Okay, I tested these three images within this one ad set.
+
+00:02:15.000 --> 00:02:16.000
+Which one did the best?
+
+00:02:16.000 --> 00:02:17.000
+Oh, this one.
+
+00:02:17.000 --> 00:02:18.000
+Let&#x27;s make more of it.
+
+00:02:18.000 --> 00:02:20.000
+But now with flexible ads, you can&#x27;t see that.
+
+00:02:21.000 --> 00:02:22.000
+Some people say, oh, it doesn&#x27;t matter.
+
+00:02:22.000 --> 00:02:24.000
+The overall concept did well.
+
+00:02:24.000 --> 00:02:25.000
+Yeah, that&#x27;s true.
+
+00:02:25.000 --> 00:02:27.000
+But like, what should I improve on?
+
+00:02:27.000 --> 00:02:31.000
+You don&#x27;t know. So instead of dynamic creatives, we launch manual ads instead.
+
+00:02:32.000 --> 00:02:34.000
+So I&#x27;m back to the campaign setup.
+
+00:02:34.000 --> 00:02:35.000
+Ad set level.
+
+00:02:35.000 --> 00:02:36.000
+Make sure you name it.
+
+00:02:36.000 --> 00:02:37.000
+The city number. The city name.
+
+00:02:37.000 --> 00:02:38.000
+Your audience.
+
+00:02:38.000 --> 00:02:39.000
+Broad. Whatever it is.
+
+00:02:40.000 --> 00:02:41.000
+Maximize number of conversions.
+
+00:02:41.000 --> 00:02:42.000
+Dynamic creative turn off.
+
+00:02:43.000 --> 00:02:44.000
+As for scheduling ads.
+
+00:02:44.000 --> 00:02:46.000
+We always want to schedule it during midnight.
+
+00:02:47.000 --> 00:02:48.000
+You know, it can be 12 a.m.
+
+00:02:48.000 --> 00:02:49.000
+Ad account time zone.
+
+00:02:50.000 --> 00:02:51.000
+2, 4 a.m.
+
+00:02:51.000 --> 00:02:52.000
+In the early morning, midnight is fine.
+
+00:02:53.000 --> 00:02:55.000
+So some people will ask me as well.
+
+00:02:55.000 --> 00:02:57.000
+Okay, what if my account is in Europe time zone?
+
+00:02:57.000 --> 00:02:59.000
+But then I sell to US.
+
+00:02:59.000 --> 00:03:02.000
+Set it to midnight at account time zone still.
+
+00:03:02.000 --> 00:03:04.000
+That&#x27;s what it&#x27;s going to spend based on.
+
+00:03:04.000 --> 00:03:06.000
+As for the targeting itself.
+
+00:03:07.000 --> 00:03:09.000
+Since it&#x27;s a broad campaign.
+
+00:03:09.000 --> 00:03:11.000
+We don&#x27;t want to change anything inside here.
+
+00:03:11.000 --> 00:03:13.000
+All you want to change is your age.
+
+00:03:13.000 --> 00:03:15.000
+Age, gender and location.
+
+00:03:16.000 --> 00:03:19.000
+Obviously, if you only sell to the US while you&#x27;re targeting Africa, for example.
+
+00:03:20.000 --> 00:03:22.000
+So there&#x27;s a few different toggles over here now.
+
+00:03:23.000 --> 00:03:29.000
+So the issue with this new audience control is minimum age says 18.
+
+00:03:30.000 --> 00:03:35.000
+There is a chance that if you set it to, you know, you only can start at 25.
+
+00:03:36.000 --> 00:03:39.000
+So how am I going to target 50 plus girls if that&#x27;s my main audience?
+
+00:03:39.000 --> 00:03:40.000
+You can&#x27;t.
+
+00:03:40.000 --> 00:03:42.000
+Which is why there&#x27;s this button over here.
+
+00:03:42.000 --> 00:03:44.000
+See audience controls in advertising settings.
+
+00:03:46.000 --> 00:03:48.000
+So if you scroll down over here.
+
+00:03:49.000 --> 00:03:50.000
+Advantage plus audience.
+
+00:03:50.000 --> 00:03:51.000
+New AI feature.
+
+00:03:51.000 --> 00:03:52.000
+Doesn&#x27;t make sense.
+
+00:03:53.000 --> 00:03:55.000
+You click on switch to original audience options.
+
+00:03:57.000 --> 00:03:59.000
+You&#x27;ll see the OG ones pop up.
+
+00:03:59.000 --> 00:04:00.000
+Now you can actually select.
+
+00:04:00.000 --> 00:04:02.000
+Oh, I want to target 50 plus girls.
+
+00:04:02.000 --> 00:04:03.000
+Sweet.
+
+00:04:03.000 --> 00:04:05.000
+But if you want to write broad.
+
+00:04:05.000 --> 00:04:09.000
+Your product isn&#x27;t for, you know, your products from everyone 18 plus.
+
+00:04:09.000 --> 00:04:10.000
+You can use the original one.
+
+00:04:10.000 --> 00:04:11.000
+If not, you can use this.
+
+00:04:11.000 --> 00:04:13.000
+Doesn&#x27;t really make a difference.
+
+00:04:13.000 --> 00:04:15.000
+Advantage plus audience or the regular one.
+
+00:04:15.000 --> 00:04:16.000
+It&#x27;s all the same thing.
+
+00:04:17.000 --> 00:04:21.000
+It&#x27;s like meta is trying to push people to run more broad stuff.
+
+00:04:21.000 --> 00:04:23.000
+Which is why it&#x27;s coming up with new labels for it.
+
+00:04:23.000 --> 00:04:25.000
+End of day, it&#x27;s all the same thing.
+
+00:04:25.000 --> 00:04:26.000
+Okay.
+
+00:04:26.000 --> 00:04:29.000
+So your location, age, gender.
+
+00:04:29.000 --> 00:04:32.000
+If you don&#x27;t know your exact age and gender,
+
+00:04:32.000 --> 00:04:35.000
+I will always suggest for you to keep it broad.
+
+00:04:35.000 --> 00:04:36.000
+18 plus all genders.
+
+00:04:36.000 --> 00:04:39.000
+After you run your ads for some time, you will have a bit more data.
+
+00:04:40.000 --> 00:04:41.000
+Maybe 35 plus.
+
+00:04:41.000 --> 00:04:43.000
+Then later on, you can narrow it down.
+
+00:04:44.000 --> 00:04:45.000
+Some people will ask as well.
+
+00:04:45.000 --> 00:04:47.000
+What about my exclusions?
+
+00:04:47.000 --> 00:04:50.000
+As for exclusions, it doesn&#x27;t matter as much.
+
+00:04:51.000 --> 00:04:53.000
+So some people want to exclude purchases.
+
+00:04:53.000 --> 00:04:57.000
+The reason why they want to exclude purchases is because they don&#x27;t want to target past customers.
+
+00:04:57.000 --> 00:05:01.000
+And for most of you guys running dropshipping stores or dropshipping brands,
+
+00:05:02.000 --> 00:05:06.000
+you don&#x27;t need to exclude purchases because your return customer rate is not good anyways.
+
+00:05:07.000 --> 00:05:11.000
+However, if your return customer rate is high, you don&#x27;t want to target them again.
+
+00:05:11.000 --> 00:05:13.000
+Then you will exclude purchases.
+
+00:05:13.000 --> 00:05:14.000
+You know, it&#x27;s pretty simple.
+
+00:05:15.000 --> 00:05:16.000
+You can set up custom audiences.
+
+00:05:16.000 --> 00:05:19.000
+Over here, you can just click create new, create custom audience.
+
+00:05:19.000 --> 00:05:25.000
+And then it will ask you, let&#x27;s say it&#x27;s based on my website, past 180 days.
+
+00:05:26.000 --> 00:05:28.000
+Where is it? 180 days.
+
+00:05:28.000 --> 00:05:31.000
+Yeah, okay. Your pixel, purchase event, 180 days.
+
+00:05:32.000 --> 00:05:33.000
+Okay, create an event.
+
+00:05:33.000 --> 00:05:34.000
+Name it what you want.
+
+00:05:34.000 --> 00:05:36.000
+Then you can exit people on that route.
+
+00:05:37.000 --> 00:05:41.000
+Not too important unless you have a brand with returning customers.
+
+00:05:42.000 --> 00:05:44.000
+If not, you can leave it as is like this.
+
+00:05:44.000 --> 00:05:45.000
+Or if you want to from the start, you can just exclude.
+
+00:05:46.000 --> 00:05:48.000
+It doesn&#x27;t matter as much. So age, gender.
+
+00:05:48.000 --> 00:05:50.000
+Interest here, we don&#x27;t really do anymore.
+
+00:05:50.000 --> 00:05:51.000
+So this is literally what broad means.
+
+00:05:51.000 --> 00:05:53.000
+Age, gender, location.
+
+00:05:54.000 --> 00:05:55.000
+Like languages, we leave it default as well.
+
+00:05:55.000 --> 00:05:56.000
+It doesn&#x27;t matter.
+
+00:05:56.000 --> 00:05:58.000
+Placements also, we leave it advantage plus.
+
+00:05:58.000 --> 00:06:00.000
+We found the best performance here.
+
+00:06:01.000 --> 00:06:03.000
+Back in the days, you know, we would optimize.
+
+00:06:03.000 --> 00:06:06.000
+Oh, I only want IG real campaigns and shit.
+
+00:06:06.000 --> 00:06:10.000
+Nowadays, if you give the meta more data, it will perform better.
+
+00:06:11.000 --> 00:06:13.000
+Besides that, ad level.
+
+00:06:13.000 --> 00:06:15.000
+Of course, add your namings in here.
+
+00:06:16.000 --> 00:06:20.000
+Most of you guys have your shit like super unoptimized, your naming templates.
+
+00:06:20.000 --> 00:06:23.000
+As you get a team moving forward, it&#x27;s very, very important.
+
+00:06:23.000 --> 00:06:26.000
+You have your naming templates very clear.
+
+00:06:26.000 --> 00:06:29.000
+If not, your team can&#x27;t analyze what is working well.
+
+00:06:29.000 --> 00:06:30.000
+They can&#x27;t look at the ad account themselves.
+
+00:06:31.000 --> 00:06:33.000
+It&#x27;s just good habits for you to set.
+
+00:06:33.000 --> 00:06:35.000
+It&#x27;ll make your life much easier as well.
+
+00:06:35.000 --> 00:06:36.000
+Okay, so scroll down.
+
+00:06:37.000 --> 00:06:38.000
+We&#x27;re not doing partnership ads. It&#x27;s a separate topic.
+
+00:06:39.000 --> 00:06:40.000
+Select page, Instagram account.
+
+00:06:40.000 --> 00:06:43.000
+Some of you guys don&#x27;t have an Instagram account set up yet.
+
+00:06:43.000 --> 00:06:45.000
+You guys use just the Facebook page.
+
+00:06:45.000 --> 00:06:47.000
+I would recommend you guys to create an Instagram account.
+
+00:06:47.000 --> 00:06:48.000
+Super easy.
+
+00:06:48.000 --> 00:06:52.750
+The reason why you want to create an Instagram account is so you can manage your comments on IG
+
+00:06:52.750 --> 00:06:53.000
+properly.
+
+00:06:54.000 --> 00:06:56.000
+Okay, so now manual ads.
+
+00:06:56.000 --> 00:06:59.000
+So create ad, manual upload.
+
+00:06:59.000 --> 00:07:02.000
+Instead of flexible, we are doing single image or video.
+
+00:07:02.000 --> 00:07:04.000
+There&#x27;s a multi-advertiser ad option here.
+
+00:07:04.000 --> 00:07:05.000
+You can turn it off.
+
+00:07:05.000 --> 00:07:06.000
+Doesn&#x27;t really impact performance.
+
+00:07:06.000 --> 00:07:07.000
+But it&#x27;s annoying to have.
+
+00:07:08.000 --> 00:07:10.000
+So set up your creative.
+
+00:07:10.000 --> 00:07:12.000
+Let&#x27;s see if you set it up wherever I have.
+
+00:07:13.000 --> 00:07:15.000
+They added a bunch of like Disney options here.
+
+00:07:15.000 --> 00:07:16.000
+But please turn all of them off.
+
+00:07:17.000 --> 00:07:19.000
+It&#x27;s very, very annoying to have it.
+
+00:07:19.000 --> 00:07:21.000
+And it doesn&#x27;t really improve performance.
+
+00:07:21.000 --> 00:07:23.000
+So I&#x27;ll skip straight to the media section.
+
+00:07:23.000 --> 00:07:25.000
+Let&#x27;s say I select an image from here.
+
+00:07:27.000 --> 00:07:30.000
+Okay, let me select an image from here.
+
+00:07:31.000 --> 00:07:32.000
+Actable flexible media.
+
+00:07:32.000 --> 00:07:33.000
+No, say no.
+
+00:07:34.000 --> 00:07:40.000
+Okay. In terms of optimizing for this, it&#x27;s covered in a separate video.
+
+00:07:40.000 --> 00:07:43.000
+But the way we create ads now is we only create 9x16 ads.
+
+00:07:44.000 --> 00:07:45.000
+Like vertical ads. Like this.
+
+00:07:46.000 --> 00:07:48.000
+However, they are edited in safe zones.
+
+00:07:48.000 --> 00:07:52.000
+So when they are edited to 1x1 or 9x16, it looks fine.
+
+00:07:52.000 --> 00:07:53.000
+We don&#x27;t care about horizontal.
+
+00:07:54.000 --> 00:07:56.000
+Nothing really converts horizontal anyways.
+
+00:07:56.000 --> 00:07:58.000
+Square and vertical needs to look perfect.
+
+00:07:59.000 --> 00:08:00.000
+All right.
+
+00:08:00.000 --> 00:08:01.000
+All of this shit.
+
+00:08:01.000 --> 00:08:03.000
+Skip it. Any AI things, turn it off.
+
+00:08:04.000 --> 00:08:05.000
+You see all of these?
+
+00:08:05.000 --> 00:08:06.000
+Turn it off.
+
+00:08:07.000 --> 00:08:10.000
+It&#x27;s very annoying for you to have to do this.
+
+00:08:10.000 --> 00:08:11.000
+But it&#x27;s Facebook.
+
+00:08:11.000 --> 00:08:17.000
+There is a separate video in the AI program on the AI tool we use to stream all of this.
+
+00:08:18.000 --> 00:08:19.000
+It&#x27;s called Kitchen. But okay.
+
+00:08:20.000 --> 00:08:21.000
+Flexible media. Disable.
+
+00:08:21.000 --> 00:08:22.000
+Add launch. Put in your text.
+
+00:08:23.000 --> 00:08:27.000
+So explaining how we test the creatives now.
+
+00:08:28.000 --> 00:08:30.000
+Back then, it used to be called 322.
+
+00:08:30.000 --> 00:08:34.000
+Because we had one ad set, three creatives, two headlines, and two tags.
+
+00:08:35.000 --> 00:08:37.000
+Now we just move it to manual ads.
+
+00:08:37.000 --> 00:08:38.000
+But we do the same thing.
+
+00:08:39.000 --> 00:08:42.000
+So it&#x27;s three creatives, two headlines, and two copies still.
+
+00:08:43.000 --> 00:08:45.000
+So here&#x27;s where the copies come out.
+
+00:08:45.000 --> 00:08:48.000
+Let&#x27;s say the copy is called Test 1 and Test 2.
+
+00:08:49.000 --> 00:08:50.000
+Sweet.
+
+00:08:50.000 --> 00:08:51.000
+Headline, same thing.
+
+00:08:52.000 --> 00:08:54.000
+Test 1. Test 2.
+
+00:08:56.000 --> 00:08:57.000
+Sweet. Description itself.
+
+00:08:58.000 --> 00:08:59.000
+We don&#x27;t really feel this out anymore.
+
+00:09:00.000 --> 00:09:04.000
+But what helps to be in description is just your free shipping offer or whatever offer.
+
+00:09:05.000 --> 00:09:06.000
+Put it free shipping.
+
+00:09:07.000 --> 00:09:08.000
+Sweet. Calls to action.
+
+00:09:08.000 --> 00:09:11.000
+Of course, if it&#x27;s for purchases, put it to purchases.
+
+00:09:12.000 --> 00:09:13.000
+Whatever it is. We shop now.
+
+00:09:14.000 --> 00:09:15.000
+We put shop now.
+
+00:09:16.000 --> 00:09:18.000
+Sweet. All these enhancements.
+
+00:09:18.000 --> 00:09:20.000
+Ideally, you want to turn off all these ones.
+
+00:09:21.000 --> 00:09:22.000
+Put in your website over here.
+
+00:09:22.000 --> 00:09:25.000
+The last thing is just putting in website events.
+
+00:09:26.000 --> 00:09:27.000
+And then your UTMs.
+
+00:09:28.000 --> 00:09:31.000
+UTMs will be inside the school program itself.
+
+00:09:32.000 --> 00:09:33.000
+It should be under this video.
+
+00:09:33.000 --> 00:09:35.000
+Important for you to have UTMs.
+
+00:09:35.000 --> 00:09:40.684
+Why? One, if you use third-party tools like Triplewell, it helps for you to use Triplewell and analyze
+
+00:09:40.684 --> 00:09:41.000
+properly.
+
+00:09:42.000 --> 00:09:48.000
+Two, when you use other attribution tools, Google Analytics, Shopify, UTMs, you can actually see more
+
+00:09:48.000 --> 00:09:51.000
+in-depth where your traffic actually is coming from.
+
+00:09:51.000 --> 00:09:53.000
+It doesn&#x27;t affect performance anyways.
+
+00:09:53.000 --> 00:09:54.000
+It&#x27;s just good when you need it.
+
+00:09:54.000 --> 00:09:55.000
+It&#x27;s super easy to set up anyways.
+
+00:09:56.000 --> 00:10:00.000
+Sweet. Okay. So now I have one creative setup, two copy and two headline here.
+
+00:10:00.000 --> 00:10:01.000
+What am I missing?
+
+00:10:02.000 --> 00:10:03.000
+I&#x27;m still missing two creatives.
+
+00:10:03.000 --> 00:10:06.000
+So on the left in the add level, duplicate it two times.
+
+00:10:09.000 --> 00:10:10.000
+Sweet.
+
+00:10:10.000 --> 00:10:11.000
+Let&#x27;s say I call it hook two.
+
+00:10:12.000 --> 00:10:15.000
+Now it&#x27;s hook one. And hook three.
+
+00:10:16.000 --> 00:10:21.727
+Sweet. So all we need to do then, you keep the text and the headline the same for all the three
+
+00:10:21.727 --> 00:10:22.000
+creatives.
+
+00:10:22.000 --> 00:10:24.000
+All I need to do is just replace the images.
+
+00:10:25.000 --> 00:10:26.000
+Same shit here.
+
+00:10:26.000 --> 00:10:30.000
+All of this, please don&#x27;t turn on the AI features.
+
+00:10:30.000 --> 00:10:31.000
+We have a lot of issues with it.
+
+00:10:31.000 --> 00:10:32.000
+Skip. Skip.
+
+00:10:33.000 --> 00:10:36.000
+See? I duplicated it, but then they want me to piss off, bro.
+
+00:10:38.000 --> 00:10:39.000
+Yeah. Done.
+
+00:10:40.000 --> 00:10:42.000
+Sweet. Then third image as well.
+
+00:10:42.000 --> 00:10:43.000
+Same thing.
+
+00:10:45.000 --> 00:10:47.000
+Select new image, whatever it is.
+
+00:10:49.000 --> 00:10:50.000
+Okay.
+
+00:10:50.000 --> 00:10:52.000
+Skip. Piss off.
+
+00:10:53.000 --> 00:10:55.000
+Stop. Perfect.
+
+00:10:55.000 --> 00:10:59.000
+So I just set up my 322 campaign.
+
+00:10:59.000 --> 00:11:01.000
+It&#x27;s one campaign CBO broad.
+
+00:11:01.000 --> 00:11:05.000
+We set up ads via ad sets like this.
+
+00:11:05.000 --> 00:11:10.000
+And within each creative test ad set, there is going to be three creatives.
+
+00:11:10.000 --> 00:11:13.000
+Each creative having two copy and two headline.
+
+00:11:14.000 --> 00:11:16.000
+That&#x27;s how we set it up now.
+
+00:11:16.000 --> 00:11:21.000
+Now. The benefit of having it set up like this, you can see which exact creative is getting spent.
+
+00:11:22.000 --> 00:11:28.000
+And for some reason, you can break down the text, but not the creative.
+
+00:11:29.000 --> 00:11:33.000
+So let&#x27;s say I have a, I have a set up my creative test already.
+
+00:11:33.000 --> 00:11:34.000
+It&#x27;ll be three creatives.
+
+00:11:34.000 --> 00:11:35.000
+Okay.
+
+00:11:35.000 --> 00:11:37.000
+Perfect. I know this one is working the best.
+
+00:11:37.000 --> 00:11:38.000
+Which text is working the best?
+
+00:11:38.000 --> 00:11:39.000
+Click breakdown.
+
+00:11:39.000 --> 00:11:40.000
+Scroll down.
+
+00:11:40.000 --> 00:11:41.000
+Dynamic creative element.
+
+00:11:41.000 --> 00:11:42.000
+Text.
+
+00:11:42.000 --> 00:11:43.000
+You can see.
+
+00:11:43.000 --> 00:11:44.000
+Okay.
+
+00:11:44.000 --> 00:11:46.000
+This creative, this copy is working the best.
+
+00:11:46.000 --> 00:11:47.000
+Okay.
+
+00:11:47.000 --> 00:11:48.000
+Scroll down. Headline.
+
+00:11:49.000 --> 00:11:51.000
+This headline is working the best.
+
+00:11:51.000 --> 00:11:55.000
+Okay. Let&#x27;s combine it together and make a post ID out of it.
+
+00:11:55.000 --> 00:11:56.000
+Okay.
+
+00:11:56.000 --> 00:12:02.000
+Perfect. So what you need to know besides setting up the campaign, one ad set is one creative concept.
+
+00:12:03.000 --> 00:12:04.000
+Don&#x27;t mix.
+
+00:12:04.000 --> 00:12:09.000
+If you were to do this campaign for high intent ads, you strategize out.
+
+00:12:10.000 --> 00:12:12.000
+One ad set is one creative concept.
+
+00:12:12.000 --> 00:12:13.000
+What do I mean?
+
+00:12:13.000 --> 00:12:20.000
+If you had an ad idea for, let&#x27;s say it&#x27;s to showcase Evolve demo video, all the ads inside
+
+00:12:20.000 --> 00:12:22.000
+here need to be about Evolve demo video.
+
+00:12:23.000 --> 00:12:25.000
+It shouldn&#x27;t be images and videos.
+
+00:12:25.000 --> 00:12:28.000
+It should just all be videos, but three different variations.
+
+00:12:29.000 --> 00:12:31.000
+In here, I chose the variation to be different hooks.
+
+00:12:31.000 --> 00:12:35.000
+This is so when you test inside this ad set, the data you get is clean.
+
+00:12:35.000 --> 00:12:41.000
+If you test images and videos inside one ad set, the data might not be distributed properly.
+
+00:12:41.000 --> 00:12:42.000
+It needs to all be the same concept.
+
+00:12:43.000 --> 00:12:44.000
+So it&#x27;s a clean test.
+
+00:12:44.000 --> 00:12:46.000
+Okay. Besides that, we&#x27;re not done yet.
+
+00:12:46.000 --> 00:12:48.000
+So this is how you set up the campaign.
+
+00:12:48.000 --> 00:12:50.000
+But how do we set up more creative tests?
+
+00:12:51.000 --> 00:12:52.000
+So very simple.
+
+00:12:52.000 --> 00:12:56.000
+You just duplicate the, this 322 campaign.
+
+00:12:57.000 --> 00:12:58.000
+Now we&#x27;re on the CT43.
+
+00:12:58.000 --> 00:12:59.000
+I have a new concept.
+
+00:12:59.000 --> 00:13:00.000
+It&#x27;s the CT44.
+
+00:13:01.000 --> 00:13:03.000
+Evolve showcase is my ad name.
+
+00:13:03.000 --> 00:13:06.000
+And then you will just, you know, replace these ones, evolve showcase.
+
+00:13:06.000 --> 00:13:08.000
+You know, what is my variable?
+
+00:13:08.000 --> 00:13:09.000
+This time is image.
+
+00:13:09.000 --> 00:13:10.000
+I change it.
+
+00:13:10.000 --> 00:13:11.000
+You know, same thing.
+
+00:13:12.000 --> 00:13:16.000
+Two different copies, two different headlines, three different creatives.
+
+00:13:16.000 --> 00:13:18.000
+That&#x27;s how you set it up.
+
+00:13:18.000 --> 00:13:20.000
+Okay. So these are the creative tests.
+
+00:13:20.000 --> 00:13:25.000
+And within the 322 campaign, we will be both scaling and testing creatives at the same time.
+
+00:13:26.000 --> 00:13:28.000
+These DCT ad sets are creative tests.
+
+00:13:29.000 --> 00:13:32.000
+An additional ad set we will create is called a champions ad set.
+
+00:13:33.000 --> 00:13:34.000
+So go ahead to create.
+
+00:13:34.000 --> 00:13:35.000
+You can create a new ad set.
+
+00:13:35.000 --> 00:13:37.000
+Call it champions ad set.
+
+00:13:37.000 --> 00:13:39.000
+We will rename it once we have our name schemes.
+
+00:13:40.000 --> 00:13:41.000
+Set.
+
+00:13:42.000 --> 00:13:46.000
+So the same way you will set up this champions ad set, put your templates in.
+
+00:13:47.000 --> 00:13:54.000
+Let&#x27;s say champions, you know, the naming template is within the program itself.
+
+00:13:55.000 --> 00:13:57.000
+Let&#x27;s say you name it champions website.
+
+00:13:57.000 --> 00:13:59.000
+Same thing. All ad sets need to be website.
+
+00:13:59.000 --> 00:14:00.000
+Maximize number of conversions.
+
+00:14:01.000 --> 00:14:05.000
+It&#x27;s all the same thing. Exact same setup as the previous ad sets you have created.
+
+00:14:05.000 --> 00:14:06.000
+Not dynamic creative.
+
+00:14:07.000 --> 00:14:11.000
+Okay. Audience targeting needs to be the exact same for each of the ad sets inside here.
+
+00:14:12.000 --> 00:14:14.000
+So what is this champions ad set?
+
+00:14:14.000 --> 00:14:18.000
+Champions basically just means you put your winning ads inside here.
+
+00:14:19.000 --> 00:14:21.000
+Why do we want to create our winning ads inside here?
+
+00:14:21.000 --> 00:14:22.000
+And how do we do it?
+
+00:14:22.000 --> 00:14:25.000
+So I&#x27;m going to go ahead to create ad here.
+
+00:14:25.000 --> 00:14:27.000
+We won&#x27;t be creating new ads within.
+
+00:14:28.000 --> 00:14:31.000
+We will only be putting winning ads inside here.
+
+00:14:32.000 --> 00:14:33.000
+So how do we do that?
+
+00:14:34.000 --> 00:14:38.000
+For some of you guys who aren&#x27;t running this method already, you might have other campaigns,
+
+00:14:38.000 --> 00:14:40.000
+ABO, CBO, whatever.
+
+00:14:40.000 --> 00:14:42.000
+You have ads that definitely are doing well.
+
+00:14:42.000 --> 00:14:44.000
+So I&#x27;ll need to filter to the ad level.
+
+00:14:45.000 --> 00:14:48.000
+Let&#x27;s say you look at last 30 days or look at maximum.
+
+00:14:49.000 --> 00:14:51.000
+You should know which ads of yours are working the best.
+
+00:14:51.000 --> 00:14:54.000
+All I&#x27;m doing is just finding what are my best ads currently.
+
+00:14:55.000 --> 00:14:56.000
+Let&#x27;s say it&#x27;s stainless steel.
+
+00:14:57.000 --> 00:14:58.000
+Okay. This ad is doing the best.
+
+00:14:59.000 --> 00:15:03.000
+I&#x27;m going to take the post ID of this and then put it inside that champions ad set.
+
+00:15:03.000 --> 00:15:06.000
+Separate video on how to find your post IDs.
+
+00:15:07.000 --> 00:15:09.000
+Let me just show you how I&#x27;m going to set it up now.
+
+00:15:10.000 --> 00:15:12.000
+I&#x27;m going to do the Facebook post with comments method.
+
+00:15:12.000 --> 00:15:13.000
+Okay.
+
+00:15:13.000 --> 00:15:16.000
+You can&#x27;t see the link above, but I have the link above to my post ID.
+
+00:15:17.000 --> 00:15:21.000
+Over here, I&#x27;m back to my champions ad set, ad level.
+
+00:15:21.000 --> 00:15:26.000
+Now, instead of creating ad, I want to use existing posts minus this.
+
+00:15:27.000 --> 00:15:30.000
+All these like features, please turn off.
+
+00:15:30.000 --> 00:15:31.000
+Very, very annoying. These are AI features.
+
+00:15:32.000 --> 00:15:33.000
+Okay.
+
+00:15:33.000 --> 00:15:36.000
+You can put select post or scroll down at the post ID.
+
+00:15:37.000 --> 00:15:40.000
+I got the post ID of this winning ad over here.
+
+00:15:40.000 --> 00:15:42.000
+You guys can see it, but it&#x27;s a link up top.
+
+00:15:43.000 --> 00:15:44.000
+Click paste.
+
+00:15:46.000 --> 00:15:47.000
+And there we go.
+
+00:15:48.000 --> 00:15:51.000
+So now we have our winning ad inside here.
+
+00:15:51.000 --> 00:15:57.000
+The point of using post IDs is if it&#x27;s early winners, you want to retain the engagement inside here.
+
+00:15:58.000 --> 00:16:00.000
+Of course, you turn off the enhancements.
+
+00:16:00.000 --> 00:16:02.000
+UTMs need to be here as well.
+
+00:16:02.000 --> 00:16:03.000
+Whatever the UTMs were.
+
+00:16:05.000 --> 00:16:06.000
+All right.
+
+00:16:06.000 --> 00:16:07.000
+All right. So how does this all work together?
+
+00:16:07.000 --> 00:16:08.000
+We have a champions ad set.
+
+00:16:08.000 --> 00:16:10.000
+We have different creatives inside here.
+
+00:16:10.000 --> 00:16:11.000
+How does it all work together?
+
+00:16:13.000 --> 00:16:15.000
+So the point of champions ad set.
+
+00:16:15.000 --> 00:16:16.000
+Some people like it.
+
+00:16:16.000 --> 00:16:17.000
+Some people don&#x27;t.
+
+00:16:17.000 --> 00:16:18.000
+We still do it.
+
+00:16:18.000 --> 00:16:22.000
+Is to have all our creatives consolidated inside here.
+
+00:16:23.000 --> 00:16:27.385
+Because if you have too many ad sets working inside here at the same time, let&#x27;s say eventually you
+
+00:16:27.385 --> 00:16:29.000
+get up to 20, 30 ad sets.
+
+00:16:30.000 --> 00:16:31.000
+All right.
+
+00:16:31.000 --> 00:16:35.000
+But that&#x27;s a lot of ad sets and you might not have the budget to support it.
+
+00:16:35.000 --> 00:16:39.000
+Or maybe the spend doesn&#x27;t get allocated properly because you have too much things going on.
+
+00:16:39.000 --> 00:16:44.516
+So if you already have a proven winner, instead of having just one ad set have these like three
+
+00:16:44.516 --> 00:16:48.000
+different creatives, you want to pick the best one out of it.
+
+00:16:49.000 --> 00:16:56.000
+Put it within the champions ad set so we can give more spend to this one winner instead of the other
+
+00:16:56.000 --> 00:16:57.000
+three variations within.
+
+00:16:58.000 --> 00:17:03.000
+Also, in some cases, the winning ad for the week might change.
+
+00:17:03.000 --> 00:17:05.000
+One week, this ad gets a lot of spend.
+
+00:17:05.000 --> 00:17:07.000
+Second week, this ad gets a lot of spend.
+
+00:17:08.000 --> 00:17:16.000
+If you have it all within multiple like testing ad sets like this, you might turn it off.
+
+00:17:16.000 --> 00:17:19.000
+Because suddenly it&#x27;s not doing well, you turn it off.
+
+00:17:19.000 --> 00:17:22.000
+However, it could be a winner one week, a loser another week.
+
+00:17:23.000 --> 00:17:25.000
+So what happens then?
+
+00:17:25.000 --> 00:17:30.040
+If you drop it within the champions ad set, we&#x27;re not going to be looking at whether an ad is winning
+
+00:17:30.040 --> 00:17:31.000
+or not inside here.
+
+00:17:32.000 --> 00:17:34.000
+All the creatives here are proven winners.
+
+00:17:34.000 --> 00:17:37.000
+So we&#x27;re just going to dump all of them within here.
+
+00:17:37.000 --> 00:17:39.000
+And let Facebook figure it out.
+
+00:17:41.000 --> 00:17:42.000
+This way, okay.
+
+00:17:43.000 --> 00:17:45.000
+Let&#x27;s say if you have one ad set that isn&#x27;t doing well their week.
+
+00:17:46.000 --> 00:17:51.000
+If you turn it off and it was a proven winner, you have the exact ad within the champions ad set.
+
+00:17:52.000 --> 00:17:56.000
+One, you have less ad sets running within the overall campaign.
+
+00:17:56.000 --> 00:17:59.000
+Which means their spend will get allocated properly.
+
+00:17:59.000 --> 00:18:02.000
+And then you still have it within the champions.
+
+00:18:02.000 --> 00:18:05.000
+So if it does well the next week, you will get spend still.
+
+00:18:05.000 --> 00:18:11.000
+So the whole point of it is to save space so Facebook can allocate your budget more properly.
+
+00:18:11.000 --> 00:18:14.000
+And if it does do well, it will get spend still.
+
+00:18:15.000 --> 00:18:16.000
+So that&#x27;s the point of it.
+
+00:18:16.000 --> 00:18:20.000
+So we have champions and then we have creative ad sets.
+
+00:18:21.000 --> 00:18:23.000
+There will only be one champions ad set.
+
+00:18:23.000 --> 00:18:31.000
+And then you will constantly keep creating new DCT ad sets to launch and test new creatives.
+
+00:18:32.000 --> 00:18:37.000
+So let&#x27;s say in a campaign with data already like this one, we have one champions ad set.
+
+00:18:38.000 --> 00:18:39.000
+Getting majority of spend.
+
+00:18:39.000 --> 00:18:41.000
+Why is it getting majority of spend?
+
+00:18:41.000 --> 00:18:45.000
+Because we launch our winners inside with the best copy, best headline, etc.
+
+00:18:45.000 --> 00:18:48.000
+And the rest of these are just creative tests.
+
+00:18:49.000 --> 00:18:54.000
+The champions campaign also serves as a benchmark for the new creatives to beat.
+
+00:18:55.000 --> 00:18:57.000
+Okay, I have all my super winners within here.
+
+00:18:57.000 --> 00:19:04.000
+If my creatives can&#x27;t outspend the champions at KPI, they are not new winners.
+
+00:19:04.000 --> 00:19:07.000
+These are the benchmark ads you need to beat.
+
+00:19:08.000 --> 00:19:12.000
+As covered in the philosophy section of the media buying module,
+
+00:19:13.000 --> 00:19:19.000
+the whole philosophy behind it is that we need ads to serve as a benchmark.
+
+00:19:19.000 --> 00:19:21.000
+Let&#x27;s say it&#x27;s a leaderboard system.
+
+00:19:21.000 --> 00:19:23.000
+These are our best winners.
+
+00:19:24.000 --> 00:19:29.000
+We want something that can beat out our current winner so we can spend higher at the KPI we want.
+
+00:19:30.000 --> 00:19:34.000
+And if it doesn&#x27;t beat out my champions, my benchmark, it&#x27;s not going to be a winner.
+
+00:19:35.000 --> 00:19:37.000
+If you don&#x27;t want to use champions, that&#x27;s fine.
+
+00:19:37.000 --> 00:19:38.000
+Some people choose not to.
+
+00:19:38.000 --> 00:19:39.000
+It&#x27;s not too, too important.
+
+00:19:39.000 --> 00:19:45.000
+But you will have one ad set or one creative that is getting majority of spend anyways.
+
+00:19:45.000 --> 00:19:46.000
+That will be your benchmark.
+
+00:19:47.000 --> 00:19:51.000
+We just like to use champions because such a benchmark keeps everything consolidated.
+
+00:19:51.000 --> 00:19:52.000
+You have left ad sets running.
+
+00:19:53.000 --> 00:19:55.000
+Facebook can allocate budget more properly.
+
+00:19:56.000 --> 00:20:01.000
+And within a filled out champions campaign, you have a bunch of different winning ads inside here.
+
+00:20:01.000 --> 00:20:05.000
+We don&#x27;t even turn off the ads within these champions since they were proven winners.
+
+00:20:05.000 --> 00:20:07.000
+You just let them run their thing and they all post IDs.
+
+00:20:08.000 --> 00:20:14.000
+So in a scenario where you have new creatives that actually are winning ads, so they will overspend.
+
+00:20:14.000 --> 00:20:15.000
+Not overspend.
+
+00:20:15.000 --> 00:20:16.000
+They will outspend your champions.
+
+00:20:17.000 --> 00:20:18.000
+And in the case, that&#x27;s a good thing.
+
+00:20:18.000 --> 00:20:20.000
+That means that, you know, I have a new winning ad.
+
+00:20:20.000 --> 00:20:21.000
+My overall performance improved.
+
+00:20:22.000 --> 00:20:28.000
+So what you will do once you have a winning ad is you just go select, you know, this one is an ODCT.
+
+00:20:29.000 --> 00:20:31.000
+But let&#x27;s say we break down by image here.
+
+00:20:31.000 --> 00:20:34.000
+We can see, oh, this variant is doing the best.
+
+00:20:34.000 --> 00:20:36.000
+Let me combine the best text and headline.
+
+00:20:37.000 --> 00:20:44.000
+And then I will drop the winning post ID inside my champions ad set to serve as a new benchmark there.
+
+00:20:44.000 --> 00:20:49.000
+But once you drop it inside the champions ad set, don&#x27;t turn off the original ad set.
+
+00:20:49.000 --> 00:20:52.000
+This one is off because it&#x27;s been like one year old.
+
+00:20:52.000 --> 00:20:57.000
+But once you drop it inside the champions ad set, don&#x27;t turn off the original ad set.
+
+00:20:57.000 --> 00:20:58.000
+Leave it running as well.
+
+00:20:59.000 --> 00:21:04.000
+And the next question I will get as well is people will ask, hey, I set up my champions ad set.
+
+00:21:04.000 --> 00:21:07.000
+I&#x27;ve dropped my ads inside there, but it&#x27;s not getting any spend.
+
+00:21:07.000 --> 00:21:08.000
+And that&#x27;s fine.
+
+00:21:09.000 --> 00:21:11.000
+It&#x27;s a bit hit or miss, which is fine.
+
+00:21:11.000 --> 00:21:12.000
+Not a lot of people like to do it.
+
+00:21:12.000 --> 00:21:17.000
+We still do. Sometimes when you drop ads inside there, although like 56 is getting, where&#x27;s 56?
+
+00:21:18.000 --> 00:21:19.000
+Go.
+
+00:21:19.000 --> 00:21:21.000
+56 is getting majority of spend here.
+
+00:21:22.000 --> 00:21:24.000
+And we took the best variant out into the champions ad set.
+
+00:21:25.000 --> 00:21:28.000
+In theory, it should get spent because it&#x27;s the best, best version of everything.
+
+00:21:29.000 --> 00:21:30.000
+Sometimes it doesn&#x27;t.
+
+00:21:31.000 --> 00:21:34.000
+And that&#x27;s fine, which is why we don&#x27;t turn off the original creative tests.
+
+00:21:34.000 --> 00:21:38.000
+Some cases, it does get majority of spend in the champions ad set.
+
+00:21:38.000 --> 00:21:39.000
+That&#x27;s great.
+
+00:21:39.000 --> 00:21:44.000
+If it does get more spend than DCT56, the ad set, then you can potentially turn it off.
+
+00:21:44.000 --> 00:21:47.000
+But if it doesn&#x27;t get more spend than it, just leave both running at the same time.
+
+00:21:47.000 --> 00:21:48.000
+It&#x27;s fine.
+
+00:21:49.000 --> 00:21:50.000
+All right. Just so you&#x27;re clear again.
+
+00:21:50.000 --> 00:21:54.000
+So the media make method is one campaign with a $100 minimum.
+
+00:21:55.000 --> 00:21:58.000
+You can set it at more budget depending on what you&#x27;re already spending.
+
+00:21:59.000 --> 00:22:04.000
+Ad set level will just be one champions ad set with multiple creative testing ad sets.
+
+00:22:04.000 --> 00:22:10.000
+And each creative test ad set is just three creatives with two different headlines and copies each.
+
+00:22:10.000 --> 00:22:13.000
+Champions ad set is just filled with your post IDs.
+
+00:22:15.000 --> 00:22:19.000
+All right. So now this is going to be more of a troubleshooting section.
+
+00:22:19.000 --> 00:22:23.250
+So for the troubleshooting section, it&#x27;s just questions that we commonly get about this method that I
+
+00:22:23.250 --> 00:22:24.000
+will now answer.
+
+00:22:24.000 --> 00:22:25.000
+It might be a bit boring.
+
+00:22:25.000 --> 00:22:26.000
+So please bear with me.
+
+00:22:26.000 --> 00:22:29.000
+Some people asked us about minimum budget.
+
+00:22:29.000 --> 00:22:31.000
+We did not do minimum budget.
+
+00:22:31.000 --> 00:22:32.000
+We did test it out.
+
+00:22:32.000 --> 00:22:34.000
+So set minimum budgets over here.
+
+00:22:35.000 --> 00:22:39.000
+But what we&#x27;ve noticed is when we set minimum budgets, it doesn&#x27;t really make a difference.
+
+00:22:40.000 --> 00:22:43.000
+Because this method means that all of the ads compete against each other.
+
+00:22:44.000 --> 00:22:51.000
+Right. So if we look at this campaign over here, some ads get spent, some ads do not get spent.
+
+00:22:53.000 --> 00:22:58.750
+So does it make sense for me to set a minimum budget so that some ads will at least get some spend to
+
+00:22:58.750 --> 00:23:00.000
+give it a better chance?
+
+00:23:01.000 --> 00:23:06.000
+We found in the case, we set minimum budgets, but it didn&#x27;t help any ads become winners.
+
+00:23:07.000 --> 00:23:09.000
+In fact, it just spent more at lower KPI.
+
+00:23:09.000 --> 00:23:10.000
+So not really needed.
+
+00:23:10.000 --> 00:23:13.000
+Just run it broad without any minimum budget set.
+
+00:23:13.000 --> 00:23:14.000
+You&#x27;ll be fine.
+
+00:23:15.000 --> 00:23:16.000
+And you will be humbled by this method.
+
+00:23:16.000 --> 00:23:18.000
+A lot of your creatives aren&#x27;t going to get spent.
+
+00:23:19.000 --> 00:23:21.000
+And that&#x27;s okay. That just means they&#x27;re not good enough.
+
+00:23:22.000 --> 00:23:23.000
+You tested the minimum budget.
+
+00:23:24.000 --> 00:23:29.000
+For a lot of cases, it&#x27;s just for people&#x27;s ego so that it gets more spent if their spend feel better.
+
+00:23:29.000 --> 00:23:31.000
+Some cases, the ads will only spend a few dollars.
+
+00:23:31.000 --> 00:23:33.000
+And it&#x27;s a reality hit your ads are shit.
+
+00:23:33.000 --> 00:23:34.000
+Just make better ads.
+
+00:23:36.000 --> 00:23:40.783
+The next question I will get for the setup is how many ad sets should you have at a time within your
+
+00:23:40.783 --> 00:23:41.000
+campaign?
+
+00:23:42.000 --> 00:23:48.000
+So if you&#x27;re only spending a few hundred dollars per day, I&#x27;ll recommend five ad sets at a time.
+
+00:23:48.000 --> 00:23:53.714
+When I mean five ad sets, I mean if you have one champion already from your past winners, then you
+
+00:23:53.714 --> 00:23:56.000
+will set up additional two creative ad sets.
+
+00:23:57.000 --> 00:23:58.000
+So that&#x27;s five ad sets running at a time.
+
+00:23:59.000 --> 00:24:03.000
+Or if you&#x27;re a brand new brand, you don&#x27;t have a champion yet, that&#x27;s fine.
+
+00:24:03.000 --> 00:24:05.000
+Because you have no past winners, right?
+
+00:24:05.000 --> 00:24:09.000
+In that case, you will just have five DCTs, five creative ad sets set up.
+
+00:24:09.000 --> 00:24:12.000
+Why do we want to limit the number of ad sets running?
+
+00:24:12.000 --> 00:24:15.000
+Isn&#x27;t it bad if I just keep launching more creatives?
+
+00:24:17.000 --> 00:24:20.000
+Not true. If your budget is too little, right?
+
+00:24:21.000 --> 00:24:25.000
+What happens is it won&#x27;t be able to allocate the budget properly.
+
+00:24:26.000 --> 00:24:31.000
+Imagine $100 a day to test five ad sets, right?
+
+00:24:32.000 --> 00:24:33.000
+Supposedly, it&#x27;s 20 ad sets each.
+
+00:24:34.000 --> 00:24:35.000
+But obviously, some creatives aren&#x27;t going to do well.
+
+00:24:36.000 --> 00:24:38.000
+They only get a few dollars a day.
+
+00:24:38.000 --> 00:24:44.000
+And it will take much, much longer for you to find, we call it statistical significance.
+
+00:24:44.000 --> 00:24:47.000
+Fancy term just basically just means whether it&#x27;s a winner or not.
+
+00:24:48.000 --> 00:24:51.000
+So you might need to test things for much longer to get better results from there.
+
+00:24:52.000 --> 00:24:55.000
+So that&#x27;s why we want to keep it less ad sets for the spend.
+
+00:24:56.000 --> 00:25:02.000
+100, if you&#x27;re spending only a few hundred a day, try to keep it to five ad sets maximum.
+
+00:25:02.000 --> 00:25:05.000
+If you&#x27;re spending like $50,000 a day, you can definitely have more.
+
+00:25:06.000 --> 00:25:10.000
+There&#x27;s no set rule for us because it really depends on multiple factors like your spend,
+
+00:25:11.000 --> 00:25:12.000
+your AOV, etc.
+
+00:25:13.000 --> 00:25:17.000
+General rule, spending a few hundred dollars a day, keep it to five ad sets max.
+
+00:25:19.000 --> 00:25:22.000
+So let&#x27;s say in this case, how much are we spending on this campaign?
+
+00:25:23.000 --> 00:25:24.000
+$10,000.
+
+00:25:24.000 --> 00:25:28.000
+So $10,000 a day, we can afford much, much more ad sets to test, right?
+
+00:25:28.000 --> 00:25:31.818
+Because even if the ad sets don&#x27;t get much spend, they might still get a few hundred dollars a day in
+
+00:25:31.818 --> 00:25:32.000
+spend.
+
+00:25:33.000 --> 00:25:36.000
+So we have fun money there, like 10 plus, nothing like that.
+
+00:25:37.000 --> 00:25:40.000
+That&#x27;s fine. Some ad sets will get like a few thousand dollars in spend.
+
+00:25:40.000 --> 00:25:42.000
+Some will get much less.
+
+00:25:42.000 --> 00:25:44.000
+And that&#x27;s fine.
+
+00:25:45.000 --> 00:25:48.000
+You know, since I have much more budget now, it gets distributed much more properly.
+
+00:25:49.000 --> 00:25:52.000
+I say if this one, this ad set over here, let me scroll up.
+
+00:25:53.000 --> 00:25:55.000
+At $10,000 a day in spend, you got $67.
+
+00:25:56.000 --> 00:25:59.000
+If you were to spend $100 a day in it, how much would you get?
+
+00:26:00.000 --> 00:26:02.000
+That&#x27;s like 100 times less, right?
+
+00:26:03.000 --> 00:26:06.000
+Is it 100 times less? Is that like 6 cents?
+
+00:26:07.000 --> 00:26:10.000
+So I don&#x27;t think you can get any results out of 6 cents,
+
+00:26:10.000 --> 00:26:13.000
+which is why we try to keep everything more consolidated.
+
+00:26:14.000 --> 00:26:18.000
+The last question we will get is, how do you know something is a winner or not?
+
+00:26:18.000 --> 00:26:19.000
+That&#x27;s one.
+
+00:26:19.000 --> 00:26:22.000
+Two. How long should you test it for?
+
+00:26:23.000 --> 00:26:25.000
+So in this case, this ad is February 12th.
+
+00:26:25.000 --> 00:26:28.000
+Now this ad has ran since January 29th.
+
+00:26:29.000 --> 00:26:31.000
+Okay. Let&#x27;s go to when it&#x27;s launched.
+
+00:26:32.000 --> 00:26:37.000
+So we test creatives for 3 days minimum up to 7 days.
+
+00:26:38.000 --> 00:26:39.000
+So let&#x27;s say it&#x27;s launched.
+
+00:26:40.000 --> 00:26:41.000
+We go to 3 days since it&#x27;s launched.
+
+00:26:42.000 --> 00:26:43.000
+30th to 2nd.
+
+00:26:43.000 --> 00:26:45.000
+Let&#x27;s see what&#x27;s up with this one over here.
+
+00:26:47.000 --> 00:26:50.000
+Okay. Since launching this, so the way we look at it is this.
+
+00:26:51.000 --> 00:26:55.000
+First day, it&#x27;s launched. Okay.
+
+00:26:56.000 --> 00:26:58.000
+It&#x27;s whether it&#x27;s getting spent or not.
+
+00:26:59.000 --> 00:27:02.000
+In this campaign method, the most important thing is spent.
+
+00:27:02.000 --> 00:27:03.000
+And of course, returns still matter.
+
+00:27:04.000 --> 00:27:08.000
+Okay. First day of launching, this ad is getting some spent.
+
+00:27:09.000 --> 00:27:12.000
+Great. In this case, it&#x27;s not getting good returns.
+
+00:27:12.000 --> 00:27:13.000
+People will panic.
+
+00:27:13.000 --> 00:27:14.000
+But it&#x27;s only the first day.
+
+00:27:15.000 --> 00:27:16.000
+It tests for 3 days minimum.
+
+00:27:16.000 --> 00:27:17.000
+Why?
+
+00:27:17.000 --> 00:27:19.000
+Let&#x27;s say it goes to the next day.
+
+00:27:20.000 --> 00:27:21.000
+Is it still getting spent?
+
+00:27:22.000 --> 00:27:23.000
+Ah! 12x!
+
+00:27:24.000 --> 00:27:25.000
+I mean, overall campaign performance is good.
+
+00:27:25.000 --> 00:27:27.000
+I think a drop happened, but you know?
+
+00:27:27.000 --> 00:27:28.000
+Pretty good.
+
+00:27:28.000 --> 00:27:30.000
+Then you go to the next day again.
+
+00:27:31.000 --> 00:27:32.000
+Okay.
+
+00:27:32.000 --> 00:27:33.000
+What&#x27;s performance like?
+
+00:27:33.000 --> 00:27:34.000
+It&#x27;s 3.92.
+
+00:27:34.000 --> 00:27:35.000
+Still very solid.
+
+00:27:35.000 --> 00:27:39.000
+So overall, since the first 3 days I launched this ad, what&#x27;s my average?
+
+00:27:39.000 --> 00:27:41.000
+We look at it from average perspective.
+
+00:27:42.000 --> 00:27:46.000
+Okay. It didn&#x27;t get a lot of spend, but returns are already good.
+
+00:27:47.000 --> 00:27:49.000
+You know? So this ad does have traction.
+
+00:27:50.000 --> 00:27:52.000
+We judge traction based on the spend.
+
+00:27:52.000 --> 00:27:54.000
+And you can look at it average as well.
+
+00:27:54.000 --> 00:27:57.000
+If you want to look at it 3D average, how to determine spend.
+
+00:27:57.000 --> 00:27:58.000
+You can go breakdown.
+
+00:27:58.000 --> 00:28:00.000
+It&#x27;s breakdown by day as well.
+
+00:28:00.000 --> 00:28:01.000
+So you can see.
+
+00:28:02.000 --> 00:28:03.000
+Is it getting more spend each day?
+
+00:28:04.000 --> 00:28:05.000
+In this case, let&#x27;s see.
+
+00:28:06.000 --> 00:28:07.000
+It&#x27;s actually getting less spend.
+
+00:28:08.000 --> 00:28:15.000
+But overall, relative to my campaign spend, it actually is getting pretty good spend.
+
+00:28:15.000 --> 00:28:16.000
+And the returns are good.
+
+00:28:17.000 --> 00:28:18.000
+Not bad.
+
+00:28:19.000 --> 00:28:20.000
+So we test it for longer.
+
+00:28:20.000 --> 00:28:21.000
+We test it for one week.
+
+00:28:22.000 --> 00:28:25.000
+We only test creators for one week if we see traction within the first 3 days.
+
+00:28:26.000 --> 00:28:28.000
+If first 3 days...
+
+00:28:28.000 --> 00:28:29.000
+I&#x27;ll give you guys a separate scenario.
+
+00:28:29.000 --> 00:28:31.000
+First 3 days, it&#x27;s not doing shit.
+
+00:28:31.000 --> 00:28:33.000
+We won&#x27;t test for 7 days.
+
+00:28:33.000 --> 00:28:35.000
+Let&#x27;s see. It averages out now.
+
+00:28:35.000 --> 00:28:36.000
+7 days. I think this is 7 days.
+
+00:28:37.000 --> 00:28:40.000
+Oh. No, it&#x27;s not 7 days.
+
+00:28:40.000 --> 00:28:41.000
+It&#x27;s 12 days.
+
+00:28:41.000 --> 00:28:42.000
+It&#x27;s 2 Wednesday.
+
+00:28:43.000 --> 00:28:45.000
+Uh-huh. Okay.
+
+00:28:45.000 --> 00:28:46.000
+Oh, we give it more time already.
+
+00:28:47.000 --> 00:28:48.000
+It&#x27;s getting even more spend.
+
+00:28:49.000 --> 00:28:50.000
+And returns are good.
+
+00:28:51.000 --> 00:28:53.000
+Great. This ad is doing well.
+
+00:28:53.000 --> 00:28:54.000
+But it&#x27;s not a champion.
+
+00:28:54.000 --> 00:28:55.000
+Why?
+
+00:28:55.000 --> 00:28:57.000
+Because it didn&#x27;t get majority of spend.
+
+00:28:58.000 --> 00:29:01.000
+A super winner is one that gets majority of spend.
+
+00:29:01.000 --> 00:29:02.000
+Spend at KPI.
+
+00:29:03.000 --> 00:29:05.000
+Let me guys just show you what a super winner looks like again.
+
+00:29:06.000 --> 00:29:07.000
+All right.
+
+00:29:07.000 --> 00:29:10.000
+So in this scenario, okay, champion is getting 14k in spend.
+
+00:29:11.000 --> 00:29:13.000
+So next day, I launch a new creative.
+
+00:29:14.000 --> 00:29:15.000
+It&#x27;s called the CT56. Oh.
+
+00:29:16.000 --> 00:29:17.000
+Where is it?
+
+00:29:17.000 --> 00:29:19.000
+It&#x27;s not even here yet.
+
+00:29:19.000 --> 00:29:21.000
+So it&#x27;s the next day that I launch the CT56.
+
+00:29:22.000 --> 00:29:23.000
+Here we go.
+
+00:29:23.000 --> 00:29:24.000
+The CT56.
+
+00:29:24.000 --> 00:29:26.000
+First day, it launched.
+
+00:29:26.000 --> 00:29:27.000
+Didn&#x27;t get much spend.
+
+00:29:27.000 --> 00:29:28.000
+That&#x27;s fine.
+
+00:29:28.000 --> 00:29:30.000
+We test for 3 days minimum, remember?
+
+00:29:30.000 --> 00:29:31.000
+12, 13, 14.
+
+00:29:32.000 --> 00:29:33.000
+Okay.
+
+00:29:34.000 --> 00:29:35.000
+12, 13, 14.
+
+00:29:35.000 --> 00:29:36.000
+Let me go break down by day.
+
+00:29:37.000 --> 00:29:38.000
+Is it getting more spend day by day?
+
+00:29:41.000 --> 00:29:43.000
+You can look at individual dates as well.
+
+00:29:43.000 --> 00:29:44.000
+Or you can look at average and then do that.
+
+00:29:45.000 --> 00:29:46.000
+Okay. Day by day.
+
+00:29:46.000 --> 00:29:48.000
+$67, 942.5k.
+
+00:29:49.000 --> 00:29:51.000
+Okay. It&#x27;s getting more traction.
+
+00:29:51.000 --> 00:29:53.000
+Let me leave it for one week.
+
+00:29:54.000 --> 00:29:56.000
+Let&#x27;s see how it does over one week.
+
+00:29:56.000 --> 00:29:58.000
+Let&#x27;s see 12, 12, 18.
+
+00:30:01.000 --> 00:30:03.000
+Okay. It&#x27;s still getting good spend.
+
+00:30:03.000 --> 00:30:04.000
+And returns are good.
+
+00:30:05.000 --> 00:30:06.000
+Not a super winner yet.
+
+00:30:06.000 --> 00:30:08.000
+That&#x27;s fine. It&#x27;s still doing well.
+
+00:30:08.000 --> 00:30:09.000
+I&#x27;m just going to leave it running.
+
+00:30:09.000 --> 00:30:10.000
+No need to turn it off.
+
+00:30:11.000 --> 00:30:13.000
+So let&#x27;s say next week, what does happen?
+
+00:30:14.000 --> 00:30:17.000
+And the next week, oh wow, you took the majority of spend now.
+
+00:30:18.000 --> 00:30:20.000
+Perfect. This is now your new super winner.
+
+00:30:20.000 --> 00:30:24.000
+You take the best post ID from inside and drop it within the champions.
+
+00:30:24.000 --> 00:30:25.000
+That&#x27;s it.
+
+00:30:25.000 --> 00:30:27.000
+And how this whole campaign works, right?
+
+00:30:27.000 --> 00:30:30.000
+Let&#x27;s say this week we&#x27;re spending how much?
+
+00:30:31.000 --> 00:30:33.000
+Like 20k at 4x return on ad spend.
+
+00:30:34.000 --> 00:30:39.000
+Okay. And all we focus on is just testing new creatives.
+
+00:30:39.000 --> 00:30:42.000
+We test and scale within the same campaign.
+
+00:30:42.000 --> 00:30:43.000
+Why?
+
+00:30:43.000 --> 00:30:45.000
+So I test new creatives.
+
+00:30:46.000 --> 00:30:49.000
+The next week, I got this new creative in.
+
+00:30:49.000 --> 00:30:50.000
+D6.
+
+00:30:50.000 --> 00:30:51.000
+Okay.
+
+00:30:51.000 --> 00:30:55.000
+Perfect. And then this ad got majority of spend.
+
+00:30:56.000 --> 00:31:00.000
+Remember, we were spending 20k at 4x the week before.
+
+00:31:01.000 --> 00:31:02.000
+And fast forward 2 weeks.
+
+00:31:03.000 --> 00:31:09.000
+Because this new winning ad took majority of spend, it outspent the champions.
+
+00:31:09.000 --> 00:31:13.000
+It means that it allowed us to scale further at the KPI we desire.
+
+00:31:14.000 --> 00:31:19.000
+From 20k, we now spend 60k at similar return on ad spend.
+
+00:31:20.000 --> 00:31:25.000
+Just because we hit this one winning creative, everything is still within the same campaign.
+
+00:31:26.000 --> 00:31:31.000
+The champions only serve as benchmark, which is a good thing.
+
+00:31:31.000 --> 00:31:34.000
+It means that creatives that aren&#x27;t good won&#x27;t get much spend.
+
+00:31:35.000 --> 00:31:36.000
+It won&#x27;t affect your returns.
+
+00:31:36.000 --> 00:31:41.000
+Creatives that are good will take majority of spend and increase your returns.
+
+00:31:41.000 --> 00:31:43.000
+Let&#x27;s say in this case, the week before.
+
+00:31:45.000 --> 00:31:48.000
+Okay. This one was 30k at 4x return on ad spend.
+
+00:31:48.000 --> 00:31:49.000
+It increased my returns.
+
+00:31:49.000 --> 00:31:50.000
+Okay.
+
+00:31:50.000 --> 00:31:52.000
+I&#x27;m going to go and increase the budget.
+
+00:31:52.000 --> 00:31:54.000
+Because my returns are good now.
+
+00:31:54.000 --> 00:31:55.000
+Increase it.
+
+00:31:57.000 --> 00:31:58.000
+And then that&#x27;s really it.
+
+00:31:58.000 --> 00:32:01.000
+You scale to a point where your returns are and where you desire.
+
+00:32:01.000 --> 00:32:02.000
+That&#x27;s fine.
+
+00:32:02.000 --> 00:32:03.000
+Chill there.
+
+00:32:03.000 --> 00:32:04.000
+Test new creatives.
+
+00:32:04.000 --> 00:32:05.000
+New creatives get majority of spend.
+
+00:32:06.000 --> 00:32:07.000
+Great. Returns increase.
+
+00:32:07.000 --> 00:32:08.000
+Increase budget.
+
+00:32:08.000 --> 00:32:09.000
+That&#x27;s how this whole cycle works.
+
+00:32:10.000 --> 00:32:12.000
+It makes everything much, much more simple.
+
+00:32:12.000 --> 00:32:16.722
+The only thing you&#x27;ll be focusing on is just getting more creatives inside that take majority of
+
+00:32:16.722 --> 00:32:17.000
+spend.
+
+00:32:17.000 --> 00:32:18.000
+That&#x27;s how this whole model works.
+
+00:32:19.000 --> 00:32:26.071
+So hopefully this video covers end to end how to set up the campaign from A to Z, ad set campaign, ad
+
+00:32:26.071 --> 00:32:28.000
+level, troubleshooting and scenarios as well.

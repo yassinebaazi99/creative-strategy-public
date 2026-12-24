@@ -1,0 +1,16 @@
+How To Set Targets & KPIs
+
+There should only be 3 KPI's that you look at in your ad account. The video above will show you how to calculate based on ROAS:
+(Beginner) KPI #1: BROAS = Blended Return On Ad Spend
+Breakeven BROAS = The minimum amount in revenue your store needs to make to be profitable.
+Scaling BROAS = The BROAS you are comfortable increasing budgets at.
+(Intermediate) KPI #2: ROAS = Return On Ad Spend
+Breakeven ROAS = The Minimum amount you need back to be profitable.
+Scaling ROAS = The ROAS you are comfortable increasing budgets at.
+(Advanced) KPI #3: CPA or NCPA and LTV = Cost Per Acquisition or New Customer Cost Per Acquisition and Life Time Value (TripleWhale needed)
+Breakeven CPA = The maximum amount you can spend to acquire a customer
+Scaling CPA = The ideal amount you are spending to acquire a customer
+LTV = Lifetime value of the customer based on specific time periods.
+🆕 For an advanced training on how to set KPIs based on LTV, please watch Grayson's video here:
+
+External links have been removed from this handout.

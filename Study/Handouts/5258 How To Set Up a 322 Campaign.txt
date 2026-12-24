@@ -1,0 +1,2287 @@
+How To Set Up a 322 Campaign
+
+3.How To Set Up a 322 Campaign - Evolve Start Here Evolve.docx
+
+00:00 --> 00:04
+
+Hello gang, so here is how we set up our 322 campaign.
+00:05 --> 00:08
+
+What it basically is, is our main method of media buying.
+00:09 --> 00:13
+
+So it's covered in the previous template of how we run our media buying.
+00:14 --> 00:16
+
+This is going to be the main campaign we run.
+00:16 --> 00:22
+
+So just to show you how we set it up, and this might have changed since the last time
+00:22 --> 00:23
+
+you saw the previous video or what you've heard.
+00:24 --> 00:29
+
+Basically what it is, it's one campaign, CBO, we test ads inside.
+00:29 --> 00:32
+
+Previously we would call it a DCT campaign.
+00:32 --> 00:36
+
+Now instead of DCTs, we run it with manual ads instead.
+00:36 --> 00:38
+
+Let me show you how to set it up.
+00:38 --> 00:39
+
+Pretty straightforward.
+00:39 --> 00:41
+
+Create, of course.
+00:42 --> 00:44
+
+Sales, and you set it up as usual.
+00:45 --> 00:46
+
+So manual sales campaign.
+00:47 --> 00:47
+
+Continue.
+00:49 --> 00:55
+
+Alright, and you guys should have our naming templates as well of how to name your campaigns.
+00:56 --> 00:59
+
+Let's say for this purpose, let's say I'm targeting US.
+00:59 --> 01:01
+
+US is going to be my main acquisition campaign.
+01:02 --> 01:04
+
+You want to turn off these ad sets over here.
+01:05 --> 01:09
+
+Facebook has added a lot of different AI stuff since we last updated the videos.
+01:10 --> 01:12
+
+So CBO as well.
+01:12 --> 01:13
+
+$100 minimum.
+01:14 --> 01:17
+
+Of course you can set it as high as you want it to.
+01:17 --> 01:19
+
+Minimum you will set this campaign at $100.
+01:20 --> 01:21
+
+Besides that.
+01:23 --> 01:24
+
+So set up your naming as well.
+01:25 --> 01:26
+
+You want to drive it to websites only.
+01:26 --> 01:28
+
+You hardly drive it to websites and shops anymore.
+01:29 --> 01:31
+
+There's a lot of issues with shoppac that come up.
+01:31 --> 01:33
+
+Discount issues, AI features, etc.
+01:34 --> 01:36
+
+Website maximize number of conversions.
+01:37 --> 01:38
+
+We don't do anything else.
+01:38 --> 01:39
+
+We tested value before.
+01:40 --> 01:41
+
+Not everything else.
+01:41 --> 01:42
+
+The regular one works fine.
+01:43 --> 01:43
+
+Touch your pixel.
+01:44 --> 01:45
+
+Besides that.
+01:45 --> 01:47
+
+Okay, we used to toggle this on.
+01:47 --> 01:48
+
+Dynamic creative.
+01:48 --> 01:50
+
+The reason we don't toggle it on anymore.
+01:51 --> 01:53
+
+Is dynamic creative is not a thing anymore.
+01:54 --> 01:55
+
+It's only flexible ads.
+01:55 --> 01:55
+
+Once you see it.
+01:56 --> 01:56
+
+Flexible ads over here.
+01:57 --> 01:58
+
+And the problem with flexible ads.
+01:59 --> 02:02
+
+Is you can put in a bunch of images and videos over here.
+02:02 --> 02:05
+
+But you are not able to break down that data anymore.
+02:06 --> 02:08
+
+Previously, you can go to your campaigns.
+02:08 --> 02:10
+
+Back then with dynamic creative.
+02:10 --> 02:12
+
+You could go to break down an image and see.
+02:12 --> 02:15
+
+Okay, I tested these three images within this one ad set.
+02:15 --> 02:16
+
+Which one did the best?
+02:16 --> 02:17
+
+Oh, this one.
+02:17 --> 02:18
+
+Let's make more of it.
+02:18 --> 02:20
+
+But now with flexible ads, you can't see that.
+02:21 --> 02:22
+
+Some people say, oh, it doesn't matter.
+02:22 --> 02:24
+
+The overall concept did well.
+02:24 --> 02:25
+
+Yeah, that's true.
+02:25 --> 02:27
+
+But like, what should I improve on?
+02:27 --> 02:27
+
+You don't know.
+02:28 --> 02:31
+
+So instead of dynamic creatives, we launch manual ads instead.
+02:32 --> 02:34
+
+So I'm back to the campaign setup.
+02:34 --> 02:35
+
+Ad set level.
+02:35 --> 02:36
+
+Make sure you name it.
+02:36 --> 02:36
+
+The city number.
+02:36 --> 02:37
+
+The city name.
+02:37 --> 02:38
+
+Your audience.
+02:38 --> 02:38
+
+Broad.
+02:38 --> 02:39
+
+Whatever it is.
+02:40 --> 02:41
+
+Maximize number of conversions.
+02:41 --> 02:42
+
+Dynamic creative turn off.
+02:43 --> 02:44
+
+As for scheduling ads.
+02:44 --> 02:46
+
+We always want to schedule it during midnight.
+02:47 --> 02:48
+
+You know, it can be 12 a.m.
+02:48 --> 02:49
+
+Ad account time zone.
+02:50 --> 02:51
+
+2, 4 a.m.
+02:51 --> 02:52
+
+In the early morning, midnight is fine.
+02:53 --> 02:55
+
+So some people will ask me as well.
+02:55 --> 02:57
+
+Okay, what if my account is in Europe time zone?
+02:57 --> 02:59
+
+But then I sell to US.
+02:59 --> 03:02
+
+Set it to midnight at account time zone still.
+03:02 --> 03:04
+
+That's what it's going to spend based on.
+03:04 --> 03:06
+
+As for the targeting itself.
+03:07 --> 03:09
+
+Since it's a broad campaign.
+03:09 --> 03:11
+
+We don't want to change anything inside here.
+03:11 --> 03:13
+
+All you want to change is your age.
+03:13 --> 03:15
+
+Age, gender and location.
+03:16 --> 03:19
+
+Obviously, if you only sell to the US while you're targeting Africa, for example.
+03:20 --> 03:22
+
+So there's a few different toggles over here now.
+03:23 --> 03:29
+
+So the issue with this new audience control is minimum age says 18.
+03:30 --> 03:35
+
+There is a chance that if you set it to, you know, you only can start at 25.
+03:36 --> 03:39
+
+So how am I going to target 50 plus girls if that's my main audience?
+03:39 --> 03:40
+
+You can't.
+03:40 --> 03:42
+
+Which is why there's this button over here.
+03:42 --> 03:44
+
+See audience controls in advertising settings.
+03:46 --> 03:48
+
+So if you scroll down over here.
+03:49 --> 03:50
+
+Advantage plus audience.
+03:50 --> 03:51
+
+New AI feature.
+03:51 --> 03:52
+
+Doesn't make sense.
+03:53 --> 03:55
+
+You click on switch to original audience options.
+03:57 --> 03:59
+
+You'll see the OG ones pop up.
+03:59 --> 04:00
+
+Now you can actually select.
+04:00 --> 04:02
+
+Oh, I want to target 50 plus girls.
+04:02 --> 04:03
+
+Sweet.
+04:03 --> 04:05
+
+But if you want to write broad.
+04:05 --> 04:09
+
+Your product isn't for, you know, your products from everyone 18 plus.
+04:09 --> 04:10
+
+You can use the original one.
+04:10 --> 04:11
+
+If not, you can use this.
+04:11 --> 04:13
+
+Doesn't really make a difference.
+04:13 --> 04:15
+
+Advantage plus audience or the regular one.
+04:15 --> 04:16
+
+It's all the same thing.
+04:17 --> 04:21
+
+It's like meta is trying to push people to run more broad stuff.
+04:21 --> 04:23
+
+Which is why it's coming up with new labels for it.
+04:23 --> 04:25
+
+End of day, it's all the same thing.
+04:25 --> 04:26
+
+Okay.
+04:26 --> 04:29
+
+So your location, age, gender.
+04:29 --> 04:32
+
+If you don't know your exact age and gender,
+04:32 --> 04:35
+
+I will always suggest for you to keep it broad.
+04:35 --> 04:36
+
+18 plus all genders.
+04:36 --> 04:39
+
+After you run your ads for some time, you will have a bit more data.
+04:40 --> 04:41
+
+Maybe 35 plus.
+04:41 --> 04:43
+
+Then later on, you can narrow it down.
+04:44 --> 04:45
+
+Some people will ask as well.
+04:45 --> 04:47
+
+What about my exclusions?
+04:47 --> 04:50
+
+As for exclusions, it doesn't matter as much.
+04:51 --> 04:53
+
+So some people want to exclude purchases.
+04:53 --> 04:57
+
+The reason why they want to exclude purchases is because they don't want to target past customers.
+04:57 --> 05:01
+
+And for most of you guys running dropshipping stores or dropshipping brands,
+05:02 --> 05:06
+
+you don't need to exclude purchases because your return customer rate is not good anyways.
+05:07 --> 05:11
+
+However, if your return customer rate is high, you don't want to target them again.
+05:11 --> 05:13
+
+Then you will exclude purchases.
+05:13 --> 05:14
+
+You know, it's pretty simple.
+05:15 --> 05:16
+
+You can set up custom audiences.
+05:16 --> 05:19
+
+Over here, you can just click create new, create custom audience.
+05:19 --> 05:25
+
+And then it will ask you, let's say it's based on my website, past 180 days.
+05:26 --> 05:26
+
+Where is it?
+05:26 --> 05:28
+
+180 days.
+05:28 --> 05:28
+
+Yeah, okay.
+05:29 --> 05:31
+
+Your pixel, purchase event, 180 days.
+05:32 --> 05:33
+
+Okay, create an event.
+05:33 --> 05:34
+
+Name it what you want.
+05:34 --> 05:36
+
+Then you can exit people on that route.
+05:37 --> 05:41
+
+Not too important unless you have a brand with returning customers.
+05:42 --> 05:44
+
+If not, you can leave it as is like this.
+05:44 --> 05:45
+
+Or if you want to from the start, you can just exclude.
+05:46 --> 05:46
+
+It doesn't matter as much.
+05:47 --> 05:48
+
+So age, gender.
+05:48 --> 05:50
+
+Interest here, we don't really do anymore.
+05:50 --> 05:51
+
+So this is literally what broad means.
+05:51 --> 05:53
+
+Age, gender, location.
+05:54 --> 05:55
+
+Like languages, we leave it default as well.
+05:55 --> 05:56
+
+It doesn't matter.
+05:56 --> 05:58
+
+Placements also, we leave it advantage plus.
+05:58 --> 06:00
+
+We found the best performance here.
+06:01 --> 06:03
+
+Back in the days, you know, we would optimize.
+06:03 --> 06:06
+
+Oh, I only want IG real campaigns and shit.
+06:06 --> 06:10
+
+Nowadays, if you give the meta more data, it will perform better.
+06:11 --> 06:13
+
+Besides that, ad level.
+06:13 --> 06:15
+
+Of course, add your namings in here.
+06:16 --> 06:20
+
+Most of you guys have your shit like super unoptimized, your naming templates.
+06:20 --> 06:23
+
+As you get a team moving forward, it's very, very important.
+06:23 --> 06:26
+
+You have your naming templates very clear.
+06:26 --> 06:29
+
+If not, your team can't analyze what is working well.
+06:29 --> 06:30
+
+They can't look at the ad account themselves.
+06:31 --> 06:33
+
+It's just good habits for you to set.
+06:33 --> 06:35
+
+It'll make your life much easier as well.
+06:35 --> 06:36
+
+Okay, so scroll down.
+06:37 --> 06:37
+
+We're not doing partnership ads.
+06:38 --> 06:38
+
+It's a separate topic.
+06:39 --> 06:40
+
+Select page, Instagram account.
+06:40 --> 06:43
+
+Some of you guys don't have an Instagram account set up yet.
+06:43 --> 06:45
+
+You guys use just the Facebook page.
+06:45 --> 06:47
+
+I would recommend you guys to create an Instagram account.
+06:47 --> 06:48
+
+Super easy.
+06:48 --> 06:53
+
+The reason why you want to create an Instagram account is so you can manage your comments on IG properly.
+06:54 --> 06:56
+
+Okay, so now manual ads.
+06:56 --> 06:59
+
+So create ad, manual upload.
+06:59 --> 07:02
+
+Instead of flexible, we are doing single image or video.
+07:02 --> 07:04
+
+There's a multi-advertiser ad option here.
+07:04 --> 07:05
+
+You can turn it off.
+07:05 --> 07:06
+
+Doesn't really impact performance.
+07:06 --> 07:07
+
+But it's annoying to have.
+07:08 --> 07:10
+
+So set up your creative.
+07:10 --> 07:12
+
+Let's see if you set it up wherever I have.
+07:13 --> 07:15
+
+They added a bunch of like Disney options here.
+07:15 --> 07:16
+
+But please turn all of them off.
+07:17 --> 07:19
+
+It's very, very annoying to have it.
+07:19 --> 07:21
+
+And it doesn't really improve performance.
+07:21 --> 07:23
+
+So I'll skip straight to the media section.
+07:23 --> 07:25
+
+Let's say I select an image from here.
+07:27 --> 07:30
+
+Okay, let me select an image from here.
+07:31 --> 07:32
+
+Actable flexible media.
+07:32 --> 07:33
+
+No, say no.
+07:34 --> 07:34
+
+Okay.
+07:35 --> 07:40
+
+In terms of optimizing for this, it's covered in a separate video.
+07:40 --> 07:43
+
+But the way we create ads now is we only create 9x16 ads.
+07:44 --> 07:44
+
+Like vertical ads.
+07:45 --> 07:45
+
+Like this.
+07:46 --> 07:48
+
+However, they are edited in safe zones.
+07:48 --> 07:52
+
+So when they are edited to 1x1 or 9x16, it looks fine.
+07:52 --> 07:53
+
+We don't care about horizontal.
+07:54 --> 07:56
+
+Nothing really converts horizontal anyways.
+07:56 --> 07:58
+
+Square and vertical needs to look perfect.
+07:59 --> 08:00
+
+All right.
+08:00 --> 08:01
+
+All of this shit.
+08:01 --> 08:01
+
+Skip it.
+08:02 --> 08:03
+
+Any AI things, turn it off.
+08:04 --> 08:05
+
+You see all of these?
+08:05 --> 08:06
+
+Turn it off.
+08:07 --> 08:10
+
+It's very annoying for you to have to do this.
+08:10 --> 08:11
+
+But it's Facebook.
+08:11 --> 08:17
+
+There is a separate video in the AI program on the AI tool we use to stream all of this.
+08:18 --> 08:18
+
+It's called Kitchen.
+08:19 --> 08:19
+
+But okay.
+08:20 --> 08:20
+
+Flexible media.
+08:20 --> 08:21
+
+Disable.
+08:21 --> 08:21
+
+Add launch.
+08:22 --> 08:22
+
+Put in your text.
+08:23 --> 08:27
+
+So explaining how we test the creatives now.
+08:28 --> 08:30
+
+Back then, it used to be called 322.
+08:30 --> 08:34
+
+Because we had one ad set, three creatives, two headlines, and two tags.
+08:35 --> 08:37
+
+Now we just move it to manual ads.
+08:37 --> 08:38
+
+But we do the same thing.
+08:39 --> 08:42
+
+So it's three creatives, two headlines, and two copies still.
+08:43 --> 08:45
+
+So here's where the copies come out.
+08:45 --> 08:48
+
+Let's say the copy is called Test 1 and Test 2.
+08:49 --> 08:50
+
+Sweet.
+08:50 --> 08:51
+
+Headline, same thing.
+08:52 --> 08:52
+
+Test 1.
+08:53 --> 08:54
+
+Test 2.
+08:56 --> 08:56
+
+Sweet.
+08:57 --> 08:57
+
+Description itself.
+08:58 --> 08:59
+
+We don't really feel this out anymore.
+09:00 --> 09:04
+
+But what helps to be in description is just your free shipping offer or whatever offer.
+09:05 --> 09:06
+
+Put it free shipping.
+09:07 --> 09:07
+
+Sweet.
+09:07 --> 09:08
+
+Calls to action.
+09:08 --> 09:11
+
+Of course, if it's for purchases, put it to purchases.
+09:12 --> 09:12
+
+Whatever it is.
+09:12 --> 09:13
+
+We shop now.
+09:14 --> 09:15
+
+We put shop now.
+09:16 --> 09:16
+
+Sweet.
+09:17 --> 09:18
+
+All these enhancements.
+09:18 --> 09:20
+
+Ideally, you want to turn off all these ones.
+09:21 --> 09:22
+
+Put in your website over here.
+09:22 --> 09:25
+
+The last thing is just putting in website events.
+09:26 --> 09:27
+
+And then your UTMs.
+09:28 --> 09:31
+
+UTMs will be inside the school program itself.
+09:32 --> 09:33
+
+It should be under this video.
+09:33 --> 09:35
+
+Important for you to have UTMs.
+09:35 --> 09:35
+
+Why?
+09:35 --> 09:41
+
+One, if you use third-party tools like Triplewell, it helps for you to use Triplewell and analyze properly.
+09:42 --> 09:51
+
+Two, when you use other attribution tools, Google Analytics, Shopify, UTMs, you can actually see more in-depth where your traffic actually is coming from.
+09:51 --> 09:53
+
+It doesn't affect performance anyways.
+09:53 --> 09:54
+
+It's just good when you need it.
+09:54 --> 09:55
+
+It's super easy to set up anyways.
+09:56 --> 09:56
+
+Sweet.
+09:56 --> 09:56
+
+Okay.
+09:57 --> 10:00
+
+So now I have one creative setup, two copy and two headline here.
+10:00 --> 10:01
+
+What am I missing?
+10:02 --> 10:03
+
+I'm still missing two creatives.
+10:03 --> 10:06
+
+So on the left in the add level, duplicate it two times.
+10:09 --> 10:10
+
+Sweet.
+10:10 --> 10:11
+
+Let's say I call it hook two.
+10:12 --> 10:12
+
+Now it's hook one.
+10:13 --> 10:15
+
+And hook three.
+10:16 --> 10:16
+
+Sweet.
+10:17 --> 10:22
+
+So all we need to do then, you keep the text and the headline the same for all the three creatives.
+10:22 --> 10:24
+
+All I need to do is just replace the images.
+10:25 --> 10:26
+
+Same shit here.
+10:26 --> 10:30
+
+All of this, please don't turn on the AI features.
+10:30 --> 10:31
+
+We have a lot of issues with it.
+10:31 --> 10:31
+
+Skip.
+10:32 --> 10:32
+
+Skip.
+10:33 --> 10:33
+
+See?
+10:33 --> 10:36
+
+I duplicated it, but then they want me to piss off, bro.
+10:38 --> 10:38
+
+Yeah.
+10:39 --> 10:39
+
+Done.
+10:40 --> 10:40
+
+Sweet.
+10:41 --> 10:42
+
+Then third image as well.
+10:42 --> 10:43
+
+Same thing.
+10:45 --> 10:47
+
+Select new image, whatever it is.
+10:49 --> 10:50
+
+Okay.
+10:50 --> 10:50
+
+Skip.
+10:51 --> 10:52
+
+Piss off.
+10:53 --> 10:53
+
+Stop.
+10:55 --> 10:55
+
+Perfect.
+10:55 --> 10:59
+
+So I just set up my 322 campaign.
+10:59 --> 11:01
+
+It's one campaign CBO broad.
+11:01 --> 11:05
+
+We set up ads via ad sets like this.
+11:05 --> 11:10
+
+And within each creative test ad set, there is going to be three creatives.
+11:10 --> 11:13
+
+Each creative having two copy and two headline.
+11:14 --> 11:16
+
+That's how we set it up now.
+11:16 --> 11:16
+
+Now.
+11:16 --> 11:21
+
+The benefit of having it set up like this, you can see which exact creative is getting spent.
+11:22 --> 11:28
+
+And for some reason, you can break down the text, but not the creative.
+11:29 --> 11:33
+
+So let's say I have a, I have a set up my creative test already.
+11:33 --> 11:34
+
+It'll be three creatives.
+11:34 --> 11:35
+
+Okay.
+11:35 --> 11:35
+
+Perfect.
+11:35 --> 11:37
+
+I know this one is working the best.
+11:37 --> 11:38
+
+Which text is working the best?
+11:38 --> 11:39
+
+Click breakdown.
+11:39 --> 11:40
+
+Scroll down.
+11:40 --> 11:41
+
+Dynamic creative element.
+11:41 --> 11:42
+
+Text.
+11:42 --> 11:43
+
+You can see.
+11:43 --> 11:44
+
+Okay.
+11:44 --> 11:46
+
+This creative, this copy is working the best.
+11:46 --> 11:47
+
+Okay.
+11:47 --> 11:47
+
+Scroll down.
+11:48 --> 11:48
+
+Headline.
+11:49 --> 11:51
+
+This headline is working the best.
+11:51 --> 11:51
+
+Okay.
+11:51 --> 11:55
+
+Let's combine it together and make a post ID out of it.
+11:55 --> 11:56
+
+Okay.
+11:56 --> 11:56
+
+Perfect.
+11:57 --> 12:02
+
+So what you need to know besides setting up the campaign, one ad set is one creative concept.
+12:03 --> 12:04
+
+Don't mix.
+12:04 --> 12:09
+
+If you were to do this campaign for high intent ads, you strategize out.
+12:10 --> 12:12
+
+One ad set is one creative concept.
+12:12 --> 12:13
+
+What do I mean?
+12:13 --> 12:20
+
+If you had an ad idea for, let's say it's to showcase Evolve demo video, all the ads inside
+12:20 --> 12:22
+
+here need to be about Evolve demo video.
+12:23 --> 12:25
+
+It shouldn't be images and videos.
+12:25 --> 12:28
+
+It should just all be videos, but three different variations.
+12:29 --> 12:31
+
+In here, I chose the variation to be different hooks.
+12:31 --> 12:35
+
+This is so when you test inside this ad set, the data you get is clean.
+12:35 --> 12:41
+
+If you test images and videos inside one ad set, the data might not be distributed properly.
+12:41 --> 12:42
+
+It needs to all be the same concept.
+12:43 --> 12:44
+
+So it's a clean test.
+12:44 --> 12:44
+
+Okay.
+12:44 --> 12:46
+
+Besides that, we're not done yet.
+12:46 --> 12:48
+
+So this is how you set up the campaign.
+12:48 --> 12:50
+
+But how do we set up more creative tests?
+12:51 --> 12:52
+
+So very simple.
+12:52 --> 12:56
+
+You just duplicate the, this 322 campaign.
+12:57 --> 12:58
+
+Now we're on the CT43.
+12:58 --> 12:59
+
+I have a new concept.
+12:59 --> 13:00
+
+It's the CT44.
+13:01 --> 13:03
+
+Evolve showcase is my ad name.
+13:03 --> 13:06
+
+And then you will just, you know, replace these ones, evolve showcase.
+13:06 --> 13:08
+
+You know, what is my variable?
+13:08 --> 13:09
+
+This time is image.
+13:09 --> 13:10
+
+I change it.
+13:10 --> 13:11
+
+You know, same thing.
+13:12 --> 13:16
+
+Two different copies, two different headlines, three different creatives.
+13:16 --> 13:18
+
+That's how you set it up.
+13:18 --> 13:18
+
+Okay.
+13:19 --> 13:20
+
+So these are the creative tests.
+13:20 --> 13:25
+
+And within the 322 campaign, we will be both scaling and testing creatives at the same time.
+13:26 --> 13:28
+
+These DCT ad sets are creative tests.
+13:29 --> 13:32
+
+An additional ad set we will create is called a champions ad set.
+13:33 --> 13:34
+
+So go ahead to create.
+13:34 --> 13:35
+
+You can create a new ad set.
+13:35 --> 13:37
+
+Call it champions ad set.
+13:37 --> 13:39
+
+We will rename it once we have our name schemes.
+13:40 --> 13:41
+
+Set.
+13:42 --> 13:46
+
+So the same way you will set up this champions ad set, put your templates in.
+13:47 --> 13:54
+
+Let's say champions, you know, the naming template is within the program itself.
+13:55 --> 13:57
+
+Let's say you name it champions website.
+13:57 --> 13:57
+
+Same thing.
+13:57 --> 13:59
+
+All ad sets need to be website.
+13:59 --> 14:00
+
+Maximize number of conversions.
+14:01 --> 14:01
+
+It's all the same thing.
+14:02 --> 14:05
+
+Exact same setup as the previous ad sets you have created.
+14:05 --> 14:06
+
+Not dynamic creative.
+14:07 --> 14:07
+
+Okay.
+14:07 --> 14:11
+
+Audience targeting needs to be the exact same for each of the ad sets inside here.
+14:12 --> 14:14
+
+So what is this champions ad set?
+14:14 --> 14:18
+
+Champions basically just means you put your winning ads inside here.
+14:19 --> 14:21
+
+Why do we want to create our winning ads inside here?
+14:21 --> 14:22
+
+And how do we do it?
+14:22 --> 14:25
+
+So I'm going to go ahead to create ad here.
+14:25 --> 14:27
+
+We won't be creating new ads within.
+14:28 --> 14:31
+
+We will only be putting winning ads inside here.
+14:32 --> 14:33
+
+So how do we do that?
+14:34 --> 14:38
+
+For some of you guys who aren't running this method already, you might have other campaigns,
+14:38 --> 14:40
+
+ABO, CBO, whatever.
+14:40 --> 14:42
+
+You have ads that definitely are doing well.
+14:42 --> 14:44
+
+So I'll need to filter to the ad level.
+14:45 --> 14:48
+
+Let's say you look at last 30 days or look at maximum.
+14:49 --> 14:51
+
+You should know which ads of yours are working the best.
+14:51 --> 14:54
+
+All I'm doing is just finding what are my best ads currently.
+14:55 --> 14:56
+
+Let's say it's stainless steel.
+14:57 --> 14:57
+
+Okay.
+14:57 --> 14:58
+
+This ad is doing the best.
+14:59 --> 15:03
+
+I'm going to take the post ID of this and then put it inside that champions ad set.
+15:03 --> 15:06
+
+Separate video on how to find your post IDs.
+15:07 --> 15:09
+
+Let me just show you how I'm going to set it up now.
+15:10 --> 15:12
+
+I'm going to do the Facebook post with comments method.
+15:12 --> 15:13
+
+Okay.
+15:13 --> 15:16
+
+You can't see the link above, but I have the link above to my post ID.
+15:17 --> 15:21
+
+Over here, I'm back to my champions ad set, ad level.
+15:21 --> 15:26
+
+Now, instead of creating ad, I want to use existing posts minus this.
+15:27 --> 15:30
+
+All these like features, please turn off.
+15:30 --> 15:30
+
+Very, very annoying.
+15:30 --> 15:31
+
+These are AI features.
+15:32 --> 15:33
+
+Okay.
+15:33 --> 15:36
+
+You can put select post or scroll down at the post ID.
+15:37 --> 15:40
+
+I got the post ID of this winning ad over here.
+15:40 --> 15:42
+
+You guys can see it, but it's a link up top.
+15:43 --> 15:44
+
+Click paste.
+15:46 --> 15:47
+
+And there we go.
+15:48 --> 15:51
+
+So now we have our winning ad inside here.
+15:51 --> 15:57
+
+The point of using post IDs is if it's early winners, you want to retain the engagement inside here.
+15:58 --> 16:00
+
+Of course, you turn off the enhancements.
+16:00 --> 16:02
+
+UTMs need to be here as well.
+16:02 --> 16:03
+
+Whatever the UTMs were.
+16:05 --> 16:06
+
+All right.
+16:06 --> 16:06
+
+All right.
+16:06 --> 16:07
+
+So how does this all work together?
+16:07 --> 16:08
+
+We have a champions ad set.
+16:08 --> 16:10
+
+We have different creatives inside here.
+16:10 --> 16:11
+
+How does it all work together?
+16:13 --> 16:15
+
+So the point of champions ad set.
+16:15 --> 16:16
+
+Some people like it.
+16:16 --> 16:17
+
+Some people don't.
+16:17 --> 16:18
+
+We still do it.
+16:18 --> 16:22
+
+Is to have all our creatives consolidated inside here.
+16:23 --> 16:29
+
+Because if you have too many ad sets working inside here at the same time, let's say eventually you get up to 20, 30 ad sets.
+16:30 --> 16:31
+
+All right.
+16:31 --> 16:35
+
+But that's a lot of ad sets and you might not have the budget to support it.
+16:35 --> 16:39
+
+Or maybe the spend doesn't get allocated properly because you have too much things going on.
+16:39 --> 16:48
+
+So if you already have a proven winner, instead of having just one ad set have these like three different creatives, you want to pick the best one out of it.
+16:49 --> 16:57
+
+Put it within the champions ad set so we can give more spend to this one winner instead of the other three variations within.
+16:58 --> 17:03
+
+Also, in some cases, the winning ad for the week might change.
+17:03 --> 17:05
+
+One week, this ad gets a lot of spend.
+17:05 --> 17:07
+
+Second week, this ad gets a lot of spend.
+17:08 --> 17:16
+
+If you have it all within multiple like testing ad sets like this, you might turn it off.
+17:16 --> 17:19
+
+Because suddenly it's not doing well, you turn it off.
+17:19 --> 17:22
+
+However, it could be a winner one week, a loser another week.
+17:23 --> 17:25
+
+So what happens then?
+17:25 --> 17:31
+
+If you drop it within the champions ad set, we're not going to be looking at whether an ad is winning or not inside here.
+17:32 --> 17:34
+
+All the creatives here are proven winners.
+17:34 --> 17:37
+
+So we're just going to dump all of them within here.
+17:37 --> 17:39
+
+And let Facebook figure it out.
+17:41 --> 17:42
+
+This way, okay.
+17:43 --> 17:45
+
+Let's say if you have one ad set that isn't doing well their week.
+17:46 --> 17:51
+
+If you turn it off and it was a proven winner, you have the exact ad within the champions ad set.
+17:52 --> 17:56
+
+One, you have less ad sets running within the overall campaign.
+17:56 --> 17:59
+
+Which means their spend will get allocated properly.
+17:59 --> 18:02
+
+And then you still have it within the champions.
+18:02 --> 18:05
+
+So if it does well the next week, you will get spend still.
+18:05 --> 18:11
+
+So the whole point of it is to save space so Facebook can allocate your budget more properly.
+18:11 --> 18:14
+
+And if it does do well, it will get spend still.
+18:15 --> 18:16
+
+So that's the point of it.
+18:16 --> 18:20
+
+So we have champions and then we have creative ad sets.
+18:21 --> 18:23
+
+There will only be one champions ad set.
+18:23 --> 18:31
+
+And then you will constantly keep creating new DCT ad sets to launch and test new creatives.
+18:32 --> 18:37
+
+So let's say in a campaign with data already like this one, we have one champions ad set.
+18:38 --> 18:39
+
+Getting majority of spend.
+18:39 --> 18:41
+
+Why is it getting majority of spend?
+18:41 --> 18:45
+
+Because we launch our winners inside with the best copy, best headline, etc.
+18:45 --> 18:48
+
+And the rest of these are just creative tests.
+18:49 --> 18:54
+
+The champions campaign also serves as a benchmark for the new creatives to beat.
+18:55 --> 18:57
+
+Okay, I have all my super winners within here.
+18:57 --> 19:04
+
+If my creatives can't outspend the champions at KPI, they are not new winners.
+19:04 --> 19:07
+
+These are the benchmark ads you need to beat.
+19:08 --> 19:12
+
+As covered in the philosophy section of the media buying module,
+19:13 --> 19:19
+
+the whole philosophy behind it is that we need ads to serve as a benchmark.
+19:19 --> 19:21
+
+Let's say it's a leaderboard system.
+19:21 --> 19:23
+
+These are our best winners.
+19:24 --> 19:29
+
+We want something that can beat out our current winner so we can spend higher at the KPI we want.
+19:30 --> 19:34
+
+And if it doesn't beat out my champions, my benchmark, it's not going to be a winner.
+19:35 --> 19:37
+
+If you don't want to use champions, that's fine.
+19:37 --> 19:38
+
+Some people choose not to.
+19:38 --> 19:39
+
+It's not too, too important.
+19:39 --> 19:45
+
+But you will have one ad set or one creative that is getting majority of spend anyways.
+19:45 --> 19:46
+
+That will be your benchmark.
+19:47 --> 19:51
+
+We just like to use champions because such a benchmark keeps everything consolidated.
+19:51 --> 19:52
+
+You have left ad sets running.
+19:53 --> 19:55
+
+Facebook can allocate budget more properly.
+19:56 --> 20:01
+
+And within a filled out champions campaign, you have a bunch of different winning ads inside here.
+20:01 --> 20:05
+
+We don't even turn off the ads within these champions since they were proven winners.
+20:05 --> 20:07
+
+You just let them run their thing and they all post IDs.
+20:08 --> 20:14
+
+So in a scenario where you have new creatives that actually are winning ads, so they will overspend.
+20:14 --> 20:15
+
+Not overspend.
+20:15 --> 20:16
+
+They will outspend your champions.
+20:17 --> 20:18
+
+And in the case, that's a good thing.
+20:18 --> 20:20
+
+That means that, you know, I have a new winning ad.
+20:20 --> 20:21
+
+My overall performance improved.
+20:22 --> 20:28
+
+So what you will do once you have a winning ad is you just go select, you know, this one is an ODCT.
+20:29 --> 20:31
+
+But let's say we break down by image here.
+20:31 --> 20:34
+
+We can see, oh, this variant is doing the best.
+20:34 --> 20:36
+
+Let me combine the best text and headline.
+20:37 --> 20:44
+
+And then I will drop the winning post ID inside my champions ad set to serve as a new benchmark there.
+20:44 --> 20:49
+
+But once you drop it inside the champions ad set, don't turn off the original ad set.
+20:49 --> 20:52
+
+This one is off because it's been like one year old.
+20:52 --> 20:57
+
+But once you drop it inside the champions ad set, don't turn off the original ad set.
+20:57 --> 20:58
+
+Leave it running as well.
+20:59 --> 21:04
+
+And the next question I will get as well is people will ask, hey, I set up my champions ad set.
+21:04 --> 21:07
+
+I've dropped my ads inside there, but it's not getting any spend.
+21:07 --> 21:08
+
+And that's fine.
+21:09 --> 21:11
+
+It's a bit hit or miss, which is fine.
+21:11 --> 21:12
+
+Not a lot of people like to do it.
+21:12 --> 21:12
+
+We still do.
+21:13 --> 21:17
+
+Sometimes when you drop ads inside there, although like 56 is getting, where's 56?
+21:18 --> 21:19
+
+Go.
+21:19 --> 21:21
+
+56 is getting majority of spend here.
+21:22 --> 21:24
+
+And we took the best variant out into the champions ad set.
+21:25 --> 21:28
+
+In theory, it should get spent because it's the best, best version of everything.
+21:29 --> 21:30
+
+Sometimes it doesn't.
+21:31 --> 21:34
+
+And that's fine, which is why we don't turn off the original creative tests.
+21:34 --> 21:38
+
+Some cases, it does get majority of spend in the champions ad set.
+21:38 --> 21:39
+
+That's great.
+21:39 --> 21:44
+
+If it does get more spend than DCT56, the ad set, then you can potentially turn it off.
+21:44 --> 21:47
+
+But if it doesn't get more spend than it, just leave both running at the same time.
+21:47 --> 21:48
+
+It's fine.
+21:49 --> 21:49
+
+All right.
+21:49 --> 21:50
+
+Just so you're clear again.
+21:50 --> 21:54
+
+So the media make method is one campaign with a $100 minimum.
+21:55 --> 21:58
+
+You can set it at more budget depending on what you're already spending.
+21:59 --> 22:04
+
+Ad set level will just be one champions ad set with multiple creative testing ad sets.
+22:04 --> 22:10
+
+And each creative test ad set is just three creatives with two different headlines and copies each.
+22:10 --> 22:13
+
+Champions ad set is just filled with your post IDs.
+22:15 --> 22:15
+
+All right.
+22:15 --> 22:19
+
+So now this is going to be more of a troubleshooting section.
+22:19 --> 22:24
+
+So for the troubleshooting section, it's just questions that we commonly get about this method that I will now answer.
+22:24 --> 22:25
+
+It might be a bit boring.
+22:25 --> 22:26
+
+So please bear with me.
+22:26 --> 22:29
+
+Some people asked us about minimum budget.
+22:29 --> 22:31
+
+We did not do minimum budget.
+22:31 --> 22:32
+
+We did test it out.
+22:32 --> 22:34
+
+So set minimum budgets over here.
+22:35 --> 22:39
+
+But what we've noticed is when we set minimum budgets, it doesn't really make a difference.
+22:40 --> 22:43
+
+Because this method means that all of the ads compete against each other.
+22:44 --> 22:44
+
+Right.
+22:44 --> 22:51
+
+So if we look at this campaign over here, some ads get spent, some ads do not get spent.
+22:53 --> 23:00
+
+So does it make sense for me to set a minimum budget so that some ads will at least get some spend to give it a better chance?
+23:01 --> 23:06
+
+We found in the case, we set minimum budgets, but it didn't help any ads become winners.
+23:07 --> 23:09
+
+In fact, it just spent more at lower KPI.
+23:09 --> 23:10
+
+So not really needed.
+23:10 --> 23:13
+
+Just run it broad without any minimum budget set.
+23:13 --> 23:14
+
+You'll be fine.
+23:15 --> 23:16
+
+And you will be humbled by this method.
+23:16 --> 23:18
+
+A lot of your creatives aren't going to get spent.
+23:19 --> 23:19
+
+And that's okay.
+23:20 --> 23:21
+
+That just means they're not good enough.
+23:22 --> 23:23
+
+You tested the minimum budget.
+23:24 --> 23:29
+
+For a lot of cases, it's just for people's ego so that it gets more spent if their spend feel better.
+23:29 --> 23:31
+
+Some cases, the ads will only spend a few dollars.
+23:31 --> 23:33
+
+And it's a reality hit your ads are shit.
+23:33 --> 23:34
+
+Just make better ads.
+23:36 --> 23:41
+
+The next question I will get for the setup is how many ad sets should you have at a time within your campaign?
+23:42 --> 23:48
+
+So if you're only spending a few hundred dollars per day, I'll recommend five ad sets at a time.
+23:48 --> 23:56
+
+When I mean five ad sets, I mean if you have one champion already from your past winners, then you will set up additional two creative ad sets.
+23:57 --> 23:58
+
+So that's five ad sets running at a time.
+23:59 --> 24:03
+
+Or if you're a brand new brand, you don't have a champion yet, that's fine.
+24:03 --> 24:05
+
+Because you have no past winners, right?
+24:05 --> 24:09
+
+In that case, you will just have five DCTs, five creative ad sets set up.
+24:09 --> 24:12
+
+Why do we want to limit the number of ad sets running?
+24:12 --> 24:15
+
+Isn't it bad if I just keep launching more creatives?
+24:17 --> 24:17
+
+Not true.
+24:18 --> 24:20
+
+If your budget is too little, right?
+24:21 --> 24:25
+
+What happens is it won't be able to allocate the budget properly.
+24:26 --> 24:31
+
+Imagine $100 a day to test five ad sets, right?
+24:32 --> 24:33
+
+Supposedly, it's 20 ad sets each.
+24:34 --> 24:35
+
+But obviously, some creatives aren't going to do well.
+24:36 --> 24:38
+
+They only get a few dollars a day.
+24:38 --> 24:44
+
+And it will take much, much longer for you to find, we call it statistical significance.
+24:44 --> 24:47
+
+Fancy term just basically just means whether it's a winner or not.
+24:48 --> 24:51
+
+So you might need to test things for much longer to get better results from there.
+24:52 --> 24:55
+
+So that's why we want to keep it less ad sets for the spend.
+24:56 --> 25:02
+
+100, if you're spending only a few hundred a day, try to keep it to five ad sets maximum.
+25:02 --> 25:05
+
+If you're spending like $50,000 a day, you can definitely have more.
+25:06 --> 25:10
+
+There's no set rule for us because it really depends on multiple factors like your spend,
+25:11 --> 25:12
+
+your AOV, etc.
+25:13 --> 25:17
+
+General rule, spending a few hundred dollars a day, keep it to five ad sets max.
+25:19 --> 25:22
+
+So let's say in this case, how much are we spending on this campaign?
+25:23 --> 25:24
+
+$10,000.
+25:24 --> 25:28
+
+So $10,000 a day, we can afford much, much more ad sets to test, right?
+25:28 --> 25:32
+
+Because even if the ad sets don't get much spend, they might still get a few hundred dollars a day in spend.
+25:33 --> 25:36
+
+So we have fun money there, like 10 plus, nothing like that.
+25:37 --> 25:37
+
+That's fine.
+25:38 --> 25:40
+
+Some ad sets will get like a few thousand dollars in spend.
+25:40 --> 25:42
+
+Some will get much less.
+25:42 --> 25:44
+
+And that's fine.
+25:45 --> 25:48
+
+You know, since I have much more budget now, it gets distributed much more properly.
+25:49 --> 25:52
+
+I say if this one, this ad set over here, let me scroll up.
+25:53 --> 25:55
+
+At $10,000 a day in spend, you got $67.
+25:56 --> 25:59
+
+If you were to spend $100 a day in it, how much would you get?
+26:00 --> 26:02
+
+That's like 100 times less, right?
+26:03 --> 26:03
+
+Is it 100 times less?
+26:04 --> 26:06
+
+Is that like 6 cents?
+26:07 --> 26:10
+
+So I don't think you can get any results out of 6 cents,
+26:10 --> 26:13
+
+which is why we try to keep everything more consolidated.
+26:14 --> 26:18
+
+The last question we will get is, how do you know something is a winner or not?
+26:18 --> 26:19
+
+That's one.
+26:19 --> 26:19
+
+Two.
+26:20 --> 26:22
+
+How long should you test it for?
+26:23 --> 26:25
+
+So in this case, this ad is February 12th.
+26:25 --> 26:28
+
+Now this ad has ran since January 29th.
+26:29 --> 26:29
+
+Okay.
+26:30 --> 26:31
+
+Let's go to when it's launched.
+26:32 --> 26:37
+
+So we test creatives for 3 days minimum up to 7 days.
+26:38 --> 26:39
+
+So let's say it's launched.
+26:40 --> 26:41
+
+We go to 3 days since it's launched.
+26:42 --> 26:43
+
+30th to 2nd.
+26:43 --> 26:45
+
+Let's see what's up with this one over here.
+26:47 --> 26:47
+
+Okay.
+26:48 --> 26:50
+
+Since launching this, so the way we look at it is this.
+26:51 --> 26:51
+
+First day, it's launched.
+26:55 --> 26:55
+
+Okay.
+26:56 --> 26:58
+
+It's whether it's getting spent or not.
+26:59 --> 27:02
+
+In this campaign method, the most important thing is spent.
+27:02 --> 27:03
+
+And of course, returns still matter.
+27:04 --> 27:04
+
+Okay.
+27:05 --> 27:08
+
+First day of launching, this ad is getting some spent.
+27:09 --> 27:09
+
+Great.
+27:10 --> 27:12
+
+In this case, it's not getting good returns.
+27:12 --> 27:13
+
+People will panic.
+27:13 --> 27:14
+
+But it's only the first day.
+27:15 --> 27:16
+
+It tests for 3 days minimum.
+27:16 --> 27:17
+
+Why?
+27:17 --> 27:19
+
+Let's say it goes to the next day.
+27:20 --> 27:21
+
+Is it still getting spent?
+27:22 --> 27:22
+
+Ah!
+27:23 --> 27:23
+
+12x!
+27:24 --> 27:25
+
+I mean, overall campaign performance is good.
+27:25 --> 27:27
+
+I think a drop happened, but you know?
+27:27 --> 27:28
+
+Pretty good.
+27:28 --> 27:30
+
+Then you go to the next day again.
+27:31 --> 27:32
+
+Okay.
+27:32 --> 27:33
+
+What's performance like?
+27:33 --> 27:34
+
+It's 3.92.
+27:34 --> 27:35
+
+Still very solid.
+27:35 --> 27:39
+
+So overall, since the first 3 days I launched this ad, what's my average?
+27:39 --> 27:41
+
+We look at it from average perspective.
+27:42 --> 27:42
+
+Okay.
+27:42 --> 27:46
+
+It didn't get a lot of spend, but returns are already good.
+27:47 --> 27:47
+
+You know?
+27:47 --> 27:49
+
+So this ad does have traction.
+27:50 --> 27:52
+
+We judge traction based on the spend.
+27:52 --> 27:54
+
+And you can look at it average as well.
+27:54 --> 27:57
+
+If you want to look at it 3D average, how to determine spend.
+27:57 --> 27:58
+
+You can go breakdown.
+27:58 --> 28:00
+
+It's breakdown by day as well.
+28:00 --> 28:01
+
+So you can see.
+28:02 --> 28:03
+
+Is it getting more spend each day?
+28:04 --> 28:05
+
+In this case, let's see.
+28:06 --> 28:07
+
+It's actually getting less spend.
+28:08 --> 28:15
+
+But overall, relative to my campaign spend, it actually is getting pretty good spend.
+28:15 --> 28:16
+
+And the returns are good.
+28:17 --> 28:18
+
+Not bad.
+28:19 --> 28:20
+
+So we test it for longer.
+28:20 --> 28:21
+
+We test it for one week.
+28:22 --> 28:25
+
+We only test creators for one week if we see traction within the first 3 days.
+28:26 --> 28:28
+
+If first 3 days...
+28:28 --> 28:29
+
+I'll give you guys a separate scenario.
+28:29 --> 28:31
+
+First 3 days, it's not doing shit.
+28:31 --> 28:33
+
+We won't test for 7 days.
+28:33 --> 28:33
+
+Let's see.
+28:34 --> 28:35
+
+It averages out now.
+28:35 --> 28:35
+
+7 days.
+28:35 --> 28:36
+
+I think this is 7 days.
+28:37 --> 28:37
+
+Oh.
+28:39 --> 28:40
+
+No, it's not 7 days.
+28:40 --> 28:41
+
+It's 12 days.
+28:41 --> 28:42
+
+It's 2 Wednesday.
+28:43 --> 28:43
+
+Uh-huh.
+28:44 --> 28:45
+
+Okay.
+28:45 --> 28:46
+
+Oh, we give it more time already.
+28:47 --> 28:48
+
+It's getting even more spend.
+28:49 --> 28:50
+
+And returns are good.
+28:51 --> 28:51
+
+Great.
+28:51 --> 28:53
+
+This ad is doing well.
+28:53 --> 28:54
+
+But it's not a champion.
+28:54 --> 28:55
+
+Why?
+28:55 --> 28:57
+
+Because it didn't get majority of spend.
+28:58 --> 29:01
+
+A super winner is one that gets majority of spend.
+29:01 --> 29:02
+
+Spend at KPI.
+29:03 --> 29:05
+
+Let me guys just show you what a super winner looks like again.
+29:06 --> 29:07
+
+All right.
+29:07 --> 29:10
+
+So in this scenario, okay, champion is getting 14k in spend.
+29:11 --> 29:13
+
+So next day, I launch a new creative.
+29:14 --> 29:14
+
+It's called the CT56.
+29:15 --> 29:15
+
+Oh.
+29:16 --> 29:17
+
+Where is it?
+29:17 --> 29:19
+
+It's not even here yet.
+29:19 --> 29:21
+
+So it's the next day that I launch the CT56.
+29:22 --> 29:23
+
+Here we go.
+29:23 --> 29:24
+
+The CT56.
+29:24 --> 29:26
+
+First day, it launched.
+29:26 --> 29:27
+
+Didn't get much spend.
+29:27 --> 29:28
+
+That's fine.
+29:28 --> 29:30
+
+We test for 3 days minimum, remember?
+29:30 --> 29:31
+
+12, 13, 14.
+29:32 --> 29:33
+
+Okay.
+29:34 --> 29:35
+
+12, 13, 14.
+29:35 --> 29:36
+
+Let me go break down by day.
+29:37 --> 29:38
+
+Is it getting more spend day by day?
+29:41 --> 29:43
+
+You can look at individual dates as well.
+29:43 --> 29:44
+
+Or you can look at average and then do that.
+29:45 --> 29:45
+
+Okay.
+29:45 --> 29:46
+
+Day by day.
+29:46 --> 29:48
+
+$67, 942.5k.
+29:49 --> 29:49
+
+Okay.
+29:50 --> 29:51
+
+It's getting more traction.
+29:51 --> 29:53
+
+Let me leave it for one week.
+29:54 --> 29:56
+
+Let's see how it does over one week.
+29:56 --> 29:58
+
+Let's see 12, 12, 18.
+30:01 --> 30:01
+
+Okay.
+30:02 --> 30:03
+
+It's still getting good spend.
+30:03 --> 30:04
+
+And returns are good.
+30:05 --> 30:06
+
+Not a super winner yet.
+30:06 --> 30:06
+
+That's fine.
+30:07 --> 30:08
+
+It's still doing well.
+30:08 --> 30:09
+
+I'm just going to leave it running.
+30:09 --> 30:10
+
+No need to turn it off.
+30:11 --> 30:13
+
+So let's say next week, what does happen?
+30:14 --> 30:17
+
+And the next week, oh wow, you took the majority of spend now.
+30:18 --> 30:18
+
+Perfect.
+30:18 --> 30:20
+
+This is now your new super winner.
+30:20 --> 30:24
+
+You take the best post ID from inside and drop it within the champions.
+30:24 --> 30:25
+
+That's it.
+30:25 --> 30:27
+
+And how this whole campaign works, right?
+30:27 --> 30:30
+
+Let's say this week we're spending how much?
+30:31 --> 30:33
+
+Like 20k at 4x return on ad spend.
+30:34 --> 30:34
+
+Okay.
+30:35 --> 30:39
+
+And all we focus on is just testing new creatives.
+30:39 --> 30:42
+
+We test and scale within the same campaign.
+30:42 --> 30:43
+
+Why?
+30:43 --> 30:45
+
+So I test new creatives.
+30:46 --> 30:49
+
+The next week, I got this new creative in.
+30:49 --> 30:50
+
+D6.
+30:50 --> 30:51
+
+Okay.
+30:51 --> 30:51
+
+Perfect.
+30:53 --> 30:55
+
+And then this ad got majority of spend.
+30:56 --> 31:00
+
+Remember, we were spending 20k at 4x the week before.
+31:01 --> 31:02
+
+And fast forward 2 weeks.
+31:03 --> 31:09
+
+Because this new winning ad took majority of spend, it outspent the champions.
+31:09 --> 31:13
+
+It means that it allowed us to scale further at the KPI we desire.
+31:14 --> 31:19
+
+From 20k, we now spend 60k at similar return on ad spend.
+31:20 --> 31:25
+
+Just because we hit this one winning creative, everything is still within the same campaign.
+31:26 --> 31:31
+
+The champions only serve as benchmark, which is a good thing.
+31:31 --> 31:34
+
+It means that creatives that aren't good won't get much spend.
+31:35 --> 31:36
+
+It won't affect your returns.
+31:36 --> 31:41
+
+Creatives that are good will take majority of spend and increase your returns.
+31:41 --> 31:43
+
+Let's say in this case, the week before.
+31:45 --> 31:45
+
+Okay.
+31:46 --> 31:48
+
+This one was 30k at 4x return on ad spend.
+31:48 --> 31:49
+
+It increased my returns.
+31:49 --> 31:50
+
+Okay.
+31:50 --> 31:52
+
+I'm going to go and increase the budget.
+31:52 --> 31:54
+
+Because my returns are good now.
+31:54 --> 31:55
+
+Increase it.
+31:57 --> 31:58
+
+And then that's really it.
+31:58 --> 32:01
+
+You scale to a point where your returns are and where you desire.
+32:01 --> 32:02
+
+That's fine.
+32:02 --> 32:03
+
+Chill there.
+32:03 --> 32:04
+
+Test new creatives.
+32:04 --> 32:05
+
+New creatives get majority of spend.
+32:06 --> 32:06
+
+Great.
+32:06 --> 32:07
+
+Returns increase.
+32:07 --> 32:08
+
+Increase budget.
+32:08 --> 32:09
+
+That's how this whole cycle works.
+32:10 --> 32:12
+
+It makes everything much, much more simple.
+32:12 --> 32:17
+
+The only thing you'll be focusing on is just getting more creatives inside that take majority of spend.
+32:17 --> 32:18
+
+That's how this whole model works.
+32:19 --> 32:28
+
+So hopefully this video covers end to end how to set up the campaign from A to Z, ad set campaign, ad level, troubleshooting and scenarios as well.

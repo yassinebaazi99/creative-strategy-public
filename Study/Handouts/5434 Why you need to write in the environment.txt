@@ -1,0 +1,216 @@
+Why you need to write in the environment
+
+All right, so in this video, we're going to be talking about why you need to write in the environment.
+And this is probably one of the best things that I could share with you guys to help you get better at copywriting.
+And again, another huge shout out to Harry Dry. This guy is an absolute animal.
+And he has a quote. I don't know if it's his or if he got it from someone else, but he says,
+copy is like food. How it looks matters.
+OK, and so the point of that is, is like you could have a, you know, a steak come out.
+It tastes amazing. Or you could have a pasta dish come out and taste amazing.
+But if you're looking at it, you're like, oh, like, I don't know. That doesn't look good.
+Like, I don't know if I even actually taste that good. Again, it's copy is the exact same way.
+And if anything, even more important copy, because the chef might tell you to just eat it like, trust me, it's good.
+Whereas most people don't trust you. Right. So that's why how it looks is very important.
+OK, and so this module is going to be showing you guys where to write and how you can actually use specific tools.
+I'll give you guys one as well. But the biggest thing that I need you to stop doing after watching this video
+is to stop writing ads in Google Docs and to stop writing ads in Notion or ClickUp or any of these other places.
+OK, because it's not the environment you would need to write in the environment.
+OK, and what I mean by this is I'm going to show you guys how to actually optimize the environment,
+because obviously, you know, we can't go into Facebook and it would be really cool.
+Facebook had this. Facebook had like a briefing tool.
+But like you can't just go into Facebook and start writing your ads inside of there. Right.
+You obviously have to build some kind of a brief. So how do we do that?
+Well, we do that by optimizing the brief. OK, so that's why we use a tool like Milano.
+You can also use Figma. Figma is free if you guys just want to use Figma. It's only up to you with defined cards for essentially how each scene should look, especially for hooks.
+So let's go ahead and take a look at what our new and kind of like optimized template looks like.
+For those of you that have seen our Milano template before, all of this stuff here is still the same.
+So we have the ideation like, hey, what's the client's name? What's the DCT number?
+Where's this linking to? Do we have any ad examples? What's the type of ad sizes needed? All that kind of stuff.
+It's all clear here. But now what you'll notice is we've gone from this, you know, visual and copy.
+So for those of you that don't know what this used to look like, our existing brief, let me actually just go ahead and pull it up.
+It would just look like this where we have copy and visuals and that's it.
+And what I found and I've even been a victim to this as well is like where we just write the copy here and then we send it to the editors.
+And same thing here with like the hold. We just write the copy and one big thing and like the hold is a little bit different and we'll touch on that.
+But we just write all this copy and you don't actually think about what it's going to look like.
+And what ends up happening is you get the video back and like your hook is like four lines long and you're like, oh, crap.
+Like that actually doesn't look that good.
+And a lot of you guys are just like, well, whatever. That's what I want to say.
+And then you push it. Right. Whereas here, when you go and take a look at this new template that we're using, this new brief template, like think about how this makes you write.
+Like this is how it's going to appear in the feed.
+So if you're trying to write a hook where it's like your back pain isn't your fault, that might look pretty good.
+But even here, I'm like, I don't know if this like looks good on one line.
+Should I maybe put it in two?
+And that's what's kind of annoying about Milanote right now is like sometimes it doesn't like you.
+It changes the sizes, stuff like that, but you can just fix it easily by going to textile.
+But here, right. It's like, for example, if I just said this to the editor, the editor would make it look like this.
+But to me, that doesn't look right. But I like how this looks a little bit better.
+Your back pain isn't your fault. That looks cleaner to me.
+Like you guys see what I mean by that? Or if you just write it on one line, like your editor might just edit it like that.
+Whereas like just this one little change just looks better.
+And then some of you guys will write really long lines, right?
+Where it's like you might write a hook like this and you can optimize it.
+But like, look how clunky that is. It's just this bleh.
+Like, what is that?
+And so in copyright, again, because it matters how it looks, this will force you to start to think more creatively.
+And you guys will learn this down below, but, you know, a great headline is just a good headline made shorter.
+And so a great hook is just a good hook made shorter, right?
+And so here, now you can start to come in and edit and start to like pick apart words because you're writing in the environment, right?
+So you struggle with back pain for years.
+That might not be, you know, maybe that's too clunky, right?
+You know, maybe years in pain, we could simplify this down to, right?
+Years of back pain. Look at that.
+Now we've simplified that down so much further, right?
+Years of back pain.
+And now it's time to start fighting back, right?
+And beat it for good.
+Beat it for good.
+Maybe we can just get rid of that.
+Maybe that's not needed.
+Years of back pain.
+And now it's time to start fighting back.
+We could maybe just change this to years of back pain ends here.
+Look at that.
+Kind of saying the same thing, but now it's much cleaner.
+And we could potentially, even again, how does this look if we bump this down?
+Oh, Mila, no.
+Years of back pain ends here.
+What do we do?
+Do we like this format better?
+Or do we just like the one line better?
+Like what looks better, right?
+You can start to optimize this stuff when you're writing in the environment, okay?
+And so for hooks, it's an absolute non-negotiable because of how important hooks are to make sure
+that you are writing in the environment.
+And this is how you write in the environment.
+Now, if we go down here, you'll notice for the hold section and what I like this, and you can kind of optimize this, I would say more towards like the bridge.
+So this is like hold.
+And I'll even just optimize this for you guys, like hold slash bridge.
+This is very, very important.
+So we have this, you know, section here where it's like the hold slash bridge.
+So I think if you have a specific bridge for a specific hook, then you 100% again should come in here and optimize how the scene will look.
+Because again, think about, you know, giving this brief to your editor.
+Obviously, you're doing more for the editor.
+And that's why it's important to train your editors and help them get better.
+So that way you don't have to do this.
+But especially if you guys are potentially struggling, not on the same page, or you want to get on the same page with your editor,
+it's very important for you guys to go through and like kind of explain how you visualize it.
+Because sometimes ads come out and they don't look exactly how you thought they would look.
+Because you have a different idea of potentially, you know, these lines are all on the same slide, right?
+Or the editor might think actually these are separate, right?
+And so again, some of you guys probably have processes for doing this already.
+But when you write in the arena, it helps you see it.
+So again, this can just help you think through every piece of copy that you're writing.
+So here when you're writing a bridge for potentially this hook, you could just rename this up here, you know, hook one bridge if you want.
+And then this bridge then leads to the hold.
+Now you guys don't have to write every single scene.
+And obviously if you guys do want to write every single scene, it's very easy if you're using Milano.
+It's like you just come down here, you just copy it, you paste it, you bring it back down and there you go.
+Now you've got a few more sections here that you can optimize, right?
+This is not like an individual hold.
+This is all one hold.
+So this is like scene one, scene two, scene three, scene four, scene five, scene six, all the way through, right?
+Now obviously if you're writing like a four or five minute VSL, that's going to be a lot of scenes.
+And so at that point, that's why we have this over here where we kind of have what we call like the editor's choice hold, where you let your editors kind of do their job.
+And obviously you show them like, Hey, I'm thinking through every new line is probably some kind of a new slide or something like that.
+Although again, sometimes you are trying to get two lines of text in on one visual.
+So like this could be, again, if I just come in and optimize this, this could be, you know, visual of, you know, old dude holding his back.
+And this could be for this line, right?
+And then here we also might want the same visual.
+And so here we can just say like, here's the next piece of writing that's going to come or next piece of copy that's going to come.
+But this is still, if we put here same visual as before, right?
+Maybe a bit of a quicker pace.
+And so I hope you guys are starting to see like how powerful this is when you guys are kind of pacing your videos and writing scene by scene, especially on videos inside of Milano by using this template process.
+Again, you still have the editing guideline over here that you can write.
+And you'll notice over here, we have like the editor's choice hold.
+So if you do, if you guys do have your editors and what I would say is like hooks are non-negotiable.
+If you want to do bridges where you're like, hey, here's the bridges and here's how I want them to pace.
+Because for example, this like really long headline that I wrote, you might want to actually say this where it's like you struggle with back pain for years.
+That could just be the hook.
+But again, that's kind of incomplete.
+So maybe down here we add the next bit of text, right?
+So this could just be, again, depending on how you want to do it, just make sure you label this, right?
+And then we just clarify like what we're actually doing here.
+And you guys can organize this however you want.
+And this here could be, you know, hook to bridge, right?
+And you guys can optimize this.
+And so here you struggle with back pain for years.
+And it ends today.
+And like maybe this is where we start writing the second piece, right?
+You kind of have like a hook that like kind of starts small and then goes into another scene and into another scene, right?
+And so again, it's very important to think through how you want this process to go.
+It's going to make you write better.
+And it's going to have you look at your ad and be like, oh gosh, yeah, this actually does look good.
+Or hey, this doesn't look good at all.
+Okay.
+Now for images, we do have, and this is it for videos.
+Okay.
+There's obviously like, if you, if you edit your own videos, it's a little bit different.
+You shouldn't be editing your own videos, but hopefully that makes sense.
+Now, if we go into statics, we also do the same thing here in Milanote where we have like the visual recommendations and the headlines and headline text goes here, all that kind of stuff.
+But with that said, if you guys have an idea and then you have an, you know, a specific example that you want to use to bring the ad to life, what I would highly, highly, highly recommend that you do is you guys check out something like creative OS, even just like the Figma templates, or just finding, if you guys do have inspiration that maybe you find from AdSpy or that you find from Atria, finding a way to like use AI to like templatize it inside of Figma.
+There definitely is a way to do it with Claude.
+I just haven't gotten there yet.
+At least at the time of filming this video right now, you might see that module depending on when you're watching this.
+But my point is, is you can come into the editor and look, and you can play with this, right?
+And you could put whatever you want and you can optimize this however you want.
+Obviously you don't need to do the graph design, but you can at least do the copywriting inside of here, right?
+Because again, if you were just doing this in a standard, like thing like this, you're not able to see how it actually looks.
+And so when you have these tools where this is like fully in the environment, like you are in the environment because this is what the ad is going to look like.
+And your editor is just going to kind of cook it up.
+But here it's like pajamas that feel like a hug.
+It's like, you can come in here and write this stuff.
+And if you have these ideas, and again, I'm pulling this off the top of my head with zero context about this brand, what they do, any of that kind of stuff.
+But my point is, is like, when you guys are in here optimizing and writing in the environment, it forces you to write differently.
+Okay.
+So creative OS is a really cool tool.
+If you're in the template section to be able to just kind of pull this stuff and you guys can even see like this, this one, this one that I just showed is obviously pretty simple.
+Like this is just a standard headline, but like, look at this one, right?
+Like if you had an idea for this, we're like, all right, let me customize this template.
+And you're like, okay, what am I going to write?
+I have this idea for this ad, right?
+Where I want to talk about being bloated, but like, think about this, right?
+Think about how you write copy here for your own brand, right?
+Where it's like, potentially you could be like still, still hungry?
+Question mark.
+It's not your fault.
+Maybe I just simplify it.
+And then we write here on average, most people, you know, eat empty carbohydrates or eat empty this.
+And that's why they feel this way.
+But this one supplement fills the gap and satiates you longer than whatever.
+Right.
+And you can see here, boom, they have like this little timeline.
+Like this is actually kind of interesting because they're saying there's all these nutrients.
+There's all this, there's all that.
+But my brain kind of went to a timeline of like, you know, week one, you experienced this week one, you experienced that blah, blah, blah, blah, blah.
+Right.
+So you can start to come in and take your concepts, see somebody out, like take the idea that you have, see somebody else's concept and plug it into that.
+And I think that's what a lot of great marketers do.
+And that's what we've done.
+We have our templates here.
+Right.
+And so these are the templates that we have created that we've pulled from like other winning ads.
+Like this is bread.
+This is breakfast.
+We turn this into a template.
+And it's like, this forces you to think more creatively.
+Right.
+And think about how clean this is.
+Right.
+And so that's what I love about ideation, where you have ideas and you've done research to understand what your customer wants.
+But then you see great ads like this that essentially force you into thinking more creatively.
+And that's what I love about when you actually write in the environment, you write differently.
+Okay.
+And I've seen so many times our team take an ad like this and literally like try to write copy that is way too long for it.
+And then like it comes back and like, oh, wow, this looks terrible.
+It's like, yeah.
+Whereas if you were just writing copy to fit this template.
+And again, sometimes that forces you to make your copy sharper.
+Sometimes it can make your copy worse.
+So you got to study copywriting to get better at it.
+But this is my whole rant with all this kind of stuff between looking at all these different templates, creative OS, going into the new video briefing process, as well as the static briefing process.
+You should be thinking through how your copy looks.
+And the best way to do that is by writing in the environment.
+So that is how you can write in the environment, not just why, but also how.
+And again, those templates and examples of the Milano will be down below as well as the link to creative OS if you guys want to check that out.
+And again, the winning ad templates, I just kind of showed you where to find those, but I'll link them anyways.
+And again, hopefully this helps you guys just get better at writing copy that looks good and also, you know, reads great and makes your customer feel something.

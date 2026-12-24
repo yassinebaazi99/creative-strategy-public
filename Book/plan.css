@@ -1,0 +1,262 @@
+/* Campaign execution plan */
+#top nav {gap:clamp(16px,1.8vw,30px);margin-left:clamp(10px,1.35vw,25px)}
+.xp{max-width:1450px;margin:auto;padding:clamp(24px,2.6vw,44px) clamp(26px,3.6vw,58px) 48px;--tone:#4144ca;--wash:#f0f1ff}
+.xpTone0{--tone:#4144ca;--wash:#eeefff}
+.xpTone1{--tone:#7735b2;--wash:#f6edff}
+.xpTone2{--tone:#116856;--wash:#e7f6ef}
+.xpTone3{--tone:#99500c;--wash:#fff1df}
+.xp button{text-align:left}
+.xpHead,.xpTools,.xpSwitch,.xpSummary,.xpBar,.xpFraction,.xpLoop,.xpSubhead,.xpProgress,.xpPath,.xpEnd,.xpGHead,.xpChoices,.xpTreeHead,.xpRailMeter,.xpTree ol button,.xpTree ol b,.xpFile,.xpOutput{display:flex;align-items:center;gap:10px}
+.xpHead,.xpEnd,.xpSubhead,.xpGHead,.xpIntro{justify-content:space-between}
+.xpHead{flex-wrap:wrap;gap:18px}
+.xpKicker,.xpRail h3,.xpWhen{font:650 11.5px/1.45 var(--display);letter-spacing:1.15px;text-transform:uppercase;color:var(--tone)}
+.xpKicker span{margin:0 3px}
+.xp h1{margin-top:5px;font-size:clamp(28px,2.6vw,39px)}
+.xpTools{flex-wrap:wrap;gap:8px}
+.xpSwitch{border:1px solid #dfe2eb;border-radius:10px;height:40px;padding:0 10px 0 13px;gap:7px;color:var(--slate);max-width:100%}
+.xpSwitch button{padding:3px;color:var(--sub)}
+.xpSwitch select{font-size:13.5px;font-weight:580;max-width:min(237px,30vw);border:none;background:transparent;cursor:pointer}
+.xpSummary{margin:23px 0 26px;border-radius:16px;background:#222452;color:white;padding:22px 25px;gap:clamp(22px,3.5vw,58px)}
+.xpSummaryText{flex:1}
+.xpSummaryText b{font-size:18px;letter-spacing:-.45px}
+.xpSummary p{font-size:14px;color:#e4e6ff;margin-top:4px;line-height:1.5;max-width:76ch}
+.xpSummary .btn.primary{background:white;color:#222452;border:none;padding:13px 18px;justify-content:space-between;min-width:126px}
+.xpSummary .btn.primary:hover{color:#232697;background:var(--hi)}
+.xpBar{min-width:155px;flex-direction:column;align-items:stretch;gap:5px}
+.xpBar b{font-size:20px;font-variant-numeric:tabular-nums}
+.xpBar b span{font-size:14px;color:#e5e7ff;font-weight:500}
+.xpMeter{display:block;height:6px;border-radius:20px;width:100%;background:var(--line);overflow:hidden}
+.xpMeter i{background:var(--tone);display:block;border-radius:20px;height:100%;transition:width .18s}
+.xpBar .xpMeter{background:#4f5282}
+.xpBar .xpMeter i{background:#b0b6ff}
+.xpPhases{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:clamp(15px,1.45vw,25px)}
+.xpPhase{min-width:0}
+.xpPhase h2{display:flex;align-items:center;color:var(--tone);gap:9px;font:700 clamp(16px,1.35vw,20px) var(--display);letter-spacing:-.55px;padding:0 2px 12px}
+.xpPhase h2 svg:last-child{margin-left:auto}
+.xpFilm{display:block;overflow:hidden;position:relative;isolation:isolate;border-radius:11px;width:100%;aspect-ratio:2.3;background:#282b50}
+.xpFilm img{display:block;width:100%;height:100%;object-fit:cover;transition:transform .25s ease}
+.xpFilm:hover img{transform:scale(1.04)}
+.xpFilm span{position:absolute;bottom:9px;left:9px;display:inline-flex;align-items:center;gap:6px;border-radius:6px;background:#101327df;color:white;padding:5px 7px;font:600 11px/1 var(--mono)}
+.xpFilm span svg,.xpTime svg,.xpTable time svg,.xpReplay svg{fill:currentColor}
+.xpPhase ol,.xpTree ol{list-style:none;padding:0;margin:10px 0 0}
+.xpPhase li{position:relative;isolation:isolate}
+.xpPhase li:not(:last-child):before{content:"";position:absolute;top:28px;bottom:-30px;left:22px;width:2px;background:var(--line);z-index:-1}
+.xpNode{display:grid;grid-template-columns:31px 1fr auto;align-items:flex-start;padding:13px 6px 13px 7px;width:100%;gap:10px;border-radius:10px;min-height:99px}
+.xpNum{display:inline-grid;place-items:center;width:31px;height:31px;border-radius:50%;background:var(--wash);color:var(--tone);font:650 12px var(--mono);flex-shrink:0}
+.xpNode.xpNext .xpNum,.xpRailLink[aria-current] .xpNum{background:var(--tone);color:white}
+.xp .xpDone,.xp .xpRailLink[aria-current] .xpDone{background:#18735f;color:white}
+.xpNode b{display:block;letter-spacing:-.33px;line-height:1.3;font-size:15px;margin-top:4px}
+.xpNode small{display:block;margin-top:5px;line-height:1.42;font-size:13px}
+.xpFraction{font-size:11.5px;font-variant-numeric:tabular-nums;white-space:nowrap;line-height:29px;color:var(--sub)}
+.xpNode:hover,.xpRailLink:hover,.xpRailLink[aria-current],.xpPath button:hover{color:var(--tone);background:var(--wash)}
+.xpNext b,.xpNext .xpFraction{color:var(--tone)}
+.xpNode:hover .xpNum{box-shadow:0 0 0 1px var(--tone)}
+.xpLoop{border-block:1px solid var(--line);padding:16px 4px;gap:12px 25px;flex-wrap:wrap;font-size:13px;margin-top:16px}
+.xpLoop>svg{color:var(--blue);margin-right:-14px}
+.xpLoop button,.xpBack,.xpExport,.xpSwitch button:hover,.xpTreeHead button{color:var(--blue);font-weight:600;font-size:13px;gap:5px}
+.xpLoop button:hover,.xpBack:hover,.xpExport:hover,.xpTreeHead button:hover{text-decoration:underline}
+.xpReplay{margin-left:auto}
+.xp footer{font-size:12.5px;color:var(--sub);margin-top:16px}
+.xpDetail{max-width:1530px;display:grid;grid-template-columns:235px minmax(0,1fr);align-items:start;gap:clamp(24px,3vw,48px);padding:0 clamp(24px,3vw,48px) 55px 16px}
+.xpRail{position:sticky;top:0;max-height:calc(100vh - var(--head));overflow:auto;padding:25px 12px 28px 4px;border-right:1px solid var(--line);scrollbar-width:thin}
+.xpRail .xpBack{margin-inline:8px}
+.xpRailMeter{margin:6px 9px 0}
+.xpRailMeter small{font-size:12px;font-variant-numeric:tabular-nums}
+.xpProjectName{font-size:15px;font-weight:670;letter-spacing:-.35px;overflow-wrap:anywhere;margin:16px 8px 0}
+.xpRail h3{font-size:10.5px;color:var(--sub);margin:20px 8px 4px;letter-spacing:1.1px}
+.xpRailLink{display:flex;width:100%;justify-content:flex-start;padding:7px;border-radius:8px;gap:9px;font-size:13px;font-weight:530;letter-spacing:-.16px;color:var(--slate)}
+.xpRailLink .xpNum{width:24px;height:24px;font-size:10.5px}
+.xpRailLink[aria-current]{font-weight:670}
+.xpBody{padding-top:28px;min-width:0}
+.xpSubhead .xpBack{display:none}
+.xpExport{margin-left:auto}
+.xpIntro{display:flex;align-items:center;gap:28px;margin-top:22px}
+.xpIntro h1{margin:0 0 8px}
+.xpIntro p{font-size:15px;max-width:75ch}
+.xpOutput{font-size:13px;font-weight:620;color:var(--tone);margin-top:13px;gap:7px}
+.xpCover{width:clamp(170px,20vw,285px);aspect-ratio:1.78;flex-shrink:0}
+.xpProgress{margin:22px 0 14px;font-size:13px;font-weight:550;color:var(--slate);white-space:nowrap;font-variant-numeric:tabular-nums}
+.xpPath{flex-wrap:wrap;color:#83899b;border-bottom:1px solid var(--line);padding-bottom:18px;gap:5px}
+.xpPath button{border-radius:7px;padding:6px 9px;font-size:13px;font-weight:600;color:var(--tone);background:var(--wash)}
+.xpPath button:hover{text-decoration:underline}
+.xpGroup{scroll-margin-top:14px;border-bottom:1px solid var(--line);padding:28px 0;}
+.xpGHead h2{display:flex;align-items:center;gap:10px;font:700 22px/1.27 var(--display);letter-spacing:-.75px}
+.xpGHead h2 span{font:550 12px/1.4 var(--mono);letter-spacing:0;color:var(--sub)}
+.xpWhen{margin-bottom:6px;letter-spacing:.3px;text-transform:none;font-size:12px}
+.xpOff{padding:21px 0}
+.xpOff h2{font-size:18px;color:var(--slate)}
+.xpOpt{display:flex;align-items:center;flex-shrink:0;font-size:13px;cursor:pointer;color:var(--slate);font-weight:580}
+.xpOpt span{margin-left:4px}
+.xpOpt input{width:17px;height:17px;margin:0 8px 0 0;accent-color:var(--tone)}
+.xpWork{display:grid;grid-template-columns:minmax(0,1fr) clamp(230px,20vw,295px);gap:clamp(24px,3vw,46px);align-items:start;margin-top:19px}
+.xpTasks{min-width:0}
+.xpTask+.xpTask{margin-top:24px}
+.xpTask>label{display:flex;align-items:flex-start;gap:11px;cursor:pointer;font-weight:650;letter-spacing:-.28px;font-size:16px;line-height:1.4}
+.xpTask input{margin:1px 0 0;flex-shrink:0;width:19px;height:19px;accent-color:#18735f;cursor:pointer}
+.xpTask input:checked+span{color:#126957}
+.xpEvidence{padding-left:30px;margin-top:5px}
+.xpEvidence p,.xpBranch p{font-size:14px;line-height:1.58;margin-bottom:8px}
+.xpSources{display:flex;flex-direction:column;align-items:stretch;gap:1px}
+.xpSource,.xpFile{display:flex;justify-content:flex-start;gap:8px;font-size:12.5px;line-height:1.36;padding:5px 6px;border-radius:6px;margin-left:-6px;min-width:0;color:var(--slate)}
+.xpTime,.xpTable time{display:flex;align-items:center;gap:5px;flex-shrink:0;font:600 11.8px var(--mono);color:var(--blue)}
+.xpFrom{flex-shrink:0;color:#116956;font-size:11.8px;font-weight:620}
+.xpCourse0{color:#4547c3}.xpCourse2{color:#7735a7}
+.xpLessonName{overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
+.xpLessonName>span{color:var(--sub)}
+.xpFile{gap:7px;align-self:flex-start;overflow-wrap:anywhere}
+.xpFile b{white-space:nowrap;font-size:11.5px;color:#884707}
+.xpSource:hover,.xpFile:hover,.xpTable button:hover{background:var(--hi);color:#272aa1}
+.xpNote{position:sticky;top:18px;background:#f7f8fb;padding:17px 17px 13px;border-radius:13px;display:flex;flex-direction:column;gap:9px;color:var(--slate)}
+.xpNote b{display:flex;gap:7px;align-items:center;font-size:14px;color:var(--ink)}
+.xpNote>span{font-size:13px;line-height:1.43}
+.xpNote textarea,.xpDialog input[name=title]{width:100%;background:white;border:1px solid #dfe1ea;border-radius:8px;color:var(--ink);padding:10px 11px;font:14px/1.5 -apple-system,BlinkMacSystemFont,sans-serif;resize:vertical;min-height:95px}
+.xpNote small{font-size:11.5px}
+.xpEnd{margin-top:24px}
+.xpInvitation{margin:15px 0}
+
+.xpTable,.xpTree{margin-top:21px;border:1px solid var(--line);border-radius:13px;overflow:hidden}
+.xpTable h4,.xpTreeHead{padding:13px 16px;background:var(--wash);color:var(--tone);font-size:14px;font-weight:670}
+.xpTable button{display:grid;width:100%;grid-template-columns:1.1fr 1.1fr 15px 1.5fr auto;align-items:center;gap:10px;border-top:1px solid var(--line);padding:12px 14px;font-size:12.5px;line-height:1.4;color:var(--slate)}
+.xpTable button b{color:var(--ink)}
+.xpTree{margin:0 0 25px}
+.xpTreeHead button{margin-left:auto;color:var(--tone)}
+.xpTree ol{margin:14px 18px 0;padding-left:13px;border-left:2px solid #edcca8}
+.xpTree li{position:relative}
+.xpTree li:before{content:"";position:absolute;top:15px;left:-18px;border-radius:50%;width:8px;height:8px;background:var(--tone)}
+.xpTree ol button{justify-content:space-between;font-size:13px;width:100%;padding:9px 4px;gap:8px;color:var(--slate)}
+.xpTree ol button:hover{color:var(--tone);text-decoration:underline}
+.xpTree ol b{color:var(--tone);gap:5px;font-size:12px}
+.xpBranch{padding:18px;scroll-margin:24px;outline:none}
+.xpBranch h3{margin:3px 0 9px;font-size:18px}
+.xpBranch .xpSources{margin-bottom:14px}
+.xpChoices{flex-wrap:wrap;gap:8px}
+.xpChoices .btn{color:var(--tone);padding:9px 12px}
+.xpChoices .btn:hover{background:var(--wash);border-color:var(--tone)}
+.xpOutcome{background:#fffbf4;margin-top:12px}
+.xpDialog{max-width:min(95vw,455px)}
+#xpName{display:flex;flex-direction:column;gap:14px;font-weight:600;font-size:14px;padding:6px 0 0}
+.xpDialog input[name=title]{display:block;min-height:0;margin-top:8px}
+.xpDialog .xpClone{font-weight:500;overflow-wrap:anywhere}
+.xpDialog p{font-size:13px;font-weight:400}
+.xpDialog .btn{align-self:flex-end}
+@media(max-width:1260px){
+ #top nav{gap:16px;margin-left:10px}
+ #top nav button{font-size:13px;gap:6px}
+ .xp{padding-inline:24px}
+ .xpDetail{grid-template-columns:209px minmax(0,1fr);padding-left:8px;gap:22px}
+ .xpWork{grid-template-columns:minmax(0,1fr) 227px;gap:20px}
+ .xpRailLink{font-size:12.5px;gap:7px}
+ .xpNode{padding-inline:4px;gap:6px;min-height:105px}
+ .xpPhase li:not(:last-child):before{left:19px}
+ .xpNode b{font-size:14.5px}
+ .xpNode small{font-size:12.5px}
+ .xpSummary{gap:26px}
+ .xpNote{padding:14px}
+}
+@media(max-width:1130px){
+ #top nav button svg{display:none}
+ .xpPhases{gap:14px}
+ .xpNode{grid-template-columns:29px minmax(0,1fr);position:relative}
+ .xpNode b{font-size:14px;min-height:27px}
+ .xpFraction{position:absolute;top:47px;left:3px;width:33px;justify-content:center;line-height:17px;background:white;border-radius:5px}
+ .xpNode:hover .xpFraction{background:var(--wash)}
+ .xpRail{display:none}
+ .xpDetail{display:block;max-width:1050px;padding-left:24px}
+ .xpSubhead .xpBack{display:inline-flex;margin-right:12px}
+ .xpWork{grid-template-columns:minmax(0,1fr) 245px}
+}
+@media(max-width:970px){
+ .xpPhases{grid-template-columns:repeat(2,minmax(0,1fr));gap:22px 28px}
+ .xpNode{grid-template-columns:31px 1fr auto;min-height:74px;gap:12px;padding-block:10px}
+ .xpNode b{min-height:0;font-size:15px}
+ .xpFraction{position:static;line-height:28px}
+ .xpLoop{gap:12px 17px}
+ .xpLoop>svg{margin-right:-8px}
+ .xpReplay{margin-left:0}
+ .xpSummary{display:grid;grid-template-columns:minmax(0,1fr) auto;gap:17px 40px}
+ .xpSummaryText{grid-column:1/-1}
+ .xpBar{max-width:335px}
+ .xpWork{grid-template-columns:minmax(0,1fr) 216px}
+ .xpSwitch select{max-width:134px}
+}
+@media(max-width:830px){
+ .xp{padding-inline:20px}
+ .xpWork{display:block}
+ .xpNote{margin-top:18px;position:static}
+ .xpNote textarea{height:105px}
+ .xpEnd .btn{white-space:normal}
+ #top nav{gap:12px}
+ .xpTools{width:100%}
+ .xpSwitch{flex:1;min-width:0}
+ .xpSwitch select{width:100%;max-width:100%;min-width:0}
+}
+@media(max-width:725px) and (min-width:681px){
+ .wordmark span{display:none}
+}
+@media(max-width:680px){
+ #top nav{gap:5px;margin:0}
+ #top nav button{font-size:clamp(10.5px,3vw,12px);letter-spacing:-.32px}
+ .xp{padding-inline:15px}
+ .xpPhases{grid-template-columns:1fr;gap:15px}
+ .xpPhase h2{font-size:18px}
+ .xpPhase h2 svg:last-child{transform:rotate(90deg)}
+ .xpOverview{padding-top:20px}
+ .xpSummary{gap:12px;padding:18px;margin:16px 0 24px}
+ .xpSummary p,.xpIntro p{font-size:13.5px}
+ .xpSummaryText b{font-size:16px}
+ .xpSummary .btn.primary{min-width:0;padding:11px 13px}
+ .xpBar{min-width:0;gap:2px}
+ .xpBar b{font-size:16px}.xpBar b span{font-size:12px}
+ .xpHead{gap:13px}
+ .xpTools{display:grid;grid-template-columns:minmax(0,1fr) auto auto;gap:5px}
+ .xpTools .btn,.xpEnd .btn{font-size:12px;padding:9px;gap:5px}
+ .xpSwitch{height:36px;padding-inline:7px;gap:2px}
+ .xpSwitch select{font-size:12px}
+ .xpSwitch>svg,.xpTools .btn svg,.xpExport svg{display:none}
+ .xpSubhead{gap:6px}
+ .xpSubhead .xpBack{margin-right:0}
+ .xpSubhead .xpKicker{font-size:10px;letter-spacing:.1px;text-align:center}
+ .xpSubhead button{font-size:12px;flex-shrink:0}
+ .xpBody{padding-top:17px}
+ .xpIntro{display:block;margin-top:17px}
+ .xpIntro .xpCover{width:100%;margin-top:14px;aspect-ratio:2.5}
+ .xpProgress{margin-top:14px;font-size:12px}
+ .xpPath{gap:6px}.xpPath button{font-size:12px;padding:5px 6px}
+ .xpGroup{padding:21px 0}
+ .xpGHead h2{font-size:19px}
+ .xpOff h2{font-size:16px}
+ .xpOpt span{display:none}
+ .xpTask>label{font-size:15px}
+ .xpSource{display:grid;grid-template-columns:auto 1fr;gap:4px 10px}
+ .xpLessonName{grid-column:1/-1;white-space:normal;overflow-wrap:anywhere}
+ .xpLessonName span{display:none}
+ .xpFile{font-size:12px;align-items:flex-start;flex-wrap:wrap;line-height:1.4}
+ .xpTask+.xpTask{margin-top:18px}
+ .xpTable button{grid-template-columns:minmax(0,1fr) 15px minmax(0,1fr);padding:10px;gap:5px 8px}
+ .xpTable button b{grid-column:1/3;grid-row:1}
+ .xpTable button time{grid-column:3/4;grid-row:1;justify-self:end}
+ .xpTable button span,.xpTable button>svg{grid-row:2}
+ .xpTree ol button{flex-wrap:wrap}
+ .xpTreeHead{gap:7px;font-size:12px}
+ .xpTreeHead button{font-size:12px}
+ .xpLoop b{flex:1 1 80%}
+ .xpEnd .btn:first-child{flex-shrink:0}
+ .xpEnd .btn{padding:9px 8px}
+ .xpEvidence{padding-left:29px}
+}
+@media(prefers-reduced-motion:reduce){.xpMeter i,.xpFilm img{transition:none}}
+
+.xpExtra{margin:22px 0}
+.xpExtra summary{font-weight:650;color:var(--slate);font-size:14px;padding:10px 0;display:flex;gap:6px;align-items:center;cursor:pointer;list-style:none}
+.xpExtra summary::-webkit-details-marker{display:none}
+.xpExtra summary:hover,.xpExtra details[open]>summary{color:var(--blue)}
+.xpExtra details[open]>summary svg{transform:rotate(90deg)}
+.xpExtra details details{padding-left:20px;scroll-margin-top:18px}
+.xpExtra details details summary{font-size:13px}
+.xpExtra .xpSource{text-align:left;padding-left:22px;max-width:100%}
+.xpInPlan{display:flex;align-items:center;flex-wrap:wrap;gap:8px 18px;font-size:13px;color:var(--slate);margin-block:22px}
+.xpInPlan b{display:inline-flex;align-items:center;gap:7px}
+.xpInPlan button{color:var(--blue);font-weight:570;gap:3px}
+.xpInPlan button:hover{text-decoration:underline}
+@media(max-width:680px){.xpExtra .xpSource{padding-left:8px}}
+

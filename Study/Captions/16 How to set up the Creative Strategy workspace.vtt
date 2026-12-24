@@ -1,0 +1,1468 @@
+WEBVTT
+
+00:00:00.000 --> 00:00:02.597
+Okay, in this video I&#x27;m going to show you how to set up
+
+00:00:02.597 --> 00:00:05.380
+your creative strategy workspace inside Visual Studio Code.
+
+00:00:06.160 --> 00:00:11.860
+And before I get into any of this, I want to say don&#x27;t be scared of Visual Studio Code.
+
+00:00:12.000 --> 00:00:14.400
+I know it might seem a bit daunting at first.
+
+00:00:14.480 --> 00:00:18.520
+It might seem like you opened a, I don&#x27;t know, airplane cockpit.
+
+00:00:19.120 --> 00:00:20.480
+It&#x27;s going to be a bit confusing.
+
+00:00:20.680 --> 00:00:25.780
+It&#x27;s going to take maybe a day or two for you to get used to using AI inside Visual Studio Code.
+
+00:00:25.780 --> 00:00:28.787
+But once you get over that kind of awkward phase and once you
+
+00:00:28.787 --> 00:00:31.600
+figure out how things work, it&#x27;s going to be very smooth.
+
+00:00:31.660 --> 00:00:32.580
+It&#x27;s going to be very easy.
+
+00:00:32.920 --> 00:00:37.360
+I personally never wrote a line of code before in my life.
+
+00:00:37.480 --> 00:00:41.560
+So if I was able to get used to it, then I&#x27;m pretty sure that you will too.
+
+00:00:41.880 --> 00:00:45.292
+So the first step that you need to do is basically download
+
+00:00:45.292 --> 00:00:48.420
+the zip file that is in the description of this video.
+
+00:00:48.620 --> 00:00:50.420
+That is your creative strategy workspace.
+
+00:00:50.420 --> 00:00:53.916
+And when you download it, make sure that you basically unzip it and
+
+00:00:53.916 --> 00:00:57.360
+store it somewhere on your machine so that it&#x27;s easily accessible.
+
+00:00:57.660 --> 00:01:00.780
+So I basically unzipped it into my documents folder.
+
+00:01:01.240 --> 00:01:04.000
+And then I also saved it here on the left in my finder
+
+00:01:04.000 --> 00:01:06.560
+so that I can just like easily access it whenever.
+
+00:01:07.460 --> 00:01:10.764
+So just make sure that you kind of know where it is because obviously it&#x27;s
+
+00:01:10.764 --> 00:01:14.200
+going to be very important because that&#x27;s where the entire workspace will be.
+
+00:01:14.340 --> 00:01:17.760
+The second thing that you need to do is you need to download Visual Studio Code.
+
+00:01:18.020 --> 00:01:21.100
+You will have a link to do that down in the description as well.
+
+00:01:21.340 --> 00:01:25.460
+And when you download it and when you install, I think you might need to log in with GitHub.
+
+00:01:25.880 --> 00:01:29.780
+But when you do that, this is something that you should see or something similar.
+
+00:01:30.660 --> 00:01:35.262
+And the first thing that you want to do is you want to go here, top left to the
+
+00:01:35.262 --> 00:01:39.980
+file explorer, hit open folder, and then choose the folder that is just unzipped.
+
+00:01:39.980 --> 00:01:42.895
+So like the folder that you downloaded, choose that,
+
+00:01:42.895 --> 00:01:46.140
+click open, and then this is going to open your workspace.
+
+00:01:47.300 --> 00:01:50.580
+Again, please don&#x27;t feel, you know, scared of this.
+
+00:01:50.960 --> 00:01:52.560
+It&#x27;s very easy to get used to.
+
+00:01:52.780 --> 00:01:58.180
+The next thing that you need to do is, as you can see here on the left, here I have a Claude icon.
+
+00:01:58.480 --> 00:02:02.580
+If you do not have that, that means that you need to install Claude Code extension.
+
+00:02:02.980 --> 00:02:07.540
+So you just go here to extensions, you search for Claude Code for VS Code.
+
+00:02:07.860 --> 00:02:13.400
+And then the next step, I think what you&#x27;ll need to do is log in with your Claude subscription.
+
+00:02:13.660 --> 00:02:15.220
+So this will just take you to the browser.
+
+00:02:15.640 --> 00:02:21.020
+You just log in and authenticate with your Claude subscription, and then you should be good to go.
+
+00:02:21.740 --> 00:02:27.820
+And then what I also like to do is you can go here, top right, to this kind of customized layout icon.
+
+00:02:28.060 --> 00:02:33.440
+And then I like to have center layout, and then you basically can do this here.
+
+00:02:33.600 --> 00:02:37.264
+So you can kind of, you know, align so that it&#x27;s, you know, easier to read for
+
+00:02:37.264 --> 00:02:41.020
+you basically what&#x27;s happening, because like it&#x27;s going to be like a bit narrow.
+
+00:02:41.520 --> 00:02:43.100
+Just this is just like a personal preference.
+
+00:02:43.500 --> 00:02:47.620
+And by the way, you will notice that, you know, this is how like my Claude looks like.
+
+00:02:47.620 --> 00:02:51.140
+If you want to like change a theme, because this is the first thing that I did.
+
+00:02:51.340 --> 00:02:56.220
+You can go here to settings, and then you have themes, and then you can choose color theme.
+
+00:02:56.880 --> 00:02:58.320
+So this is the one that I&#x27;m using.
+
+00:02:58.560 --> 00:03:01.440
+You can also like search extensions here for different themes.
+
+00:03:01.820 --> 00:03:02.720
+So I use this one.
+
+00:03:02.900 --> 00:03:07.620
+And then you can also go here, themes, file icon theme.
+
+00:03:07.840 --> 00:03:09.340
+And then I use this one.
+
+00:03:09.460 --> 00:03:11.720
+And then this is how my folders here look like.
+
+00:03:11.780 --> 00:03:12.820
+That&#x27;s why they look like folders.
+
+00:03:12.820 --> 00:03:14.200
+For you, it&#x27;s probably going to be different.
+
+00:03:14.960 --> 00:03:16.720
+But this was just like super nice for me.
+
+00:03:17.140 --> 00:03:20.240
+And then the next thing that you do is you basically just type in start.
+
+00:03:21.160 --> 00:03:25.320
+And this will kick off the onboarding within your workspace.
+
+00:03:25.980 --> 00:03:27.700
+Holes and all Claude replied to me, welcome.
+
+00:03:27.880 --> 00:03:29.120
+This is your creative strategy workspace.
+
+00:03:29.700 --> 00:03:34.160
+It&#x27;s where you will research brands, come up with ideas, write scripts and copy,
+
+00:03:34.240 --> 00:03:35.600
+and learn from every ad you run.
+
+00:03:36.060 --> 00:03:37.880
+Before we touch anything, here&#x27;s the whole onboarding.
+
+00:03:38.220 --> 00:03:41.040
+So it shows you like all the phases that you&#x27;ll go through this onboarding.
+
+00:03:41.100 --> 00:03:44.420
+And this process is probably going to take like maybe an hour or so.
+
+00:03:45.120 --> 00:03:46.460
+So the first phase is interview.
+
+00:03:46.760 --> 00:03:49.200
+It&#x27;s going to ask you questions about you.
+
+00:03:49.440 --> 00:03:53.040
+And then, you know, you just answer them so that it has context about you personally.
+
+00:03:53.960 --> 00:03:55.180
+Then it&#x27;s going to write it in.
+
+00:03:55.300 --> 00:03:56.680
+So this is what I was talking about.
+
+00:03:56.680 --> 00:04:00.380
+You know, Claude can just like store all of this information for you and kind of write
+
+00:04:00.380 --> 00:04:03.980
+all of this in and keep all the files updated and stuff like that.
+
+00:04:04.760 --> 00:04:06.880
+Then it&#x27;s going to basically walk you through.
+
+00:04:08.100 --> 00:04:12.420
+Then it&#x27;s basically going to walk you through multiple steps where you install all the tools
+
+00:04:12.420 --> 00:04:14.880
+that you need to, you know, do creative strategy.
+
+00:04:15.240 --> 00:04:16.700
+Like, you know, generating images.
+
+00:04:17.000 --> 00:04:18.520
+Like, I don&#x27;t know, watching videos.
+
+00:04:18.860 --> 00:04:24.180
+Like connecting your Google workspace so that it can generate like Google documents for you
+
+00:04:24.180 --> 00:04:24.840
+and stuff like that.
+
+00:04:24.960 --> 00:04:28.740
+So you&#x27;ll just like need to install a bunch of things so that they can run properly.
+
+00:04:29.620 --> 00:04:31.560
+And then phase four is the handoff.
+
+00:04:31.640 --> 00:04:33.380
+So it&#x27;s going to kind of explain you the next steps.
+
+00:04:33.500 --> 00:04:36.560
+And then you will basically onboard your first brand.
+
+00:04:36.820 --> 00:04:41.420
+So now I&#x27;m just going to quickly walk through all of these until we get to the onboarding of
+
+00:04:41.420 --> 00:04:41.940
+the first brand.
+
+00:04:42.220 --> 00:04:46.640
+And by the way, before I forget, so here you can see that these are all the folders within
+
+00:04:46.640 --> 00:04:48.480
+the creative strategy workspace folder.
+
+00:04:48.620 --> 00:04:54.200
+So if I open that folder, you&#x27;ll see that, you know, for example, resources like this is
+
+00:04:54.200 --> 00:04:55.020
+all inside.
+
+00:04:55.460 --> 00:05:00.480
+So this is basically the exact same thing as here, but you can just preview your finder
+
+00:05:00.480 --> 00:05:06.840
+from here, you know, but like these files and like these documents here are on your machine
+
+00:05:06.840 --> 00:05:09.340
+and they&#x27;re stored on your computer essentially.
+
+00:05:09.560 --> 00:05:11.020
+So that&#x27;s how that works.
+
+00:05:11.020 --> 00:05:14.800
+If you&#x27;re completely new to this and if you don&#x27;t know what&#x27;s happening, that&#x27;s how that
+
+00:05:14.800 --> 00:05:15.020
+works.
+
+00:05:15.280 --> 00:05:19.000
+So for example, now we will go through this onboarding and I&#x27;ll go through this interview
+
+00:05:19.000 --> 00:05:22.740
+and then Claude will create a document here somewhere that&#x27;s called about me.
+
+00:05:22.920 --> 00:05:26.440
+And this will just be stored context about me essentially.
+
+00:05:26.840 --> 00:05:29.960
+And basically these documents are always in .md.
+
+00:05:30.320 --> 00:05:35.980
+And when you open, for example, manifesto.md, it&#x27;s going to look like code essentially.
+
+00:05:36.820 --> 00:05:41.300
+But if you don&#x27;t like, you know, reading in this format, which I don&#x27;t, you can just click
+
+00:05:41.300 --> 00:05:47.440
+this button right here and then you can, you know, you can preview the document like any
+
+00:05:47.440 --> 00:05:52.000
+document, you know, like nicely here so that you can see what&#x27;s going on essentially.
+
+00:05:52.220 --> 00:05:55.660
+And then you can just like, you know, close documents, but that&#x27;s how you can, you know,
+
+00:05:55.660 --> 00:05:59.980
+like open documents and kind of preview what is within your workspace.
+
+00:06:00.540 --> 00:06:05.800
+And the reason why these are in .md format is because this is just the fastest and like
+
+00:06:05.800 --> 00:06:10.640
+the lightest format for AI to work with and to, you know, just kind of read because it&#x27;s code.
+
+00:06:10.940 --> 00:06:15.220
+So whenever, for example, you want to share a PDF with, you know, your workspace or something,
+
+00:06:15.620 --> 00:06:20.120
+make sure that you just ask Claude to convert it to markdown because then, you know, it&#x27;s just
+
+00:06:20.120 --> 00:06:23.300
+going to be like very light and it&#x27;s not going to use a lot of usage essentially.
+
+00:06:23.700 --> 00:06:27.880
+So now I&#x27;ll just quickly go through this interview process myself and then we can move to phase two.
+
+00:06:28.220 --> 00:06:28.400
+Okay.
+
+00:06:28.460 --> 00:06:30.340
+So basically now I went through the interview.
+
+00:06:30.460 --> 00:06:31.480
+It was just like super quick.
+
+00:06:31.820 --> 00:06:33.920
+I wasn&#x27;t giving like a lot of information.
+
+00:06:34.700 --> 00:06:36.400
+So now I have the interview done.
+
+00:06:36.580 --> 00:06:39.840
+And then as you can see in phase two, what Claude is going to do, it&#x27;s actually going to
+
+00:06:39.840 --> 00:06:40.800
+write all of this in.
+
+00:06:41.000 --> 00:06:43.340
+So, you know, it just kind of tells me what it&#x27;s going to do.
+
+00:06:43.480 --> 00:06:45.380
+Call, ready for me to write it.
+
+00:06:45.660 --> 00:06:46.620
+You know, I&#x27;m just going to say cook.
+
+00:06:47.640 --> 00:06:51.660
+And now you&#x27;re going to see Claude is actually going to like store all the information that
+
+00:06:51.660 --> 00:06:56.200
+I gave it in the onboarding in the about me markdown file.
+
+00:06:56.300 --> 00:06:58.160
+So you can see like here now it appeared here.
+
+00:06:59.100 --> 00:07:03.240
+And then, you know, that&#x27;s just going to be stored information and memory for, you know,
+
+00:07:03.440 --> 00:07:04.680
+anything else in this workspace.
+
+00:07:05.100 --> 00:07:06.900
+This is, you know, step one and two now done.
+
+00:07:07.340 --> 00:07:07.640
+Perfect.
+
+00:07:07.920 --> 00:07:09.360
+And then next phase three is tools.
+
+00:07:09.860 --> 00:07:14.560
+I already have all of the tools connected in my, in my Visual Studio code.
+
+00:07:14.660 --> 00:07:19.300
+So I don&#x27;t need to do this, but, but this step for you will look like Claude will just be
+
+00:07:19.300 --> 00:07:21.780
+giving you a bunch of things that you need to install.
+
+00:07:22.320 --> 00:07:27.240
+And it&#x27;ll tell you why it needs to install it and show you all the steps on how to install
+
+00:07:27.240 --> 00:07:27.400
+it.
+
+00:07:27.480 --> 00:07:31.300
+So, you know, just like make sure that you actually do everything that it asks for, because
+
+00:07:31.300 --> 00:07:33.500
+then it&#x27;ll have the full capability.
+
+00:07:33.680 --> 00:07:38.460
+So think of this step as basically, you know, now you have the like VS code.
+
+00:07:38.660 --> 00:07:38.840
+Cool.
+
+00:07:38.960 --> 00:07:43.340
+You have the Claude here and now you just need to give a bunch of hands to your Claude
+
+00:07:43.340 --> 00:07:44.340
+so that it can do things.
+
+00:07:44.340 --> 00:07:49.520
+You know, you need to give it, for example, you know, like these, let me read Reddit and
+
+00:07:49.520 --> 00:07:54.780
+review size, the blog spots, pull Instagram, TikTok, and X comments, watch ads, build statics
+
+00:07:54.780 --> 00:07:55.460
+into your Figma.
+
+00:07:55.720 --> 00:08:00.240
+So like, you know, just like giving hands to the harness so that it can actually do things
+
+00:08:00.240 --> 00:08:00.640
+for you.
+
+00:08:00.640 --> 00:08:03.520
+But you know, like you need to install a bunch of plugins to be able to do that.
+
+00:08:03.520 --> 00:08:05.940
+So this is what you will do next.
+
+00:08:06.020 --> 00:08:08.800
+Obviously, I&#x27;ll just now skip this phase because I already did it.
+
+00:08:09.200 --> 00:08:09.480
+Okay.
+
+00:08:09.480 --> 00:08:13.840
+So now let&#x27;s say I installed all of my, all of my tools and here you can see the phase
+
+00:08:13.840 --> 00:08:14.840
+four is handoff.
+
+00:08:14.960 --> 00:08:18.040
+It gives you an overview of some of the most important documents.
+
+00:08:18.200 --> 00:08:22.200
+This is what I showed in the overview video of the, of the workspace.
+
+00:08:22.200 --> 00:08:27.200
+So here you have Claude.md, you know, this is the most important document that kind of opens
+
+00:08:27.200 --> 00:08:29.180
+with every single session that you open.
+
+00:08:29.440 --> 00:08:31.740
+So, you know, here you can see that.
+
+00:08:32.140 --> 00:08:32.440
+Cool.
+
+00:08:33.460 --> 00:08:34.920
+It also has manifesto.
+
+00:08:35.120 --> 00:08:38.660
+So how to use this workspace, you know, why is it built this way?
+
+00:08:39.060 --> 00:08:42.400
+How you should, you know, use it as a marketer and stuff like that.
+
+00:08:42.780 --> 00:08:46.560
+So just kind of, you know, shows you what the workspace is and how it&#x27;s built.
+
+00:08:46.760 --> 00:08:50.700
+So that is, you know, the phase four and how the handoff looks like.
+
+00:08:51.360 --> 00:08:55.240
+And, you know, now it says any questions on the layout or onto part two.
+
+00:08:55.620 --> 00:08:57.780
+And, you know, this is, this is a great thing.
+
+00:08:57.780 --> 00:09:02.000
+Like if you are not sure about anything or if you&#x27;re not sure about how anything works,
+
+00:09:02.000 --> 00:09:03.440
+you can literally just ask it.
+
+00:09:04.000 --> 00:09:04.300
+Okay.
+
+00:09:04.300 --> 00:09:07.740
+And it&#x27;s going to basically give you a very, very accurate answer.
+
+00:09:07.920 --> 00:09:08.060
+Okay.
+
+00:09:08.180 --> 00:09:12.440
+So, you know, before you like, maybe if you&#x27;re stuck with like any of this or you don&#x27;t know
+
+00:09:12.440 --> 00:09:16.600
+how to do something, literally just ask Claude Code and it&#x27;s going to help you essentially.
+
+00:09:17.220 --> 00:09:19.100
+But now let&#x27;s continue.
+
+00:09:19.660 --> 00:09:21.920
+So everything happens inside a brand folder.
+
+00:09:22.360 --> 00:09:25.100
+So the loop looks like you onboard a new brand.
+
+00:09:25.620 --> 00:09:27.680
+So this is what we&#x27;re going to do next.
+
+00:09:27.900 --> 00:09:29.220
+We&#x27;re going to onboard a new brand.
+
+00:09:29.600 --> 00:09:34.360
+Then the next step is immediately doing market research for that brand and doing document.
+
+00:09:34.680 --> 00:09:40.500
+Then once that market research is done, then you develop avatars and you develop desires for this brand.
+
+00:09:41.120 --> 00:09:46.100
+And then based on all of that, AI basically creates a growth guide for that specific brand.
+
+00:09:46.280 --> 00:09:48.489
+And then you&#x27;ll see later in this video how that growth
+
+00:09:48.489 --> 00:09:50.620
+guide looks like and how you&#x27;re going to be using it.
+
+00:09:51.040 --> 00:09:54.320
+Then you have idea bank where you store all of the ideas.
+
+00:09:54.460 --> 00:09:55.720
+So this is all inside a growth guide.
+
+00:09:56.020 --> 00:09:57.420
+Then you have concept cards.
+
+00:09:57.580 --> 00:10:00.860
+You have testing, learnings, and then you basically close the feedback loop.
+
+00:10:00.900 --> 00:10:02.980
+And you can do learnings on every single ad.
+
+00:10:03.340 --> 00:10:06.070
+And that is basically the growth guide where you store
+
+00:10:06.070 --> 00:10:08.700
+all of the ideas that you have for a specific brand.
+
+00:10:09.040 --> 00:10:11.100
+And then you just kind of decide what you work on.
+
+00:10:11.240 --> 00:10:16.120
+And you just use it to track all of your progress for every brand essentially.
+
+00:10:16.980 --> 00:10:20.920
+Here it gives you an overview of all of the skills that are available in the workspace.
+
+00:10:21.120 --> 00:10:22.060
+So you have new brand.
+
+00:10:22.400 --> 00:10:25.300
+So this is for whenever you want to add a brand to this workspace.
+
+00:10:25.780 --> 00:10:26.600
+You have brand kit.
+
+00:10:27.040 --> 00:10:31.280
+This is a skill that extracts logo, colors, fonts, product photos.
+
+00:10:32.060 --> 00:10:36.640
+And basically any information about the brand from its website or any resources that you have.
+
+00:10:37.400 --> 00:10:40.480
+But this is also part of a new brand skill.
+
+00:10:41.360 --> 00:10:42.360
+You have market research.
+
+00:10:42.640 --> 00:10:47.160
+So this generates a deep, deep, deep research process.
+
+00:10:47.540 --> 00:10:51.012
+And it generates a 50 to 100 page document with a bunch
+
+00:10:51.012 --> 00:10:54.360
+of research for the brand that you want to do it for.
+
+00:10:55.540 --> 00:10:55.900
+Avatars.
+
+00:10:55.900 --> 00:10:59.500
+So this develops based on all the research that it did.
+
+00:10:59.840 --> 00:11:02.680
+It develops, okay, what are the avatars for this brand now?
+
+00:11:03.320 --> 00:11:04.620
+The same thing for desire.
+
+00:11:04.760 --> 00:11:06.460
+So what are the desires in this market?
+
+00:11:06.880 --> 00:11:07.240
+Growth guide.
+
+00:11:07.340 --> 00:11:08.820
+So this builds the growth guide for you.
+
+00:11:09.160 --> 00:11:10.280
+Then you have video copy.
+
+00:11:10.760 --> 00:11:14.420
+And this basically is a skill that helps you write scripts.
+
+00:11:14.420 --> 00:11:16.560
+And it helps you do copywriting essentially.
+
+00:11:17.000 --> 00:11:17.820
+So that&#x27;s that.
+
+00:11:17.960 --> 00:11:19.660
+Then we have static ad skill.
+
+00:11:19.900 --> 00:11:22.360
+This is a skill that helps you make static ads.
+
+00:11:23.140 --> 00:11:24.380
+Then you have watch video.
+
+00:11:24.380 --> 00:11:26.480
+So Claude can just like, you know, watch a video.
+
+00:11:27.320 --> 00:11:28.160
+Research pulse.
+
+00:11:28.520 --> 00:11:30.960
+This is basically a skill that runs automatically.
+
+00:11:31.140 --> 00:11:33.904
+So once you onboard a brand, this research pulse is
+
+00:11:33.904 --> 00:11:36.880
+going to run at the start of every week to do research.
+
+00:11:36.880 --> 00:11:42.560
+If there are any like recent things happening within the niche that that brand is in.
+
+00:11:42.560 --> 00:11:47.920
+So that it, you know, kind of so that you have, you know, accurate and up-to-date information and data.
+
+00:11:48.320 --> 00:11:49.900
+And like what&#x27;s currently happening.
+
+00:11:50.000 --> 00:11:52.100
+What are some trends that you can hop on and stuff like that.
+
+00:11:52.520 --> 00:11:53.420
+So that was research pulse.
+
+00:11:53.560 --> 00:11:55.560
+And then the next thing is learnings.
+
+00:11:55.560 --> 00:11:59.660
+And this is a skill that helps you close the feedback loop on any ad that you tested.
+
+00:11:59.660 --> 00:12:02.560
+So you basically just type slash learnings.
+
+00:12:02.560 --> 00:12:05.540
+You attach an ad that you want to give to Claude.
+
+00:12:05.680 --> 00:12:07.680
+You provide any data that you have behind it.
+
+00:12:07.680 --> 00:12:10.287
+And then Claude will help you do learnings based on the
+
+00:12:10.287 --> 00:12:12.800
+learnings playbook that we have within the workspace.
+
+00:12:13.240 --> 00:12:15.660
+So these are the skills that you have right now.
+
+00:12:15.840 --> 00:12:18.440
+And obviously you can, you know, add your own skills.
+
+00:12:18.640 --> 00:12:21.000
+You can turn any processes that you need into a skill.
+
+00:12:21.320 --> 00:12:23.500
+And you can just, you know, build on top of these.
+
+00:12:23.580 --> 00:12:27.380
+Essentially you can even improve the skills and stuff like that.
+
+00:12:27.940 --> 00:12:28.420
+All right, cool.
+
+00:12:28.480 --> 00:12:32.000
+And then the next step is basically onboarding a new brand.
+
+00:12:32.000 --> 00:12:36.320
+And to do that, you basically just type in slash new brand.
+
+00:12:37.320 --> 00:12:37.800
+Cool.
+
+00:12:38.200 --> 00:12:42.720
+And then it&#x27;s going to kick off the onboarding by asking you a bunch of questions about the brand.
+
+00:12:42.860 --> 00:12:48.520
+And then the next step in that will be to actually like do market research for that brand.
+
+00:12:48.700 --> 00:12:51.397
+Do the market research document and write all of that and
+
+00:12:51.397 --> 00:12:54.140
+save all of the research that it did within the workspace.
+
+00:12:54.140 --> 00:12:56.980
+I actually already onboarded one brand before.
+
+00:12:57.220 --> 00:13:01.385
+So I&#x27;m just going to skip this step for time purposes because market research skill
+
+00:13:01.385 --> 00:13:05.500
+can actually take sometimes a couple of hours because it really, really goes deep.
+
+00:13:05.760 --> 00:13:08.560
+So don&#x27;t be surprised, you know, if it actually takes a bit longer.
+
+00:13:08.860 --> 00:13:12.320
+Okay, so I basically just copied over the documentation that I had about this brand.
+
+00:13:12.320 --> 00:13:15.860
+And to give you an overview of how you should be onboarding these brands.
+
+00:13:16.720 --> 00:13:20.480
+Phase one, you just give any information that you currently have about this brand.
+
+00:13:20.660 --> 00:13:25.640
+So, you know, for example, if you&#x27;re onboarding the ad bounty brand, you just, you know, can give it
+
+00:13:25.640 --> 00:13:30.572
+link to the brief that you have, like all the links that you have on the brief, like content, like,
+
+00:13:30.572 --> 00:13:35.700
+you know, any reviews, exports, any, any, you know, like links, anything about the brand that you have.
+
+00:13:35.840 --> 00:13:37.460
+Just give it in the first step.
+
+00:13:37.820 --> 00:13:39.420
+And then the Claude is going to organize all of that.
+
+00:13:39.980 --> 00:13:43.785
+Then phase two is Claude is going to build a brand kit based on all of that information
+
+00:13:43.785 --> 00:13:47.200
+so that we can use it when, you know, creating static ads and stuff like that.
+
+00:13:47.460 --> 00:13:50.640
+Then phase three is Claude is going to do market research.
+
+00:13:50.640 --> 00:13:53.640
+And then phase four is this is your step.
+
+00:13:53.700 --> 00:13:55.760
+And this is where you actually have to have to do some stuff.
+
+00:13:55.860 --> 00:13:59.061
+And you basically need to immerse yourself in this market research,
+
+00:13:59.061 --> 00:14:02.120
+which means that you need to actually study the market research.
+
+00:14:02.120 --> 00:14:04.340
+So that means going through the documents.
+
+00:14:04.340 --> 00:14:07.975
+That means maybe turning those documents and turning the market research
+
+00:14:07.975 --> 00:14:11.760
+document into a podcast using Gemini notebook or, you know, something else.
+
+00:14:12.100 --> 00:14:16.320
+But you basically just need to consume and, you know, read about the market research.
+
+00:14:16.760 --> 00:14:22.300
+And then phase five is where you need to develop and come up with avatars based on research.
+
+00:14:22.420 --> 00:14:26.640
+And ideally, you come up with these avatars yourself based on the research that you did.
+
+00:14:27.000 --> 00:14:31.500
+But AI can also recommend you the avatars based on all the research that you compiled.
+
+00:14:31.620 --> 00:14:34.100
+And basically, then you just need to say, okay, I approve these.
+
+00:14:34.220 --> 00:14:34.800
+Let&#x27;s move on.
+
+00:14:35.480 --> 00:14:40.920
+And then you also need to identify what are the mass desires for this brand based on all the research.
+
+00:14:41.000 --> 00:14:43.440
+And again, AI can recommend you these desires.
+
+00:14:43.440 --> 00:14:46.766
+But I would suggest you to also try to, you know, as you&#x27;re doing research
+
+00:14:46.766 --> 00:14:50.004
+and as you&#x27;re kind of reading the research, try to like write down some,
+
+00:14:50.004 --> 00:14:53.020
+you know, top desires that you found and propose them in this step.
+
+00:14:53.480 --> 00:14:55.680
+And phase seven is the last phase of this.
+
+00:14:55.740 --> 00:14:58.715
+And this is where you basically build the growth guide
+
+00:14:58.715 --> 00:15:01.960
+based on all the information that, you know, Claude stored.
+
+00:15:02.220 --> 00:15:07.440
+And as you can see here, it basically, you know, kind of explains you what the growth guide is.
+
+00:15:07.560 --> 00:15:09.480
+And it asks you wanting to start the visual board.
+
+00:15:10.500 --> 00:15:13.820
+And you can just like say, yes, you can start it.
+
+00:15:14.100 --> 00:15:17.140
+And then it&#x27;s going to deploy it on localhost.
+
+00:15:17.420 --> 00:15:22.440
+Then this means that this is basically going to be a website that you can preview on your localhost.
+
+00:15:22.620 --> 00:15:24.700
+So you&#x27;ll see how that looks like right now.
+
+00:15:24.700 --> 00:15:28.420
+And you will see how the growth guide looks like and how you&#x27;re going to be using it.
+
+00:15:28.620 --> 00:15:31.280
+This should automatically open for you in your browser.
+
+00:15:31.880 --> 00:15:35.740
+And this is basically what it means that you can preview the website on a localhost.
+
+00:15:36.260 --> 00:15:40.434
+Eventually, what you can do is you can actually tell Claude to just publish this on some
+
+00:15:40.434 --> 00:15:44.420
+kind of a, you know, random domain so that you can access the website from anywhere.
+
+00:15:44.420 --> 00:15:46.040
+And so that you actually have this online.
+
+00:15:46.200 --> 00:15:48.440
+But localhost is like all you need for now.
+
+00:15:48.800 --> 00:15:52.480
+So now I&#x27;m just going to give you a quick overview of how this growth guide works and what it is.
+
+00:15:52.580 --> 00:15:56.440
+So here on the homepage, you will have a list of all the brands that you onboarded to the workspace.
+
+00:15:56.440 --> 00:15:59.580
+So I onboarded keeps one of the brands on the Bounce program.
+
+00:16:00.220 --> 00:16:03.220
+And essentially, when I click into this here,
+
+00:16:03.220 --> 00:16:07.980
+you will basically see all the information that is within the workspace.
+
+00:16:07.980 --> 00:16:13.460
+So what this growth guide does is it basically just surfaces the information that you have.
+
+00:16:13.520 --> 00:16:17.312
+So if you go to brands and go to keeps, I&#x27;m going to go to research,
+
+00:16:17.312 --> 00:16:20.060
+for example, you will see that marketresearch.md.
+
+00:16:20.060 --> 00:16:24.200
+So the document that it generated as it was doing research is here.
+
+00:16:24.340 --> 00:16:26.760
+You can see that it is pretty, pretty long.
+
+00:16:27.120 --> 00:16:33.340
+So what this growth guide website does, it essentially just surfaces what is within your workspace.
+
+00:16:33.760 --> 00:16:37.575
+So as you can see, if I go to marketresearch and I go to full research,
+
+00:16:37.575 --> 00:16:40.860
+this is the exact same document that is within the workspace.
+
+00:16:41.180 --> 00:16:41.380
+Okay.
+
+00:16:41.480 --> 00:16:46.420
+And it is the same with every single, you know, documented piece of information.
+
+00:16:46.780 --> 00:16:50.160
+So everything that you can see here is actually within your workspace.
+
+00:16:50.320 --> 00:16:55.460
+So the same goes with avatars, desires, learnings, and everything else, essentially.
+
+00:16:55.500 --> 00:16:56.620
+So that is the home tab.
+
+00:16:56.980 --> 00:16:58.540
+Then here you have idea bank.
+
+00:16:58.740 --> 00:17:02.060
+And this is a place for you to store any ideas that you have for this brand.
+
+00:17:02.060 --> 00:17:11.200
+So, you know, let&#x27;s say I have an idea and I want to do four reasons why you&#x27;re going bald.
+
+00:17:11.200 --> 00:17:12.160
+Cool.
+
+00:17:12.360 --> 00:17:14.200
+Let&#x27;s say that this is the idea that I want to do.
+
+00:17:14.360 --> 00:17:16.260
+I can just stick it here and I can save it for later.
+
+00:17:16.920 --> 00:17:21.720
+One other way that you can add ideas is also just through here.
+
+00:17:21.720 --> 00:17:26.860
+So, hey, I have an idea for an ad for keeps.
+
+00:17:28.200 --> 00:17:31.360
+They should try X instead.
+
+00:17:33.020 --> 00:17:35.180
+So just like, you know, just something super random.
+
+00:17:35.660 --> 00:17:37.780
+And then this you will see now.
+
+00:17:38.380 --> 00:17:39.860
+Oh, like it is.
+
+00:17:40.080 --> 00:17:44.620
+It&#x27;s actually so cracked that it says good angle and the research has material for it.
+
+00:17:44.700 --> 00:17:51.840
+One Reddit thread in the research is literally titled Reddit&#x27;s absolute fixation on head shaving.
+
+00:17:52.680 --> 00:17:56.240
+So it&#x27;s actually going to like, as it&#x27;s adding the idea in,
+
+00:17:56.240 --> 00:17:59.740
+it&#x27;s going to like, it already knows that it has research.
+
+00:17:59.840 --> 00:18:01.960
+So that&#x27;s how cracked this workspace is.
+
+00:18:02.220 --> 00:18:02.340
+Okay.
+
+00:18:04.240 --> 00:18:04.700
+Cool.
+
+00:18:05.000 --> 00:18:07.720
+And then it just like asks, want me to add it to idea bank?
+
+00:18:08.420 --> 00:18:08.820
+Yes.
+
+00:18:09.060 --> 00:18:10.660
+Add to idea bank.
+
+00:18:10.940 --> 00:18:11.240
+Cool.
+
+00:18:13.380 --> 00:18:16.820
+So this is another way how you can add ideas to the idea bank.
+
+00:18:17.040 --> 00:18:20.360
+So now let&#x27;s just see if Claude is going to do it.
+
+00:18:20.420 --> 00:18:21.700
+And then I&#x27;m also going to show you.
+
+00:18:21.900 --> 00:18:22.260
+Cool.
+
+00:18:22.400 --> 00:18:23.620
+Your idea is now in the idea bank.
+
+00:18:23.720 --> 00:18:26.100
+So if you go back to localhost.
+
+00:18:26.240 --> 00:18:26.480
+Cool.
+
+00:18:26.600 --> 00:18:27.140
+You go here.
+
+00:18:27.420 --> 00:18:27.780
+Ideas.
+
+00:18:28.080 --> 00:18:28.300
+Boom.
+
+00:18:28.700 --> 00:18:29.220
+Four reasons.
+
+00:18:29.940 --> 00:18:30.580
+Don&#x27;t shave it.
+
+00:18:30.640 --> 00:18:31.340
+Try keeps first.
+
+00:18:31.460 --> 00:18:32.020
+Just shave it, bro.
+
+00:18:32.060 --> 00:18:32.660
+It&#x27;s bad advice.
+
+00:18:32.940 --> 00:18:33.140
+Sick.
+
+00:18:33.220 --> 00:18:35.940
+So it added this idea to the idea bank.
+
+00:18:35.940 --> 00:18:39.079
+And by the way, I would suggest you to probably like pin localhost
+
+00:18:39.079 --> 00:18:42.640
+somewhere in your browser so that you don&#x27;t have to look for it every time.
+
+00:18:42.920 --> 00:18:44.460
+So this is the idea bank.
+
+00:18:44.540 --> 00:18:46.540
+Anytime when you have an idea, you can store it here.
+
+00:18:47.040 --> 00:18:52.040
+The next kind of upgrade that you can do with this is I&#x27;m probably going to record a video on this.
+
+00:18:52.100 --> 00:18:54.780
+But you can connect this entire workspace to GrokBot.
+
+00:18:55.320 --> 00:18:58.500
+And you can just like, you know, send a message to GrokBot anytime.
+
+00:18:58.900 --> 00:19:01.420
+You don&#x27;t have to be on your PC.
+
+00:19:02.000 --> 00:19:05.100
+And GrokBot will, you know, like save this idea to the idea bank.
+
+00:19:05.820 --> 00:19:09.451
+Which is correct because this, you know, this gives you the
+
+00:19:09.451 --> 00:19:12.840
+ability to save ideas like instantly when you get them.
+
+00:19:12.880 --> 00:19:16.120
+And this is what I was talking about in, you know, how to be creative video.
+
+00:19:16.120 --> 00:19:20.680
+You need to have a way to store ideas and to save ideas immediately when you get them.
+
+00:19:20.940 --> 00:19:22.900
+So this gives you the ability to do so.
+
+00:19:23.940 --> 00:19:24.760
+So that&#x27;s that.
+
+00:19:25.220 --> 00:19:29.320
+The next step when you have ideas is you need to put them on the board.
+
+00:19:29.820 --> 00:19:33.190
+And the way you do that is you basically go here and you
+
+00:19:33.190 --> 00:19:36.500
+click on any idea and you click turn it into a concept.
+
+00:19:36.640 --> 00:19:37.560
+So that is the next step.
+
+00:19:37.820 --> 00:19:41.860
+And here you actually need to fill all this out if you want to turn it into a concept.
+
+00:19:41.980 --> 00:19:42.880
+So you need to give it a name.
+
+00:19:43.120 --> 00:19:44.500
+You need to choose the avatar.
+
+00:19:44.980 --> 00:19:48.620
+So, you know, the avatars that you built, you need to choose the avatar who this ad is for.
+
+00:19:48.980 --> 00:19:53.060
+You need to choose what is the desire that we&#x27;re actually targeting with this specific ad.
+
+00:19:53.560 --> 00:19:57.800
+Then you choose is this ideation, is this imitation, is this iteration.
+
+00:19:58.320 --> 00:20:01.873
+And if you don&#x27;t know what these are, like, you know, types of ads that we do,
+
+00:20:01.873 --> 00:20:05.920
+you can literally just like ask Claude to explain what is ideation, imitation, iteration.
+
+00:20:06.160 --> 00:20:08.920
+Let me actually try to do it now to demonstrate it.
+
+00:20:08.920 --> 00:20:15.580
+What is iteration, ideation and imitation?
+
+00:20:16.120 --> 00:20:18.680
+Can you please explain?
+
+00:20:18.980 --> 00:20:22.275
+So this is how you can, you know, just like use this workspace
+
+00:20:22.275 --> 00:20:25.360
+to learn, you know, like as you&#x27;re using it and as you go.
+
+00:20:26.140 --> 00:20:30.253
+So now it&#x27;s going to go through the documentation that it has within the workspace
+
+00:20:30.253 --> 00:20:33.920
+and it&#x27;s going to, you know, like hopefully explain what these three are.
+
+00:20:34.360 --> 00:20:37.560
+So ideation is that means the idea came from research.
+
+00:20:38.060 --> 00:20:40.760
+Imitation is the idea came from another brand&#x27;s ad.
+
+00:20:41.100 --> 00:20:45.060
+Then iteration is that the idea came from one of your own ads that already ran.
+
+00:20:45.140 --> 00:20:50.308
+So for example, you know, here it gives you some examples and then you can just kind of, you know,
+
+00:20:50.308 --> 00:20:55.580
+go back and forth and you can kind of just like ask more questions if you need a better explanation.
+
+00:20:56.540 --> 00:20:58.521
+But, you know, that&#x27;s how you can kind of, you know,
+
+00:20:58.521 --> 00:21:00.800
+use this workspace to learn as you&#x27;re using it, like I said.
+
+00:21:01.380 --> 00:21:05.240
+But to go back to the to the growth guide.
+
+00:21:05.480 --> 00:21:07.000
+So here you just give it the concept of name.
+
+00:21:07.240 --> 00:21:08.280
+You fill this out.
+
+00:21:08.420 --> 00:21:08.620
+Cool.
+
+00:21:08.740 --> 00:21:09.380
+This is the avatar.
+
+00:21:09.540 --> 00:21:10.240
+This is the desire.
+
+00:21:10.500 --> 00:21:11.420
+This is the type.
+
+00:21:11.540 --> 00:21:12.300
+This is the format.
+
+00:21:13.000 --> 00:21:14.780
+You know, I want to do this as an image.
+
+00:21:14.900 --> 00:21:17.740
+You know, this is, let&#x27;s say, like, I don&#x27;t know, problem where.
+
+00:21:18.060 --> 00:21:22.160
+And then here you need to fill out a memo about the idea that you want to do.
+
+00:21:22.500 --> 00:21:27.960
+So for every single idea that we do, we need to be able to say, what are we trying to do?
+
+00:21:28.440 --> 00:21:29.540
+Why are we doing it?
+
+00:21:29.560 --> 00:21:31.240
+And then how are we going to do it?
+
+00:21:31.540 --> 00:21:35.440
+And then when you fill this out, so, you know, just like, you know, the test, the test.
+
+00:21:35.580 --> 00:21:40.900
+And by the way, I really recommend to spend to actually like spend time filling this out and actually
+
+00:21:40.900 --> 00:21:46.220
+think about the ideas that you want to do and try to break them down with as much detail as possible.
+
+00:21:46.440 --> 00:21:49.730
+Because this then determines how good of a job AI does in all
+
+00:21:49.730 --> 00:21:52.860
+of the next steps that it will do when working on this ad.
+
+00:21:53.300 --> 00:21:57.960
+So try to like provide as much information as possible here, like as much research.
+
+00:21:58.080 --> 00:21:59.840
+Maybe you can even put links and stuff like that.
+
+00:22:00.780 --> 00:22:04.800
+But basically try to be as, you know, descriptive as possible here.
+
+00:22:05.000 --> 00:22:08.342
+So then when you have it, so this is just like test concept,
+
+00:22:08.342 --> 00:22:12.560
+you click create the concept and then the concept gets moved into the board.
+
+00:22:12.760 --> 00:22:17.020
+And on this board is where you can track what is happening for this brand.
+
+00:22:17.180 --> 00:22:20.376
+So if you&#x27;re, if, so for example, if I&#x27;m making ad bounties
+
+00:22:20.376 --> 00:22:23.200
+for keeps, I can all, I can track what is happening.
+
+00:22:23.200 --> 00:22:25.900
+So like I can track, you know, okay, like these are in editing.
+
+00:22:26.000 --> 00:22:26.220
+Okay.
+
+00:22:26.240 --> 00:22:27.260
+These are now in testing.
+
+00:22:27.900 --> 00:22:30.860
+And, you know, when they actually get launched, you can move them to learnings.
+
+00:22:31.000 --> 00:22:34.400
+And then eventually you will have a bunch of ads here in learnings.
+
+00:22:34.500 --> 00:22:41.100
+And then what you can do is you can basically, you know, say you can basically go in chat.
+
+00:22:41.320 --> 00:22:44.660
+You can say, I want to do learnings on test batch.
+
+00:22:44.760 --> 00:22:46.540
+So here you have numbers B1C3.
+
+00:22:46.740 --> 00:22:48.440
+I want to do learnings on this batch.
+
+00:22:48.880 --> 00:22:50.760
+So like, you know, just like run learning skill.
+
+00:22:51.480 --> 00:22:53.934
+You send the ads, you send the, you know, the data that
+
+00:22:53.934 --> 00:22:56.300
+you have for the ad and then process learnings on it.
+
+00:22:56.300 --> 00:22:59.727
+And then based on the learnings, you basically market either
+
+00:22:59.727 --> 00:23:02.760
+as loser, KPI winner, spend winner or a breakthrough.
+
+00:23:03.660 --> 00:23:06.820
+And here you also have, you know, like not sure which verdict it is.
+
+00:23:07.200 --> 00:23:09.890
+Here it also links the learnings playbook for you so that you can,
+
+00:23:09.890 --> 00:23:12.580
+you know, read a bit about, you know, how you should do learnings.
+
+00:23:12.680 --> 00:23:16.706
+But that&#x27;s also why we have the learning skill in the workspace so that
+
+00:23:16.706 --> 00:23:20.620
+you can also kind of, you know, do it with the help of the workspace.
+
+00:23:21.100 --> 00:23:25.680
+And basically it&#x27;s not going to let you market until you actually fill out the learning.
+
+00:23:26.000 --> 00:23:26.180
+Okay.
+
+00:23:26.360 --> 00:23:31.680
+And this is important because with every single ad that we do, we want to close the feedback loop.
+
+00:23:31.800 --> 00:23:33.200
+We want to do the learnings on it.
+
+00:23:33.200 --> 00:23:35.340
+So, you know, just like test, whatever.
+
+00:23:35.860 --> 00:23:36.100
+Cool.
+
+00:23:36.280 --> 00:23:37.460
+It&#x27;s going to be a loser.
+
+00:23:37.460 --> 00:23:42.680
+And then you will see that it actually disappeared from this board here because it moved to results.
+
+00:23:43.240 --> 00:23:48.080
+And here is where you actually have analytics and you have results for all of the ads that you did.
+
+00:23:48.340 --> 00:23:48.480
+Okay.
+
+00:23:48.520 --> 00:23:51.760
+So like you have an overview of like what&#x27;s happening with all of your ads.
+
+00:23:52.200 --> 00:23:53.620
+And you can filter it by avatar.
+
+00:23:53.800 --> 00:23:54.860
+You can filter it by desire.
+
+00:23:55.040 --> 00:23:57.960
+You can filter it by awareness level, by ad type, by ad format.
+
+00:23:58.680 --> 00:24:00.520
+And you will see how successful you are.
+
+00:24:00.520 --> 00:24:05.680
+And then at the end, you have this analytics dashboard where you can track your efficiency.
+
+00:24:06.040 --> 00:24:09.400
+You can track, okay, you know, this is how many batches I completed for this brand.
+
+00:24:09.520 --> 00:24:10.960
+This is how many breakthroughs I had.
+
+00:24:11.060 --> 00:24:12.000
+This is my hit rate.
+
+00:24:12.420 --> 00:24:13.940
+This is how many batches I have in progress.
+
+00:24:13.940 --> 00:24:17.001
+And you can basically kind of see analytics and how successful
+
+00:24:17.001 --> 00:24:19.820
+you are because if you&#x27;re not tracking, you are slacking.
+
+00:24:20.220 --> 00:24:20.540
+Okay.
+
+00:24:21.040 --> 00:24:23.900
+So, you know, this is basically going to help you be
+
+00:24:23.900 --> 00:24:26.760
+organized with every brand that you&#x27;re working with.
+
+00:24:26.800 --> 00:24:29.500
+And it&#x27;s going to help you just kind of have everything in one place.
+
+00:24:30.020 --> 00:24:30.680
+And it&#x27;s visual.
+
+00:24:30.980 --> 00:24:31.380
+It&#x27;s nice.
+
+00:24:31.460 --> 00:24:32.000
+It&#x27;s simple.
+
+00:24:32.120 --> 00:24:32.620
+It&#x27;s easy.
+
+00:24:33.120 --> 00:24:37.444
+And also, it is all stored within the workspace so that Claude also
+
+00:24:37.444 --> 00:24:41.640
+has access and information to, you know, all of this essentially.
+
+00:24:41.820 --> 00:24:45.740
+And it can use all that information to help you make better ads.
+
+00:24:46.620 --> 00:24:47.740
+So, yeah, that is pretty much it.
+
+00:24:48.100 --> 00:24:51.620
+I don&#x27;t want to make this video any longer because it&#x27;s already pretty long.
+
+00:24:51.920 --> 00:24:56.041
+In the next couple of videos, I will show you how to, you know, use skills to
+
+00:24:56.041 --> 00:25:00.320
+make static ads, how to use skills to write copy for videos and stuff like that.
+
+00:25:00.640 --> 00:25:04.880
+But from here, you basically, you know, can onboard more brands if you want to do that.
+
+00:25:05.340 --> 00:25:07.040
+And you just start cooking, essentially.
+
+00:25:07.480 --> 00:25:11.090
+And, you know, you can operate the workspace, which I&#x27;m going to show you, you know,
+
+00:25:11.090 --> 00:25:14.360
+some options and things that you can do as well in some of the later videos.
+
+00:25:14.540 --> 00:25:16.100
+But, yeah, this was pretty much it.
+
+00:25:16.620 --> 00:25:17.560
+I&#x27;m super excited.
+
+00:25:17.720 --> 00:25:21.120
+If you have any questions about this, you know, just like feel free to ask in the chat.
+
+00:25:21.420 --> 00:25:26.280
+I&#x27;m sure there are people in the community who have been using, you know, like a similar setup to this.
+
+00:25:26.400 --> 00:25:28.940
+So, I&#x27;m sure, you know, everyone will be able to help you.
+
+00:25:29.220 --> 00:25:33.490
+And also, if you will have any questions about this specifically, just jump on the
+
+00:25:33.490 --> 00:25:37.760
+Friday call in the community because that&#x27;s when I can actually help you the most.
+
+00:25:37.920 --> 00:25:41.720
+Because you can ask me questions directly in the chat and I&#x27;ll be able to help you out.
+
+00:25:41.860 --> 00:25:43.460
+So, yeah, that was it.
+
+00:25:43.560 --> 00:25:45.260
+Thank you so much for watching and I&#x27;ll see you in the next video.

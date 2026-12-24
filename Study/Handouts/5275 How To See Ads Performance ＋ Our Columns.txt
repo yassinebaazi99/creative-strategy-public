@@ -1,0 +1,32 @@
+How To See Ads Performance ＋ Our Columns
+
+Our Columns:
+Campaign
+Date created
+Attribution setting
+Delivery
+Budget
+Amount spent
+Results
+Cost per result
+Purchases
+Cost per purchase
+Purchases conversion value
+Purchase ROAS (return on ad spend)
+AOV
+CVR
+Impressions
+Reach
+Frequency
+CPM (cost per 1,000 impressions)
+Link clicks
+Cost per link click
+Link CTR (click-through rate)
+Video Hook
+Video Hold
+Video average play time
+Adds to cart
+Cost per add to cart
+Checkouts Initiated
+Cost per checkout initiated
+URL parameters

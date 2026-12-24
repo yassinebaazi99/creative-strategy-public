@@ -1,0 +1,10 @@
+ACTION ITEM- Reverse engineering
+
+Action item: reverse engineer one piece of content You've seen how I reverse engineer ads. Now it's your turn, because doing it yourself is the only way to really learn it. Pick one piece of content you like. It can be an ad, a movie scene, a music video or a TikTok, anything that made you stop and think "how did they do that?" Then break it down: Go shot by shot. For each shot, write down what you see: the subject, the setting, the camera angle, the camera movement, the lighting and the length. Find the structure. Figure out what the hook is, how the story builds, and where the product or payoff lands. Plan how you'd rebuild it with AI. For every shot, decide whether it starts as an image or as a video, which model you'd use, and what your prompt would say. Rebuild at least one shot. Pick the shot you think is hardest and try to make it in TrenchOS. Once you can break down any video you see and know how you'd make it with AI, you'll never run out of ideas again.
+
+Practice
+- Pick one piece of content to reverse-engineer.
+- For each shot, record the subject, setting, camera angle, movement, lighting and length.
+- Find the hook, the story development and the product or payoff.
+- Plan the starting image or video, model and prompt for each shot.
+- Try rebuilding the hardest shot in TrenchOS.

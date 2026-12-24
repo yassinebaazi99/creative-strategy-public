@@ -1,0 +1,3 @@
+Interpretation
+
+Until now every lesson had the answer next to it, and this is where you start making the calls yourself. It covers approaching different static types, iterating on angles, preparing for a brand, and a live brief demo before you take your own shot.

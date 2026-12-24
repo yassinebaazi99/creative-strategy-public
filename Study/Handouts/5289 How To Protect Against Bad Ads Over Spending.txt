@@ -1,0 +1,274 @@
+How To Protect Against Bad Ads Over Spending
+
+16.How To Protect Against Bad Ads Over Spending - Evolve Start Here.docx
+
+00:00 --> 00:12
+
+All right, guys, so in this video, we're going to talk about how to deal with ads that are overspending and going to take the account and or tank the account, I should say, and what precautions you can take when launching new ads.
+00:12 --> 00:39
+
+Now, it is a bit tedious, and the reason why is because Facebook rules are super fucking dumb, and I don't know why, but right now, there really is no way to actually create a rule inside of Meta that allows you to basically go through and set an automatic kill trigger for ads that tank or take over a majority of spend and are below KPI.
+00:39 --> 00:53
+
+That is what we want to do in an ideal world, and so you can see we are starting to play with some more rules here, but the main thing is what we were trying to do is we were trying to set up a rule that is very simple.
+00:53 --> 01:06
+
+So this would just be called auto kill, and I'm showing you guys this in case there is somebody that wants to think or can see that this actually works, but basically, this will apply to all active ad sets.
+01:06 --> 01:13
+
+We're going to turn off ad sets, and the conditions must match that basically the spend is greater than whatever threshold that you want.
+01:13 --> 01:29
+
+So for a lot of our brands, we are obviously spending a little bit more on ads, and so if we're spending two or three or four or five or 10 or 15 or 20K a day, we're probably going to say, okay, if an ad gets more than $500 or gets more than $1,000 in spend,
+01:30 --> 01:43
+
+and the cost per result or what we would say is our return on ad spend, so ROAS is less than, is smaller than a 1.2X, and so you could just put whatever it is.
+01:43 --> 01:50
+
+If you're scaling at a 1.5, and you don't want to see a ROAS less than one or whatever it is, you can adjust this however you want.
+01:50 --> 01:53
+
+Again, the spend threshold is based off of where you're at.
+01:53 --> 01:59
+
+Obviously, if you're spending like $200 or $300 per day, then you could just set it at like $150 per day as an example, right?
+01:59 --> 02:06
+
+And what you would do is you would basically say like, hey, the time range that we're looking at here is this.
+02:07 --> 02:14
+
+So if the ad and the other rule that we need to add, so you would say like date or launched, I think, is time less edited.
+02:14 --> 02:15
+
+Let me just confirm which one it is.
+02:16 --> 02:22
+
+Yeah, so inside of here, we would say hours since creation is smaller than 24.
+02:22 --> 02:33
+
+So basically, if it's a new ad that we launched in the last 24 hours, and the spend is greater than $500, and the ROAS is less than our target, then we will turn off this ad set.
+02:33 --> 02:39
+
+Now, the problem is, is when we create this, this is unfortunately something goes wrong while creating the rule, and it was not successfully created.
+02:39 --> 02:48
+
+It just says performance-related conditions are not available for this rule when actions turn off or turn on or soundifications about any ad sets that use CBO, okay?
+02:48 --> 02:49
+
+So this is super dumb.
+02:50 --> 02:51
+
+I don't know why, but that's just how it is.
+02:51 --> 02:52
+
+So what do we do?
+02:52 --> 02:59
+
+Well, what we can do instead, it's a little bit tedious because obviously that rule would be fantastic, and that's basically what we want to do.
+03:00 --> 03:03
+
+What we're going to do is we're just going to set maximum daily budgets.
+03:03 --> 03:09
+
+And so to give you an example of where this would come into place, I want you to take a look at this ad here that we actually launched on April 16th.
+03:09 --> 03:18
+
+So if we go to the 15th here, you can see in total we had spent about $972 on this ad, okay?
+03:18 --> 03:21
+
+So this ad picked up spend and just started absolutely ripping.
+03:21 --> 03:24
+
+And you can see our cost per click was $0.57.
+03:24 --> 03:27
+
+But the problem with this ad is it was way too clickbaity, okay?
+03:27 --> 03:31
+
+And so if you take a look at this, it says like, you know, click for sensitive info, see why.
+03:32 --> 03:37
+
+And then what was happening is people were clicking it, thinking it would like show the thing, but it just took them to the website.
+03:37 --> 03:40
+
+And we were also able to track this by adding customized columns.
+03:40 --> 03:44
+
+And so this is how you guys can see if you're getting missed clicks for the wrong reason.
+03:44 --> 03:48
+
+You can go to link clicks, which we have, and then we can do landing page views.
+03:48 --> 03:50
+
+Now, landing page views aren't always 100% accurate.
+03:51 --> 03:53
+
+But the point is, is you can, for example, just pull this down.
+03:54 --> 03:55
+
+I'm just going to save this for the time being.
+03:56 --> 04:02
+
+And you can see out of the 1,649 link clicks, we had 1,300 landing page views, which is still pretty decent.
+04:02 --> 04:07
+
+But 1,300 divided by 1,649 is about 78%.
+04:07 --> 04:17
+
+Now, if we compare that to our champions asset here, which you can see spent about $600, you can see we had 173 link clicks and 172 landing page views.
+04:17 --> 04:20
+
+Again, 4 and 4, 10 and 10, 18 and 19.
+04:20 --> 04:23
+
+This one was 5 and 7, 9 and 10, 18.
+04:23 --> 04:24
+
+Apparently, we had one more landing page view.
+04:25 --> 04:27
+
+More here as well, which shows you landing page views.
+04:27 --> 04:30
+
+But the point is, as you can see, we're basically like 100% here.
+04:31 --> 04:33
+
+And this one was like 78%.
+04:33 --> 04:36
+
+So people were just saying, oh, shit, I didn't mean to click on this.
+04:36 --> 04:41
+
+And what ended up happening is Facebook saw this as an ad that looked like it was going to crush.
+04:41 --> 04:45
+
+And you can see for these two days, I mean, look at this cost per click, 20 cents is absolutely nutty.
+04:45 --> 04:49
+
+And then again, you can take a look here, 1,900 to 3K.
+04:49 --> 04:51
+
+This has gotten even worse.
+04:51 --> 04:54
+
+So people were accidentally clicking this ad.
+04:54 --> 04:58
+
+And if you take a look at these two days, you can see this has a 0.26x return ad spend.
+04:59 --> 05:01
+
+So people were clearly clicking this for the wrong reason.
+05:02 --> 05:04
+
+And we blew basically $1,500 in budget here.
+05:05 --> 05:10
+
+So the point is, is that this was just a concept that we decided to try, but we had to kill this right away.
+05:10 --> 05:13
+
+Now, the solution to this is just to set maximum budget.
+05:13 --> 05:23
+
+So what you would do is you would go inside of here and inside of the spending limits, inside of here, you would edit this and you would click add set spending limit.
+05:23 --> 05:26
+
+And then you would put a daily maximum of whatever you want.
+05:26 --> 05:40
+
+So let's just say, for example, you want to set a daily max of 500 for every single new creative that you test just to ensure that nothing, no matter what, like even if it's a new winner, if it spends, if it takes up $500 in spend.
+05:40 --> 05:49
+
+And I'm just using the threshold of the 500 because I think for most people like who are spending, who need this rule that are spending 15, 20 or 30K a day, this is a pretty decent amount.
+05:49 --> 05:50
+
+If you want to give it more, you can.
+05:50 --> 05:55
+
+But what will happen is, is you'll notice that this will suck up spend right away, right?
+05:55 --> 05:56
+
+Or it should suck up spend right away.
+05:57 --> 06:00
+
+And if you see it's at a really good ROAS, then obviously the next day you can just remove it.
+06:01 --> 06:02
+
+This is definitely being safer than sorry.
+06:03 --> 06:07
+
+And if you don't have this problem, I'm not trying to make you aware of a problem that is extremely scary.
+06:07 --> 06:20
+
+But the point is, is like if you've launched a batch of ads, you have a 20K per day budget and you launch them at midnight and you go to bed and then you wake up and you see an ad that has already spent like 4K or 3K of your 20K budget so far.
+06:20 --> 06:21
+
+And it's, you know, just a shit ROAS.
+06:22 --> 06:25
+
+Then obviously, you know, this maximum daily budget can help you, right?
+06:25 --> 06:29
+
+If it's happened one odd time, it's not the end of the world.
+06:29 --> 06:33
+
+But the point is, is that you guys now have an option to add a daily max.
+06:33 --> 06:39
+
+If you guys are seeing that a lot of your ads are getting spend and not hitting KPI, this is just a way to do that very safely.
+06:39 --> 06:46
+
+And then, of course, if this ad is hitting the maximum and it's doing well, then you can, of course, you know, take away the maximum.
+06:46 --> 06:55
+
+Or if, for example, you launch it and the first day or two, it's not getting any spend, you can probably be safe to say that you can pull this.
+06:55 --> 06:57
+
+Maximum off of it.
+06:57 --> 06:58
+
+So you can go in and edit it.
+06:59 --> 07:03
+
+Now, you just have to be careful with it kind of reentering learning and all that kind of stuff.
+07:03 --> 07:09
+
+But the point is, is that's how you can be a little bit safer with launching creatives that, again, can actually tank.
+07:10 --> 07:15
+
+Because, again, meta is optimizing a lot on the traffic here that this is driving.
+07:15 --> 07:20
+
+And as you can see, you know, we ended up turning it off on the 17th or on the 16th.
+07:20 --> 07:22
+
+And it obviously spent, you know, zero dollars.
+07:22 --> 07:28
+
+And so the point is, is that's why or that is how you can handle ads overspending.
+07:28 --> 07:30
+
+And if you have any questions about this, let me know.
+07:31 --> 07:34
+
+And if you do actually end up finding a better way, please send us a ping in the chat.
+07:34 --> 07:40
+
+But this is for those of you who are struggling with ads overspending a lot and not hitting KPI.
+07:40 --> 07:42
+
+That is something that can happen.
+07:42 --> 07:48
+
+And we've also been seeing that people are getting bought in and people are spamming content or comments on people's ads and stuff like that.
+07:48 --> 07:50
+
+And kind of fooling meta's algorithm.
+07:50 --> 07:52
+
+Now, again, this is part of the strategy.
+07:52 --> 07:53
+
+It's part of the game.
+07:54 --> 07:58
+
+But that is a way that you guys can protect yourself if this is happening to you quite often.

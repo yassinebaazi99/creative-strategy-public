@@ -1,0 +1,1252 @@
+WEBVTT
+
+00:00:00.000 --> 00:00:06.600
+Okay, this is probably going to be the most watched video in this entire community, I would assume.
+
+00:00:07.220 --> 00:00:12.059
+Because I know exactly that some of you guys are going to jump straight into this
+
+00:00:12.059 --> 00:00:16.780
+and skip the entire program and skip all of the modules to get to the AI sauce.
+
+00:00:17.500 --> 00:00:22.702
+And let me tell you, as I was building this section, AI for Creative Strategy,
+
+00:00:22.702 --> 00:00:28.958
+and as I was building our Creative Strategy workspace, I realized that the people who actually
+
+00:00:28.958 --> 00:00:35.082
+went and watched the entire program so far, so the introduction, the marketing fundamentals,
+
+00:00:35.082 --> 00:00:41.140
+the video ads, the static ads, the AI ads, the Creative Strategy section before this video,
+
+00:00:42.100 --> 00:00:46.628
+the people that actually watched all of that and took notes and acquired all
+
+00:00:46.628 --> 00:00:51.509
+that information, they will be the ones who benefit the most from this AI Creative
+
+00:00:51.509 --> 00:00:55.860
+Strategy workspace that you&#x27;re about to get in the next couple of videos.
+
+00:00:56.160 --> 00:01:01.200
+Because they will be able to understand how to use it, they&#x27;ll be able to understand its capabilities.
+
+00:01:01.520 --> 00:01:06.170
+Because if you just download the Creative Strategy workspace that I&#x27;m about to give you in the
+
+00:01:06.170 --> 00:01:10.820
+next video, and you try to use it, you will not even understand the possibilities that it has.
+
+00:01:10.820 --> 00:01:12.980
+And like the information that&#x27;s inside, okay?
+
+00:01:13.200 --> 00:01:16.262
+Because the entire workspace is built based on what we were teaching
+
+00:01:16.262 --> 00:01:19.280
+throughout the modules and throughout the sections of this program.
+
+00:01:19.520 --> 00:01:21.520
+So, and you will see that as well.
+
+00:01:21.940 --> 00:01:27.362
+So, before I get into how we use AI for Creative Strategy, I would highly, highly,
+
+00:01:27.362 --> 00:01:33.764
+highly encourage you, if you didn&#x27;t, please just watch the modules from the start of the program,
+
+00:01:33.764 --> 00:01:40.100
+one by one, go through all of them, you know, watch them once, take notes, get that information.
+
+00:01:40.100 --> 00:01:44.318
+And then you will be able to, like get 20 times the value from these next
+
+00:01:44.318 --> 00:01:48.878
+couple of modules because you will actually have the understanding yourself of,
+
+00:01:48.878 --> 00:01:52.640
+you know, what you need to be doing, why you need to be doing it.
+
+00:01:52.760 --> 00:01:55.460
+And that is going to be your leverage.
+
+00:01:55.460 --> 00:01:58.360
+And that is going to be your edge in this AI era.
+
+00:01:58.720 --> 00:02:03.049
+And this brings me, you know, to the next slide, which is, if you didn&#x27;t
+
+00:02:03.049 --> 00:02:07.260
+watch this video, it is extremely important that you watch this video.
+
+00:02:07.380 --> 00:02:10.940
+It is, I believe, in the introduction section or maybe marketing fundamentals.
+
+00:02:11.140 --> 00:02:13.288
+Please go watch that because, you know, the rest of
+
+00:02:13.288 --> 00:02:15.560
+this module just kind of, you know, adds on top of it.
+
+00:02:15.720 --> 00:02:16.500
+So, let&#x27;s get started.
+
+00:02:16.700 --> 00:02:21.881
+If this is you, if this was ever you, just raging that, you know, your AI is shit,
+
+00:02:21.881 --> 00:02:26.375
+your AI is giving you bad outputs, you can&#x27;t, you can&#x27;t get AI to write
+
+00:02:26.375 --> 00:02:30.620
+good copy or you can&#x27;t get AI to, you know, help you with research.
+
+00:02:31.380 --> 00:02:32.120
+It&#x27;s bad.
+
+00:02:32.720 --> 00:02:39.480
+If you ever felt that way, I have to disappoint you, but it is a very, very big skill issue.
+
+00:02:39.880 --> 00:02:41.460
+You just have a skill issue.
+
+00:02:41.640 --> 00:02:46.963
+Like, I personally never hit usage limits when I&#x27;m using Claude and I&#x27;m using it
+
+00:02:46.963 --> 00:02:52.220
+multiple sessions, building multiple things at the same time, never hit limits.
+
+00:02:52.380 --> 00:02:57.400
+And also, I never rage because my Claude is shit because that is not true.
+
+00:02:57.660 --> 00:02:57.780
+Okay.
+
+00:02:58.980 --> 00:03:04.040
+And this skill issue can be broken down into, like, two different elements.
+
+00:03:04.200 --> 00:03:06.984
+So, number one is how you talk to AI and how you communicate
+
+00:03:06.984 --> 00:03:09.860
+what you want to be done and, like, what do you want AI to do?
+
+00:03:10.320 --> 00:03:14.960
+And the second part of the skill issue is how do you actually use it?
+
+00:03:15.240 --> 00:03:21.020
+And in this video, we&#x27;re going to be talking about and focusing on how to use AI properly.
+
+00:03:21.300 --> 00:03:21.580
+Okay.
+
+00:03:21.760 --> 00:03:26.280
+And for you to understand that, I first need to walk you through how we used AI across the years.
+
+00:03:26.500 --> 00:03:33.580
+So, back in 2023 to 2024, you just had one chat and that&#x27;s it.
+
+00:03:33.780 --> 00:03:36.333
+I believe at the start, you weren&#x27;t even able to upload,
+
+00:03:36.333 --> 00:03:39.020
+like, files, like, PDF files and stuff like that into chat.
+
+00:03:39.060 --> 00:03:41.440
+You were just able to ask questions and messages and stuff like that.
+
+00:03:42.120 --> 00:03:43.660
+So, it was very, very basic level.
+
+00:03:43.820 --> 00:03:44.020
+Okay.
+
+00:03:44.220 --> 00:03:47.440
+Like, you couldn&#x27;t even, you know, like, do research with AI.
+
+00:03:47.620 --> 00:03:48.460
+That was not a thing.
+
+00:03:48.620 --> 00:03:51.220
+Like, AI couldn&#x27;t go on the internet and find something for you.
+
+00:03:51.340 --> 00:03:55.619
+Like, I know, like, this may sound crazy to you not watching this,
+
+00:03:55.619 --> 00:03:59.260
+but, like, literally, back in 2024, this wasn&#x27;t a thing.
+
+00:03:59.760 --> 00:04:02.220
+Market research documents had to be created by hand.
+
+00:04:02.620 --> 00:04:04.020
+You know, we had to write copy by hand.
+
+00:04:04.100 --> 00:04:05.220
+We had to make a briefs by hand.
+
+00:04:05.320 --> 00:04:06.900
+We had to make everything by hand.
+
+00:04:07.020 --> 00:04:07.180
+Okay.
+
+00:04:07.260 --> 00:04:10.480
+AI was just kind of, you know, there to support the ideas and stuff like that.
+
+00:04:10.640 --> 00:04:12.960
+And we were doing everything inside one chat.
+
+00:04:13.100 --> 00:04:17.380
+So, like, you had one chat and then you just kind of, you know, could chat inside there.
+
+00:04:17.500 --> 00:04:20.060
+And then you essentially hit a limit for that chat.
+
+00:04:20.100 --> 00:04:21.280
+And then you had to open another one.
+
+00:04:21.360 --> 00:04:22.940
+You had to re-explain what was happening.
+
+00:04:23.300 --> 00:04:23.880
+It was a mess.
+
+00:04:24.040 --> 00:04:24.180
+Okay.
+
+00:04:24.760 --> 00:04:29.380
+Then, somewhere around 2025, projects became a thing.
+
+00:04:29.540 --> 00:04:30.960
+And this was popular with Claude.
+
+00:04:31.360 --> 00:04:34.900
+But then, essentially, I think, also, ChatGPT added it and stuff like that.
+
+00:04:34.900 --> 00:04:38.502
+And basically, for example, inside Claude, you could
+
+00:04:38.502 --> 00:04:42.240
+have a project where you store a bunch of information.
+
+00:04:42.860 --> 00:04:48.560
+And so, we realized that, oh, we can just create a project that&#x27;s going to be specific for a brand.
+
+00:04:48.880 --> 00:04:50.440
+So, let&#x27;s say I&#x27;m working with a brand.
+
+00:04:50.760 --> 00:04:52.020
+I make a project for that brand.
+
+00:04:52.220 --> 00:04:57.160
+And then, inside that project, I just add and dump all of the marketing knowledge that I have.
+
+00:04:57.160 --> 00:05:02.590
+So, like, you know, summaries from books, PDFs, you know, like on how to write better copy, like,
+
+00:05:02.590 --> 00:05:08.020
+you know, like, I don&#x27;t know, hook templates, examples of winning ad scripts and stuff like that.
+
+00:05:08.280 --> 00:05:10.880
+So, like, marketing knowledge, just dump all that into the project.
+
+00:05:11.420 --> 00:05:14.920
+And then, on the other hand, we could also dump, you know, brand information.
+
+00:05:15.120 --> 00:05:19.212
+So, any research documents that we had for the brand, any reviews that we had
+
+00:05:19.212 --> 00:05:22.884
+from the brand, any surveys, any comments that we had from the brand,
+
+00:05:22.884 --> 00:05:27.080
+any brand guidelines, like fonts, branding, tone of voice, and stuff like that.
+
+00:05:27.280 --> 00:05:30.000
+So, we could basically dump all of that into the same project.
+
+00:05:30.400 --> 00:05:35.500
+And then, we realized that, oh, we can actually create prompts that connect these two.
+
+00:05:35.800 --> 00:05:39.048
+So, we could create a research prompt so that, you know,
+
+00:05:39.048 --> 00:05:42.580
+we just tell AI, hey, use this prompt so that we do research.
+
+00:05:42.580 --> 00:05:46.500
+Or, hey, use this prompt to come up with avatars, you know, for this brand.
+
+00:05:46.600 --> 00:05:48.880
+Or, use this prompt to write a script.
+
+00:05:49.080 --> 00:05:50.380
+And then, AI would do that.
+
+00:05:50.380 --> 00:05:55.894
+And AI would actually use all of this information that we added inside the project to
+
+00:05:55.894 --> 00:06:01.600
+help us basically, you know, use it better for this specific brand, if that makes sense.
+
+00:06:01.600 --> 00:06:03.941
+And then, we just had, you know, project for one brand,
+
+00:06:03.941 --> 00:06:06.240
+project for a second brand, project for a third brand.
+
+00:06:06.620 --> 00:06:10.460
+And then, whenever I was working on the second brand, I just opened that project.
+
+00:06:10.660 --> 00:06:14.040
+And then, you could have multiple chats open within that project.
+
+00:06:14.200 --> 00:06:16.400
+So, that&#x27;s what we were using in 2025.
+
+00:06:16.800 --> 00:06:18.080
+It was working extremely well.
+
+00:06:18.320 --> 00:06:19.980
+But then, this started happening.
+
+00:06:20.520 --> 00:06:26.200
+And the thing is, with projects, what happens is, anytime when you open a new chat inside a project,
+
+00:06:26.920 --> 00:06:30.837
+AI basically just dumps all of the information that you had
+
+00:06:30.837 --> 00:06:34.820
+within the knowledge base of that project into, like, to AI.
+
+00:06:35.400 --> 00:06:40.040
+And what happens is, you open one chat, your AI is kind of handling it well.
+
+00:06:40.220 --> 00:06:42.360
+You open another chat, it starts getting overwhelmed.
+
+00:06:42.540 --> 00:06:46.220
+And you open a third chat, and all of a sudden, your AI is just dumb.
+
+00:06:46.680 --> 00:06:48.400
+It can&#x27;t write copy anymore.
+
+00:06:48.700 --> 00:06:50.440
+It struggles with basic tasks.
+
+00:06:50.960 --> 00:06:55.340
+And also, on top of that, then you hit a usage limit, and you&#x27;re like, yo, like, what the fuck is this?
+
+00:06:55.420 --> 00:06:56.700
+You know, like, why is AI so shit?
+
+00:06:56.860 --> 00:06:59.560
+I&#x27;m sure that at least someone watching this video can relate to this.
+
+00:06:59.800 --> 00:07:05.280
+And the problem is, like I said, with projects, all the information is dumped every single time,
+
+00:07:05.500 --> 00:07:07.560
+even though you may not need it.
+
+00:07:07.560 --> 00:07:15.940
+And that&#x27;s why it&#x27;s not efficient to use projects, because they just consume a lot of usage for your AI.
+
+00:07:16.200 --> 00:07:21.840
+And also, your AI just gets confused because it has too much unnecessary information to work with.
+
+00:07:21.960 --> 00:07:24.220
+So, the question then becomes, how do we solve this?
+
+00:07:24.280 --> 00:07:25.500
+And, you know, what did we then do?
+
+00:07:25.660 --> 00:07:28.660
+To explain that, you first need to understand how our brain works.
+
+00:07:28.660 --> 00:07:33.920
+And again, like, if you really think about it, AI is literally trying to mimic a human brain,
+
+00:07:34.140 --> 00:07:38.620
+and how our brain makes connections, and how our brain comes up with ideas and processes information.
+
+00:07:39.360 --> 00:07:42.242
+And so, for example, when you are, you know,
+
+00:07:42.242 --> 00:07:46.340
+sitting at the office, you&#x27;re not thinking about driving a car.
+
+00:07:46.460 --> 00:07:48.320
+Like, right now, I&#x27;m not thinking about driving a car.
+
+00:07:48.580 --> 00:07:51.580
+But, like, I do have that information, and I do know how to ride a car.
+
+00:07:52.060 --> 00:07:54.160
+But right now, I don&#x27;t need that information.
+
+00:07:54.540 --> 00:07:54.800
+Okay?
+
+00:07:55.040 --> 00:07:59.540
+I only need it when I, you know, go to my car, and I sit in the car, and I, you know, start driving.
+
+00:07:59.760 --> 00:08:04.660
+That&#x27;s when my brain starts kind of, you know, like, pulling that information and starts using it.
+
+00:08:04.900 --> 00:08:07.660
+So, for example, you know, you have a bunch of information
+
+00:08:07.660 --> 00:08:10.420
+on how to drive, how to cook, how to swim, how to do math.
+
+00:08:10.920 --> 00:08:13.845
+You have [private detail omitted], you remember songs, you remember names,
+
+00:08:13.845 --> 00:08:16.380
+and just, like, a bunch of different things, right?
+
+00:08:16.980 --> 00:08:19.630
+Like, this is all accessible inside your brain,
+
+00:08:19.630 --> 00:08:23.440
+but it&#x27;s not used all of the time for every single task that you do.
+
+00:08:23.820 --> 00:08:28.380
+Your brain pulls information and context for the task that it needs it for.
+
+00:08:28.680 --> 00:08:28.940
+Okay?
+
+00:08:29.180 --> 00:08:33.500
+And that&#x27;s how your AI should also work, and that&#x27;s how your AI should also function.
+
+00:08:34.140 --> 00:08:39.320
+So, for example, if you have a task and you want to write some hooks for brand A,
+
+00:08:40.020 --> 00:08:46.060
+your AI should be able to access only the information and context that it needs to do that task.
+
+00:08:46.240 --> 00:08:48.080
+So, for example, write hooks.
+
+00:08:48.160 --> 00:08:50.600
+It&#x27;s going to pull some context from rig to advertising.
+
+00:08:50.900 --> 00:08:53.440
+It&#x27;s going to pull a hook guide that we have within the workspace.
+
+00:08:53.820 --> 00:08:57.340
+It&#x27;s going to pull, you know, information about the brand A specifically.
+
+00:08:57.340 --> 00:09:00.240
+As you can see here in the image, brand B and brand C are closed.
+
+00:09:00.360 --> 00:09:01.140
+It doesn&#x27;t need that.
+
+00:09:01.460 --> 00:09:04.868
+It also doesn&#x27;t need, you know, like, a bunch of different stuff that is inside
+
+00:09:04.868 --> 00:09:08.020
+of marketing knowledge that is not related to hooks, if that makes sense.
+
+00:09:08.480 --> 00:09:12.920
+And so, when you have a task, you can see on the right what Claude is using right now.
+
+00:09:13.000 --> 00:09:13.820
+It&#x27;s using a hook guide.
+
+00:09:13.900 --> 00:09:14.860
+It&#x27;s using breaks advertising.
+
+00:09:15.220 --> 00:09:18.240
+It&#x27;s using information about the avatars for the specific brand.
+
+00:09:18.440 --> 00:09:20.280
+It&#x27;s using voice of customer for that brand.
+
+00:09:20.480 --> 00:09:22.460
+And it&#x27;s using learnings that you already have for that brand.
+
+00:09:23.120 --> 00:09:26.720
+So, it&#x27;s only using the things that it needs for that task.
+
+00:09:26.920 --> 00:09:29.460
+And that is why it is very, very efficient.
+
+00:09:29.460 --> 00:09:31.600
+So, it&#x27;s not using a lot of usage.
+
+00:09:31.960 --> 00:09:36.083
+And it also seems like it is much smarter because it is
+
+00:09:36.083 --> 00:09:40.280
+using its maximum, like, intelligence for this one task.
+
+00:09:40.280 --> 00:09:43.580
+And it has, like, limited information and context it&#x27;s working with.
+
+00:09:43.900 --> 00:09:45.960
+And so, it can be much more efficient, right?
+
+00:09:46.020 --> 00:09:50.020
+And it basically seems smarter than the Claude that you would use in your browser.
+
+00:09:50.380 --> 00:09:52.898
+So, that&#x27;s how, you know, we kind of connected how your
+
+00:09:52.898 --> 00:09:55.640
+brain works to your workspace that you&#x27;re going to be using.
+
+00:09:55.880 --> 00:09:59.329
+And also, a great thing about this is when you open a new
+
+00:09:59.329 --> 00:10:02.540
+chat in the browser, you need to say, you know, okay.
+
+00:10:02.660 --> 00:10:04.260
+So, again, we were working on this.
+
+00:10:04.340 --> 00:10:05.180
+The brand was this.
+
+00:10:05.260 --> 00:10:06.120
+The avatar was this.
+
+00:10:06.200 --> 00:10:07.180
+Last time we did that.
+
+00:10:07.260 --> 00:10:10.100
+And you have to constantly re-explain yourself.
+
+00:10:10.420 --> 00:10:13.640
+But with your workspace, AI remembers everything that happened.
+
+00:10:13.780 --> 00:10:14.540
+It has sessions.
+
+00:10:14.660 --> 00:10:15.420
+It has logs.
+
+00:10:15.500 --> 00:10:19.141
+And it basically writes memory for itself so that anytime
+
+00:10:19.141 --> 00:10:22.720
+you start a new chat, it remembers what happened before.
+
+00:10:22.920 --> 00:10:23.140
+Okay?
+
+00:10:23.180 --> 00:10:24.640
+You don&#x27;t need to re-explain yourself.
+
+00:10:24.740 --> 00:10:27.940
+So, you can just, like, pull up in your chat and continue exactly where you&#x27;re left off from.
+
+00:10:28.320 --> 00:10:32.700
+So, that is also one huge, huge benefit from, you know, working within the workspace.
+
+00:10:33.140 --> 00:10:35.200
+And what this is called is a harness.
+
+00:10:35.560 --> 00:10:38.620
+So, we&#x27;re going to be using AI inside of a harness.
+
+00:10:38.620 --> 00:10:42.100
+So, 2024, we were, you know, using AI by hand.
+
+00:10:42.560 --> 00:10:46.960
+2025, we were using AI with projects and prompts and stuff like that.
+
+00:10:47.220 --> 00:10:51.980
+And now, in 2026 and beyond, we&#x27;re going to be using AI inside a harness.
+
+00:10:52.360 --> 00:10:54.760
+And to explain you what a harness is.
+
+00:10:55.340 --> 00:11:01.300
+So, this is how Claude or ChatGPT or Gemini or any other AI model looks like in the browser.
+
+00:11:01.840 --> 00:11:04.180
+So, it is basically kind of closed inside this jar.
+
+00:11:04.720 --> 00:11:06.720
+And it can&#x27;t do things.
+
+00:11:06.800 --> 00:11:07.800
+It can only talk.
+
+00:11:07.920 --> 00:11:09.700
+So, basically, it just tells you what to do.
+
+00:11:09.800 --> 00:11:10.060
+Okay?
+
+00:11:10.400 --> 00:11:16.070
+And now, when you take that same brain into something like Claude Code, then you have the brain,
+
+00:11:16.070 --> 00:11:20.980
+as you can see here on the top of the model, and you just attach it to the harness.
+
+00:11:21.240 --> 00:11:23.620
+So, Claude Code is a harness.
+
+00:11:24.060 --> 00:11:24.320
+Why?
+
+00:11:24.700 --> 00:11:27.640
+Because it gives AI hands and feet.
+
+00:11:28.020 --> 00:11:31.320
+And, you know, it gives AI the ability to do things for you.
+
+00:11:31.660 --> 00:11:33.540
+It can write documents for you.
+
+00:11:33.620 --> 00:11:36.220
+It can update documents based on the changes that you do.
+
+00:11:36.540 --> 00:11:37.940
+It can go on the internet.
+
+00:11:38.080 --> 00:11:38.780
+It can search.
+
+00:11:38.880 --> 00:11:39.800
+It can do research.
+
+00:11:39.940 --> 00:11:43.080
+It can basically do whatever you want it to do.
+
+00:11:43.180 --> 00:11:44.200
+It can generate images.
+
+00:11:44.380 --> 00:11:45.240
+It can generate videos.
+
+00:11:45.960 --> 00:11:48.700
+The possibilities are literally endless.
+
+00:11:49.160 --> 00:11:50.780
+And we&#x27;re going to get to that later.
+
+00:11:51.100 --> 00:11:53.380
+That&#x27;s a good thing and a bad thing at the same time.
+
+00:11:53.600 --> 00:11:57.963
+Because I guarantee you, once you start using AI inside of a harness,
+
+00:11:57.963 --> 00:12:03.260
+and once you start realizing the capabilities that it has, you will feel like a god.
+
+00:12:03.260 --> 00:12:06.600
+You will literally feel like, oh shit, I can do anything.
+
+00:12:06.940 --> 00:12:08.380
+And you will start doing anything.
+
+00:12:08.920 --> 00:12:13.700
+But just because you can do anything, that doesn&#x27;t mean that you should do anything.
+
+00:12:13.960 --> 00:12:14.060
+Okay?
+
+00:12:14.100 --> 00:12:17.440
+Just because you can build something doesn&#x27;t mean that you should build it.
+
+00:12:17.560 --> 00:12:19.900
+This is a lesson that I had to learn the hard way.
+
+00:12:19.980 --> 00:12:23.177
+Because when we started working inside Claude Code, you know,
+
+00:12:23.177 --> 00:12:26.220
+at the start of this year, I was like, this is incredible.
+
+00:12:26.220 --> 00:12:28.940
+And I started building a bunch of shit that was not needed.
+
+00:12:29.520 --> 00:12:33.758
+And I had to go through that period to learn that, you know, oh, I actually need
+
+00:12:33.758 --> 00:12:37.840
+to properly sit down and think about, do I actually need to build this thing?
+
+00:12:37.960 --> 00:12:38.880
+You know, is this useful?
+
+00:12:38.980 --> 00:12:39.900
+How is this helping me?
+
+00:12:41.300 --> 00:12:43.740
+So I&#x27;m just, you know, trying to say it ahead.
+
+00:12:44.140 --> 00:12:47.440
+You know, just because you can build something doesn&#x27;t mean that you should build it.
+
+00:12:47.680 --> 00:12:52.800
+But yeah, that is the difference between using Claude in the browser and using Claude within a harness.
+
+00:12:53.040 --> 00:12:58.160
+And one other thing that is a key part of, you know, the workspace are skills.
+
+00:12:58.680 --> 00:13:02.499
+And skills are essentially a set of rules, parameters
+
+00:13:02.499 --> 00:13:06.460
+and steps that AI takes when you call a specific skill.
+
+00:13:06.680 --> 00:13:10.620
+For example, you could have a skill for, I don&#x27;t know, market research.
+
+00:13:11.120 --> 00:13:16.880
+And when you just like type in slash market research, AI already knows exactly what it needs to do.
+
+00:13:16.960 --> 00:13:20.800
+It knows all the steps that it needs to follow because that is how we built the skill.
+
+00:13:21.080 --> 00:13:21.260
+Okay.
+
+00:13:21.320 --> 00:13:24.709
+And then you can have skills for, you know, writing video ads copy
+
+00:13:24.709 --> 00:13:28.200
+or you can have a skill for creating static ads and stuff like that.
+
+00:13:28.240 --> 00:13:32.060
+And then basically, you know, you just call it and then AI goes and does it.
+
+00:13:32.460 --> 00:13:36.360
+Before, what we had to do is, you know, we had to paste in prompts in the chat.
+
+00:13:36.360 --> 00:13:40.288
+So like anytime you wanted AI to do something, you had to copy a long ass prompt,
+
+00:13:40.288 --> 00:13:44.120
+give it to AI, then AI would read that prompt and then it would go and execute.
+
+00:13:44.440 --> 00:13:47.960
+But like with this, you know, like the prompt is kind of saved within a skill.
+
+00:13:48.200 --> 00:13:50.940
+So you just like type in, you know, hey, do this skill.
+
+00:13:51.520 --> 00:13:52.700
+Claude is like, yeah, sure.
+
+00:13:52.780 --> 00:13:53.080
+Perfect.
+
+00:13:53.260 --> 00:13:54.540
+And then it goes and executes.
+
+00:13:54.540 --> 00:13:58.280
+So, you know, that is also something that you&#x27;re going to see within the workspace skills.
+
+00:13:59.080 --> 00:14:03.070
+And now to give you a visual representation of how this workspace
+
+00:14:03.070 --> 00:14:07.180
+actually functions, we can compare it to the map in the real world.
+
+00:14:07.420 --> 00:14:09.080
+So let&#x27;s say you want to go somewhere.
+
+00:14:09.260 --> 00:14:12.740
+You have to look up on the map, you know, like, okay, where do I go?
+
+00:14:12.820 --> 00:14:14.460
+Like, what are the directions to get here?
+
+00:14:14.960 --> 00:14:16.180
+You want to go to the mall.
+
+00:14:16.460 --> 00:14:17.400
+You find the mall on the map.
+
+00:14:17.500 --> 00:14:19.020
+You&#x27;re like, okay, I know what I need to do.
+
+00:14:19.080 --> 00:14:20.060
+I know where I need to go.
+
+00:14:20.160 --> 00:14:22.360
+You go there, you get to the mall.
+
+00:14:22.600 --> 00:14:28.960
+And then every mall also has like directions in like a smaller map for itself, if that makes sense.
+
+00:14:29.080 --> 00:14:30.840
+So, you know, what is on floor one?
+
+00:14:30.900 --> 00:14:31.720
+What is on floor two?
+
+00:14:31.860 --> 00:14:32.800
+What is on floor three?
+
+00:14:33.080 --> 00:14:34.860
+Where are the exits and stuff like that?
+
+00:14:34.940 --> 00:14:38.780
+So like, you know, you have like a big map that kind of shows you the entire world.
+
+00:14:38.900 --> 00:14:43.660
+And then you have the local guides for, you know, like whatever town you&#x27;re in, whatever mall you&#x27;re in.
+
+00:14:44.020 --> 00:14:47.160
+You know, like you can get granular, but like hopefully you get the point.
+
+00:14:47.500 --> 00:14:49.440
+It is the exact same thing with the workspace.
+
+00:14:49.440 --> 00:14:54.740
+So basically within the workspace, we have one document that is called cloth.md.
+
+00:14:55.260 --> 00:14:57.280
+MD means a markdown document.
+
+00:14:57.480 --> 00:14:59.220
+We&#x27;re going to get to that in the next video.
+
+00:14:59.300 --> 00:15:02.020
+You&#x27;re going to like see how markdown documents work.
+
+00:15:02.180 --> 00:15:03.580
+Why are we using markdown documents?
+
+00:15:03.640 --> 00:15:09.100
+But basically within this cloth.md, this is like a map of the entire workspace.
+
+00:15:09.680 --> 00:15:13.280
+And basically cloth by that knows, you know, what is where.
+
+00:15:13.640 --> 00:15:15.760
+So like it knows, okay, marketing knowledge.
+
+00:15:15.980 --> 00:15:17.480
+And it has just like a note.
+
+00:15:17.560 --> 00:15:18.840
+What is inside marketing knowledge?
+
+00:15:18.840 --> 00:15:23.840
+It has, you know, brands and then brand A, brand A, and then brand A, brand B, brand C.
+
+00:15:24.040 --> 00:15:27.180
+And it has context about what is, you know, everywhere.
+
+00:15:27.680 --> 00:15:31.020
+And so for example, so AI first kind of looks at the map.
+
+00:15:31.100 --> 00:15:36.000
+Okay, I want to go to brand A because, you know, Carlo asked me that I need to do something for brand A.
+
+00:15:36.280 --> 00:15:37.320
+Okay, where is brand A?
+
+00:15:37.420 --> 00:15:38.000
+It&#x27;s here.
+
+00:15:38.340 --> 00:15:40.260
+And then imagine brand A is just like a building.
+
+00:15:40.580 --> 00:15:46.120
+And then when AI gets to brand A, it sees the guide for that building as well.
+
+00:15:46.240 --> 00:15:48.580
+So like it sees, okay, this is a brand A building.
+
+00:15:48.780 --> 00:15:51.160
+And then inside this building, there are multiple rooms.
+
+00:15:51.340 --> 00:15:52.720
+You know, there&#x27;s a room for avatars.
+
+00:15:52.800 --> 00:15:54.920
+There&#x27;s a room for voice of customers.
+
+00:15:54.920 --> 00:15:56.460
+There&#x27;s a room for learnings.
+
+00:15:56.460 --> 00:16:01.020
+There&#x27;s a room for, I don&#x27;t know, whatever scripts, brand guidelines, essentially.
+
+00:16:01.260 --> 00:16:04.942
+And it also has like a, you know, like a local guide for that
+
+00:16:04.942 --> 00:16:09.100
+specific building or, you know, like folder for brand A, essentially.
+
+00:16:09.380 --> 00:16:13.168
+And that&#x27;s how AI can just like very, very efficiently kind of go through
+
+00:16:13.168 --> 00:16:17.160
+information and go through resources that it has and the context that it has.
+
+00:16:17.520 --> 00:16:20.857
+And that&#x27;s why it&#x27;s not burning a lot of usage because it knows
+
+00:16:20.857 --> 00:16:24.560
+exactly what it needs to use for every specific task that you give it.
+
+00:16:24.680 --> 00:16:26.840
+Essentially, it doesn&#x27;t just like randomly load everything.
+
+00:16:27.200 --> 00:16:29.612
+And again, to connect this back to the brain, your brain is not
+
+00:16:29.612 --> 00:16:32.100
+using 100% of the information that it has at every moment, right?
+
+00:16:32.120 --> 00:16:32.980
+That would be just dumb.
+
+00:16:33.740 --> 00:16:36.660
+So that&#x27;s how we apply this to the workspace as well.
+
+00:16:36.980 --> 00:16:41.340
+And now we might be thinking, well, oh, I have to now like keep all this super organized.
+
+00:16:41.460 --> 00:16:42.580
+I have to keep this tidy.
+
+00:16:42.740 --> 00:16:44.780
+I have to constantly think about where is everything.
+
+00:16:45.200 --> 00:16:49.160
+No, you don&#x27;t have to because AI is going to do that for you.
+
+00:16:49.200 --> 00:16:50.780
+Okay, because that&#x27;s how we built it.
+
+00:16:50.780 --> 00:16:54.760
+So essentially, you know, you can just like dump anything at it.
+
+00:16:54.820 --> 00:16:57.668
+You can just say, hey, here&#x27;s, you know, some call
+
+00:16:57.668 --> 00:17:00.740
+notes that I had about the learnings call for brand A.
+
+00:17:01.340 --> 00:17:03.040
+And AI is just going to be like, okay, cool.
+
+00:17:03.140 --> 00:17:06.040
+I&#x27;m going to store that here because like I know where this needs to go.
+
+00:17:06.420 --> 00:17:09.100
+And like, you know, that&#x27;s how this works.
+
+00:17:09.100 --> 00:17:12.064
+Like AI understands, you know, the call of the workspace,
+
+00:17:12.064 --> 00:17:15.080
+the point of the workspace, where everything is, you know,
+
+00:17:15.080 --> 00:17:17.240
+how to store things because that&#x27;s how we built it.
+
+00:17:17.360 --> 00:17:19.600
+So you don&#x27;t have to think about any of that.
+
+00:17:19.760 --> 00:17:19.920
+Okay.
+
+00:17:20.000 --> 00:17:23.467
+Like, and again, this is a benefit of using a harness like Claude Code
+
+00:17:23.467 --> 00:17:27.080
+because it has hands and it can update all of this documentation for you.
+
+00:17:27.300 --> 00:17:27.480
+Okay.
+
+00:17:27.520 --> 00:17:31.556
+So like, for example, if you just give it a transcript from a learnings call,
+
+00:17:31.556 --> 00:17:35.540
+for example, that you had, you give it to AI, you say that it&#x27;s for brand A.
+
+00:17:35.920 --> 00:17:38.120
+Claude is then going to go and store it there.
+
+00:17:38.260 --> 00:17:42.420
+And it&#x27;s also going to update documentation so that it knows that it&#x27;s there the next time.
+
+00:17:42.640 --> 00:17:42.780
+Okay.
+
+00:17:42.820 --> 00:17:46.000
+So that, you know, this is kind of the memory segment that I was mentioning before.
+
+00:17:46.380 --> 00:17:48.000
+So it is going to remember that.
+
+00:17:48.140 --> 00:17:52.110
+So next time when you&#x27;re maybe looking for that learning transcript, you basically just say,
+
+00:17:52.110 --> 00:17:55.440
+hey, can you pull me that learning transcript that I sent to you a while ago?
+
+00:17:55.760 --> 00:17:57.984
+It&#x27;s just going to pull immediately, essentially, because it&#x27;s going
+
+00:17:57.984 --> 00:18:00.080
+to know that it&#x27;s there and it&#x27;s going to know that it saved it.
+
+00:18:00.440 --> 00:18:03.020
+So that&#x27;s why, you know, this is so revolutionary.
+
+00:18:03.460 --> 00:18:05.906
+And, you know, this is just one of the many, many,
+
+00:18:05.906 --> 00:18:08.880
+many benefits of using, you know, a harness like Claude Code.
+
+00:18:09.260 --> 00:18:12.780
+And I&#x27;m super excited to, you know, get into a lot of them, essentially.
+
+00:18:13.060 --> 00:18:16.480
+And the way we&#x27;re going to be using it is inside Visual Studio Code.
+
+00:18:16.720 --> 00:18:19.180
+So this is the free app that you&#x27;re going to be working in.
+
+00:18:19.260 --> 00:18:22.900
+And this is basically where we are going to be using Claude Code.
+
+00:18:23.520 --> 00:18:25.280
+I&#x27;m going to explain why in the next slide.
+
+00:18:25.400 --> 00:18:29.910
+And all of the files, so basically all of the folders, all of the information,
+
+00:18:29.910 --> 00:18:34.820
+all the documents and stuff like that is going to be stored locally on your computer.
+
+00:18:35.280 --> 00:18:38.775
+And then essentially you can also like, you know, push this to GitHub so that,
+
+00:18:38.775 --> 00:18:41.960
+you know, you can access it from like any computer and stuff like that.
+
+00:18:42.260 --> 00:18:45.060
+But initially they&#x27;re going to be stored on your computer.
+
+00:18:45.400 --> 00:18:45.580
+Okay.
+
+00:18:45.940 --> 00:18:53.000
+What this does is all of the documentation, all of the folders, all of the context you own.
+
+00:18:53.420 --> 00:18:53.680
+Okay.
+
+00:18:53.680 --> 00:18:58.360
+So like you own all of that and then you rent the intelligence.
+
+00:18:59.100 --> 00:19:06.601
+So what this does, and that&#x27;s why this is so cracked as well, because whenever a new model shows up,
+
+00:19:06.601 --> 00:19:12.840
+you basically just, you keep everything that you own and then you just swap the AI.
+
+00:19:12.840 --> 00:19:21.520
+So let&#x27;s say, you know, like this month, you can be using that new model for this entire workspace.
+
+00:19:21.520 --> 00:19:27.832
+And then let&#x27;s say, you can literally just switch to that model and use
+
+00:19:27.832 --> 00:19:34.320
+that intelligence on top of what you own, on top of the entire workspace.
+
+00:19:34.520 --> 00:19:39.920
+So the workspace stays constant and you just change the intelligence on top.
+
+00:19:40.080 --> 00:19:44.280
+Because obviously AI is going to keep developing, AI is going to keep getting smarter and smarter.
+
+00:19:44.880 --> 00:19:46.500
+And, you know, you want to be prepared for that.
+
+00:19:46.760 --> 00:19:49.520
+And I believe the next step in all of that is local models.
+
+00:19:49.840 --> 00:19:54.220
+So you will be able to run a AI model locally on your machine.
+
+00:19:54.520 --> 00:19:56.420
+I believe you can even do this right now.
+
+00:19:56.760 --> 00:20:01.960
+But like it takes a lot of technical knowledge and, you know, like it&#x27;s trench to set it up essentially.
+
+00:20:02.180 --> 00:20:04.678
+But I do believe in the next couple of months,
+
+00:20:04.678 --> 00:20:08.080
+local AI will become more and more accessible and more popular.
+
+00:20:08.480 --> 00:20:13.000
+And this, you know, like using this workspace basically prepares you for it.
+
+00:20:13.000 --> 00:20:16.259
+And you&#x27;re going to be, you know, one step ahead of everyone else
+
+00:20:16.259 --> 00:20:19.420
+who&#x27;s still using ChatGPT and Claude, you know, in the browser.
+
+00:20:19.740 --> 00:20:21.740
+And they&#x27;re asking it to do things for them.
+
+00:20:21.760 --> 00:20:22.360
+And then it can&#x27;t.
+
+00:20:22.560 --> 00:20:28.480
+And then, you know, they&#x27;re pissed off and they rage and they blame AI that, you know, it&#x27;s shit.
+
+00:20:28.700 --> 00:20:29.440
+But it&#x27;s not.
+
+00:20:29.540 --> 00:20:30.520
+It&#x27;s just a skill issue.
+
+00:20:30.780 --> 00:20:31.440
+So, yeah, that&#x27;s that.
+
+00:20:31.560 --> 00:20:36.860
+And then this is just a visual representation of how the career strategy workspace looks like.
+
+00:20:37.820 --> 00:20:40.600
+Again, we&#x27;re going to go like much deeper into it in the next video.
+
+00:20:40.600 --> 00:20:43.140
+I&#x27;m going to show you, you know, how it looks like.
+
+00:20:43.200 --> 00:20:46.560
+I&#x27;m going to show you how to set it up in the next video and stuff like that.
+
+00:20:47.080 --> 00:20:53.080
+But, you know, here you can see that here you have like an AI, you know, like on ladders.
+
+00:20:53.080 --> 00:20:56.163
+And it&#x27;s just kind of, you know, like going and choosing the information
+
+00:20:56.163 --> 00:20:58.740
+that it needs basically based on the input that you give it.
+
+00:20:59.040 --> 00:21:01.360
+So at the top, it has like the map of everything.
+
+00:21:01.500 --> 00:21:04.760
+So like it knows what&#x27;s in these rooms, what&#x27;s in here, what&#x27;s in here.
+
+00:21:05.480 --> 00:21:07.020
+We also have a manifesto.
+
+00:21:07.200 --> 00:21:12.080
+So a part of the workspace is basically a manifesto of how to use the workspace.
+
+00:21:12.360 --> 00:21:15.507
+How do we do creative strategy and like the most important
+
+00:21:15.507 --> 00:21:18.760
+key principles of, you know, using AI for creative strategy.
+
+00:21:18.940 --> 00:21:22.480
+So I&#x27;m going to show you that document in the next video and walk you through it.
+
+00:21:22.740 --> 00:21:25.300
+Then we have skills and, you know, how they work.
+
+00:21:25.620 --> 00:21:30.120
+Then we have a library of all the context and information that, you know, AI may need.
+
+00:21:30.680 --> 00:21:33.120
+And then we have, you know, rooms for every brand essentially.
+
+00:21:33.120 --> 00:21:36.669
+And then for every brand we have basically like, you know,
+
+00:21:36.669 --> 00:21:41.240
+subfolders of research, learning scripts, copy avatars and stuff like that.
+
+00:21:41.640 --> 00:21:47.220
+And then obviously at the end, I&#x27;m going to show you how you&#x27;re going to be using this creative strategy
+
+00:21:47.220 --> 00:21:52.640
+workspace to do creative strategy for brands and to make ads for brands in the next couple of videos.
+
+00:21:52.840 --> 00:21:57.600
+So yeah, this was just a high level overview of how we&#x27;re using AI for creative strategy.
+
+00:21:57.960 --> 00:22:00.660
+Everyone on our team uses Claude Code right now.
+
+00:22:01.120 --> 00:22:03.040
+You know, this is most definitely the future.
+
+00:22:03.160 --> 00:22:05.638
+And this is, you know, the standard that you should be
+
+00:22:05.638 --> 00:22:07.980
+up to at this moment when I&#x27;m recording this video.
+
+00:22:08.900 --> 00:22:11.880
+And it&#x27;s crazy because it&#x27;s just going to keep getting better and better.
+
+00:22:12.180 --> 00:22:13.360
+So I&#x27;m excited for that.
+
+00:22:13.440 --> 00:22:16.080
+And obviously we&#x27;re going to keep making updates to this.
+
+00:22:16.440 --> 00:22:19.219
+So maybe, you know, the stuff that you see now here is a
+
+00:22:19.219 --> 00:22:21.900
+bit outdated and, you know, we upgraded the workspace.
+
+00:22:21.900 --> 00:22:24.725
+But essentially anytime when we upgrade the workspace
+
+00:22:24.725 --> 00:22:27.760
+and make it better, you&#x27;re going to get that new version.
+
+00:22:27.980 --> 00:22:31.086
+But also you&#x27;re going to see in one of the videos that you can just
+
+00:22:31.086 --> 00:22:34.100
+take this workspace and you can customize it to make it your own.
+
+00:22:34.280 --> 00:22:35.620
+You can add things to it.
+
+00:22:35.680 --> 00:22:36.820
+You can remove things from it.
+
+00:22:36.940 --> 00:22:38.040
+You can upgrade it.
+
+00:22:38.120 --> 00:22:40.000
+You can add like, you know, additional abilities.
+
+00:22:40.140 --> 00:22:41.360
+You can add your own skills.
+
+00:22:42.180 --> 00:22:44.260
+The possibilities are, like I said, endless.
+
+00:22:44.820 --> 00:22:47.340
+And so I&#x27;m going to cover that in one of the videos as well.
+
+00:22:47.520 --> 00:22:48.600
+But yeah, that was it for this video.
+
+00:22:48.780 --> 00:22:50.160
+And I&#x27;ll see you in the next one.

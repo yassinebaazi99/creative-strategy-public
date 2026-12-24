@@ -1,0 +1,56 @@
+Cuts - the reference sheet
+
+Cuts — the reference sheet
+Sits under the lesson video as text. Not a syllabus and not a list to memorise. It exists so that when you know the join isn't working and you can't name what you want instead, there's somewhere to look.
+
+Most cuts in an ad are just cuts. Two clips meet because the script put them in that order, and nothing clever is happening. That's normal and it's most of the work. What follows is what's available when a plain cut isn't doing the job.
+
+They're grouped by what the cut does to the information rather than alphabetically, because the useful question is never "which cut is this" - it's how do I want this to arrive. The four groups overlap and a single cut can sit in two of them. They're doors, not boxes.
+Cuts that carry something across
+The two shots share something, so the join feels continuous even though the world changed.
+
+Match cut. Something in the outgoing frame matches something in the incoming one - a shape, a position, a composition. A circle becomes a circle. Covered in the lesson.
+
+Match on action. A movement starts in one shot and finishes in the next. A hand goes down here, a hand continues going down there. The eye follows the motion and never registers the join.
+
+Eyeline match. Somebody looks off-frame, and you cut to what they were looking at. You pointed the viewer's eye using the person on screen and it cost you nothing.
+
+Matched camera movement. The outgoing clip is drifting right, so the incoming clip drifts right too. Fighting directions is one of the commonest reasons a cut feels wrong when nothing looks wrong.
+Cuts that take something out
+Time compresses. The viewer fills in what you removed.
+
+Jump cut. Two shots of the same subject with only a small change between them, so it reads as a jump forward in time. Covered in the lesson.
+
+Montage. A run of short shots standing in for a longer process. Minutes or hours in four seconds.
+
+Cutting during an action. Somebody starts reaching for something and you cut mid-reach. The viewer completes the action in their head, which means it doesn't have to have happened.
+
+Cutaway. You leave the main shot for something else and come back. Whatever you removed in between is gone and nobody notices it left.
+Cuts that hide the join
+The viewer never registers that a cut happened at all.
+
+Cutting on motion. You cut on the frame where something is still moving. Motion blur covers the join. Cut once the image has gone sharp and the movement has stopped, and the cut becomes visible.
+
+J-cut. The audio from the next shot starts before the picture does. You hear the new scene arriving before you see it.
+
+L-cut. The audio from the current shot keeps running after the picture has already moved on.
+
+B-roll over a splice. A shot laid over the top of a join in the dialogue underneath, so a sentence that was assembled from two pieces plays as one.
+
+Morph cut. Software blends two frames to remove a pause or a stumble in a talking head. Works when the two frames are close and looks terrible when they aren't.
+Cuts that announce the join
+You are meant to feel this one land.
+
+Hard cut to black. Everything stops. The most abrupt tool available and it works because nothing else in an ad is silent and empty.
+
+Flash cut. One or two frames of something else, gone before it registers consciously. Disorientation, or a memory.
+
+Whip pan or smear. The frame blurs sideways and arrives somewhere else. Reads as energy, and reads as an editor, so it announces itself twice.
+
+Freeze frame. The picture stops while everything else continues. Emphasis, usually with something arriving on top of it.
+
+Cross-cutting. Alternating between two things happening at once, cutting away at the point of most tension each time. Builds pressure by refusing to resolve.
+What we actually use
+Match cuts and jump cuts, constantly. Cutting on motion, without thinking about it. Cutaways and B-roll over a splice, whenever the audio underneath needed help.
+
+Almost none of the rest, in about three hundred ads. That isn't a recommendation to avoid them - it's what a real body of work looks like, and it's the point. Knowing what these are and choosing two is a decision. Knowing two is a default.

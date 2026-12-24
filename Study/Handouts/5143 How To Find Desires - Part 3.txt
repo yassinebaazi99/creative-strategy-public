@@ -1,0 +1,3277 @@
+How To Find Desires - Part 3
+
+2.3 How To Find Desires - Part 3 - Evolve Evolve.docx
+
+00:00 --> 00:02
+
+All right, in this video, we are going to go desire hunting.
+00:03 --> 00:10
+
+And what that essentially means is that we are going to scour the internet to find what
+00:10 --> 00:11
+
+the hell people want.
+00:11 --> 00:12
+
+Very simple.
+00:12 --> 00:14
+
+What problems they have, what is going on out there, okay?
+00:14 --> 00:16
+
+And this is the number one most important thing.
+00:16 --> 00:20
+
+And if you are someone that has done research before and you've like, oh, I already know
+00:20 --> 00:20
+
+that desire is not kind of stuff.
+00:21 --> 00:26
+
+I have some stuff in here for prompts specifically that you can run that will help you get some
+00:26 --> 00:26
+
+even more information.
+00:27 --> 00:28
+
+And to be honest, I am doing this completely blind.
+00:28 --> 00:31
+
+I haven't even checked the deep research prompts that we've used.
+00:31 --> 00:32
+
+And again, I'm sure I had to do all this.
+00:32 --> 00:39
+
+And at the end of the day, I want you to use this process to obviously jot down any other
+00:39 --> 00:44
+
+research and things that you find, but more importantly, to have a sole focus of what do
+00:44 --> 00:46
+
+people want, okay?
+00:46 --> 00:48
+
+What are the problems out there?
+00:48 --> 00:50
+
+What are the desires that people have?
+00:50 --> 00:55
+
+And just go out there and just hunt for, honestly, hours.
+00:55 --> 00:58
+
+I'm probably going to try to do this for about 30 minutes or so and show you guys some
+00:58 --> 00:59
+
+examples and find a couple.
+00:59 --> 01:00
+
+And then we're going to get into the deep research side.
+01:01 --> 01:05
+
+But it's very important that you don't just fully automate this with AI because the little
+01:05 --> 01:09
+
+golden nuggets that you find deep, deep, deep in red threads, deep, deep, deep in reviews
+01:09 --> 01:12
+
+and deep, deep, deep inside of all the other platforms.
+01:12 --> 01:16
+
+YouTube and show you all of the different ways that you can find desires is where a lot of
+01:16 --> 01:17
+
+the winning ads are from.
+01:17 --> 01:17
+
+Okay.
+01:18 --> 01:19
+
+So my screen was frozen.
+01:19 --> 01:23
+
+So I had to reset it, but this is all we're going to have on this sheet.
+01:23 --> 01:24
+
+Okay.
+01:24 --> 01:25
+
+There's a sheet here called desire hunting.
+01:25 --> 01:27
+
+And again, there's going to be broken up for you guys.
+01:27 --> 01:31
+
+And inside of here, you're simply going to put the brand or whatever it is that you're
+01:31 --> 01:32
+
+going after.
+01:32 --> 01:32
+
+Okay.
+01:32 --> 01:33
+
+I'm doing this for a collagen brand.
+01:34 --> 01:37
+
+And inside of here, we're going to have one single title title here.
+01:37 --> 01:38
+
+It's called desires.
+01:38 --> 01:39
+
+Okay.
+01:39 --> 01:40
+
+Wants and needs.
+01:40 --> 01:42
+
+And then from there, we're going to add review snippets.
+01:42 --> 01:46
+
+So while we're finding these, and I honestly want to even change it.
+01:46 --> 01:49
+
+I'm just going to call it customer language snippets.
+01:50 --> 01:55
+
+I love putting customer language inside of here so I can know what specific language they
+01:55 --> 01:56
+
+use.
+01:56 --> 01:57
+
+And it's not restricted to Shopify and Amazon.
+01:57 --> 01:59
+
+And then here, I'm just going to have bad ideas.
+01:59 --> 02:04
+
+And so the goal of this is we're going to go through, we're going to do some research
+02:04 --> 02:08
+
+and we're going to find what people want, as I mentioned, but the way that we do that
+02:08 --> 02:10
+
+is going to be guided by what we have here.
+02:10 --> 02:10
+
+Okay.
+02:10 --> 02:16
+
+And for those of you that obviously are involved, we have the entire market research section there.
+02:16 --> 02:21
+
+And at the end of the day, the goal of this is just, just give anybody can use this document
+02:21 --> 02:22
+
+to find things.
+02:22 --> 02:24
+
+Reddit is my favorite place to go.
+02:24 --> 02:26
+
+Review section is another great place to go.
+02:26 --> 02:30
+
+And then one of my favorite areas is honestly, YouTube and their comments, TikTok in their
+02:30 --> 02:32
+
+comments and their content as well.
+02:32 --> 02:36
+
+And then I also love going through Amazon and answer the public is okay, but I would say
+02:36 --> 02:39
+
+TikTok, Amazon, YouTube, and Reddit are my favorite places to go.
+02:40 --> 02:40
+
+Okay.
+02:40 --> 02:44
+
+So I have a collagen brand and what I'm going to do, and we're going to get into the desire
+02:44 --> 02:45
+
+prompts in a second.
+02:45 --> 02:52
+
+I promise is we're just going to go to Google and we're going to say, what does collagen do?
+02:52 --> 02:53
+
+Reddit.
+02:54 --> 02:55
+
+What are the benefits of collagen?
+02:55 --> 02:56
+
+Our nutrition.
+02:56 --> 02:57
+
+This is from six years ago.
+02:57 --> 02:58
+
+It's from nine months ago.
+02:58 --> 02:59
+
+So this one's relatively new.
+02:59 --> 03:01
+
+This one's from one year ago.
+03:01 --> 03:02
+
+Does collagen actually do anything?
+03:02 --> 03:03
+
+190 plus comments.
+03:03 --> 03:05
+
+Has anyone taken collagen supplements?
+03:05 --> 03:05
+
+210 plus.
+03:06 --> 03:07
+
+And look at the like thread.
+03:07 --> 03:08
+
+So this is our supplement.
+03:08 --> 03:09
+
+So let's go ahead and take a look at this.
+03:09 --> 03:10
+
+Okay.
+03:10 --> 03:13
+
+I'm in the market for a new protein shake and I stumbled across a collagen coffee creamer.
+03:14 --> 03:14
+
+Kind of interesting, right?
+03:15 --> 03:15
+
+This guy got side quested.
+03:16 --> 03:20
+
+Does ingesting collagen actually do anything or is it a marketing ploy?
+03:20 --> 03:23
+
+It never goes outside your GI tract.
+03:23 --> 03:23
+
+Okay.
+03:24 --> 03:25
+
+Let's see what people have to say.
+03:26 --> 03:28
+
+It's anecdotal, but I was tired of my skin looking dry.
+03:28 --> 03:31
+
+I don't matter my skincare routine, 40 old female.
+03:31 --> 03:32
+
+That's what 40 F means.
+03:32 --> 03:33
+
+You had to learn the Reddit link.
+03:33 --> 03:36
+
+Well, took about two months, but I started to notice a difference.
+03:36 --> 03:39
+
+My skin looked smoother and less dry.
+03:39 --> 03:40
+
+My hair is growing crazy fast too.
+03:41 --> 03:44
+
+And my nails, which I trimmed every three weeks now get trimmed once a week.
+03:44 --> 03:48
+
+My assumption is if my hair and nails are growing that fast, my skin is probably turning
+03:48 --> 03:49
+
+over more often.
+03:49 --> 03:50
+
+So it's looking better.
+03:50 --> 03:51
+
+And this has 28 upvotes.
+03:51 --> 03:55
+
+Now upvotes are really great because as you see here, this is 34 upvotes, 23 upvotes.
+03:55 --> 03:57
+
+It's kind of tells you what people are liking.
+03:57 --> 04:00
+
+So let's just take a second and take a look at this.
+04:00 --> 04:00
+
+Okay.
+04:00 --> 04:04
+
+I was tired of my skin looking dry, no matter my skincare routine.
+04:05 --> 04:06
+
+Well, there you go.
+04:08 --> 04:09
+
+Probably something we should jot down.
+04:10 --> 04:14
+
+And I'm going to put that in kind of the customer language snippet, but I was tired of my skin
+04:14 --> 04:17
+
+looking dry, no matter my skincare routine.
+04:17 --> 04:23
+
+So the desire here is they want hydrated looking skin.
+04:24 --> 04:25
+
+Cool.
+04:25 --> 04:29
+
+And you could even expand this further if you wanted for like people that already run a skincare
+04:29 --> 04:30
+
+routine.
+04:30 --> 04:32
+
+But that's essentially the desire that someone would want.
+04:33 --> 04:33
+
+All right.
+04:33 --> 04:33
+
+Let's keep going.
+04:34 --> 04:34
+
+Whoopsie.
+04:34 --> 04:34
+
+I'm cheating.
+04:34 --> 04:35
+
+I'm cheating.
+04:35 --> 04:36
+
+I got to go back.
+04:36 --> 04:37
+
+Let me pull this up.
+04:37 --> 04:39
+
+So when I fill this, we're actually good to go.
+04:39 --> 04:40
+
+Beautiful.
+04:40 --> 04:40
+
+Okay.
+04:41 --> 04:44
+
+And so then inside of here, I said, I started to notice the difference.
+04:44 --> 04:45
+
+My skin looks smoother and less dry.
+04:45 --> 04:46
+
+So smoother actually.
+04:46 --> 04:48
+
+So smoother is the better word.
+04:48 --> 04:50
+
+So smoother and less dry is actually the word that they use.
+04:50 --> 04:52
+
+So this is a great opportunity to correct myself.
+04:52 --> 04:53
+
+So I said hydrated, right?
+04:54 --> 04:55
+
+That's not the word anybody used.
+04:55 --> 04:57
+
+And you can even check this as well.
+04:57 --> 04:59
+
+You can do command F hydrated and see if you find anything.
+04:59 --> 05:01
+
+Not a single person said hydrated.
+05:03 --> 05:05
+
+That's where like, oh, why doesn't this work?
+05:05 --> 05:05
+
+Why didn't that?
+05:05 --> 05:07
+
+Well, no one's using the word hydrated.
+05:07 --> 05:11
+
+They want smoother or I want smoother and less dry skin.
+05:13 --> 05:13
+
+Okay.
+05:14 --> 05:15
+
+Beautiful.
+05:16 --> 05:16
+
+Let's keep going.
+05:17 --> 05:18
+
+My hair is going crazy too fast.
+05:18 --> 05:20
+
+My skin is probably turning over more often.
+05:20 --> 05:22
+
+So this is also really interesting.
+05:22 --> 05:26
+
+I love that they're explaining that my hair is growing crazy fast too.
+05:26 --> 05:29
+
+And my nails, which I trimmed every three weeks now get trimmed once a week.
+05:30 --> 05:33
+
+So my assumption is if my hair and nails are growing that fast, my skin is probably turning
+05:33 --> 05:34
+
+over more often.
+05:34 --> 05:35
+
+So this is an assumption.
+05:35 --> 05:39
+
+But what I like about this is this also gives me an insight for different ad ideas, right?
+05:40 --> 05:42
+
+So my hair and nails are growing that fast.
+05:42 --> 05:43
+
+Okay.
+05:43 --> 05:48
+
+So this is interesting because I'm going to jot this down just as a specific thing is like,
+05:48 --> 05:49
+
+this is kind of proof.
+05:49 --> 05:54
+
+And this is a belief that if people see that their skin and nails are growing fast, that
+05:54 --> 05:55
+
+could be really interesting.
+05:55 --> 06:02
+
+So an ad idea I could have is like, um, if your hair or even this is a, I love this idea,
+06:02 --> 06:03
+
+right?
+06:03 --> 06:08
+
+Um, from trimming my nails every three weeks to once a week or something like that.
+06:08 --> 06:14
+
+Or, you know, if you're taking collagen and you're not trimming your nails every week,
+06:14 --> 06:18
+
+like you need to see this, right?
+06:19 --> 06:31
+
+And this can be an educational angle where we explain that collagen companies, you know, have watered
+06:31 --> 06:37
+
+down their ingredients for more of a profit, right?
+06:37 --> 06:43
+
+Uh, and therefore make collagen less powerful.
+06:44 --> 06:56
+
+So if you're taking collagen and you don't notice enhanced nail growth or whatever, uh, then
+06:56 --> 07:02
+
+it's likely not working and you need some real collagen.
+07:03 --> 07:05
+
+Enter our brand.
+07:06 --> 07:07
+
+How did I come up with that idea?
+07:08 --> 07:12
+
+That is just a lot of knowledge that I have, tribal knowledge I have stored in my brain,
+07:12 --> 07:15
+
+but I want you guys to think through this and I'm gonna try to help you understand how I
+07:15 --> 07:15
+
+wrote this.
+07:15 --> 07:20
+
+So when I saw this, I saw, okay, my hair and nails are growing fast.
+07:20 --> 07:22
+
+And just by the way, guys, like we haven't even made it past the first threat here.
+07:22 --> 07:27
+
+So you can understand if you actually took time to go through some of these threads and
+07:27 --> 07:28
+
+we're just on Reddit, right?
+07:28 --> 07:30
+
+We have a lot of people like, I don't know where to research, I don't know what to do.
+07:30 --> 07:32
+
+Like you just need to look more closely.
+07:33 --> 07:33
+
+Okay.
+07:33 --> 07:41
+
+So here, this person said that the way that they saw it worked, if I go back without, how
+07:41 --> 07:41
+
+do I expand this?
+07:41 --> 07:41
+
+Okay.
+07:41 --> 07:48
+
+The way that they saw this working was by how much their nails and hair were growing.
+07:49 --> 07:49
+
+Right.
+07:50 --> 07:55
+
+So if this person has noticed that, right, there's likely other people who have.
+07:56 --> 07:56
+
+Okay.
+07:57 --> 08:00
+
+And on top of that, there's also people who likely haven't.
+08:01 --> 08:09
+
+And so if, since I can't really show collagen working, like, it's not like, you know, I take
+08:09 --> 08:12
+
+a scoop of collagen and my nails grow instantly.
+08:12 --> 08:12
+
+Right.
+08:12 --> 08:19
+
+So it's very hard for me to prove to people that my supplement works by showing them.
+08:19 --> 08:21
+
+I can't really show them.
+08:21 --> 08:27
+
+But in this instance right here, this is why like the customers are just, they're the best
+08:27 --> 08:27
+
+marketers.
+08:27 --> 08:38
+
+But in this instance here, I'm able to help someone visualize and be relatable by explaining
+08:38 --> 08:41
+
+that, okay, if your nails are growing.
+08:41 --> 08:45
+
+So someone who's already taking collagen, or maybe if someone notices that like they, their
+08:45 --> 08:50
+
+nails, if they, if they only cut their nails three times a week, like they might have low,
+08:50 --> 08:52
+
+I don't know if it's cortisol, I'd have to do more research.
+08:52 --> 08:55
+
+Like, what does it mean if you, if you, you know, your nails aren't growing fast or whatever,
+08:55 --> 08:59
+
+does that mean that, um, you know, your body's not producing a specific hormone that collagen
+08:59 --> 08:59
+
+can help with.
+08:59 --> 09:06
+
+But the point is, is I can now show proof that if someone's nails are not working, and again,
+09:06 --> 09:08
+
+you need to validate this, obviously it's going to be different for every single person,
+09:08 --> 09:10
+
+but you have to understand like in marketing, what we're trying to do here is we're trying
+09:10 --> 09:17
+
+to find customer, customer phrases and things that customers experience to show that we understand
+09:17 --> 09:19
+
+them and then also help them build believability.
+09:20 --> 09:20
+
+Right.
+09:20 --> 09:23
+
+So for example, we could potentially say collagen's so good.
+09:23 --> 09:25
+
+You might be cutting your nails every day.
+09:25 --> 09:26
+
+And notice I said might, right?
+09:26 --> 09:28
+
+You need to do it in a way that is compliant.
+09:28 --> 09:30
+
+Don't be a piece of shit.
+09:30 --> 09:30
+
+That's my number one rule.
+09:31 --> 09:37
+
+But the point of this is, is so now I can help someone see if the product is working.
+09:37 --> 09:40
+
+And then on top of that, I can help someone see that their product doesn't work.
+09:40 --> 09:47
+
+So let's compare this to other collagen, like, you know, a typical us versus them, other
+09:47 --> 09:47
+
+collagen brands.
+09:47 --> 09:53
+
+It's like, you know, doesn't work like low, low quality ingredients and, you know, like
+09:53 --> 09:54
+
+whatever, right?
+09:54 --> 09:55
+
+Whatever you write in us versus them.
+09:55 --> 09:59
+
+So then ours were like, we're the best and we have high quality ingredients and we're,
+09:59 --> 10:02
+
+you know, we were backed by whatever the FDA, right?
+10:02 --> 10:07
+
+Now let's compare that ad, which is what everybody does to an ad that says, if your nails or a
+10:07 --> 10:09
+
+video ad that says like, if your nails are not, if you're not cutting your nails once a week,
+10:09 --> 10:12
+
+your collagen, your, you know, your collagen is fake.
+10:13 --> 10:16
+
+If someone sees that and they're like, they think like, oh, sure.
+10:16 --> 10:19
+
+Like, actually, yeah, my nails don't actually grow that fast.
+10:19 --> 10:25
+
+Like, that's going to open up an entire market of people who potentially felt like maybe collagen
+10:25 --> 10:26
+
+wasn't working for them.
+10:26 --> 10:29
+
+Even then that might build belief and be like, hey, keep taking your collagen.
+10:29 --> 10:30
+
+We're helping other brands as well.
+10:30 --> 10:35
+
+But you think about that, it's like, that is an ad that is relatable, makes them think like,
+10:36 --> 10:37
+
+how often do I cut my nails, right?
+10:38 --> 10:41
+
+Stops the scroll and then helps them see whether or not the product is working and creates,
+10:42 --> 10:42
+
+guess what?
+10:42 --> 10:49
+
+New hope of like, oh, well, when I was on collagen before, yeah, my nails weren't working.
+10:49 --> 10:50
+
+So it must've just been bad collagen.
+10:50 --> 10:52
+
+I must, I got to get some better collagen then, right?
+10:52 --> 10:56
+
+And in this instance for this brand specifically, they do have an incredible product.
+10:56 --> 10:59
+
+So if you have an incredible product, that's what it's all about.
+10:59 --> 11:03
+
+But my digressing here, that is, that is how customer research is so powerful.
+11:03 --> 11:04
+
+Okay.
+11:04 --> 11:09
+
+And so we, we didn't even really make it that far, but like, this is, this is stuff that
+11:09 --> 11:11
+
+it's just, it's so good.
+11:11 --> 11:13
+
+Like I have to stop to explain this to you guys because this is marketing.
+11:13 --> 11:14
+
+Okay.
+11:14 --> 11:18
+
+This is what it's all about, about thinking about how can I build belief to someone and
+11:18 --> 11:22
+
+show them that my product works anytime you can just physically show.
+11:22 --> 11:28
+
+That's why all these like random products just go viral and sell it like crazy.
+11:28 --> 11:33
+
+Like for example, um, you know, I'm trying to think of something that doesn't give it away.
+11:33 --> 11:37
+
+Some, some of the guys in evolve who have very visual first products, but you know, even for
+11:37 --> 11:40
+
+example, in our, our, our, our harness product here, right.
+11:40 --> 11:44
+
+That way that we did in the other videos, we can clearly show the product working.
+11:44 --> 11:48
+
+We just show a dog trying to run forward and then the harness spinning it around.
+11:48 --> 11:48
+
+Right.
+11:49 --> 11:52
+
+We can show that guess what to stop the dog from pulling it spun them around.
+11:52 --> 11:53
+
+Right.
+11:53 --> 11:58
+
+And so that makes it a lot easier to prove that the product works because you see it with
+11:58 --> 11:59
+
+your own eyes, right?
+12:00 --> 12:03
+
+Collagen can't really show you that it's working like that.
+12:03 --> 12:05
+
+It's not like something, like I said, not like someone takes collagen and it's like, boom,
+12:05 --> 12:09
+
+their nails grow or their, your skin goes completely clear.
+12:09 --> 12:09
+
+Right.
+12:09 --> 12:13
+
+I'm sure crazy people are going to do that with AI and you're going to get in a lot of trouble
+12:13 --> 12:13
+
+for that.
+12:13 --> 12:19
+
+But my point is, is that is how like in, in specific niches where you can't build as much
+12:19 --> 12:20
+
+belief, it's very important to do that.
+12:20 --> 12:22
+
+And just understand belief is an important thing.
+12:22 --> 12:22
+
+Okay.
+12:22 --> 12:24
+
+So look at this person even said, which brand?
+12:24 --> 12:24
+
+Okay.
+12:25 --> 12:27
+
+I've got mine once a week now and just started eating collagen powder.
+12:27 --> 12:29
+
+I'll probably give it two months.
+12:29 --> 12:31
+
+Which product did you get updates?
+12:31 --> 12:32
+
+Do you still take it?
+12:32 --> 12:33
+
+Uh, okay.
+12:33 --> 12:33
+
+So here we go.
+12:33 --> 12:38
+
+So I had joint pain from pull-ups and knee pains from squats, tried using collagen and I
+12:38 --> 12:39
+
+don't get any pain anymore.
+12:39 --> 12:41
+
+Try good quality collagen.
+12:41 --> 12:46
+
+That also, uh, that includes also MSM, uh, glue, glucosamine.
+12:46 --> 12:47
+
+I don't even know how to pronounce this, whatever that is.
+12:47 --> 12:52
+
+And vitamin C for me, it helped best way to find out, to try it for yourself.
+12:52 --> 12:52
+
+Okay.
+12:52 --> 12:56
+
+So now this is also something where I'm looking, okay, so what is good quality collagen?
+12:56 --> 13:01
+
+So according to this guy in 34 upvotes, it's important that it has these things, right?
+13:01 --> 13:08
+
+So MSM, glucamine, vitamin C, these are all ingredients that clearly consumers are educated
+13:08 --> 13:08
+
+on.
+13:08 --> 13:08
+
+Okay.
+13:09 --> 13:13
+
+And this person had joint pain from pull-ups and knee pains from squats.
+13:14 --> 13:14
+
+Okay.
+13:14 --> 13:18
+
+And so what they want is they want, okay.
+13:18 --> 13:20
+
+So again, this is another one that they had.
+13:20 --> 13:23
+
+I had joint pain from pull-ups, knee pain from squats.
+13:23 --> 13:29
+
+I want likely less pain or I don't want, and I don't know why, uh, there we go.
+13:29 --> 13:32
+
+This is, this is a different font.
+13:33 --> 13:38
+
+I want smoother and less dry skin.
+13:38 --> 13:40
+
+I've got to start pasting properly.
+13:40 --> 13:51
+
+And then here, for example, what I'm likely going to put in now is I want to work out or I want to, you know, you could say pull-ups.
+13:51 --> 13:54
+
+Um, you know, I want to work out without joint pain.
+13:54 --> 13:55
+
+Right.
+13:55 --> 13:59
+
+So want to work out without joint pain.
+13:59 --> 14:00
+
+Right.
+14:00 --> 14:01
+
+And a deeper desire might be status here.
+14:02 --> 14:09
+
+So a status of this could be, you know, like I want to kind of hit PRs at the gym sort of thing.
+14:09 --> 14:10
+
+Right.
+14:10 --> 14:16
+
+Now I would need to go deeper on this specific customer, but that's, for example, a desire that you can pull from this.
+14:16 --> 14:16
+
+Okay.
+14:16 --> 14:21
+
+So whenever you see an issue, just think of like, okay, so this person had joint pain from pull-ups and knee pain from squats.
+14:22 --> 14:23
+
+Why is that a problem?
+14:23 --> 14:23
+
+Right.
+14:23 --> 14:25
+
+Well, it's because they want to work out without joint pain.
+14:25 --> 14:25
+
+Right.
+14:25 --> 14:28
+
+So, and then from there, it's like, well, why do they want to work out with joint pain?
+14:28 --> 14:30
+
+It's well, probably because they just want to enjoy the workout and they want to be healthy.
+14:30 --> 14:31
+
+Right.
+14:31 --> 14:33
+
+So another one from this is definitely health.
+14:33 --> 14:34
+
+So health.
+14:35 --> 14:39
+
+Um, but if someone's getting pain while working out, it's likely because they're lifting weights.
+14:39 --> 14:45
+
+So status is another potential desire here as well, where I want to hit, uh, you know, PRs,
+14:45 --> 14:46
+
+which just stands for personal record.
+14:46 --> 14:51
+
+So I want to hit, or I want to lift big weights or I want to lift big weights at the gym.
+14:51 --> 14:51
+
+Okay.
+14:52 --> 14:53
+
+Health angle as well.
+14:53 --> 14:55
+
+We can dive into, but I'll digress.
+14:56 --> 14:57
+
+This is, this is where all the goal is.
+14:57 --> 15:00
+
+Whenever you see really long ones, that's how you know you're dialed in.
+15:00 --> 15:01
+
+So agreed.
+15:01 --> 15:02
+
+I have a bad knee and it's helped a lot.
+15:02 --> 15:03
+
+So there's another thing, right?
+15:03 --> 15:05
+
+So bad knees, right?
+15:05 --> 15:07
+
+So I had joint pain from pull-ups and knee pain from squats.
+15:07 --> 15:08
+
+So again, bad knees.
+15:09 --> 15:09
+
+Right.
+15:10 --> 15:13
+
+Uh, I use a combo of doctor's best now in vital.
+15:13 --> 15:14
+
+And again, there we go.
+15:14 --> 15:16
+
+I just got three competitors that I can go look at.
+15:16 --> 15:18
+
+Cause clearly these guys converted something.
+15:18 --> 15:21
+
+So what I might also do is I might go check out doctor's best.
+15:21 --> 15:22
+
+I might go try out now.
+15:22 --> 15:25
+
+I don't even know if now is, I might just say like now collagen.
+15:25 --> 15:26
+
+Let's just see.
+15:26 --> 15:26
+
+There you go.
+15:27 --> 15:27
+
+Found it.
+15:27 --> 15:28
+
+Right.
+15:28 --> 15:30
+
+It's like a, I see this in the grocery stores all the time.
+15:30 --> 15:34
+
+Um, and so here I also have seen a big improvement with my hair and skin.
+15:34 --> 15:36
+
+Just don't expect it to work miracles overnight.
+15:36 --> 15:37
+
+Love this, right?
+15:37 --> 15:38
+
+Don't expect it to work miracles overnight.
+15:39 --> 15:41
+
+You might see a little difference in the first month or two, but it's going to take four to
+15:41 --> 15:43
+
+six for it to be more pronounced.
+15:43 --> 15:44
+
+Very interesting.
+15:44 --> 15:44
+
+Okay.
+15:45 --> 15:47
+
+So this is also another belief that we can find.
+15:47 --> 15:48
+
+Okay.
+15:48 --> 15:51
+
+So it's going to take four to six for it to be more pronounced.
+15:51 --> 15:55
+
+Now, this is something that we can lean into, or this is something that we could say, like,
+15:55 --> 15:56
+
+you know, our collagen is more effective.
+15:56 --> 16:00
+
+And if you have studies that show that your collagen actually is more effective and people
+16:00 --> 16:02
+
+are getting results faster, well, enter Norse organics.
+16:03 --> 16:04
+
+That's essentially what they do.
+16:04 --> 16:06
+
+Their number one selling point is speed.
+16:06 --> 16:08
+
+There's a clean scare skin in a week, right?
+16:08 --> 16:10
+
+Their skincare is that effective.
+16:10 --> 16:14
+
+He saw results in two weeks, two week acne transformations, right?
+16:14 --> 16:16
+
+Acne gone in four days, right?
+16:17 --> 16:19
+
+Got rid of, tried everything, but this did it in days.
+16:19 --> 16:20
+
+Okay.
+16:20 --> 16:22
+
+Eight days, few days, not even a week, right?
+16:22 --> 16:23
+
+That is their main selling point.
+16:23 --> 16:24
+
+So speed is very, very important.
+16:24 --> 16:27
+
+And everybody should know that from Alex from Ozy offers.
+16:27 --> 16:31
+
+But OP, there have been a number of clinical studies that have confirmed that collagen does
+16:31 --> 16:33
+
+help as you get older, probably won't make a difference for young adults.
+16:34 --> 16:35
+
+Very interesting as well.
+16:35 --> 16:35
+
+Okay.
+16:35 --> 16:40
+
+So if you're trying to do specific ads for younger people, or you're trying to sell collagen
+16:40 --> 16:41
+
+to younger people, well, there you go.
+16:41 --> 16:45
+
+Might be a bad belief or like a bad market to go after just based off of this.
+16:45 --> 16:49
+
+And the only other thing I want to say is like, don't take what some random person on Reddit
+16:49 --> 16:51
+
+says is like the almighty truth.
+16:51 --> 16:53
+
+Just add it as an insight for you to test.
+16:54 --> 16:54
+
+That's it.
+16:55 --> 16:55
+
+Okay.
+16:55 --> 16:58
+
+At the end of the day, collagen supplements are basically a complex set of amino acids
+16:58 --> 17:02
+
+that provide the quantity of type of nutrients your body needs to create collagen for itself.
+17:02 --> 17:03
+
+Okay.
+17:03 --> 17:06
+
+Like everything else, as we get older, our bodies are not as vicious converting the essential
+17:06 --> 17:09
+
+amino acids into the types of quantities needed for collagen production.
+17:09 --> 17:09
+
+Right.
+17:09 --> 17:11
+
+So this guy is literally an expert in this, right?
+17:11 --> 17:15
+
+So we can leverage some of this, even if we want to write more educational scripts of like,
+17:15 --> 17:15
+
+what is collagen?
+17:16 --> 17:16
+
+How does it work?
+17:16 --> 17:16
+
+Right.
+17:17 --> 17:19
+
+Um, this guy's just kind of more talking about things.
+17:19 --> 17:19
+
+Okay.
+17:19 --> 17:20
+
+So he's more talking about studies.
+17:21 --> 17:24
+
+PS topical collagen is the one that is marketing hoopla.
+17:24 --> 17:24
+
+Okay.
+17:25 --> 17:28
+
+Collagen is molecular weight is much too high to be observed through the skin.
+17:28 --> 17:29
+
+So there you go.
+17:29 --> 17:31
+
+Super interesting thing there as well.
+17:31 --> 17:32
+
+What brand do you use?
+17:32 --> 17:33
+
+Do you remember how long you had to wait?
+17:33 --> 17:34
+
+Okay.
+17:34 --> 17:38
+
+Somewhat anecdotally, I played squash my whole life would have massive pain in my Achilles
+17:38 --> 17:39
+
+tendons.
+17:39 --> 17:39
+
+Okay.
+17:39 --> 17:43
+
+So pain in my Achilles tendons by the end of every season until I started taking collagen.
+17:43 --> 17:46
+
+And then since then, no pain at all in that area.
+17:46 --> 17:48
+
+Uh, I didn't really change anything else.
+17:48 --> 17:51
+
+So I strongly suggest it or suspect it worked for me.
+17:51 --> 17:52
+
+So Achilles tendons, right.
+17:52 --> 17:55
+
+This is for example, like people don't even know if it's working because you can't like,
+17:55 --> 17:56
+
+can't clearly tell.
+17:56 --> 17:57
+
+Right.
+17:57 --> 17:58
+
+So that's why it's so hard to sometimes tell.
+17:58 --> 18:00
+
+And you can see how many people are like, which brand?
+18:00 --> 18:01
+
+What did you take?
+18:01 --> 18:02
+
+Uh, glycine.
+18:02 --> 18:02
+
+Okay.
+18:02 --> 18:03
+
+It's been proven that collagen.
+18:03 --> 18:03
+
+Okay, cool.
+18:04 --> 18:07
+
+So I've, I mean, I could keep going on this thread, but I'm going to just go to a different
+18:07 --> 18:07
+
+one.
+18:08 --> 18:10
+
+So let's go ahead and jump over to YouTube.
+18:10 --> 18:11
+
+I'm just going to search it in.
+18:11 --> 18:15
+
+So my entire, uh, recommended isn't docs here.
+18:15 --> 18:17
+
+And let me maybe drag the screen up a little bit.
+18:17 --> 18:20
+
+So you guys can, uh, see everything clearly as well.
+18:20 --> 18:20
+
+Beautiful.
+18:20 --> 18:22
+
+And let's go over to YouTube.
+18:23 --> 18:23
+
+All right, cool.
+18:23 --> 18:30
+
+So over here, I have just gone into YouTube and I have searched up menopause.
+18:30 --> 18:30
+
+Okay.
+18:30 --> 18:31
+
+Now, why have I done that?
+18:31 --> 18:37
+
+Well, for this collagen brand specifically, they help a lot with women who are menopausal
+18:37 --> 18:37
+
+basically.
+18:37 --> 18:37
+
+Okay.
+18:37 --> 18:44
+
+And so what you can do here is you can essentially take a look at different shorts.
+18:44 --> 18:49
+
+You can watch long-term or long-term short form videos, right?
+18:49 --> 18:53
+
+Like look at these videos that are getting tons of views.
+18:53 --> 18:54
+
+Okay.
+18:54 --> 18:54
+
+Show more.
+18:54 --> 18:57
+
+Look at this 816,000, 840,000, right?
+18:58 --> 19:01
+
+Uh, 57, man, six signs of menopause, 208,000.
+19:01 --> 19:01
+
+Okay.
+19:01 --> 19:07
+
+And so we can get so much information from this and we can, a lot of times find desires.
+19:07 --> 19:07
+
+Okay.
+19:07 --> 19:12
+
+So menopause explained clearly includes HRT and per me.
+19:12 --> 19:14
+
+I should be able to know this.
+19:14 --> 19:17
+
+My brain is just too tired, but this has 174,000 views guys.
+19:17 --> 19:17
+
+Okay.
+19:18 --> 19:22
+
+So let's go ahead and before we even watch the video, which I would highly recommend watch
+19:22 --> 19:24
+
+the video, but I'm not going to film myself watching a video.
+19:24 --> 19:26
+
+I'm going to watch some of it and let you know if I find anything.
+19:26 --> 19:26
+
+Okay.
+19:27 --> 19:31
+
+I'm going to scroll down and I'm going to look at these 98 comments.
+19:31 --> 19:31
+
+Okay.
+19:32 --> 19:36
+
+I've always taken care of myself, going to the gym, eating right, and choosing natural
+19:36 --> 19:37
+
+remedies of a big pharma.
+19:37 --> 19:41
+
+Unfortunately, it is almost impossible to exercise when you're exhausted all the time though.
+19:42 --> 19:43
+
+Wow.
+19:44 --> 19:45
+
+Really interesting there.
+19:46 --> 19:46
+
+Okay.
+19:46 --> 19:53
+
+So this person is in a state of just like, they have purely accepted menopause for what
+19:53 --> 19:53
+
+it is.
+19:53 --> 19:54
+
+Right.
+19:54 --> 19:57
+
+And they are just like, yeah, I've done everything and it is impossible for me to work
+19:57 --> 19:58
+
+out.
+19:58 --> 19:59
+
+Look how many likes this have, right?
+19:59 --> 20:02
+
+Like so many people just feel defeated, right?
+20:02 --> 20:03
+
+I'm doing this hormone.
+20:04 --> 20:06
+
+They make it at a compounding pharmacy and it's all natural.
+20:06 --> 20:09
+
+I'm very sensitive and was never able to use BC pills, but I'm doing well on this.
+20:09 --> 20:11
+
+If your doc doesn't know, find one who does.
+20:11 --> 20:14
+
+You can choose pellets or whatever that is.
+20:14 --> 20:16
+
+Here we have, I am learning to embrace the sleep schedule.
+20:16 --> 20:20
+
+I hate to admit it because I have to run off a five hour sleep for much of my life, but
+20:20 --> 20:21
+
+getting good sleep helps.
+20:21 --> 20:25
+
+The fatigue is no joke, but getting better sleep is helping.
+20:25 --> 20:26
+
+So there you go.
+20:26 --> 20:28
+
+Better sleep is interesting.
+20:28 --> 20:30
+
+So three people like that as well.
+20:30 --> 20:31
+
+It's not for the weak or faint of heart.
+20:31 --> 20:34
+
+You can still take meds and hormones and eat healthy and exercise.
+20:34 --> 20:38
+
+So again, I used to say when I was younger, I can't wait till this is over.
+20:38 --> 20:39
+
+And now I wish I could go back.
+20:39 --> 20:40
+
+This is way worse.
+20:40 --> 20:41
+
+Very interesting.
+20:41 --> 20:41
+
+Right.
+20:41 --> 20:44
+
+And so you have to understand like where these people are at.
+20:44 --> 20:46
+
+I'm actually going to jot this down here because I think it's super fire.
+20:48 --> 20:51
+
+You can just kind of see how these women feel, right?
+20:51 --> 20:54
+
+I've been going through pre-menopause since I was 43.
+20:54 --> 20:55
+
+I'm now 48.
+20:55 --> 20:55
+
+It's so annoying.
+20:55 --> 20:56
+
+My hair is thinning.
+20:56 --> 20:59
+
+I'm moody, emotionally drained, and sometimes depressed.
+20:59 --> 21:00
+
+It's a tough situation, right?
+21:01 --> 21:03
+
+These are all things.
+21:03 --> 21:03
+
+Okay.
+21:03 --> 21:08
+
+And if you're really struggling to turn these into desires, what you can do is you can
+21:08 --> 21:10
+
+also just go into chat GPT and say, Hey chat.
+21:11 --> 21:20
+
+Based off of these comments, what would be the desire that people actually have?
+21:23 --> 21:23
+
+Okay.
+21:23 --> 21:29
+
+And for context, here is the definition of desire.
+21:32 --> 21:32
+
+Okay.
+21:33 --> 21:36
+
+And what you can do is you can go to our doc, you can go to desires.
+21:36 --> 21:41
+
+This is command A for those of you guys who aren't shortcut nerds.
+21:41 --> 21:44
+
+Command A, command C, but a boom over here.
+21:46 --> 21:49
+
+And this is where I'm going to put in comments.
+21:49 --> 21:50
+
+So comments.
+21:51 --> 21:52
+
+And let's drop this in.
+21:53 --> 21:54
+
+See what else we got.
+21:55 --> 21:56
+
+This is way worse.
+21:59 --> 22:00
+
+Let's see what else we got here.
+22:02 --> 22:04
+
+I've been going through, we already read that.
+22:04 --> 22:06
+
+It's just so much better than my one hour lecture.
+22:06 --> 22:07
+
+I'm 45.
+22:07 --> 22:08
+
+I've been premenopausal for nine years.
+22:09 --> 22:10
+
+These last two years have been the worst.
+22:10 --> 22:14
+
+I hope when I do go into menopause, I've already dealt with worse symptoms and sailed
+22:14 --> 22:14
+
+through it.
+22:14 --> 22:15
+
+I don't know who I am anymore.
+22:15 --> 22:16
+
+Wow.
+22:16 --> 22:16
+
+Very.
+22:17 --> 22:18
+
+And I'm on HRT.
+22:19 --> 22:20
+
+Very, very, very powerful.
+22:20 --> 22:23
+
+Like these people are in a lot of pain.
+22:23 --> 22:24
+
+You know what I mean?
+22:26 --> 22:27
+
+Going through at 65.
+22:27 --> 22:30
+
+I went through it at 48, but did not experience systems until 58.
+22:30 --> 22:32
+
+My body rages six times a day.
+22:32 --> 22:32
+
+I want out.
+22:32 --> 22:35
+
+I feel like a car when you rev up the engine until I want it to end.
+22:36 --> 22:36
+
+Brutal.
+22:38 --> 22:42
+
+So let's pace this in and let's just see what, what chat could help.
+22:42 --> 22:43
+
+You can use Claude.
+22:43 --> 22:45
+
+You can use Chachip D.
+22:45 --> 22:46
+
+It doesn't matter what they're actually saying.
+22:46 --> 22:47
+
+So from the comments, loss of identity.
+22:47 --> 22:48
+
+I don't know who I am anymore.
+22:49 --> 22:53
+
+Emotional struggle, moody, physical suffering, hair is thinning, wishing for relief.
+22:53 --> 22:54
+
+I want out regret, nostalgia.
+22:54 --> 22:55
+
+I used to say this, right?
+22:55 --> 22:59
+
+So underlying desire, the, the core mass desire here is to feel like themselves again,
+22:59 --> 23:00
+
+right?
+23:00 --> 23:02
+
+To regain health, stability, and control over their body and emotions.
+23:02 --> 23:07
+
+If we run, uh, through the permanent forces lens or permanent forces lens.
+23:07 --> 23:07
+
+So how is the survival?
+23:07 --> 23:12
+
+So stop symptoms, regain energy control, not being at the mercy of hot flashes, mood swings,
+23:12 --> 23:13
+
+or depression, comfort, belonging.
+23:13 --> 23:14
+
+Okay.
+23:14 --> 23:15
+
+How it channels into desire.
+23:15 --> 23:19
+
+When you zoom out, desire isn't just fix hot flashes or grow hair back.
+23:19 --> 23:23
+
+The deeper want is I want to feel normal again and control my body and emotionally balance.
+23:23 --> 23:25
+
+So I can enjoy the life instead of enduring it.
+23:25 --> 23:28
+
+That's desire you channel into any product offer or positioning.
+23:29 --> 23:29
+
+Okay.
+23:29 --> 23:32
+
+So this is really like, they want to feel normal again.
+23:33 --> 23:34
+
+Huge desire.
+23:34 --> 23:35
+
+Okay.
+23:35 --> 23:36
+
+We're cheating again.
+23:36 --> 23:40
+
+Uh, so we're gonna go back into our desire hunting and we're going to pop this here.
+23:40 --> 23:42
+
+So this is probably the most powerful one, right?
+23:42 --> 23:44
+
+I want to feel normal again.
+23:45 --> 23:48
+
+Let's go into, I want to be in control of my body.
+23:49 --> 23:49
+
+Okay.
+23:51 --> 23:53
+
+And we're just, we're just touching the surface guys.
+23:53 --> 23:57
+
+We've got, we've got a lot of work to do, but this is where a lot of the gold is, is found.
+23:57 --> 23:58
+
+All right.
+23:58 --> 23:58
+
+We're in the trenches.
+23:58 --> 23:59
+
+We're deep.
+23:59 --> 24:02
+
+Um, I want to enjoy my life instead of enduring it.
+24:02 --> 24:02
+
+Wow.
+24:03 --> 24:04
+
+Super, super powerful.
+24:04 --> 24:04
+
+Right.
+24:07 --> 24:10
+
+I want to enjoy my life instead of enduring it.
+24:11 --> 24:11
+
+Okay.
+24:11 --> 24:14
+
+And so now what I'm going to do as well is I'm going to go up.
+24:15 --> 24:16
+
+I'm going to watch this 10 minute video.
+24:16 --> 24:16
+
+Okay.
+24:16 --> 24:21
+
+I'm going to pause this obviously, but I want you guys to understand that also part of this
+24:21 --> 24:25
+
+goal is just become an expert on this.
+24:25 --> 24:28
+
+Like we're about to watch someone talk about this.
+24:29 --> 24:31
+
+And so we need to understand all this stuff, right?
+24:31 --> 24:35
+
+A lot of you guys are like marketing to these women who are, you know, going through menopause
+24:35 --> 24:36
+
+as an example.
+24:36 --> 24:38
+
+And you're like, why won't they buy my, my gadget?
+24:38 --> 24:40
+
+Or like, why won't they buy my fricking supplement?
+24:40 --> 24:41
+
+And it's like, you don't understand them.
+24:41 --> 24:43
+
+You don't even know what they're going through.
+24:43 --> 24:43
+
+Okay.
+24:43 --> 24:45
+
+So I'm going to watch this video.
+24:45 --> 24:50
+
+I'm going to pause if I get some sauce and then we can talk about it, but I'm going to
+24:50 --> 24:51
+
+go ahead and click through.
+24:52 --> 24:52
+
+All right.
+24:52 --> 24:52
+
+And we're back.
+24:53 --> 24:53
+
+So I watched the video.
+24:54 --> 24:57
+
+I didn't pause it because there wasn't, I mean, it was just more new information.
+24:57 --> 24:58
+
+Wasn't really getting desires from this.
+24:58 --> 25:01
+
+We might be getting a little bit carried away on just like information.
+25:02 --> 25:02
+
+Okay.
+25:02 --> 25:05
+
+But I did learn some, some really, some really good things.
+25:05 --> 25:05
+
+Right.
+25:05 --> 25:07
+
+So it's like something I didn't know about this.
+25:07 --> 25:08
+
+And this is why it's important for you guys to know.
+25:08 --> 25:12
+
+This is the average duration of this is seven years, seven years.
+25:12 --> 25:14
+
+Like that's crazy, right?
+25:15 --> 25:16
+
+Hot flashes and night sweats.
+25:16 --> 25:19
+
+Science, he said science doesn't even know why this happens.
+25:19 --> 25:19
+
+Right.
+25:19 --> 25:21
+
+So that's something that you can lean into as well.
+25:21 --> 25:21
+
+Okay.
+25:21 --> 25:25
+
+And so also understanding this is very, very important.
+25:25 --> 25:29
+
+But again, if you're really wanting to find strong wants and desires, you're going to want
+25:29 --> 25:31
+
+to look at where your customers are talking.
+25:31 --> 25:34
+
+I do actually want to go back and watch some of those YouTube shorts.
+25:35 --> 25:36
+
+So we're back here.
+25:36 --> 25:39
+
+And for example, we can scroll down to the short section and I look at this, you know,
+25:39 --> 25:40
+
+1.9 million views.
+25:40 --> 25:42
+
+Let's go ahead and watch this video.
+25:42 --> 25:44
+
+I don't know if you guys are gonna be able to hear it, but let's just watch it because
+25:44 --> 25:44
+
+it should be short.
+25:44 --> 25:47
+
+Here are 10 perimenopause tips I wish I knew sooner.
+25:47 --> 25:50
+
+I'm Dr. Mary Claire Haver, board certified OBGYN.
+25:50 --> 25:56
+
+Number one, inflammation is the root cause of so many things that are starting to ail us
+25:56 --> 25:59
+
+and anti-inflammatory nutrition is the best way to combat it.
+25:59 --> 26:03
+
+Number two, intermittent fasting is incredible at fighting inflammation.
+26:03 --> 26:05
+
+Number three, make sure I'm getting enough magnesium.
+26:06 --> 26:08
+
+Number four, make sure I'm getting enough vitamin D.
+26:08 --> 26:12
+
+Number five, make sure I'm getting enough omega-3 fatty acids.
+26:12 --> 26:13
+
+All right, cool.
+26:13 --> 26:14
+
+So I know I just went dark over here.
+26:14 --> 26:15
+
+I don't know why.
+26:15 --> 26:17
+
+But like this girl has been some games.
+26:17 --> 26:18
+
+Got 2 million views.
+26:18 --> 26:19
+
+Now let's check the comments.
+26:19 --> 26:20
+
+What do the comments say, right?
+26:20 --> 26:21
+
+So she wrote everything down.
+26:22 --> 26:25
+
+Sleep hygiene, set boundaries, exercise, self-care.
+26:25 --> 26:25
+
+You're welcome.
+26:25 --> 26:25
+
+Okay.
+26:26 --> 26:27
+
+Look at all these replies here.
+26:27 --> 26:27
+
+So thank you.
+26:27 --> 26:28
+
+Thank you.
+26:28 --> 26:29
+
+Vitamin 500 milligrams.
+26:29 --> 26:32
+
+I believe intermittent fasting caused my morning.
+26:33 --> 26:34
+
+Okay, cool.
+26:34 --> 26:36
+
+So for menopause, it sounds like tips for life in general.
+26:37 --> 26:40
+
+Tip, do not depend on your physician for everything that you need to know, right?
+26:40 --> 26:41
+
+So very interesting.
+26:41 --> 26:44
+
+People seem to have a belief against doctors in a way, right?
+26:45 --> 26:46
+
+Healthcare doesn't cover this.
+26:46 --> 26:48
+
+This is a really interesting one.
+26:48 --> 26:51
+
+It's so baffling why insurance won't cover healthcare needs, right?
+26:52 --> 26:53
+
+So, so interesting.
+26:53 --> 26:57
+
+Like this is clearly a very big thing.
+26:57 --> 27:03
+
+So it's like healthcare doesn't, you know, healthcare doesn't take care of you, right?
+27:04 --> 27:06
+
+That is a serious topic.
+27:06 --> 27:09
+
+That is an idea that we could definitely go into as well.
+27:09 --> 27:11
+
+And again, I'm just looking for kind of like the juicy things.
+27:11 --> 27:15
+
+But now that said, we've spent about 30 minutes or so doing this, okay?
+27:15 --> 27:16
+
+Or about 25 minutes.
+27:16 --> 27:18
+
+And so, and I actually watched a 10 minute video.
+27:18 --> 27:19
+
+So it's been about 30, okay?
+27:19 --> 27:23
+
+And so you can see here, just from like 30 minutes of this, I'm able to get an idea of
+27:23 --> 27:25
+
+like, okay, I know one of the strongest desires that people have here is like, I want to feel
+27:25 --> 27:26
+
+normal again.
+27:26 --> 27:27
+
+And I want to say control of my body.
+27:27 --> 27:29
+
+I've got some language snippets here.
+27:29 --> 27:30
+
+I've got already two really solid ad ideas.
+27:31 --> 27:36
+
+Honestly, could probably get a lot more just trying to focus on desires specifically.
+27:37 --> 27:40
+
+But let's go ahead and let's AI it, okay?
+27:40 --> 27:45
+
+And so if you guys can see here below, and I would recommend that you guys should go and
+27:45 --> 27:48
+
+do some manual research alongside this, just like I'm doing right now.
+27:48 --> 27:53
+
+Because the truth is, is the desire, the research that you do works more on you than you work
+27:53 --> 27:53
+
+on it.
+27:53 --> 27:58
+
+I've said that so many times, but when you do research now, all of a sudden I know, right?
+27:58 --> 28:04
+
+So maybe the next time I see some woman in her, some woman in her fifties and, you know,
+28:04 --> 28:05
+
+she snaps at me.
+28:05 --> 28:06
+
+I'm just gonna be like, I'm sorry.
+28:06 --> 28:09
+
+Like, I don't, I don't even want to know what you're going.
+28:09 --> 28:10
+
+You know what I'm saying?
+28:10 --> 28:12
+
+So it's like, it just gives you a different perspective on things.
+28:12 --> 28:14
+
+And so it's very, very important to make sure that you guys do this as well, because
+28:14 --> 28:18
+
+just, you know, having AI do everything a lot of the times doesn't really help.
+28:18 --> 28:19
+
+But what do we have here?
+28:19 --> 28:22
+
+So the main prompt here, if you guys click this, it's going to take you down to this tab.
+28:22 --> 28:24
+
+So what you're going to do is you want to copy this.
+28:25 --> 28:29
+
+You're going to go into chat and you're going to, well, actually you should fill all this
+28:29 --> 28:29
+
+in.
+28:29 --> 28:31
+
+So what we need to do is we need to go here.
+28:31 --> 28:33
+
+We need to command a command C.
+28:33 --> 28:34
+
+We're going to paste all this in.
+28:34 --> 28:37
+
+And this is where you're going to fill in your information specifically.
+28:37 --> 28:41
+
+So the product URL and any angles that you have.
+28:41 --> 28:41
+
+Okay.
+28:41 --> 28:46
+
+So if we go back into a GPT here, we can see insert product URL.
+28:46 --> 28:47
+
+I would go to my website.
+28:47 --> 28:51
+
+I would grab not a landing page, but grab my actual product URL and then any specific angles
+28:51 --> 28:52
+
+that we're going after.
+28:52 --> 28:55
+
+So for this brand specifically, we're going after menopause and postpartum.
+28:56 --> 28:59
+
+So those are two specific things that I put in there for the prompts that I actually ran.
+28:59 --> 29:02
+
+And then from there, what you're going to do is you're going to add context.
+29:02 --> 29:02
+
+Okay.
+29:03 --> 29:07
+
+I would recommend doing this with a cloud project, but a lot of you guys don't have like the paid
+29:07 --> 29:08
+
+version of stuff.
+29:08 --> 29:10
+
+And so what we're going to do is just show you how to add context.
+29:10 --> 29:14
+
+So here, what you can do is you can actually download this specific file.
+29:15 --> 29:18
+
+I believe if you can't just go ahead and command a and command C.
+29:19 --> 29:19
+
+Okay.
+29:19 --> 29:23
+
+But ideally what we can do here is we can just go and open a new doc.
+29:23 --> 29:24
+
+So let me do that.
+29:24 --> 29:24
+
+Cool.
+29:25 --> 29:28
+
+So I'm just opening a dummy doc here and I'm going to go ahead and paste in what I just
+29:28 --> 29:28
+
+copied.
+29:29 --> 29:33
+
+So this is how to find, if I could spell correctly, how to find desires guide.
+29:34 --> 29:34
+
+Okay.
+29:34 --> 29:38
+
+And then I can just go ahead and name this and I'm going to go ahead and actually update
+29:38 --> 29:39
+
+this in here as well.
+29:40 --> 29:41
+
+Okay.
+29:41 --> 29:43
+
+And so now what we're going to do is we're just going to download this.
+29:43 --> 29:44
+
+It just makes it easier.
+29:44 --> 29:46
+
+So download Microsoft word.
+29:46 --> 29:46
+
+Boom.
+29:46 --> 29:46
+
+Okay.
+29:46 --> 29:47
+
+We've got that.
+29:47 --> 29:48
+
+I've already done this.
+29:48 --> 29:50
+
+So that's why I'm just showing you guys how to do it again.
+29:50 --> 29:54
+
+Once we have that context, you're then going to go into your product overview document
+29:54 --> 29:55
+
+that you should have already done.
+29:55 --> 29:58
+
+So you're going to copy this and we're going to go ahead and delete all this, paste it
+29:58 --> 29:59
+
+back in.
+29:59 --> 30:01
+
+Now we're going to change the title, but boom, product overview document.
+30:02 --> 30:04
+
+And again, we're going to download this one.
+30:04 --> 30:05
+
+Microsoft word.
+30:05 --> 30:06
+
+Fantastic.
+30:06 --> 30:08
+
+And boom, we're going to drop those in.
+30:08 --> 30:08
+
+Okay.
+30:08 --> 30:11
+
+And then what you're going to do is you're going to click plus here and you click deep
+30:11 --> 30:13
+
+research and you're going to hit go.
+30:13 --> 30:13
+
+All right.
+30:13 --> 30:14
+
+I've already done this.
+30:14 --> 30:16
+
+So, you know, I don't need to do this.
+30:16 --> 30:18
+
+I mean, I'll send it again just for fun.
+30:18 --> 30:20
+
+And you'll see, thanks for the detail prompt angle.
+30:20 --> 30:22
+
+I didn't even, I didn't even add the URL.
+30:22 --> 30:23
+
+So I need to do that.
+30:23 --> 30:26
+
+But let's just, let me just go ahead and do that super quickly.
+30:26 --> 30:27
+
+All right.
+30:27 --> 30:27
+
+Beautiful.
+30:27 --> 30:28
+
+So got the brand.
+30:28 --> 30:28
+
+We got the angles in there.
+30:28 --> 30:30
+
+I'm going to go ahead and pop that in there.
+30:30 --> 30:30
+
+Great.
+30:30 --> 30:32
+
+I'll do comprehensive research.
+30:32 --> 30:36
+
+And ideally you do this and then you go and do manual research.
+30:36 --> 30:40
+
+You don't go play Fortnite or Minecraft or whatever the heck people do, you know, go check
+30:40 --> 30:43
+
+your ad account and, you know, reset the budget and duplicate ad sets.
+30:43 --> 30:46
+
+You're going to let this cook and then you're going to do your research.
+30:46 --> 30:48
+
+Now, thankfully I've already done this.
+30:48 --> 30:52
+
+And so let's take a look at what is actually going on here.
+30:53 --> 30:53
+
+Okay.
+30:53 --> 30:58
+
+And so consumer desires driving interest in medical college and menopause and postpartum.
+30:59 --> 30:59
+
+Okay.
+30:59 --> 31:00
+
+So overview, right?
+31:00 --> 31:04
+
+So now what we're going to do is again, we're going to have our doc here that has our, you
+31:04 --> 31:05
+
+know, desire hunting in here.
+31:05 --> 31:05
+
+Okay.
+31:05 --> 31:07
+
+The AI is just doing the hunting for us.
+31:07 --> 31:09
+
+So consumer desires driving interest.
+31:09 --> 31:09
+
+Okay.
+31:09 --> 31:13
+
+So overview, woman in the U S menopause and postpartum life stages share several core desires
+31:13 --> 31:15
+
+that draw them to college and supplements like medical.
+31:15 --> 31:15
+
+Okay.
+31:16 --> 31:18
+
+These desires span from physical needs.
+31:18 --> 31:21
+
+So improved appearance, comfort and health and emotional needs, confidence and control
+31:21 --> 31:21
+
+below.
+31:21 --> 31:27
+
+We detail each key desire category ranked for most powerful to least with real consumer quotes,
+31:27 --> 31:30
+
+analysis of underlying motivators, permanent forces, or frustrations.
+31:30 --> 31:35
+
+An assessment of how widespread and intense each desire is and how medical collagen can fulfill
+31:35 --> 31:36
+
+each need.
+31:36 --> 31:40
+
+Supporting evidence is drawn from U S women's discussions on Reddit, Amazon reviews, forums,
+31:40 --> 31:40
+
+and expert sources.
+31:40 --> 31:46
+
+So for those of you that don't know, essentially what Chad is doing here is it's doing exactly
+31:46 --> 31:48
+
+what you or like what I just did.
+31:48 --> 31:48
+
+Okay.
+31:48 --> 31:50
+
+It's literally just searching on, on the internet.
+31:50 --> 31:53
+
+Now, for those of you have, that've seen a tool, I'm not even going to mention it,
+31:53 --> 31:54
+
+but there's another tool out there.
+31:54 --> 31:57
+
+That's just like, it's got a computer screen doing like, it's just an AI that's clicking around
+31:57 --> 31:58
+
+the internet for you.
+31:58 --> 31:58
+
+Okay.
+31:58 --> 32:01
+
+And it's gathering data and storing it and it's doing a pretty good job.
+32:01 --> 32:03
+
+So let's take a look at this one.
+32:03 --> 32:05
+
+So regaining healthy body weight and shape.
+32:05 --> 32:09
+
+So this is one of the biggest desires that I guess people have according to the AI.
+32:10 --> 32:11
+
+So I want to feel normal again.
+32:11 --> 32:12
+
+I want to be in control of my body.
+32:12 --> 32:12
+
+Well, look at that.
+32:12 --> 32:13
+
+We already kind of had it, right?
+32:14 --> 32:17
+
+So we can drop that there and we can maybe add a, you know, a plus one for that.
+32:17 --> 32:18
+
+Um, but let's take a look.
+32:18 --> 32:22
+
+So many women in both menopause and postpartum stages desperately want to lose excess weight
+32:22 --> 32:25
+
+gained to two hormonal changes and feel in shape again.
+32:25 --> 32:31
+
+This is often tied to feeling healthy, attractive, and like myself once more after body transformation.
+32:31 --> 32:35
+
+So consumer sentiment, postpartum mothers frequently describe frustration and sadness in
+32:35 --> 32:36
+
+lingering baby weight.
+32:36 --> 32:37
+
+Okay.
+32:37 --> 32:38
+
+For example, one new mom confessed.
+32:38 --> 32:39
+
+I gained 50 pounds.
+32:39 --> 32:41
+
+I'm at my breaking point.
+32:41 --> 32:42
+
+I don't know how I'll ever feel like myself again.
+32:42 --> 32:43
+
+I'm a shell of a human.
+32:43 --> 32:47
+
+If I could look in the mirror and see someone even remotely close to who I was before, maybe
+32:47 --> 32:49
+
+I'd be a little bit more patient and happy, right?
+32:50 --> 32:54
+
+Menopausal women similarly report unexpected weight creep despite no lifestyle changes.
+32:54 --> 32:57
+
+A common complaint amongst women entering menopause is weight gain.
+32:57 --> 33:00
+
+They haven't changed their diet or lifestyle and yet weight is slowly creeping up, right?
+33:01 --> 33:02
+
+All really good things.
+33:03 --> 33:05
+
+The weight is not, uh, the weight gain is not just aesthetic.
+33:06 --> 33:08
+
+One woman noted that physical discomfort.
+33:08 --> 33:10
+
+I feel like I'm wearing a weighted suit every day.
+33:10 --> 33:11
+
+It's painful.
+33:11 --> 33:15
+
+And at the end of the day, my body and feet ache from carrying so much excess fat.
+33:15 --> 33:16
+
+Pretty intense, right?
+33:16 --> 33:17
+
+Motivations.
+33:17 --> 33:22
+
+The real drive behind weight loss is both health related permanent focus or permanent force of
+33:22 --> 33:24
+
+wellbeing and psychological.
+33:24 --> 33:29
+
+Extra weight can impede, uh, comfort and mobility frustration with physical limitations and, uh,
+33:29 --> 33:31
+
+harm self image or status.
+33:31 --> 33:36
+
+Postpartum women long to get their body back as a way to regain control and confidence after
+33:36 --> 33:36
+
+pregnancy.
+33:36 --> 33:41
+
+While menopausal women see weight management as key to aging well and not letting themselves
+33:41 --> 33:41
+
+go.
+33:41 --> 33:42
+
+Very good term there, right?
+33:42 --> 33:44
+
+There's also a social element.
+33:44 --> 33:47
+
+Postpartum moms compare themselves to peers who bounce back and midlife women feel pressure
+33:47 --> 33:51
+
+to remain fit to maintain self-esteem and social marital attractiveness.
+33:51 --> 33:51
+
+Okay.
+33:51 --> 33:55
+
+So dire strength, very widespread urgency, high urgency and staying power.
+33:56 --> 33:56
+
+It's long-term losing weight.
+33:57 --> 33:58
+
+Maintaining shape is a recurring battle.
+33:58 --> 34:00
+
+Um, how this satisfies it.
+34:00 --> 34:01
+
+So then it kind of adds in the product, which is great.
+34:02 --> 34:03
+
+Restoring hair volume and strength.
+34:03 --> 34:03
+
+Okay.
+34:04 --> 34:06
+
+We've been through that youthful skin, moisture and appearance.
+34:06 --> 34:07
+
+Okay.
+34:07 --> 34:08
+
+Joint comfort and flexibility.
+34:09 --> 34:09
+
+Okay.
+34:09 --> 34:11
+
+And then down here, bone strength and resilience.
+34:11 --> 34:14
+
+Cause we actually just learned about that in the YouTube video that it actually decreases,
+34:14 --> 34:18
+
+um, bone density by like 12% or something like that.
+34:18 --> 34:20
+
+Emotional wellbeing and confidence, right?
+34:20 --> 34:21
+
+Super long here.
+34:21 --> 34:23
+
+Common complaints, concerns, and preferences.
+34:23 --> 34:28
+
+In researching the concern, uh, consumer discussions, a few common complaints and preferences emerged
+34:28 --> 34:33
+
+regarding collagen products, um, can preempt or address these two better satisfied customers.
+34:33 --> 34:35
+
+So taste and format, many women dislike.
+34:35 --> 34:38
+
+So now we're getting into like the tech kind of problems, right?
+34:39 --> 34:40
+
+So around our product.
+34:40 --> 34:44
+
+So again, just because these desires exist doesn't mean you've cracked the code.
+34:44 --> 34:44
+
+Okay.
+34:45 --> 34:46
+
+Congratulations.
+34:46 --> 34:50
+
+You've understood someone, but now, you know, you need to figure out how to actually give
+34:50 --> 34:50
+
+it.
+34:50 --> 34:53
+
+Cause just because someone wants this doesn't mean they'll believe it.
+34:53 --> 34:53
+
+Right.
+34:53 --> 34:58
+
+And so it's important that you help them see that you can actually deliver that desire
+34:58 --> 35:00
+
+because people are marketing towards those desires all day long.
+35:00 --> 35:03
+
+But what we need to do is we need to understand how do people currently view our mechanism?
+35:03 --> 35:04
+
+Okay.
+35:04 --> 35:05
+
+So it tastes yucky, right?
+35:06 --> 35:09
+
+Switch to baking it into foods to mask it.
+35:09 --> 35:09
+
+Okay.
+35:09 --> 35:12
+
+In contrast, others praise brands that have truly no flavor.
+35:12 --> 35:12
+
+Okay.
+35:12 --> 35:14
+
+Or order or odor.
+35:14 --> 35:17
+
+Uh, this shows a preference for flavorless, easily dissolving powders.
+35:17 --> 35:21
+
+Some women who can't tolerate powder tastes opt for capsules or gummies.
+35:21 --> 35:22
+
+However, pills can be cumbersome.
+35:22 --> 35:24
+
+If too many are required, bought collagen tablets.
+35:24 --> 35:26
+
+Say to take six tablets a day, they're huge.
+35:26 --> 35:27
+
+That's a no for me.
+35:27 --> 35:29
+
+Gummies and liquids are liked for taste.
+35:29 --> 35:30
+
+So convenient, pleasant delivery.
+35:31 --> 35:31
+
+Okay.
+35:31 --> 35:32
+
+Digestive issues.
+35:32 --> 35:38
+
+Normal complaint from a subset of users is, uh, side effects on their gastrointestinal.
+35:39 --> 35:39
+
+There we go.
+35:40 --> 35:42
+
+Uh, for everybody who knows how much I love English.
+35:42 --> 35:46
+
+Uh, some report collagen causes bloating or gas.
+35:46 --> 35:48
+
+It makes me fart so badly.
+35:48 --> 35:49
+
+I have to leave the room.
+35:49 --> 35:50
+
+I actually find that kind of funny.
+35:51 --> 35:52
+
+Um, you know, a side effect of that.
+35:52 --> 35:57
+
+Like literally imagine just running an ad where it's like collagen that doesn't make you fart.
+35:57 --> 36:00
+
+Like people, people would be like, like no one's running.
+36:00 --> 36:02
+
+I haven't seen that ad, but that would be kind of funny.
+36:02 --> 36:08
+
+Um, one menopausal user admitted bluntly with others chiming in humorously that even their dogs fled the room.
+36:09 --> 36:10
+
+Well, I said it gives me really bad gut issues.
+36:10 --> 36:13
+
+And there's a mention that it can cause constipation in some cases.
+36:13 --> 36:15
+
+Uh, this issue may depend on the source.
+36:15 --> 36:16
+
+Okay.
+36:16 --> 36:20
+
+Additionally, having graduation or gradual introduction to avoid too much.
+36:21 --> 36:22
+
+All this is so much sauce here.
+36:23 --> 36:26
+
+Price sensitivity, uh, came up frequently already user noted costs.
+36:26 --> 36:30
+
+That's going to add up when adding, uh, or considering a daily collagen habit.
+36:31 --> 36:31
+
+Cool.
+36:32 --> 36:35
+
+Three products in one results and evidence of quite concern.
+36:35 --> 36:37
+
+Some have, especially on skeptic forums.
+36:37 --> 36:39
+
+Is it like collagen really works or is it just hype?
+36:39 --> 36:43
+
+For example, Redditors pointed to news that studies say these supplements don't work
+36:43 --> 36:45
+
+or that collagen is just protein that gets broken down and planned.
+36:45 --> 36:46
+
+It's no different than food.
+36:46 --> 36:51
+
+While many consumers are swayed by anecdotes, uh, segment wants proof or at least plausible
+36:51 --> 36:52
+
+explanations.
+36:52 --> 36:53
+
+Okay, cool.
+36:53 --> 36:54
+
+So strategic recommendations.
+36:54 --> 36:55
+
+So now it's giving us.
+36:55 --> 36:59
+
+So focus on top desires, emotional connections, addresses, complaints, proactively.
+36:59 --> 37:00
+
+You see, there's a lot of stuff here.
+37:00 --> 37:05
+
+And this is something that you're going to want to dive deep into and not just like skimming
+37:05 --> 37:05
+
+like I am.
+37:05 --> 37:07
+
+I'm just trying to show you guys all of the things that this is giving us.
+37:07 --> 37:08
+
+Okay.
+37:08 --> 37:09
+
+And then positioning.
+37:09 --> 37:09
+
+Okay.
+37:09 --> 37:12
+
+A holistic solution for the challenges of hormonal transitions.
+37:12 --> 37:13
+
+It's not just collagen.
+37:14 --> 37:17
+
+It's your daily ritual to thrive through menopause postpartum by acknowledging, you know, the
+37:17 --> 37:18
+
+permanent forces.
+37:18 --> 37:19
+
+Okay, cool.
+37:19 --> 37:19
+
+And you're right.
+37:19 --> 37:19
+
+Awesome.
+37:20 --> 37:22
+
+So again, I've skimmed through this.
+37:22 --> 37:25
+
+And the reason why is just to kind of show you the information that it gives you some
+37:25 --> 37:25
+
+of this stuff.
+37:25 --> 37:26
+
+If it resonates with you, great.
+37:27 --> 37:28
+
+If it doesn't, that's fine.
+37:28 --> 37:28
+
+Skip over it.
+37:28 --> 37:32
+
+What I would definitely be looking at here is just the core desires that people have.
+37:32 --> 37:35
+
+But honestly, I kind of like Claude better for deep research.
+37:35 --> 37:37
+
+So let's go see what Claude kicked up.
+37:37 --> 37:41
+
+So bottom line up front, women experience menopause and postpartum transitions have five dominant
+37:41 --> 37:44
+
+desires that medical collagen is uniquely positioned to address.
+37:44 --> 37:47
+
+So number one, we're gaining control over appetite and food cravings.
+37:47 --> 37:50
+
+Number two, looking like myself again, amid rapid hormonal changes.
+37:50 --> 37:55
+
+Three, stopping the accelerating of visible aging, breaking the stress weight gain cycle
+37:55 --> 37:59
+
+and finding convenient solutions that actually work without adding complexity to overwhelming
+37:59 --> 38:00
+
+lives.
+38:00 --> 38:00
+
+Right.
+38:00 --> 38:01
+
+I understand that people are very overwhelmed, right?
+38:01 --> 38:03
+
+So research is explaining the research.
+38:03 --> 38:07
+
+And then as I was starting to break down the desires again, regaining control over appetite
+38:07 --> 38:08
+
+and food cravings.
+38:09 --> 38:13
+
+You know, this year you've been there in the midst of life's transition, noticing changes
+38:13 --> 38:13
+
+in your body.
+38:13 --> 38:14
+
+That's the amount of control.
+38:14 --> 38:19
+
+So this is like just showing the evidence here, a permanent force connection, how medical
+38:19 --> 38:19
+
+addresses.
+38:20 --> 38:24
+
+So this specific ingredient ingredient here increases GLP one by 56%.
+38:24 --> 38:29
+
+What's directly restores natural appetite control and satiates, you know, signaling that
+38:29 --> 38:31
+
+this is just, it's a lot of language.
+38:31 --> 38:36
+
+So just understand here, as we're kind of walking through this, this is like drinking
+38:36 --> 38:36
+
+out of a fire hose.
+38:38 --> 38:44
+
+What you're looking at here is just to just consume as much as this as you can.
+38:44 --> 38:44
+
+Okay.
+38:44 --> 38:49
+
+This is going to sound weird, but just by consuming this and actually taking a second to go through
+38:49 --> 38:53
+
+this and read this and actually sit down and like, just absorb it all.
+38:53 --> 38:55
+
+Try to digest as much as you can.
+38:55 --> 38:58
+
+If you go through all of this and you're like, I don't know what to put here.
+38:58 --> 39:02
+
+Then what I would do is I would just go through this looking for specific ad ideas.
+39:03 --> 39:03
+
+Okay.
+39:04 --> 39:08
+
+But more importantly, all this information is being stored in your brain.
+39:08 --> 39:08
+
+Okay.
+39:08 --> 39:11
+
+And this is something where you're going to do this.
+39:11 --> 39:13
+
+Like I'm, you know, I might be pretty burnt out because I've already been doing this for
+39:13 --> 39:17
+
+about an hour now and I probably need a bit of a brain break, but you take a break.
+39:17 --> 39:18
+
+Okay.
+39:18 --> 39:21
+
+Take five, 10, 15 minutes, come back.
+39:21 --> 39:23
+
+Or even better, if you come back the next day, guess what?
+39:23 --> 39:26
+
+You're going to be looking at this completely differently and you're going to see things that
+39:26 --> 39:27
+
+you didn't see.
+39:27 --> 39:31
+
+And so that is the goal of this is research is not just this thing that you do once and
+39:31 --> 39:32
+
+then you're done.
+39:32 --> 39:32
+
+Okay.
+39:33 --> 39:35
+
+Obviously you need to do it before you make ads.
+39:35 --> 39:37
+
+And the process is like, okay, we're going to understand our product.
+39:37 --> 39:38
+
+We're going to understand desires.
+39:38 --> 39:39
+
+And then we're gonna go through the rest of the things down here.
+39:40 --> 39:46
+
+But it's important for you to understand that we also need to constantly do this.
+39:46 --> 39:46
+
+Okay.
+39:47 --> 39:50
+
+Research specifically, always be looking for desires, always checking with the market and
+39:50 --> 39:51
+
+see what's going on.
+39:51 --> 39:51
+
+Okay.
+39:51 --> 39:55
+
+And so with this, one of the things that I really like is this is regaining control over
+39:55 --> 39:57
+
+appetite and food cravings.
+39:57 --> 39:57
+
+Okay.
+39:57 --> 39:59
+
+So I want to feel normal again.
+39:59 --> 40:01
+
+Again, I want to be in control, regaining healthy body weight and shape.
+40:01 --> 40:02
+
+Right.
+40:02 --> 40:03
+
+And then another one here is I want to be in control.
+40:04 --> 40:08
+
+And this is kind of regaining control over appetite and food cravings.
+40:08 --> 40:09
+
+Okay.
+40:09 --> 40:11
+
+So you can see control, control, control, control, control.
+40:11 --> 40:13
+
+This is what this consumer wants.
+40:13 --> 40:15
+
+And if we go to desires, right.
+40:16 --> 40:22
+
+Controls down here, but just understand that for this member, for this avatar, for these people
+40:22 --> 40:23
+
+specifically, okay.
+40:23 --> 40:28
+
+And we actually ignore what you, what you heard there about avatars for this one here.
+40:28 --> 40:29
+
+Okay.
+40:29 --> 40:31
+
+We're seeing that control is a big thing.
+40:31 --> 40:32
+
+Okay.
+40:32 --> 40:36
+
+And again, control is having power, predict what happens, be in charge.
+40:36 --> 40:37
+
+These people feel like they have zero control over their bodies.
+40:37 --> 40:39
+
+And to an extent they do.
+40:39 --> 40:39
+
+Okay.
+40:39 --> 40:42
+
+I mean, or sorry, to an extent they don't.
+40:42 --> 40:42
+
+Right.
+40:42 --> 40:46
+
+Lives women are in a place where like, they just literally have no control.
+40:46 --> 40:48
+
+Their body is just doing whatever the hell a body wants.
+40:48 --> 40:54
+
+And so understanding that as well is also important because if you go to the market saying,
+40:54 --> 40:56
+
+take control, right.
+40:56 --> 40:58
+
+Do you know how many times someone during menopause has probably heard that?
+40:58 --> 40:59
+
+Like a zillion.
+41:00 --> 41:00
+
+Okay.
+41:00 --> 41:03
+
+And so that's why it's important to understand market sophistication, which we're going to
+41:03 --> 41:03
+
+get to next.
+41:04 --> 41:07
+
+But the point is, is you want to lay all these out and you want to have an understanding.
+41:07 --> 41:07
+
+Okay.
+41:07 --> 41:09
+
+What do people really want?
+41:10 --> 41:11
+
+What do they want?
+41:11 --> 41:11
+
+Okay.
+41:12 --> 41:16
+
+And then from there, looking at language snippets, already getting some ideas and educating yourself.
+41:16 --> 41:17
+
+That is the goal of this.
+41:17 --> 41:18
+
+Okay.
+41:18 --> 41:22
+
+And I feel like as a result of doing this video, by doing some desire hunting with you and showing
+41:22 --> 41:25
+
+me doing it live, I've realized like, this is what people want.
+41:25 --> 41:26
+
+They want to feel normal again.
+41:26 --> 41:28
+
+They want to be in control of their body.
+41:28 --> 41:31
+
+And again, we can go a level deeper, which means we're gaining healthy body weight, right.
+41:31 --> 41:34
+
+Or regaining control over their appetite and food cravings.
+41:34 --> 41:34
+
+Right.
+41:34 --> 41:38
+
+Some of them just for collagen specifically, this is, this is more menopause.
+41:38 --> 41:39
+
+Right.
+41:39 --> 41:41
+
+And you can see like, that's just one angle that we're kind of going deeper.
+41:41 --> 41:45
+
+I'm going to talk about angles and I might actually change my language on that because
+41:45 --> 41:51
+
+I actually going to have a description for each concept for, for each word that we use.
+41:51 --> 41:53
+
+So you guys can understand like, okay, what is the desire?
+41:53 --> 41:54
+
+What is a product?
+41:54 --> 41:55
+
+What is market sophistication?
+41:55 --> 41:56
+
+What is avatar?
+41:56 --> 41:56
+
+What is angle?
+41:57 --> 41:57
+
+Okay.
+41:57 --> 41:58
+
+And we're going to get into all this stuff.
+41:58 --> 41:58
+
+I promise.
+41:58 --> 42:01
+
+And just so you guys know, like a lot of stuff is already filled out.
+42:01 --> 42:01
+
+Okay.
+42:01 --> 42:03
+
+So it's coming.
+42:04 --> 42:07
+
+But just know that in this instance here, I'm trying to figure out what do people want?
+42:07 --> 42:08
+
+What do people need?
+42:08 --> 42:09
+
+Right.
+42:09 --> 42:13
+
+This is more menopausal wants and needs, but understand like, again, we're going after someone
+42:13 --> 42:14
+
+that feels like they have no control over their life.
+42:15 --> 42:15
+
+Right.
+42:15 --> 42:16
+
+We sell collagen.
+42:17 --> 42:18
+
+We can sell to other people.
+42:18 --> 42:18
+
+Right.
+42:19 --> 42:20
+
+We can sell to people that maybe want more skin.
+42:20 --> 42:25
+
+Or again, this is where comparative research is going to come in to see how sophisticated it
+42:25 --> 42:27
+
+is to be able to analyze and be like, okay, wow.
+42:28 --> 42:29
+
+Everybody's going after skincare.
+42:30 --> 42:32
+
+Everybody over here is going after menopause.
+42:32 --> 42:33
+
+Like, oh, look at this.
+42:33 --> 42:34
+
+Collagen helps with hair growth.
+42:35 --> 42:36
+
+No one's talking about hair growth.
+42:37 --> 42:38
+
+There you go.
+42:38 --> 42:38
+
+Right.
+42:39 --> 42:40
+
+New opportunity.
+42:40 --> 42:40
+
+And we're going to talk about that.
+42:40 --> 42:41
+
+So that is it.
+42:41 --> 42:42
+
+I don't want to get too far ahead of myself.
+42:42 --> 42:43
+
+That is just our hunting.
+42:43 --> 42:44
+
+That's how you can do it manually.
+42:44 --> 42:45
+
+That's how you can.

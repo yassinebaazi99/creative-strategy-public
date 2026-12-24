@@ -1,0 +1,7 @@
+ACTION ITEM- Choose Your Visual Style
+
+Action Item: Choose Your Visual Style Before you start generating your first images and footage, you need to decide what style you want to create in. Your task is simple: find a visual style or ad that inspires you and save it as your reference. You can find inspiration from: Pinterest: Search for visual styles, aesthetics, or ad creatives you like. Ads you personally like: Save ads whose visuals, colors, lighting, or overall look you want to recreate. The Winning Ads Canvas: Explore the canvas I've prepared for you and pick a style from the ads we've broken down. Your goal: Lock in at least one visual reference that you want to use as inspiration for your own creations. Don't overthink it. You don't need to know how to recreate the style yet, and you don't need to write any prompts. Just pick something you genuinely like. In the next modules, you'll learn how to recreate existing styles or invent your own, then use them to generate your first images and footage. Once you've picked your reference, you're ready to move on.
+
+Practice
+- Choose a visual style or ad that inspires you.
+- Save at least one reference for your own creation.

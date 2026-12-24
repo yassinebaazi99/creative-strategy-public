@@ -1,0 +1,19 @@
+How To See If You Should Turn Off High-Spend Ads
+
+Time Stamp: 3:49 - JUST AS A NOTE - WE SHOULD KILL BATCH #2 - the reason we DID NOT KILL THIS is because I am forcing my media buyer to test everything for 7-days (you guys don't need to do this - it's just an experiment). But this would be a great example of: "Champions is getting 4.6x ROAS with $2.5k, Batch #2 is getting 1.74x with 3.9k ... So, we should KILL Batch #2 and let that spend go to the champions + other ads because the champions ad with $1.4k more spend (or a 60% increase) will likely still be better than a 1.74x
+If you still need support on this, I also have a YouTube video that goes pretty in-depth linked here inside of the Origins Program:
+Decision-Making Framework For Turning Off High Spending Ads:
+1. What is the frequency? Low frequency (1.5 or below) = prospecting
+2. How much is the ad spending & what is the ROAS / CPA? --> From there, if I was to turn off this ad and therefore force that spend to my other top 2-3 ads, would their performance be better than the top spender?
+^ Most of the time the answer to that is NO. If you believe it is a "yes" then turn it off
+3. If a NEW ad starts sucking up spend and gets shit KPI, you can turn it off in the first 24-48 hours. If you are spending $20k/day you should have rules in place to avoid getting burned.
+Context:
+We turn off ads that are not getting spend AND NOT hitting KPI after 7 days+
+The reason being, we want each ad set ideally to be able to get 3x CPA worth of spend
+For $30 target CPA each ad set should get $90 spend per day
+So if you had $900/d you should have 10 ad sets max running
+But you want to keep testing things
+So the ones that are performing the worst you turn off to make space for new creative tests
+Which would be first, ads that are not taking spend AND not at KPI.
+
+External links have been removed from this handout.

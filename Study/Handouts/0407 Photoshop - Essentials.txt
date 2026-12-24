@@ -1,0 +1,3 @@
+Photoshop - Essentials
+
+What to do when Figma can't fix it. A brief crash course on Photoshop. Then how to rebuild it all in Figma.

@@ -1,0 +1,427 @@
+How To Write Hooks That BANG Shaun
+
+10.How To Write Hooks That BANG Shaun - 👣 Evolve · Evolve.docx
+
+00:00 --> 00:04
+
+If you want to make creatives that can chat scale to 100k per day, you're gonna
+00:04 --> 00:08
+
+need more time focusing on the video hook which is the first three seconds of
+00:08 --> 00:12
+
+the video. I'm gonna teach you how to create video hooks that just bang so you
+00:12 --> 00:16
+
+can capture people's attention in the first three seconds. The most important
+00:16 --> 00:20
+
+thing you need to know is your marketing fundamentals. Some people think that this
+00:20 --> 00:24
+
+creative strategy might just be you know you look at a other big brand copy what
+00:24 --> 00:28
+
+they're doing, take a video make it super weird or whatnot like on Tic Tac organic.
+00:28 --> 00:34
+
+That's not what creative strategy is. If you don't know how to analyze a creative
+00:34 --> 00:38
+
+properly you will never be able to create a banger ad. If I ask you let's say you run
+00:38 --> 00:44
+
+Facebook ads, how do you create a winning ad? What determines a winning ad? You might say oh a
+00:44 --> 00:50
+
+good ad is one that has good CTR, good hook rate, just metrics on Facebook like
+00:50 --> 00:55
+
+that okay which is cool. Let me ask you another question then if you answer me with
+00:55 --> 01:00
+
+your CTR or hook rates or whatever those are. Let me ask you why do you think those metrics were good?
+01:00 --> 01:05
+
+Why do you think that made the ad good? Maybe you'll say oh maybe it's because the hook
+01:05 --> 01:11
+
+was cool but how do you analyze beneath it right that's where the marketing fundamentals come in
+01:11 --> 01:18
+
+if you don't get this right you'll never be able to create a real good winning ad right so the most
+01:18 --> 01:24
+
+fundamental one you need to know is the five stages of awareness what are these the first stage
+01:24 --> 01:30
+
+unaware is when people don't know they already have a problem think of it like a funnel unaware
+01:30 --> 01:36
+
+is top of funnel most aware is the bottom of funnel same thing if you were taught to run facebook ads
+01:36 --> 01:41
+
+google ads tiktok ads you might have heard you know top of funnel middle of funnel retargeting whatnot
+01:42 --> 01:50
+
+these are type of ads lower funnel you create more aware ads okay so uh i'll show you some examples uh
+01:50 --> 01:55
+
+in a bit but let's say you're in an unaware stage okay people don't know they have a problem already
+01:55 --> 02:01
+
+you can only tell them this problem through stories secrets infotainments and whatnot what the
+02:01 --> 02:05
+
+hell do i actually mean by that let me show you an example let's say it's an unaware ad here it says
+02:05 --> 02:11
+
+this took me years to learn but i'm gonna teach it to you in 60 seconds it doesn't say what the problem
+02:11 --> 02:19
+
+is it does tells you a story right it does show the ideal outcome i'll get into that a bit more let's
+02:19 --> 02:24
+
+see this ad over here it's by a doctor and authority figure all she's saying is i can play the video but
+02:24 --> 02:30
+
+people seem to forget that this is that whatever she's telling you a secret that most people don't
+02:30 --> 02:37
+
+know about this is an unaware ad you're sort of educating people about the problem the hardest to
+02:37 --> 02:45
+
+get right but the most scalable next up problem aware ads what are problem aware ads pretty straightforward
+02:45 --> 02:55
+
+you have a problem you want to solve it there we go um we promote aware ads let me view the definition
+02:55 --> 02:59
+
+people understand the problem but not the solution they know how they have the problem they don't know
+02:59 --> 03:05
+
+how to solve it right so let's say this ad over here it starts off with the problem where's my shin
+03:05 --> 03:10
+
+pad they are selling hockey bags for people who have really messy bags keeps them organized the problem is
+03:11 --> 03:17
+
+can't find the idea where's my shin pad right this will all make sense once i put it all together but
+03:17 --> 03:22
+
+this is something that you need to learn solution aware ads right what is the definition of solution
+03:22 --> 03:28
+
+aware ads people understand solution but don't know you provide it they know what they want already
+03:28 --> 03:33
+
+they know they have the problem they know they want the solution they don't know that you can fulfill
+03:33 --> 03:41
+
+that solution let's see this one over here they hate doing dishes get these pants they already know they want to
+03:41 --> 03:48
+
+stop doing dishes they just want um a product that can solve this problem for them this t-shirt makes you more attractive
+03:49 --> 03:56
+
+they already know they want to be more attractive you just need to give them a product to it right product aware ads okay
+03:56 --> 04:01
+
+they already know that this type of products exist you just need to say why yours is the best show reviews what not
+04:01 --> 04:10
+
+and most aware ads just promotions bottom of funnel slap banners on it whatnot okay so let me put it all
+04:10 --> 04:18
+
+together now oh take my all right if unaware style ads like i showed you you will be sharing a lot of
+04:18 --> 04:25
+
+stories secrets and infotainment problem aware hey they already have the problem let's tell them why
+04:26 --> 04:31
+
+the pain points of the pain points of it and the solution to solving it solution aware they already
+04:31 --> 04:37
+
+know they want to solve it they don't know how they can your product is the solution to it product aware
+04:37 --> 04:45
+
+proof that the product works okay and most aware pricing um so let me show you how to actually put this
+04:45 --> 04:52
+
+all together let me give you some examples beyond what i just showed you okay let's say you are selling a
+04:52 --> 04:59
+
+weight loss product okay you have a weight loss product let's say it is completely new in the market
+04:59 --> 05:06
+
+people even don't know how the hell it works right maybe you can create a vsl style video maybe it's two
+05:06 --> 05:13
+
+to five minutes long telling people about this new secret through an authority figure like a doctor
+05:13 --> 05:24
+
+what not problem aware back pain very simple back pain do you have back pain tell them what's the
+05:24 --> 05:30
+
+benefits of solving it don't have to worry about you know pain playing with your kids no issue anymore
+05:30 --> 05:37
+
+very simple solution aware understand solution don't know you provided already like the t-shirt one or
+05:37 --> 05:43
+
+let's say people already want the back pain they already look no they have a lot of they only know
+05:43 --> 05:49
+
+how to get rid of it already let's say hey this product gets rid of back pain there we go product
+05:49 --> 05:56
+
+aware okay i'm selling a back pain product what is mine the best people already know my product exists
+05:57 --> 06:04
+
+mine is better than competitors because mine has extra features and most aware sale buy my back pain
+06:04 --> 06:10
+
+product for 50% off okay this is how you look at each ad you want to analyze each at which stage are they
+06:10 --> 06:17
+
+in the market this is how you will actually know sometimes you hit the right desire you know people
+06:17 --> 06:23
+
+want to solve their back pain which market awareness stages are they use if your product is superior do you
+06:23 --> 06:29
+
+talk about hey our product is superior or you talk more top of funnel more scalable you say hey
+06:30 --> 06:35
+
+do you actually know that if you don't solve this back pain problem that you're going to have some
+06:35 --> 06:41
+
+complications later on online that'd be more problem aware ad it's still the same product it's just
+06:41 --> 06:48
+
+same desire you're moving up the funnel each funnel each stage could work as well it just depends for
+06:48 --> 06:53
+
+example if you're selling something super um sophisticated a lot of search volume back pain for
+06:53 --> 06:59
+
+example everyone a lot of people have back pain you could scale with a product aware ad as well let's say you just
+06:59 --> 07:06
+
+take a best performing uh product improve upon it this is your ad right that's product aware you still
+07:06 --> 07:11
+
+get plenty of skill let's say you can still do a few mil a month with just product aware ad okay now that
+07:11 --> 07:17
+
+you've learned each stage how you will actually be on each ad determining which ad is which stage
+07:18 --> 07:24
+
+what do you actually do with this information and why is it relevant to creating hooks let me show you the
+07:24 --> 07:29
+
+creative strategy element to it okay there's a few types of hook clips there's a lot more actually
+07:29 --> 07:35
+
+but these are the common ones that we see actually work well okay the click bait style hooks a lot of
+07:35 --> 07:42
+
+big brands like to use it as well um someone told me i think uh is it high smile one of the big brands
+07:42 --> 07:48
+
+they had a hook where they poured hot water over hot dog um i'm not sure why that's relevant high smile says
+07:48 --> 07:54
+
+down till products so those clickbait style hooks we've tried them never works well it's cool if you
+07:54 --> 08:01
+
+want to make a super weird clip yes my book clip that is relevant to your product you see high smile type
+08:01 --> 08:07
+
+ads or let's say the high small let's say they sell toothpaste they have asmr type clips that are just
+08:07 --> 08:13
+
+then playing with the toothpaste asmr the top sheet that could work well but you need to make relevant do
+08:13 --> 08:21
+
+not make random clickbait style hooks okay you have hooks that show the ideal outcome weird clips
+08:22 --> 08:29
+
+if it shows the problem or it shows the product let me give you some examples okay clips that show
+08:29 --> 08:38
+
+the ideal outcomes of solution this one over here this clip starts with someone with nice red hair i can't
+08:38 --> 08:44
+
+play it there's a tick there's a tick tock comment overlay that says how did you get such nice hair
+08:44 --> 08:49
+
+this is showing the outcome weird clips like this true reasons why you should try the duo cover
+08:49 --> 08:54
+
+okay let me try to play it yeah i can play it i'm not sure how female works but you can see on the
+08:54 --> 09:03
+
+bottom right over here let me just play it again if i can okay all we did is we just took the product we
+09:03 --> 09:08
+
+threw it down but we reversed it so it comes flying back up at you in this small yeah
+09:09 --> 09:15
+
+weird clips like this or products that show the problem this one says as a busy parent it shows it
+09:15 --> 09:23
+
+being hard to clean now that you know how to show it how do you actually pair it with the marketing
+09:23 --> 09:30
+
+fundamentals let's go through your market awareness stages again unaware style ad you will show stories
+09:31 --> 09:38
+
+right how do you actually show the stories over here show the problem people don't know about it already
+09:38 --> 09:43
+
+how do you show the problem or you can show the ideal outcome this unaware style ads shows the ideal
+09:43 --> 09:51
+
+outcome this doctor one it's authority figure it shows the problem um this clip i can play it it shows the
+09:51 --> 09:58
+
+problem but uh that's pretty much it problem aware ads going back to that okay what type of things
+09:58 --> 10:03
+
+you can do show the solution show the problem show the product we chose to show the problem what is it
+10:05 --> 10:12
+
+can't find your shit that's the problem solution aware ads okay again going back to
+10:14 --> 10:21
+
+types of clips which one will you do outcome problem product or it being weird okay
+10:24 --> 10:30
+
+solution aware ads hate doing dishes get these pants what is it actually showing the solution
+10:31 --> 10:38
+
+you can flip your your eggs without it sticking this one t-shirt makes you more attractive an attractive girl
+10:39 --> 10:47
+
+i mean being attracted to you solution product aware x same thing is gordon ramsey's cooking set worth the
+10:47 --> 10:57
+
+hype what are they showing the solution eggs don't stick this one over here also same thing someone applying
+10:57 --> 11:03
+
+needle less serum they're applying the serum on their face their skin looks good showing the ideal outcome
+11:03 --> 11:08
+
+as well most of the way there's not much to say about it put whatever ad slap banner on it sale show your
+11:08 --> 11:17
+
+product very very simple a lot of it their hooks don't get too complicated uh once you know which uh
+11:17 --> 11:22
+
+marketing angle you're going after which of my awareness stage just about showing any of these
+11:23 --> 11:29
+
+there are probably more but these are the ones that we commonly use okay going back to the marketing
+11:29 --> 11:34
+
+fundamentals most importantly yes you have your hook clip but what about your hook text you don't have
+11:34 --> 11:41
+
+to have a hook text on each of the hooks but just knowing what type of angles you want to go after is very
+11:41 --> 11:49
+
+helpful as well the hook is to do a few things right calls out the right audience promises a benefit and makes
+11:49 --> 11:56
+
+people want to read more let me give you an example these two hooks over here text dry winter air is harsh on
+11:56 --> 12:05
+
+your lungs skin and immune system brand is here to help fresh air indoors in winter yes please keep your
+12:05 --> 12:15
+
+home comfortable and hydrated all year long with brand okay which one do you think did better i'm gonna pause the
+12:15 --> 12:23
+
+video let me think about it a bit okay which one calls out the right audience benefit and makes people want to read more
+12:27 --> 12:36
+
+if you guessed correctly the one on the left did better dry winter air is harsh on your lungs skin immune system
+12:37 --> 12:51
+
+who is it calling out it's calling out it's calling out people who have dry winter air what's the benefit this is the problems this is how it solves it it's not telling you how it solves it it's just making you read more
+12:51 --> 12:59
+
+analyze the one on the right okay fresh air indoors in winter yes please people who want fresh air in winter
+13:00 --> 13:06
+
+benefit is there as well what's the difference what's the difference why couldn't the right one
+13:06 --> 13:13
+
+scale let me go back to my market awareness chart okay this one dry winter air is harsh on your
+13:13 --> 13:20
+
+lungs means people don't know that it's harsh on your lungs fresh air indoors in winter means they
+13:20 --> 13:24
+
+already know they want it right they already know they want the outcome which is fresh air
+13:24 --> 13:31
+
+let me break it down again right people who don't know about the problem let's say
+13:31 --> 13:39
+
+it's harsh on your lungs or whatever it could be an unaware ad could be and
+13:39 --> 13:47
+
+fresh air indoors in winter yes please they already know they want the solution they already know the
+13:47 --> 13:52
+
+solution which means it's a solution aware ad it's lower down the funnel it's less scalable
+13:52 --> 13:58
+
+although both of them might target call out the right people still have the same benefits
+13:58 --> 14:06
+
+there are different market awareness stages hopefully that makes some sense but it's how we look about it
+14:06 --> 14:13
+
+the higher the stage it is the more scalable it will be eventually okay but that is how you will put
+14:13 --> 14:19
+
+together a good hook okay so you need to know the marketing fundamentals and the creative strategy first
+14:19 --> 14:25
+
+analyzing the creatives which creative is in what market awareness stages what market awareness stages do you
+14:25 --> 14:31
+
+want your creatives to be making sure that the hook calls out the right audience promises a benefit and makes
+14:31 --> 14:37
+
+people want to read more and pairing it with the correct hook clips some people a lot of people have been
+14:37 --> 14:43
+
+dming me as well you already know the marketing fundamentals how do you pair it with actual creative strategy
+14:43 --> 14:52
+
+very simple once you know the marketing fundamentals as i said only a few things you can do but let me give you some extra bonus tips okay
+14:52 --> 15:14
+
+and answers how do you make your hook stand out more the first one is reversing your clips okay you want it to make it look weirder and more engaging i said this one over here right let me try to play it for you again so this clip we threw the product down and we reverse it to make it look even more interesting you can see in the bottom right over here very small i know i'm sorry
+15:14 --> 15:29
+
+flies up whatever hook you have try it out take your best hook and reverse it could do well let's say if you are throwing a product down flies back up to you has seen it work very well it's a free tip
+15:29 --> 15:56
+
+last one is tell it from the person's another person's perspective instead of saying i lost so much weight you can say i can't believe you lost so much weight you look fantastic as people at the end of the day they care more about what other people think about them or what society says can be a lot of things right can be your own personal looks how their child is presented their furniture etc most people are trying to impress others
+15:56 --> 16:25
+
+let's say if i want to sell this product of your hair dryer i wouldn't say wow this hair dryer make me look make my hair look effortlessly beautiful you can say from oh my gosh how did your hair look so how did you get your hair to look so good something like that for example let's framing it from another person's perspective humidifier for example you can say hey i made my
+16:25 --> 16:55
+
+um and my room very hydrated probably could work better let's say uh i managed to prevent um what's the word for it um what's the word for it winter allergies in my house that's from your perspective right but how did how can you frame it for another person's perspective let's say from a mom how did you keep your kids sick free for the entire school year something like that that's how you want to think about it okay so
+16:55 --> 17:18
+
+so these are just extra enhances to add on to your hook but these training is enough to get you to hooks that will make you 100k per day nothing too complicated uh as i said again comes down to the marketing fundamentals know that well it's easy to pair it with the creative strategy but that's all for the video today if you have any other questions let me know thank you for your time
+17:18 --> 17:41
+
+we've helped scale e-commerce brands to over 100k per day and i've coached a few students of mine to get 100k per day with their own e-commerce brands as well so if you're a seven to nine figure e-commerce brand looking for someone to help you scale your ads or if you're doing 50k per month with your own brand and you're looking for someone to help you coach you to get you to the next level go to the link in the description and book a call with me

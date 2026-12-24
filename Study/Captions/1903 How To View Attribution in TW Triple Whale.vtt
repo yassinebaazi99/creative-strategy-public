@@ -1,0 +1,637 @@
+WEBVTT
+
+00:00:00.000 --> 00:00:02.250
+In this video, we&#x27;re covering how to use TripleWell.
+
+00:00:02.250 --> 00:00:04.000
+A lot of you guys have it,
+
+00:00:04.000 --> 00:00:09.000
+don&#x27;t know how to use it. You guys wonder why is the Roast, TripleWell and Facebook Ads different?
+
+00:00:09.000 --> 00:00:11.526
+So how do you actually use it? How do you make decisions?
+
+00:00:11.526 --> 00:00:13.000
+What do you trust? In this video,
+
+00:00:13.000 --> 00:00:19.000
+we&#x27;re going to cover how to take a look at the attribution models and what attribution model
+
+00:00:19.000 --> 00:00:23.118
+to use for each platform. Alright, first off, Metal Ads.
+
+00:00:23.118 --> 00:00:26.000
+So what attribution platforms do we have?
+
+00:00:27.000 --> 00:00:29.182
+First one being TripleAttribution and TripleAttribution+Views.
+
+00:00:29.182 --> 00:00:31.000
+These are the default ones.
+
+00:00:31.000 --> 00:00:35.455
+TripleAttribution just means that it&#x27;s ClickTrue only.
+
+00:00:35.455 --> 00:00:38.000
+TripleAttribution+Views means it&#x27;s ClickTrue+ViewTrue.
+
+00:00:38.000 --> 00:00:41.600
+By default, Facebook Ads is 7-day Click, 1-day View.
+
+00:00:41.600 --> 00:00:44.000
+Meaning if you look at TripleAttribution+Views,
+
+00:00:45.000 --> 00:00:48.824
+usually it&#x27;s more accurate to the Facebook Ads Roast, but that doesn&#x27;t matter.
+
+00:00:48.824 --> 00:00:50.000
+We want to see
+
+00:00:50.000 --> 00:00:53.000
+what&#x27;s the most accurate, right? What&#x27;s the most incremental?
+
+00:00:53.000 --> 00:00:56.000
+So we only take a look at the ClickTrue
+
+00:00:56.000 --> 00:01:00.706
+Roast. So 7-day Click on Facebook or TripleAttribution inside TripleWell.
+
+00:01:00.706 --> 00:01:04.000
+So when we look at Facebook Ads,
+
+00:01:04.000 --> 00:01:08.048
+we usually look at it from CA because this is what we want to see for incrementality.
+
+00:01:08.048 --> 00:01:09.000
+I don&#x27;t care if
+
+00:01:09.000 --> 00:01:12.000
+you have a lot of ViewTrue Roast, that doesn&#x27;t matter.
+
+00:01:12.000 --> 00:01:15.000
+I want to see what is converting people from ClickTrue.
+
+00:01:16.000 --> 00:01:20.565
+Okay, now that we get that out of the way, what else do we have?
+
+00:01:20.565 --> 00:01:23.000
+That&#x27;s Total Impact as well. Total Impact is,
+
+00:01:23.000 --> 00:01:28.000
+they say it&#x27;s some AI model. I&#x27;m not too sure about that, but you need to enable the
+
+00:01:29.000 --> 00:01:32.158
+surveys in Tripable to get this feature. It&#x27;s super easy.
+
+00:01:32.158 --> 00:01:35.000
+Just like on the left where my mouse is,
+
+00:01:35.000 --> 00:01:40.000
+you can see it. It&#x27;s like a Settings button, just set up surveys through there and then this will be
+
+00:01:40.000 --> 00:01:44.320
+set up. Take some time, then you&#x27;ll be more accurate over time.
+
+00:01:44.320 --> 00:01:49.000
+Okay. Total Impact, we don&#x27;t take a look at it on a channel
+
+00:01:49.000 --> 00:01:57.571
+perspective. You want to take a look at it from a more holistic view of the whole business once it
+
+00:01:57.571 --> 00:01:58.000
+loads.
+
+00:01:58.000 --> 00:02:03.714
+So the point of Total Impact is to see which platforms are the most incremental.
+
+00:02:03.714 --> 00:02:06.000
+So if I look at TripleAttribution,
+
+00:02:06.000 --> 00:02:12.000
+for example, it&#x27;s going to report that if you hover over this icon, that this purchases over here and
+
+00:02:12.000 --> 00:02:14.400
+this revenue doesn&#x27;t actually match my Shopify revenue.
+
+00:02:14.400 --> 00:02:18.000
+And even if you go to individual Facebook Ads or Google Ads
+
+00:02:18.000 --> 00:02:24.000
+in platform, the revenue reported in total is always going to be higher because ad platforms want to
+
+00:02:24.000 --> 00:02:28.750
+take credit and make you spend more there. So how do you know which one is actually generating the
+
+00:02:28.750 --> 00:02:29.000
+most
+
+00:02:30.000 --> 00:02:36.429
+revenue incrementality? Supposedly Total Impact is used for that.
+
+00:02:36.429 --> 00:02:40.000
+So let load. Okay. Now,
+
+00:02:40.000 --> 00:02:45.684
+instead of previously, it was like 500k plus revenue, it&#x27;s 390, which is more accurate to what we&#x27;re
+
+00:02:45.684 --> 00:02:46.000
+seeing
+
+00:02:46.000 --> 00:02:52.667
+for ads only. Okay, great. And then which platforms actually generated the revenue for that?
+
+00:02:52.667 --> 00:02:54.000
+We see that
+
+00:02:54.000 --> 00:02:57.947
+the ones that drove top of the funnel, obviously it&#x27;s meta with the most revenue.
+
+00:02:57.947 --> 00:02:59.000
+Roads looks good as
+
+00:02:59.000 --> 00:03:05.933
+well. Other platforms like AppLevin, for example, didn&#x27;t actually drive any income mentality.
+
+00:03:05.933 --> 00:03:07.000
+And the
+
+00:03:07.000 --> 00:03:10.391
+caveat with this is total impact is not the end all be all.
+
+00:03:10.391 --> 00:03:13.000
+It&#x27;s the most accurate also. Because in a lot of
+
+00:03:13.000 --> 00:03:18.238
+cases, Google Ads, like in platform 66X, total impact 66, 2.4.
+
+00:03:18.238 --> 00:03:23.000
+And for all of you guys, if you&#x27;re not running
+
+00:03:23.000 --> 00:03:28.684
+display or YouTube on Google Ads, Google Ads total impact is always going to be very, very low.
+
+00:03:28.684 --> 00:03:29.000
+And
+
+00:03:29.000 --> 00:03:34.684
+that&#x27;s normal because Google Ads, if you don&#x27;t run YouTube and display, it&#x27;s not meant to do, you
+
+00:03:34.684 --> 00:03:35.000
+know,
+
+00:03:35.000 --> 00:03:39.400
+prospecting. It&#x27;s just meant to, you know, capture the demand, right?
+
+00:03:39.400 --> 00:03:41.000
+Retargeting bottom of funnel,
+
+00:03:41.000 --> 00:03:46.600
+whatever you want to call it. So it&#x27;s fine if the income mentality is not there.
+
+00:03:46.600 --> 00:03:48.000
+But it&#x27;s just something
+
+00:03:48.000 --> 00:03:53.000
+that you need to take note of. But it&#x27;s always good to compare top of funnel channels like meta,
+
+00:03:53.000 --> 00:03:58.000
+TikTok, AppLevin with total impact as well to see which one is the most incremental.
+
+00:03:58.000 --> 00:03:59.000
+But besides that,
+
+00:03:59.000 --> 00:04:05.632
+going back into Facebook Ads, we take a look at it from Drupal attribution.
+
+00:04:05.632 --> 00:04:08.000
+All right. And we don&#x27;t
+
+00:04:08.000 --> 00:04:13.714
+use Drupal well to decide, you know, ad level or ad set level base decisions.
+
+00:04:13.714 --> 00:04:16.000
+Why? If you look at it,
+
+00:04:17.000 --> 00:04:20.706
+total triple attribution, Facebook ROAS is 2.4.
+
+00:04:20.706 --> 00:04:26.000
+Triple build ROAS is 2.38. Okay, great. Sort of similar.
+
+00:04:27.000 --> 00:04:34.000
+But the issue is this. There is a big difference between even platform compared to the ROAS shows
+
+00:04:34.000 --> 00:04:40.737
+over here on this row. Why? If you scroll down, there&#x27;s a thing called triple survey.
+
+00:04:40.737 --> 00:04:42.000
+And triple survey
+
+00:04:42.000 --> 00:04:45.000
+basically means people fill up the survey. They see they come from Facebook Ads.
+
+00:04:46.000 --> 00:04:48.222
+Triple will can attribute which ad specifically it came from.
+
+00:04:48.222 --> 00:04:50.000
+It&#x27;s not going to give you random data.
+
+00:04:51.000 --> 00:04:54.600
+So it just bunches it up under triple survey.
+
+00:04:54.600 --> 00:04:57.000
+In total, it looks correct. Individually,
+
+00:04:57.000 --> 00:04:59.444
+as the campaign ad set ad, it doesn&#x27;t look that correct.
+
+00:04:59.444 --> 00:05:01.000
+So I wouldn&#x27;t base my decisions off
+
+00:05:02.000 --> 00:05:06.789
+triple will in terms of, you know, more individual campaigns, ad sets, ads.
+
+00:05:06.789 --> 00:05:09.000
+I want to look at it,
+
+00:05:09.000 --> 00:05:11.941
+use triple to look at it from whole channel perspective.
+
+00:05:11.941 --> 00:05:14.000
+Is meta ads in general doing well?
+
+00:05:14.000 --> 00:05:18.200
+And besides that, benefit of triple will is looking at the new customer ROAS.
+
+00:05:18.200 --> 00:05:20.000
+And you can check LTV as
+
+00:05:20.000 --> 00:05:24.105
+well. LTV is a separate topic. I want to see like incrementality, right?
+
+00:05:24.105 --> 00:05:26.000
+It&#x27;s the main, it&#x27;s the main
+
+00:05:26.000 --> 00:05:30.200
+word for this video. Am I actually getting new customers from this?
+
+00:05:30.200 --> 00:05:33.000
+For all of you guys, you know, you
+
+00:05:33.000 --> 00:05:35.200
+guys have a dropship turn brand. It doesn&#x27;t matter too much.
+
+00:05:35.200 --> 00:05:37.000
+But for a lot of you guys who have
+
+00:05:38.000 --> 00:05:44.000
+subscriptions or more well established brands, NC ROAS is very, very important because you can have a
+
+00:05:44.000 --> 00:05:50.800
+2x ROAS on Facebook Ads in platform, but then you actually have a 0.8 new customer ROAS.
+
+00:05:50.800 --> 00:05:52.000
+And if you
+
+00:05:52.000 --> 00:05:56.750
+don&#x27;t generate new customers, obviously if your LTV is bad, in the long run, it&#x27;s hard to make your
+
+00:05:56.750 --> 00:05:57.000
+word.
+
+00:05:59.000 --> 00:06:04.000
+And why is that? It&#x27;s because that means that each purchase you get, you know, won&#x27;t generate to,
+
+00:06:05.000 --> 00:06:09.412
+it won&#x27;t be as incremental. You&#x27;re just targeting the same customers that have bought before.
+
+00:06:09.412 --> 00:06:10.000
+It&#x27;s the
+
+00:06:10.000 --> 00:06:15.100
+problem. They might have already bought, like, even if you didn&#x27;t push it to them, for example.
+
+00:06:15.100 --> 00:06:16.000
+So this is
+
+00:06:16.000 --> 00:06:21.688
+why we track new customer ROAS. Alright, Facebook Ads is pretty then straightforward.
+
+00:06:21.688 --> 00:06:23.000
+Important thing I
+
+00:06:23.000 --> 00:06:27.333
+forgot to mention earlier is making sure you click on this over here.
+
+00:06:27.333 --> 00:06:29.000
+It says &quot;Attribution Window&quot; and
+
+00:06:29.000 --> 00:06:35.533
+&quot;Substribution Filter&quot;. &quot;Attribution Model&quot; basically means right now on Facebook Ads, it&#x27;s a 7-day
+
+00:06:35.533 --> 00:06:36.000
+click,
+
+00:06:36.000 --> 00:06:40.000
+right? Back in the day, it used to be 28 days attribution.
+
+00:06:40.000 --> 00:06:42.000
+So if someone purchased 28 days
+
+00:06:43.000 --> 00:06:47.588
+from clicking your ad or viewing your ad, it still counts the attribution.
+
+00:06:47.588 --> 00:06:49.000
+Right now Facebook Ads,
+
+00:06:49.000 --> 00:06:53.091
+change it to 7. In the triple world, you can set it to different ones.
+
+00:06:53.091 --> 00:06:55.000
+I recommend setting it to 14 days.
+
+00:06:56.000 --> 00:07:00.000
+Sometimes, I think by default, you might set it to lifetime, which is very inaccurate.
+
+00:07:01.000 --> 00:07:05.000
+So in case you&#x27;re seeing like some ridiculous numbers, double check your attribution window.
+
+00:07:06.000 --> 00:07:08.500
+Subscription Filter is a really good one as well.
+
+00:07:08.500 --> 00:07:11.000
+For all of you guys who run subscription brands,
+
+00:07:12.000 --> 00:07:18.000
+how do you actually take a look at the ROAS from people who aren&#x27;t, you know, like already subscribed,
+
+00:07:18.000 --> 00:07:25.619
+like what&#x27;s my new customer ROAS, etc. You can toggle this on and off, wherever you see fit to make
+
+00:07:25.619 --> 00:07:26.000
+your
+
+00:07:26.000 --> 00:07:31.739
+decisions. But like I said, it&#x27;s not a good idea to take a look at it from the ad side or ad
+
+00:07:31.739 --> 00:07:32.000
+perspective.
+
+00:07:33.000 --> 00:07:39.000
+Campaign level is still okay. You know, but like I said, I&#x27;m honest, accurate, did the triple survey.
+
+00:07:39.000 --> 00:07:45.000
+I like to look at it from a whole channel. Next up, popular one, Google Ads.
+
+00:07:47.000 --> 00:07:53.000
+Google Ads is much, much more complicated to take a look at due to the fact it&#x27;s hard to check
+
+00:07:53.000 --> 00:07:59.632
+incrementality for Google Ads. So I wouldn&#x27;t take a look at total impact too much overall, unless you
+
+00:07:59.632 --> 00:08:00.000
+have,
+
+00:08:00.000 --> 00:08:05.333
+like I said, YouTube display. So what do we actually do then?
+
+00:08:05.333 --> 00:08:08.000
+TA for Google Ads tends to,
+
+00:08:09.000 --> 00:08:13.400
+in most cases, it actually bumps up the Google Ads ROAS.
+
+00:08:13.400 --> 00:08:15.000
+This isn&#x27;t accurate also.
+
+00:08:16.000 --> 00:08:23.000
+Why? Because it also means for branded search, it will attribute it the same ROAS, or what is it?
+
+00:08:23.000 --> 00:08:27.118
+Yeah, 28 and 24, 20 and 21 for branded search.
+
+00:08:27.118 --> 00:08:30.000
+But branded search isn&#x27;t incremental, right? People
+
+00:08:30.000 --> 00:08:37.000
+search for you. They already know you. It helps, but like 20x ROAS isn&#x27;t 20x ROAS actually.
+
+00:08:38.000 --> 00:08:41.529
+So what do we actually do then for Google Ads?
+
+00:08:41.529 --> 00:08:44.000
+Obviously for like non-brand search, pretty straightforward.
+
+00:08:45.000 --> 00:08:51.588
+3x, okay, it&#x27;s pretty accurate. Not bad. So I like to compare multiple different attribution models
+
+00:08:51.588 --> 00:08:52.000
+for
+
+00:08:52.000 --> 00:08:57.500
+Google Ads. Besides looking at TA, TA+U doesn&#x27;t apply for non-YouTube.
+
+00:08:57.500 --> 00:09:01.000
+You look at it from first click
+
+00:09:01.000 --> 00:09:07.000
+and last click to compare as well. First click, straightforward like it says, credit given to the
+
+00:09:07.000 --> 00:09:11.667
+first channel click. Last click, credit given to the last channel click.
+
+00:09:11.667 --> 00:09:14.000
+So last click, if they actually
+
+00:09:14.000 --> 00:09:20.667
+went on Facebook Ads and then they saw your search up your Google Ads, last click was what&#x27;s going to
+
+00:09:20.667 --> 00:09:21.000
+be
+
+00:09:21.000 --> 00:09:29.471
+attributing towards it. First click just means that they actually clicked on your search first, let&#x27;s
+
+00:09:29.471 --> 00:09:30.000
+say
+
+00:09:30.000 --> 00:09:32.455
+your search ad and then you purchase through it.
+
+00:09:32.455 --> 00:09:36.000
+It gets attributed to that. So let&#x27;s say I look at first click.
+
+00:09:39.000 --> 00:09:44.333
+Alright, so we&#x27;re on first click now. So let&#x27;s look at the shopping campaign.
+
+00:09:44.333 --> 00:09:47.000
+Shopping, alright, it&#x27;s at a 3x ROAS
+
+00:09:47.000 --> 00:09:52.294
+according to first click, which means that it&#x27;s not so different from Google in platform.
+
+00:09:52.294 --> 00:09:53.000
+They likely
+
+00:09:53.000 --> 00:10:00.636
+search up the term of the brand and not as in like the brand name, but the product name, the product
+
+00:10:00.636 --> 00:10:01.000
+category,
+
+00:10:01.000 --> 00:10:04.500
+for example, and the shopping optimized SEO for that.
+
+00:10:04.500 --> 00:10:08.000
+People are actually coming in from our SEO optimized
+
+00:10:08.000 --> 00:10:14.667
+titles, not from the brand name itself. Compare that to last click, you know, this is a 3x ROAS on
+
+00:10:14.667 --> 00:10:15.000
+shopping.
+
+00:10:20.000 --> 00:10:23.765
+Okay, let&#x27;s see. Standard shopping is now 2x.
+
+00:10:23.765 --> 00:10:28.000
+Meaning it&#x27;s actually doing some prospecting because it&#x27;s not
+
+00:10:28.000 --> 00:10:30.526
+retargeting. The retargeting ROAS is only a 2x.
+
+00:10:30.526 --> 00:10:34.000
+But people are seeing us on, you know, this shopping campaign
+
+00:10:34.000 --> 00:10:37.438
+first click into it, they convert through other platforms later on.
+
+00:10:37.438 --> 00:10:39.000
+Maybe it could be different
+
+00:10:39.000 --> 00:10:42.474
+campaigns, it could be performance max, or it could be Facebook.
+
+00:10:42.474 --> 00:10:45.000
+We don&#x27;t know. That&#x27;s the point of first
+
+00:10:45.000 --> 00:10:51.600
+click and last click. Let&#x27;s now compare it to triple attribution.
+
+00:10:51.600 --> 00:10:54.000
+Okay, now shopping campaign,
+
+00:10:55.000 --> 00:11:01.462
+triple attribution, 3.7, 4, 3.4. Overall, I&#x27;m feeling good about this campaign.
+
+00:11:01.462 --> 00:11:02.000
+Outbreak,
+
+00:11:02.000 --> 00:11:08.125
+even let&#x27;s say our target is 3x. I know that triple attribution, on target.
+
+00:11:08.125 --> 00:11:09.000
+First click,
+
+00:11:10.000 --> 00:11:18.000
+on target as well. My hypothesis is that this campaign, then, it will be quite incremental.
+
+00:11:18.000 --> 00:11:21.611
+And of course, we double check new customer ROAS, looking good as well.
+
+00:11:21.611 --> 00:11:23.000
+First click, what&#x27;s my new
+
+00:11:23.000 --> 00:11:29.588
+customer ROAS? 3x on target as well. Therefore, my assumption is that this standard shopping is
+
+00:11:29.588 --> 00:11:30.000
+actually
+
+00:11:30.000 --> 00:11:37.105
+doing prospecting for us. Just to recap in case you guys got confused with this.
+
+00:11:37.105 --> 00:11:39.000
+I checked first click,
+
+00:11:40.000 --> 00:11:47.500
+people clicked on the shopping campaign first, and then they converted through other campaigns or
+
+00:11:47.500 --> 00:11:48.000
+through
+
+00:11:48.000 --> 00:11:53.200
+other platforms. We verified that through last click, which had a 2x ROAS.
+
+00:11:53.200 --> 00:11:56.000
+And then, you also double check it
+
+00:11:56.000 --> 00:11:58.842
+with TA. New customer ROAS on both look good.
+
+00:11:58.842 --> 00:12:02.000
+ROAS on both looks good. Therefore, shopping campaign, I can
+
+00:12:02.000 --> 00:12:06.588
+assume it&#x27;s incremental growth. So, in that case, I&#x27;ll keep scaling this one.
+
+00:12:06.588 --> 00:12:08.000
+It is on target.
+
+00:12:10.000 --> 00:12:17.579
+All right. More of a technical video. But now you&#x27;ve learned how to use Triple Wheel, what attribution
+
+00:12:17.579 --> 00:12:18.000
+models
+
+00:12:18.000 --> 00:12:22.261
+to look at for Meta and Google Ads. TikTok, pretty much same like Meta.
+
+00:12:22.261 --> 00:12:25.000
+Look at it from TA, look at it from
+
+00:12:26.000 --> 00:12:32.650
+Total Impact. Same thing. The rest of the other platforms, I think a lot of you guys aren&#x27;t already
+
+00:12:32.650 --> 00:12:33.000
+on,
+
+00:12:33.000 --> 00:12:37.857
+anyway, so it doesn&#x27;t matter too much. App Libin, for example, I look at it same way.
+
+00:12:37.857 --> 00:12:39.000
+I look at Facebook,
+
+00:12:39.000 --> 00:12:45.111
+TA, Total Impact. That should cover most of the big ones.
+
+00:12:45.111 --> 00:12:49.000
+Snapchat also, same thing. TA, Total Impact.
+
+00:12:50.000 --> 00:12:57.158
+All about Pinterest, TA, Total Impact. Those are the most common models to take a look at.
+
+00:12:57.158 --> 00:12:58.000
+Besides that,
+
+00:12:58.000 --> 00:13:03.000
+you make sure that the subscription filter and attribution is, you know, where you want it to be.
+
+00:13:03.000 --> 00:13:08.833
+And for Google Ads, more complicated. You want to compare TA, first click, last click.
+
+00:13:08.833 --> 00:13:10.000
+If you do
+
+00:13:10.000 --> 00:13:16.000
+actually have YouTube display, then Total Impact to see how incremental is your YouTube campaign.
+
+00:13:17.000 --> 00:13:22.000
+I don&#x27;t have a good example to show you guys, but YouTube usually runs at like break even or below one
+
+00:13:23.000 --> 00:13:27.550
+in platform, but in Total Impact, it actually has a much higher ROAS.
+
+00:13:27.550 --> 00:13:30.000
+That should be it for this video.

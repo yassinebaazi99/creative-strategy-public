@@ -1,0 +1,553 @@
+Banger Static Ads Prompt Evolve AI Program
+
+7.Banger Static Ads Prompt Evolve AI Program - Evolve Start Here E.docx
+
+00:00 --> 00:07
+
+Alright guys, so in this loom, I'm going to be walking you through the new static ads prompt that I have been working on.
+00:07 --> 00:25
+
+This one, honestly, is got a little bit more sauce to it, if you ask me, because it is really about creating bold and, you know, really like eye-catching statics that some of them are going to be humorous, some are going to be witty, some are going to be, you know, kind of like controversial.
+00:25 --> 00:31
+
+But the goal of these statics is to be bold and definitely not be ones that get scrolled by.
+00:31 --> 00:39
+
+So again, this static prompt is inside of here and you can see some of these are basically referencing some incredible ads.
+00:39 --> 00:45
+
+So it's quite a long prompt, almost a 20-page prompt here, but it is something that is very, very, very powerful.
+00:45 --> 00:49
+
+So what I'm going to go ahead and do is just walk through the entire process with you.
+00:49 --> 00:54
+
+So the first thing here is obviously we're going to have to upload our research doc, we're going to have to upload everything else.
+00:54 --> 00:56
+
+So I will go ahead and upload that now.
+00:56 --> 01:07
+
+And just a reminder, guys, if you need a specific avatar in this chat, you can always go back into the program, go to how to make personas and avatars, and obviously just copy this section.
+01:07 --> 01:14
+
+And then when you go into Claude, you can just upload that and say, I will need you to actually create a new avatar for the Viking Spark following this prompt.
+01:16 --> 01:20
+
+And then we can move on to the next step.
+01:20 --> 01:20
+
+Okay.
+01:21 --> 01:26
+
+So if you don't have the right avatar, again, you can always come in, reuse that prompt, and it will write a new avatar for you.
+01:26 --> 01:28
+
+And again, it should work super smooth.
+01:28 --> 01:32
+
+So now what we're going to do is we're going to go ahead and upload the product information.
+01:32 --> 01:35
+
+We're actually going to be using this product specifically.
+01:35 --> 01:36
+
+So I'm going to go ahead and paste this in.
+01:37 --> 01:37
+
+All right.
+01:37 --> 01:42
+
+And so now just raw first take here, you can see some of the headlines that are going to come together.
+01:42 --> 01:44
+
+For some reason, Claude format.
+01:44 --> 01:44
+
+These are a little weird.
+01:44 --> 01:45
+
+Sometimes it will do that.
+01:45 --> 01:50
+
+But as you can see here, what this is going to output to you is it's going to say what it was inspired by.
+01:50 --> 01:53
+
+So there is a lot of basically world-class ads.
+01:53 --> 01:56
+
+I've scraped almost a lot of the internet to find some of these ads.
+01:56 --> 01:59
+
+Some of them you may recognize, some you may not.
+01:59 --> 02:05
+
+But essentially inside of here, as you can see, the first headline is a dull knife and no fire can ruin your entire adventure.
+02:05 --> 02:16
+
+And again, something like this here, you can see I actually messed up and I put in the spark necklace when it was actually meant to be the Viking spark necklace, which is kind of like this tandem product here, which is kind of cool.
+02:17 --> 02:21
+
+Anyhow, you can see this headline plays on our avatar's fear of being unprepared while creating urgency.
+02:22 --> 02:24
+
+And it will then give you two alternate versions as well.
+02:25 --> 02:28
+
+And so in these alternate versions, you can see your knife is dull, your fire's dead.
+02:28 --> 02:29
+
+Now what?
+02:29 --> 02:29
+
+Right.
+02:29 --> 02:33
+
+And so again, like these, these statics are pretty intense, right?
+02:33 --> 02:36
+
+Don't let a dull blade and your adventure early.
+02:36 --> 02:37
+
+Pretty bold as well.
+02:37 --> 02:38
+
+Here's another one here.
+02:38 --> 02:42
+
+You can see inspired by example ad number one, Ryanair's value comparison.
+02:43 --> 02:45
+
+Your survival kit weighs two ounces.
+02:45 --> 02:47
+
+Your peace of mind priceless.
+02:47 --> 02:47
+
+Right.
+02:48 --> 02:50
+
+Emphasize the lightweight practical nature while hitting emotional benefits.
+02:51 --> 02:52
+
+Alternate versions.
+02:52 --> 02:54
+
+Survival gear that weighs less than your wallet.
+02:54 --> 02:57
+
+Two ounces of readiness you'll never leave behind.
+02:57 --> 02:57
+
+Pretty cool there.
+02:58 --> 02:58
+
+Right.
+02:58 --> 02:58
+
+Here's another one.
+02:59 --> 03:00
+
+Inspired by example ad number six.
+03:00 --> 03:01
+
+Chipotle is usually when you roll.
+03:02 --> 03:04
+
+The only survival tool you can wear to a wedding.
+03:05 --> 03:05
+
+Pretty cool.
+03:06 --> 03:06
+
+Right.
+03:06 --> 03:09
+
+Plays on the style and function aspect that appears to our avatar.
+03:10 --> 03:10
+
+Alternate versions.
+03:10 --> 03:13
+
+Finally, survival gear that doesn't scream prepper.
+03:13 --> 03:15
+
+And survival gear that looks as good as it performs.
+03:16 --> 03:18
+
+Inspired by example ad number eight, the cooling comforter.
+03:19 --> 03:19
+
+Sharp blade.
+03:19 --> 03:20
+
+Hot fire.
+03:20 --> 03:21
+
+One necklace.
+03:21 --> 03:21
+
+Right.
+03:21 --> 03:24
+
+Direct benefit focus headline highlighting dual functionality.
+03:24 --> 03:25
+
+Alternate versions.
+03:25 --> 03:27
+
+The Swiss army knife of necklaces.
+03:27 --> 03:30
+
+And more capable than your entire survival kit.
+03:30 --> 03:32
+
+Like some pretty banger headlines in here.
+03:32 --> 03:34
+
+Here's one from Nutella.
+03:34 --> 03:35
+
+This is jewelry.
+03:35 --> 03:36
+
+This is survival gear.
+03:37 --> 03:39
+
+Creates intrigue through contrast and transformation.
+03:40 --> 03:40
+
+Alternate versions.
+03:41 --> 03:41
+
+Looks like jewelry.
+03:42 --> 03:43
+
+Works like survival gear.
+03:43 --> 03:45
+
+When jewelry meets survival gear.
+03:45 --> 03:46
+
+Pretty cool stuff.
+03:46 --> 03:48
+
+Inspired by example ad number four.
+03:48 --> 03:48
+
+Patron.
+03:49 --> 03:51
+
+Because Amazon doesn't deliver to the wilderness.
+03:52 --> 03:53
+
+Like that is fire.
+03:54 --> 03:56
+
+Uses humor to address the serious concern.
+03:56 --> 03:57
+
+Alternate versions.
+03:58 --> 03:59
+
+When plan A fails.
+03:59 --> 04:00
+
+Wear plan B.
+04:00 --> 04:01
+
+When things go wrong.
+04:01 --> 04:02
+
+Be ready.
+04:02 --> 04:03
+
+Like that's, you know, that's actually crazy.
+04:04 --> 04:04
+
+This would actually.
+04:04 --> 04:06
+
+So this is something where you guys can take this as well.
+04:06 --> 04:09
+
+Where you can say because Amazon doesn't deliver to the Amazon.
+04:10 --> 04:10
+
+Right.
+04:10 --> 04:11
+
+So you could play.
+04:11 --> 04:13
+
+You could play on words with that.
+04:13 --> 04:16
+
+And again, like these ads that it's pulling from are fire.
+04:16 --> 04:16
+
+Okay.
+04:16 --> 04:19
+
+Like these are crazy fire ads.
+04:19 --> 04:20
+
+So inside of here.
+04:20 --> 04:21
+
+Some really good headlines.
+04:21 --> 04:23
+
+Inspired example ad number 11 by Huel.
+04:23 --> 04:24
+
+So adventures ready.
+04:24 --> 04:25
+
+Style ready.
+04:25 --> 04:26
+
+You ready.
+04:26 --> 04:26
+
+Question mark.
+04:27 --> 04:28
+
+Super fire there.
+04:28 --> 04:29
+
+Alternate versions.
+04:29 --> 04:29
+
+Ready for anything.
+04:30 --> 04:30
+
+Built for everything.
+04:31 --> 04:31
+
+Gear up.
+04:31 --> 04:32
+
+Stand out.
+04:32 --> 04:32
+
+Be ready.
+04:33 --> 04:35
+
+This one is inspired by the zero stars.
+04:35 --> 04:36
+
+Would not record.
+04:36 --> 04:38
+
+So zero stars would not recommend.
+04:38 --> 04:41
+
+Mother Nature uses clever reverse psychology to highlight effectiveness.
+04:42 --> 04:42
+
+Alternate versions.
+04:43 --> 04:44
+
+Camping's worst nightmare.
+04:44 --> 04:45
+
+Bears.
+04:45 --> 04:45
+
+One star.
+04:46 --> 04:46
+
+Too effective.
+04:46 --> 04:47
+
+The elements.
+04:47 --> 04:48
+
+That one's okay.
+04:49 --> 04:51
+
+Inspired by example ad number 10.
+04:51 --> 04:53
+
+Wear bear grills.
+04:53 --> 04:53
+
+Wear.
+04:54 --> 04:56
+
+Wear bear grills.
+04:56 --> 04:56
+
+Favorite necklace.
+04:57 --> 04:58
+
+Maybe that one's not that good.
+04:58 --> 05:00
+
+Actually just a really capable survival tool.
+05:00 --> 05:01
+
+So that one's okay.
+05:01 --> 05:03
+
+This ad is actually really good as well.
+05:03 --> 05:04
+
+Your dad's survival kit.
+05:05 --> 05:05
+
+Got jealous.
+05:06 --> 05:06
+
+Their survival tool.
+05:07 --> 05:08
+
+Your gear wishes it was.
+05:08 --> 05:10
+
+Some pretty decent one there as well.
+05:10 --> 05:15
+
+So again you guys can take inspo from this and you know have some fun and play with it.
+05:15 --> 05:20
+
+But there's definitely some headlines in here that compared to the basic static ad prompt are super fire.
+05:20 --> 05:23
+
+And now from here what you're going to do is you're going to pick your favorite.
+05:23 --> 05:25
+
+So I'm going to go ahead and pick my favorite.
+05:25 --> 05:25
+
+All right.
+05:25 --> 05:29
+
+So these are the three headlines that I go with or that I'm going to go with and I didn't even adjust these.
+05:29 --> 05:31
+
+But when plan A fails, wear plan B.
+05:31 --> 05:32
+
+That is super fire.
+05:33 --> 05:38
+
+So I'm going to go through with this and now you'll see the next part of the prompt is actually going to go ahead and start describing this for you.
+05:38 --> 05:44
+
+So it's going to say I'll now develop concepts for each of these headlines focusing on imagery and supporting text that will resonate with our target avatar.
+05:44 --> 05:47
+
+So concept number one, your knife is dull, your fire is dead.
+05:47 --> 05:47
+
+Now what?
+05:48 --> 05:49
+
+Add visual description.
+05:49 --> 05:53
+
+So this could be a split screen image set in a dramatic wilderness setting at dusk.
+05:53 --> 05:56
+
+Left side, a frustrated outdoorsman trying to cut through rope with a visible dull knife.
+05:57 --> 05:58
+
+Pile of wet matches nearby.
+05:59 --> 06:04
+
+Right side, the same scene showing the Viking spark necklace in use, creating brilliant sparks and featuring the wetstone sleek surface.
+06:05 --> 06:09
+
+The contract should be immediate and striking with the right side showing confidence and capability.
+06:09 --> 06:10
+
+Never be caught unprepared.
+06:10 --> 06:16
+
+The Viking spark combines premium Arkansas wetstone and ferro rod necklace, blah, blah, blah, blah, blah.
+06:16 --> 06:18
+
+Concept number two, the only survival tool you can wear to a wedding.
+06:18 --> 06:23
+
+Add description, a sophisticated lifestyle shot showing the Viking spark warm with both formal and outdoor attire.
+06:24 --> 06:28
+
+You know, main focus, the Viking spark necklace worn with a suit looking like an intentional piece of jewelry.
+06:29 --> 06:32
+
+Instant images, small action shots showing the necklace creating sparks.
+06:32 --> 06:33
+
+Style meets survival.
+06:33 --> 06:34
+
+This isn't just jewelry.
+06:34 --> 06:35
+
+It's a premium whatever.
+06:36 --> 06:38
+
+Concept number three, when plan A fails, wear plan B.
+06:39 --> 06:40
+
+Add visual description.
+06:40 --> 06:43
+
+So this would be a clever montage showing everyday scenarios turning unexpected.
+06:44 --> 06:46
+
+So center, the Viking spark necklace prominently displayed.
+06:46 --> 06:49
+
+Around it, three small vignettes showing real world uses.
+06:49 --> 06:51
+
+A camp stove failing, but the necklace creating sparks.
+06:52 --> 06:53
+
+A dull knife being quickly sharpened.
+06:53 --> 06:55
+
+And someone wearing it with everyday clothes.
+06:55 --> 06:57
+
+The overall tone should be confident and capable, not alarming.
+06:57 --> 07:01
+
+So again, pretty crazy that it can come up with a lot of these descriptions as well.
+07:02 --> 07:03
+
+And so you guys can see this.
+07:03 --> 07:06
+
+Obviously, you can let your visual designers cook with this too.
+07:06 --> 07:08
+
+And this might, again, just spark ideas.
+07:08 --> 07:11
+
+But as you can see, this static ad prompt is super, super fire.
+07:12 --> 07:14
+
+And if you wanted to run it back, you totally can.
+07:14 --> 07:21
+
+This prompt will continue to get better as we're obviously going to continue to add actually better statics and more winning statics to it as well.
+07:21 --> 07:23
+
+But with that said, hopefully you guys like this.
+07:23 --> 07:24
+
+Really, really excited about this.
+07:24 --> 07:26
+
+Our team is going to be pumping out statics with this.
+07:27 --> 07:28
+
+And pretty excited to go through it.
+07:28 --> 07:30
+
+So that's the new static ad prompt.

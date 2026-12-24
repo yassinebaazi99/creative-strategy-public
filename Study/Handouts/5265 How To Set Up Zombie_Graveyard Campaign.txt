@@ -1,0 +1,16 @@
+How To Set Up Zombie_Graveyard Campaign
+
+Time Stamps:
+0:00 - Overview
+3:24 - Live Ad Account Example
+6:07 - How To Setup (Easy)
+7:24 - Process For Duplicating Into Zombie Ad Set Campaign
+This campaign is a CBO Cost Cap Campaign for ads that have “failed.”
+Our goal with this campaign is a low-maintenance way to try to get "more" out of each creative test without burning budget.
+This campaign will prioritize "failed ads" that can achieve the best CPAs and attempt to generate an ROI from each creative test.
+We have also found (in the seasonal ads section) that, based on the market and things that happen in the real world, desires will shift, and Meta may favor ads that "failed" during specific testing periods, but now have an opportunity to drive some sales.
+Credit:
+Zombie Campaign:
+Graveyard Campaign:
+
+External links have been removed from this handout.

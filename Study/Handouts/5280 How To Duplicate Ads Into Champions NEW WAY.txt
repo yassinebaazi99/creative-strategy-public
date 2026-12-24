@@ -1,0 +1,178 @@
+How To Duplicate Ads Into Champions NEW WAY
+
+12.How To Duplicate Ads Into Champions NEW WAY - Evolve Start Here.docx
+
+00:00 --> 00:10
+
+Alright guys, so just filming a very much so updated piece here in regards to post IDs and duplicating ads over into your Champions ad set.
+00:10 --> 00:17
+
+So, one of the biggest problems with using post IDs, and you guys most likely know how to do this already, or you probably just watched the video,
+00:17 --> 00:21
+
+it only actually copies over the Facebook engagement.
+00:21 --> 00:29
+
+And so, obviously, if you go down into Breakdown here, and you take a look at Platform, which tells you whether or not it's Facebook or Instagram,
+00:30 --> 00:38
+
+you can see that if we go just today, that majority of our spend is going on Facebook, and let's just go like the last seven days for this brand.
+00:39 --> 00:41
+
+It's $1,000 here, and then $500 here.
+00:41 --> 00:44
+
+But with that said, there's still likely Instagram engagement.
+00:44 --> 00:50
+
+And so, if we go to Instagram posts with comments, you can see there's 844 likes on this and a decent amount of engagement, right?
+00:50 --> 00:58
+
+And so, what ends up happening is if you actually turn this into a post ID, it will not actually show that engagement for Instagram, which really sucks, okay?
+00:58 --> 01:06
+
+And so, what ends up happening a lot of times is the reason why your Champions ads will sometimes not get any spend is because of that.
+01:07 --> 01:14
+
+And so, what you can do is you can basically just take this ad, and you just simply duplicate it the old school way, okay?
+01:14 --> 01:16
+
+Now, you have to make sure that you don't change anything.
+01:17 --> 01:19
+
+So, we're going to go to existing ad set here.
+01:19 --> 01:20
+
+We're going to click Champions.
+01:20 --> 01:21
+
+We're going to remove the original ad set.
+01:21 --> 01:24
+
+And then, very simply, make sure this is ticked.
+01:24 --> 01:25
+
+Just don't really touch anything.
+01:25 --> 01:27
+
+You're just going to go ahead and click duplicate.
+01:28 --> 01:31
+
+And then, when you duplicate it, make sure, again, you don't change anything.
+01:31 --> 01:33
+
+You can remove the copy here.
+01:34 --> 01:35
+
+But you don't really want to touch anything.
+01:36 --> 01:37
+
+You just want to do that.
+01:37 --> 01:38
+
+Make sure everything looks good.
+01:38 --> 01:39
+
+And then, just go ahead and publish.
+01:39 --> 01:40
+
+Now, I might need to get access.
+01:40 --> 01:41
+
+I'm not sure why.
+01:41 --> 01:42
+
+Let me double check this.
+01:43 --> 01:43
+
+All right.
+01:43 --> 01:46
+
+You guys can tell I don't actually do all of the media buying at the agency.
+01:46 --> 01:48
+
+But, if we go ahead and publish this, this should go through.
+01:48 --> 01:50
+
+It might give me an issue with Instagram.
+01:50 --> 01:51
+
+But, it should go through.
+01:52 --> 01:53
+
+And so, boom.
+01:53 --> 01:54
+
+That's now been published.
+01:55 --> 01:56
+
+And so, now, we just refresh the account.
+01:56 --> 01:58
+
+Or, let me just actually remove the breakdown here.
+01:59 --> 02:00
+
+And then, I should be able to refresh.
+02:00 --> 02:00
+
+No problem.
+02:01 --> 02:01
+
+So, reload.
+02:03 --> 02:08
+
+And now, if we actually go into the Champions Adset, we should be able to see there is an ad here.
+02:08 --> 02:11
+
+And you'll know it's worked if you preview it and you see the engagement.
+02:11 --> 02:12
+
+So, boom.
+02:12 --> 02:13
+
+There is the engagement on Facebook.
+02:14 --> 02:19
+
+And you can see here, if you go to Instagram posts with comments, you can now see it inside of here as well.
+02:20 --> 02:20
+
+Okay.
+02:20 --> 02:24
+
+And so, just like that, you can actually keep the engagement on Facebook and Instagram.
+02:25 --> 02:30
+
+If you guys are previously using post IDs, this is actually the method that our media buyer has been using.
+02:30 --> 02:33
+
+Now, I need you guys to give us feedback and let us know if it doesn't work.
+02:33 --> 02:35
+
+For right now, it's working, like, 90% of the time.
+02:35 --> 02:39
+
+But, if this is not working for you guys, then, obviously, you can just use post IDs.
+02:40 --> 02:46
+
+But, right now, this is actually how we've been duplicating ads into the Champions Adset to keep engagement.
+02:46 --> 02:51
+
+Just know that if you change anything in here, it will obviously remove the engagement.
+02:51 --> 02:54
+
+So, it's kind of a sneaky way to go through here.
+02:54 --> 02:56
+
+I'm just going to go ahead and click close.
+02:56 --> 03:07
+
+But, it's a sneaky way to keep Instagram engagement because if you guys are only using post IDs right now, that is a problem because Instagram is not copied over.
+03:07 --> 03:08
+
+So, hopefully, that makes sense.
+03:08 --> 03:09
+
+Go ahead and try this out.
+03:09 --> 03:14
+
+Let us know if this is working for you guys because it is working for most of our accounts and just wanted to share it with you.

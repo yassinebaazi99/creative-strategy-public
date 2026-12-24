@@ -1,0 +1,364 @@
+How To Test Landing Pages 3222
+
+4.How To Test Landing Pages 3222 - Evolve Start Here Evolve.docx
+
+00:00 --> 00:11
+
+All right guys, so in this video we're gonna be talking about the new way that we are testing landing pages right now and why it is better and why we prefer to do it this way, leveraging Meta's algorithm and the one campaign setup.
+00:11 --> 00:16
+
+So previously, for those of you that know, we would historically test our campaign.
+00:17 --> 00:22
+
+We would test our pages, sorry, inside of an actual campaign like this.
+00:22 --> 00:28
+
+So we would have an ABO campaign and what we would do is we'd go in and we'd set a minimum budget, yada, yada, yada.
+00:28 --> 00:36
+
+You can see the old method is up here and I'm still going to leave that because actually I meant to edit this one, but you'll see it there.
+00:37 --> 00:42
+
+And what we're actually doing now is we're testing this all inside of our main campaign.
+00:42 --> 00:48
+
+So if we go into our campaign that is actually spending all the money, what you're gonna notice here is we actually have a couple of things happening.
+00:49 --> 00:50
+
+So number one, we have page.
+00:50 --> 00:58
+
+And so anywhere here that you see page is actually just our top ads inside of here going to a new LP.
+00:58 --> 01:06
+
+Now, I'm trying to keep this brand a little bit more, you know, not shown, but basically the way that it works is very simple.
+01:07 --> 01:08
+
+We are testing new pages.
+01:08 --> 01:11
+
+So whenever we have a new page, you can see there's page number nine down here.
+01:11 --> 01:12
+
+That's absolutely ripping right now.
+01:12 --> 01:15
+
+It seems like it's gonna start ripping because we just launched it.
+01:15 --> 01:17
+
+And page 15 over here.
+01:17 --> 01:20
+
+And let's just see if we go to today for fun.
+01:21 --> 01:23
+
+You can see, okay, we have batch number 12 up here doing its thing.
+01:24 --> 01:25
+
+Page 2A up here doing its thing.
+01:26 --> 01:28
+
+Page number 12, not really getting that much spend.
+01:28 --> 01:31
+
+But anyway, point is, is we are testing pages in here.
+01:31 --> 01:35
+
+And inside of these page testing assets, it's very simple, okay?
+01:35 --> 01:43
+
+And so if we actually click in here, you can see that we actually have our ads inside of here going to different types of LPs.
+01:43 --> 01:45
+
+And in this case, these are all different ads.
+01:45 --> 01:50
+
+This is five of our top performing ads or ads that we thought would work well with this page.
+01:50 --> 01:53
+
+And we're now sending it to a new version of the page.
+01:53 --> 02:04
+
+And what we're doing is we're simply leveraging Meta's AI and Meta's CBO structure to push spend based on specific pages inside of the main campaign.
+02:04 --> 02:15
+
+Now, something that we have started doing that I need to make you aware of on top of how we're testing LPs is actually something that we've kind of coined or called the three, stay with me here,
+02:15 --> 02:17
+
+two, two, two, two method, okay?
+02:17 --> 02:19
+
+So there's another two on the end.
+02:19 --> 02:22
+
+And what we're doing in this instance is very simple, okay?
+02:22 --> 02:28
+
+So whenever we have a new batch of ads to launch, let's go ahead and look up at date created here.
+02:28 --> 02:32
+
+And let's take a look at a new batch that we just recently launched.
+02:32 --> 02:36
+
+Let's see if these edits or batch 13 here looks like it's kicking off.
+02:36 --> 02:38
+
+Let me just confirm this is good.
+02:38 --> 02:38
+
+Cool.
+02:38 --> 02:42
+
+So as you can see in here, we launched batch number 13.
+02:43 --> 02:47
+
+And now inside of batch number 13 here, it looks like this was actually an error.
+02:48 --> 02:54
+
+And I think the reason why is because the team decided not to duplicate one of the ads that was getting absolutely zero span.
+02:54 --> 03:00
+
+But what the three, two, two, two method is, is where when you launch your three ad variations.
+03:00 --> 03:04
+
+So for example, in this instance, this is big industry iteration.
+03:04 --> 03:06
+
+And I believe this is V1.
+03:06 --> 03:07
+
+This is V2.
+03:07 --> 03:08
+
+And this is V3.
+03:08 --> 03:10
+
+And I want you to see LP here stands for landing page.
+03:10 --> 03:16
+
+And so what you're looking at here is we have an LP buck is what you can see.
+03:16 --> 03:18
+
+And then we have an LP five dash R.
+03:18 --> 03:19
+
+And so one stands for five reasons.
+03:19 --> 03:21
+
+The other stands for a specific name.
+03:21 --> 03:26
+
+And now the point is, is what we actually did is we took three of these creatives, right?
+03:26 --> 03:28
+
+And let me see if I can find one that was done properly.
+03:28 --> 03:31
+
+So it's not awkward because there should be six creatives in here total.
+03:31 --> 03:34
+
+I just realized the reason why it wasn't showing is because it didn't get any data.
+03:34 --> 03:35
+
+It didn't get any impressions.
+03:35 --> 03:37
+
+But anyway, here you go.
+03:37 --> 03:38
+
+You can see it's out of here.
+03:38 --> 03:40
+
+We have some Minecraft statics, right?
+03:40 --> 03:41
+
+Yes, this is real.
+03:41 --> 03:43
+
+They didn't flop or they flopped, unfortunately.
+03:43 --> 03:44
+
+But here we go.
+03:44 --> 03:46
+
+So we have our three ads, correct?
+03:46 --> 03:47
+
+Or just so you can see.
+03:47 --> 03:52
+
+And just so I can clarify here, edit is the label that our editors use.
+03:52 --> 03:55
+
+So whenever our editors make their own ads, we call it edit.
+03:56 --> 03:57
+
+So this is edit number 22.
+03:57 --> 04:01
+
+So the 22nd batch that our editors had made just on their own without our creative strategy team.
+04:01 --> 04:06
+
+And you can see that we have LP brain, LP gaming, LP brain, LP gaming, LP brain.
+04:06 --> 04:08
+
+Now, what is happening here?
+04:08 --> 04:09
+
+Well, we have three individual ads.
+04:09 --> 04:14
+
+So you can see we have recipe, we have focus, and then we have this not harder.
+04:14 --> 04:19
+
+And so those are the three ads, which makes the three in the front make sense.
+04:19 --> 04:22
+
+And then we have two body copies and two headlines as per usual.
+04:23 --> 04:25
+
+Now, the final two stands for two landing pages.
+04:25 --> 04:30
+
+And what you'll notice is that we duplicated those three ads, the recipe, focus, and this
+04:30 --> 04:30
+
+one here.
+04:31 --> 04:34
+
+So we duplicated these three ads right here.
+04:34 --> 04:36
+
+And we added a new LP.
+04:36 --> 04:38
+
+So you can see these are all going to the gaming LP.
+04:39 --> 04:41
+
+And then we have another batch of ads.
+04:41 --> 04:45
+
+Or sorry, the same batch of ads duplicated now going to the brain LP.
+04:45 --> 04:46
+
+And now why are we doing that?
+04:46 --> 04:50
+
+Well, we want to see what page is going to perform with the ad.
+04:50 --> 04:55
+
+And so for every single new ad that we're launching, as long as we have the landing pages with it,
+04:55 --> 04:58
+
+we're actually launching two pages.
+04:58 --> 05:02
+
+So if you have a collection page or a homepage and a product page, you can also test this
+05:02 --> 05:02
+
+as well.
+05:02 --> 05:05
+
+So if you want to test product page versus homepage, do it.
+05:06 --> 05:09
+
+If you want to test your listicle versus your current control page, do it.
+05:10 --> 05:14
+
+The point is, is for every single batch of creatives now, we're testing two pages with
+05:14 --> 05:16
+
+it, which gives us six ads per ad set total.
+05:16 --> 05:22
+
+And we're letting meta read and analyze the page, which it can do to decide what gets banned
+05:22 --> 05:23
+
+and what does.
+05:23 --> 05:23
+
+Sorry if this is awkward.
+05:24 --> 05:24
+
+I had to cut it.
+05:24 --> 05:31
+
+But the point is, is inside of here now, if we go into an ad example over here where we
+05:31 --> 05:38
+
+had batch number, I believe it was 13 that we had tested, you can see that we had had
+05:38 --> 05:40
+
+this for this page as well.
+05:40 --> 05:46
+
+And what was super interesting is we saw that this page right here was doing the best out
+05:46 --> 05:49
+
+of the ones that we thought was going to actually do well.
+05:49 --> 05:55
+
+And so if we didn't test this five, our page, the five reasons page, and we only tested this
+05:55 --> 05:59
+
+buckle page, well, we wouldn't have found the top spending ad that is showing right here.
+05:59 --> 06:01
+
+And so that is the reason why we're doing it.
+06:01 --> 06:05
+
+We want to make sure that when we're testing LPs, we're getting data right away.
+06:05 --> 06:08
+
+And for me, I was getting even impatient, just waiting in ABO.
+06:09 --> 06:11
+
+And so what we're doing is we're just putting it inside of here.
+06:11 --> 06:15
+
+If you still want to test your pages in ABO, you're more than welcome to.
+06:15 --> 06:18
+
+But when something works after seven days, now this is super important.
+06:18 --> 06:22
+
+If you turned me out, if you tuned me out, if you want to test an ABO, if something works
+06:22 --> 06:29
+
+after seven days, just drip it into your champions asset or drip it into your main campaign.
+06:29 --> 06:33
+
+Now keep an eye on it because it might suck up spending completely suck.
+06:33 --> 06:38
+
+But the point is, is right now what we're doing is we're testing a three, two, two, two method,
+06:38 --> 06:42
+
+which again is the three ads that we made with two body copies and two heads.
+06:42 --> 06:48
+
+We duplicate those and then, or two headlines, we duplicate those and then we apply a new LP to it
+06:48 --> 06:51
+
+as well. Sorry for punching the mic. Now that is the process that we're doing. And then if we
+06:51 --> 06:58
+
+have existing ads that we want to test new pages to, we launch those as a page test, right? So inside
+06:58 --> 07:04
+
+of here, we have page number 12 that is testing or page 2A here that is testing. And that's where
+07:04 --> 07:09
+
+we take our best ads or the top ads that we want to test this page on. And we put them in there
+07:09 --> 07:13
+
+going to the new page that we want to test. So hopefully that makes sense of that. And that
+07:13 --> 07:16
+
+is clear. If you have questions around this, please let me know. But this is the new strategy
+07:16 --> 07:20
+
+that we've been rolling out and it has been extremely effective for scaling. And I just want
+07:20 --> 07:25
+
+to share this with you guys as it should help you scale a lot further as well.

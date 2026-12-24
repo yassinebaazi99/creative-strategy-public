@@ -1,0 +1,547 @@
+Understanding Ad Definitions
+
+1.Understanding Ad Definitions - Evolve Start Here Evolve.docx
+
+00:00 --> 00:06
+
+All right, in this video, it is time to jump into definitions. Now, I want to let you guys know that
+00:06 --> 00:13
+
+this little mini series here around basically extracting the angles and talking about these
+00:13 --> 00:20
+
+definitions is going to be a bit of a kind of like watch them all together and then kind of
+00:20 --> 00:24
+
+take the action item because I'm going to break these down kind of video by video to help you
+00:24 --> 00:29
+
+understand what is happening. And then at the end, I'm actually going to get into examples that will
+00:29 --> 00:33
+
+tie everything together. Okay. And so it'll, it'll make sense. Once I do it, I just want to avoid
+00:33 --> 00:39
+
+giving you examples before I actually explain everything that has to do with essentially the
+00:39 --> 00:45
+
+ad execution side of things. Okay. And when I say ad execution, it's basically like the ad
+00:45 --> 00:50
+
+organization side of things, more or less the actual writing and the actual execution will be done in the
+00:50 --> 00:56
+
+follow-up steps. But I just want you to know that it really starts with defining terms. So that way we
+00:56 --> 01:02
+
+can communicate the same way, and then we can get into actually going deeper on each and every single
+01:02 --> 01:07
+
+one of these things that need slightly more context. So let's go ahead and jump into the screen here.
+01:07 --> 01:11
+
+Please know that the definitions that follow are the ones that have are the ones that I have chosen to
+01:11 --> 01:14
+
+use. At the end of the day, I want you to use the definitions that make the most amount of sense to
+01:14 --> 01:19
+
+you. But hopefully these definitions will help guide you so that you can think less about terms and
+01:19 --> 01:25
+
+philosophies and just focus on pure execution. Okay. And so the first term that we need to
+01:25 --> 01:31
+
+essentially cover here is 322. Okay. And 322 stands for three creatives, two body copies and two
+01:31 --> 01:37
+
+headlines. Now, if you're, most of you probably know what this is. But the 12 year old definition of
+01:37 --> 01:45
+
+this is, this is the testing structure that we use inside of meta. Okay. And so when we test with three
+01:45 --> 01:50
+
+creatives, the reason why we do three creatives is so that way we just have three variations of every
+01:50 --> 01:55
+
+concept. And I'm already using terms that we're about to cover down below. But the point is, is the
+01:55 --> 02:01
+
+entire this entire thing, this 322 is essentially a concept that we would test inside of meta. Again,
+02:01 --> 02:06
+
+the three equals the variations of that one concept. And the two, two is just like the headlines and body
+02:06 --> 02:12
+
+copies that go around the Facebook ad. Okay. So I hope everybody can clearly understand what this means.
+02:12 --> 02:18
+
+We throw this term around a lot. It's basically, it just stands for three total creatives, two total body copies,
+02:18 --> 02:22
+
+two headlines. Okay. And that is exactly how we set up ads inside of meta. So again, our goal is to make ads.
+02:22 --> 02:30
+
+So I need to make sure that I define this first. Now, the next thing here is concept or batch number. So this
+02:30 --> 02:37
+
+slash basically just means like you can use these like either or. Okay. So some people keep track of it by saying
+02:37 --> 02:42
+
+concept number. Some people say test number, some people say batch number. So I guess I'll just go
+02:42 --> 02:47
+
+ahead and, and I should probably add those, uh, batch number. I've got to, I've got to zoom out here.
+02:48 --> 02:53
+
+Uh, batch number is one. And then test number, uh, is another at the end of the day, it doesn't really
+02:53 --> 02:58
+
+matter what you use. Just know that this is the number that you're using to keep track of the test.
+02:58 --> 03:01
+
+Okay. So the 12 year old definition is the number used to keep track of which test you're on.
+03:01 --> 03:06
+
+Now this is important to do because at the end of the day, you want to see like, Oh, test number 27.
+03:07 --> 03:11
+
+Um, how did that do? Right. And I like it as like, okay, how long is it taking us to actually find a
+03:11 --> 03:16
+
+winning ad? So you can see kind of how many ads it took you to kind of unlock that winner once you hit
+03:16 --> 03:21
+
+it. Uh, and very simple. We would just say batch number one, batch number 29, batch number 133.
+03:21 --> 03:25
+
+You will see that coming through these, this term is, is stupid simple. If you don't get this,
+03:25 --> 03:28
+
+we're in trouble, but just now, like, this is how you keep track of it. Uh, when you're,
+03:28 --> 03:31
+
+when you're actually coming up with the concepts and we'll show you how to organize those as well.
+03:32 --> 03:38
+
+Uh, the next one here is concept and swing. Okay. And so different from angle here, I'm going to
+03:38 --> 03:42
+
+explain, this is where like, I might lose some of you guys, but I promise it's going to, it's going
+03:42 --> 03:49
+
+to come back full circle, the concept or this swing. A lot of people say like, Oh, take, take this kind
+03:49 --> 03:53
+
+of swing, or we need to take a bigger swing. So I've thrown that word in there. I basically grabbed
+03:53 --> 03:57
+
+all of the different marketing terms or try to think of all the different common marketing terms that
+03:57 --> 04:02
+
+people use. And I've tried to define them for you, but we use concept. Okay. And I want you to know
+04:02 --> 04:09
+
+these little emojis are here to help you understand like what is happening and like what each one means.
+04:09 --> 04:13
+
+So for example, this is a folder, which means like, this is just like, this is for keeping things
+04:13 --> 04:18
+
+organized. Okay. This is an idea, which means like, that's what a concept is. The concept is the test
+04:18 --> 04:24
+
+strategy. It's what you're choosing to test in that specific batch. Okay. Or the 12 year old
+04:24 --> 04:29
+
+definition that we have here is the big idea behind the ads that you want to test. Now I want you to
+04:29 --> 04:37
+
+understand that I will, I have an entire section coming up explaining how concept and how angle
+04:37 --> 04:44
+
+relates. Okay. Um, but just understand an example of a concept is test an iteration on a winning video.
+04:45 --> 04:49
+
+That's a concept. That's a, that's an idea of something you want to test, right? Or I want to test
+04:49 --> 04:54
+
+superlative angles. That's an idea that you have. If you don't know what superlative is, um, I have a
+04:54 --> 04:59
+
+breakdown coming superlative is just like when you make a claim of like the world's best or like the
+04:59 --> 05:02
+
+world's first, like that's, so it's like, that's an angle that you can take. And we'll talk about
+05:02 --> 05:08
+
+angles as well. Another one we have here is like test UGC format, right? That's a concept test,
+05:08 --> 05:12
+
+different avatars. We're going to get into that, right? That's a concept, right? These concepts are
+05:12 --> 05:17
+
+basically it's like, what are we testing? Okay. Like what is kind of the goal of the test? That
+05:17 --> 05:25
+
+is what a concept is. Okay. Now this you'll see, I have a key insight down here is where angle is,
+05:25 --> 05:30
+
+is different than concept, but sometimes can be the same. Now, if that's confusing, I'm going to
+05:30 --> 05:37
+
+explain it very simply down below, but the angle is your selling strategy. Okay. As we've already
+05:37 --> 05:41
+
+defined before, or you should have seen before, it's how you're choosing to sell the product.
+05:42 --> 05:47
+
+Okay. And the 12 year old definition is this is the main reason you're giving someone to buy.
+05:47 --> 05:53
+
+And so for example, how do, or let's just keep it focused here. Examples, buy it for life,
+05:53 --> 05:59
+
+right? This is a reason for someone to buy your product. Postpartum weight, despite trying
+05:59 --> 06:05
+
+everything, right? This is a reason for someone to buy the product. Stain the steel, doctor design,
+06:05 --> 06:10
+
+cleanest, right? Reasons for people to buy your product. There's something in it for the customer,
+06:10 --> 06:16
+
+but just understand that like, we're giving the customer a reason for someone, or we're giving that
+06:16 --> 06:24
+
+customer a reason to buy. Now this is different. Okay. From concept at times. And so if we read the key
+06:24 --> 06:32
+
+insight down here, it says every ad needs an angle. Okay. Very simple. This is, if you're confused in any way,
+06:32 --> 06:40
+
+this is the number one way to unconfuse yourself. Every ad needs an angle period. Right? So if we're
+06:40 --> 06:46
+
+testing UGC formats, right here, here we are right here. If our concept is testing formats, testing UGC
+06:46 --> 06:51
+
+format, you still need to find what you're selling, right? Or like what, like, what is the reason for
+06:51 --> 06:59
+
+someone to buy it? Right? Because testing UGC formats of what? Right? And some of you guys,
+06:59 --> 07:03
+
+that's the thing you don't even think about that. You're just like, Oh, let's just test UGC videos.
+07:03 --> 07:08
+
+And that's why your ads suck. Because you don't even have an angle. You're just thinking of like a
+07:08 --> 07:14
+
+format. Okay. Or you're like, let's just go ahead. And I see some people say like, let's test us versus
+07:14 --> 07:19
+
+them. Us versus them of what? Right? And we're going to get into this in the angle section as well,
+07:19 --> 07:24
+
+because we're really going to hammer this home. But if your concept, right? So so that makes sense.
+07:25 --> 07:27
+
+Hopefully that's clear. Because for a lot of you guys, like that should clear up a lot of things
+07:27 --> 07:32
+
+like concept doesn't have to be testing angles, it can be testing formats, it could be testing
+07:32 --> 07:37
+
+iterations, it could be testing, it could be, it'd be a bunch of different things, right? But my point
+07:37 --> 07:43
+
+is, is that you still need to have an angle with every single ad. So in this instance, if your concept
+07:43 --> 07:48
+
+is testing x angle, like we have here, so texting, superlative angle or angles,
+07:48 --> 07:53
+
+okay, can also sometimes be multiple angles. And we're going to get into that as well with different
+07:53 --> 08:01
+
+testing strategies. But the concept then becomes the angle. Okay. And so this is where, again, it gets
+08:01 --> 08:06
+
+slightly more confusing. But if you've ever thought like concept and angle meant the same thing, that's
+08:06 --> 08:15
+
+the reason why. Because sometimes, if your concept is, I want to test, you know, marketing, how durable our
+08:15 --> 08:19
+
+product is, you know, you're dirt, that's a reason for someone to buy it. It's like, great, you've got
+08:19 --> 08:26
+
+an angle. But just for the sake of tracking purposes, and for best practice, just make sure you drop down
+08:26 --> 08:32
+
+the angle again. So it's like, okay, my concept is, I want to test superlative, or let's just let's just
+08:32 --> 08:37
+
+keep it stupid simple, right? We just say the concept is, is we want to test the durability angle.
+08:38 --> 08:43
+
+Okay. Well, then what I would just put down here, so like this would be concept, then what I would put
+08:43 --> 08:50
+
+down here for angle is I would say, well, the angle is durability. Okay, and we're gonna, we're gonna get
+08:50 --> 08:54
+
+into like how to make your angles more specific and that kind of stuff as well. But it's like, these are
+08:54 --> 08:59
+
+technically the same thing. Right? But it's just best practice for you guys to start jotting it down
+08:59 --> 09:04
+
+so that you're always thinking about what is, how are we choosing to sell the product? Or like, what is
+09:04 --> 09:09
+
+the reason for someone to buy this product? Because it's durable. Okay, cool. Makes sense. Right? But if
+09:09 --> 09:14
+
+you're testing, for example, again, us versus them, and if you're just like, you're not even thinking
+09:14 --> 09:17
+
+about the angle, you're like, oh, I'm just gonna test on us versus them. And then you just put random
+09:17 --> 09:21
+
+stuff in there. You're like, oh, ours is better and their sucks. It's like, dude, you're not
+09:21 --> 09:25
+
+thinking. You're thinking about the customer, which is the most important thing. You need to think about
+09:25 --> 09:30
+
+like, what is in it for the customer? Us versus them is, is just, it's just an idea, right? It's,
+09:30 --> 09:36
+
+it's, it alludes to an angle that you're comparing that you're better than someone else, but better for
+09:36 --> 09:41
+
+in what way? For what? There's so many different ways that you can frame that. And that's why
+09:41 --> 09:47
+
+mentioning the angle is super important. Right? So for one of our brands that's in the pet niche,
+09:47 --> 09:55
+
+we were testing like how our product is easier to put on versus others. Right? So the angle here is
+09:55 --> 10:03
+
+easier to put on, but we could also have an us versus them concept that talks about, again, durability.
+10:05 --> 10:10
+
+Okay. So hopefully, and I'm using us versus them as like, like, I think everybody knows that angle,
+10:10 --> 10:16
+
+right? Or for example, another, another like world famous one is like three reasons why.
+10:16 --> 10:24
+
+It's like concept three reasons why great of what, and you're like, well, and then you just like think
+10:24 --> 10:29
+
+like, oh, uh, because it's, it's durable, it's easy. And you know, it looks cool. It's like, great.
+10:29 --> 10:33
+
+But like, that's like zero thought process at all. Like you just wing that you weren't actually
+10:33 --> 10:39
+
+thinking about the angle when you were doing the concept. Okay. And so my point is, is you always need
+10:39 --> 10:46
+
+to think about the angle and that is where concept and angle can be different. But if you are testing
+10:46 --> 10:51
+
+specific angles, like testing superlative angles, then again, sometimes your angles will be like your
+10:51 --> 10:56
+
+concept will mention the angle that you're testing, but just know we're going to break this down further,
+10:56 --> 11:00
+
+but I just, I don't want you guys to get confused on this. So hopefully this makes sense, but always
+11:00 --> 11:05
+
+just write out your concept. Hey, this is what we're testing. And then the angle is like, here's how we're
+11:05 --> 11:11
+
+choosing to sell the product. Now the variations is the next step here, which is if I zoom out, um,
+11:11 --> 11:17
+
+individual executions of the angles or angle. Okay. And we're going to talk about the S here as well.
+11:17 --> 11:21
+
+And in the next slide, cause the next slide, we're just going all in on angles, but, um, the 12 year
+11:21 --> 11:29
+
+old definition of variation is different ways to communicate your selling reason. Okay. So if your
+11:29 --> 11:35
+
+angle is buy it for life, variations might be one harness lifetime adventures or buy it once adventure
+11:35 --> 11:42
+
+for life or in the replacement cycle. Okay. Now we're going to get into, for example, testing multiple
+11:42 --> 11:46
+
+angles, which is a testing strategy that we do recommend for a lot of people starting out. And so
+11:46 --> 11:51
+
+we're going to get into how we do that with the actual execution phase, but variations might be
+11:51 --> 11:58
+
+different angles. Right. And so if we go to this superlative angle, okay, this was like our concept
+11:58 --> 12:04
+
+was to test these broader, this broader idea of superlatives, which basically just means like claims that only
+12:04 --> 12:10
+
+we can make again, the world's first, the, the world's number one, whatever. And so here we were
+12:10 --> 12:17
+
+testing multiple angles for that concept. And so in the variations, we actually had stained the steel
+12:17 --> 12:23
+
+doctor designed and easiest to clean. And you guys are going to see the actual breakdown of this ad as
+12:23 --> 12:26
+
+well. Cause like, I know I'm not showing you guys any examples, but I promise that it'll make sense,
+12:26 --> 12:33
+
+but just no variations are how you basically build out the three variations up here. Right. Cause for every
+12:33 --> 12:41
+
+concept. So for every concept, there's going to be three creatives. Okay. And the variations. So these
+12:41 --> 12:46
+
+variations are basically the individual creative. Okay. Um, and then from there again, it's just
+12:46 --> 12:51
+
+important to make sure that either we're writing, we're communicating the angle differently, which you
+12:51 --> 12:58
+
+guys will learn how to do, or we're testing different angles in those variations as well. And now if that,
+12:58 --> 13:02
+
+that's more like, I'm not going to say that's more advanced, it's still relatively simple, but you guys
+13:02 --> 13:06
+
+are going to see how that works. Again, you're going to watch these videos in sequence before we start
+13:06 --> 13:10
+
+taking any action. But this video is just going to be used to be kind of like a, again, a dictionary
+13:10 --> 13:15
+
+for you to know what each term means. And the final one is format. Thankfully, this one's very easy.
+13:15 --> 13:19
+
+Okay. This is just how you deliver the ad. Okay. It's what we're all definition of format is the type
+13:19 --> 13:24
+
+of ad that you're making. So example, you could show the same message as a video of a real person
+13:24 --> 13:31
+
+talking a slideshow of pictures, or just, you know, text, or I'm just going to say, or just a product
+13:31 --> 13:38
+
+image. Okay. So I actually have an entire list of formats for you guys as well. But the format is just
+13:38 --> 13:44
+
+how you're choosing to show everything in it, right? That's, that's how you're choosing to show the ad.
+13:44 --> 13:50
+
+It's very, very, very simple. So it's like, it's at a high level, it's like image, video, carousel,
+13:51 --> 13:56
+
+GIF, if you want to add GIF, but then we're going to get into specific types of videos like AI voiceovers,
+13:56 --> 14:01
+
+or UGC, or whatever it may be. Okay. And so we have all the different formats that we use,
+14:01 --> 14:04
+
+and I'm going to give those to you guys. And I'm also working on getting examples of every single
+14:04 --> 14:09
+
+format. So you guys can actually see how it's executed. Okay. But these are the definitions
+14:09 --> 14:15
+
+that you guys need to know. Okay. So three, two, two, this is how we test ads and meta. It stands
+14:15 --> 14:20
+
+for three creatives, two body copies, two headlines. Okay. If we get into concept batch or test number,
+14:20 --> 14:25
+
+that's just the, the, how we keep track of things. Okay. What number of tests we're on.
+14:25 --> 14:30
+
+We then have concept or swing, which basically just means like, this is what we're testing.
+14:30 --> 14:38
+
+Think of this as like your internal guider. It's okay. I want to test, um, iterations, right? Or I
+14:38 --> 14:43
+
+want to test this angle, whether you choose something that's just like a random, you know,
+14:43 --> 14:47
+
+like has nothing to do with angle, or you choose something that has something to do with the angle.
+14:47 --> 14:52
+
+That is just your concept. And then you need to make sure for every single ad, even if your concept
+14:52 --> 14:58
+
+mentions the angle that you're testing, you still need to make sure that you clarify what the angle
+14:58 --> 15:03
+
+is. Okay. And I'm just going to get rid of this just so like you guys can actually understand and,
+15:03 --> 15:07
+
+and clearly move forward on this. And again, angles are what we're going to, where we're going to cover
+15:07 --> 15:12
+
+down below. Um, but the angle is again, it's how you're choosing to sell your product. Okay. So this
+15:12 --> 15:16
+
+is the reason why someone should, should buy. And then from there we have variations, which is how you
+15:16 --> 15:21
+
+communicate that the different ways that you communicate that. Okay. And then the format is
+15:21 --> 15:25
+
+just how you deliver the ad. It's very, very simple. Okay. And so all in all, these are the, the one,
+15:25 --> 15:30
+
+two, three, four, five, six definitions that we need to know. Come back to this. If you guys need
+15:30 --> 15:36
+
+clarity. And again, we're going to go through angles very intensely because angles are the biggest
+15:36 --> 15:41
+
+thing. Obviously three, two, two, everybody gets it or should get it test number. I hope everybody gets
+15:41 --> 15:46
+
+it. Concept and swing and angles are where, and I would say even variations a little bit as well.
+15:46 --> 15:51
+
+Like this area is where some people get confused. And I know I was getting confused as well early on.
+15:51 --> 15:55
+
+And even when I was trying to like find a way to properly define this, there's so many different
+15:55 --> 16:00
+
+ways to say these things. And again, it just becomes a word vomit, but just no concept again,
+16:00 --> 16:07
+
+is your big idea. Angle is how you're choosing to position that big idea basically to the customer.
+16:07 --> 16:12
+
+All right. And then variations is like how you execute it. And then format is again,
+16:12 --> 16:17
+
+how it actually comes out, uh, in the actual ad form. Okay. So like video image, uh, and again,
+16:17 --> 16:21
+
+we're again, different types of that as well, but hopefully that all makes sense. And we can now move
+16:21 --> 16:25
+
+forward into the next step, which is going to be talking about angles a lot more in depth.

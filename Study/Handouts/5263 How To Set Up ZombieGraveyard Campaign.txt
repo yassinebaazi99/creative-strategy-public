@@ -1,0 +1,442 @@
+How To Set Up ZombieGraveyard Campaign
+
+5.How To Set Up ZombieGraveyard Campaign - Evolve Start Here Evolv.docx
+
+00:00 --> 00:13
+
+All right, guys, so in this video, we're going to be talking about the zombie slash graveyard campaign that I have discussed briefly on Discord, but I'm actually going to show you guys how to set this up, just so I can show kind of where I originally saw this from and some things that we have just discussed.
+00:13 --> 00:17
+
+Opal is actually not allowing me to show you guys the tweets, but I'll link the tweets below.
+00:18 --> 00:26
+
+Basically, Nick Shackleford, shout out to Nick, and J4Jacob, two guys in the space that are obviously, you know, savage dudes, have talked about this before.
+00:26 --> 00:33
+
+But basically what the graveyard or zombie campaign is, is a CBO cost gap campaign for ads that have, in quotations, failed, okay?
+00:34 --> 00:43
+
+And I want to make it very clear right away, and I'm probably going to have to go full screen for this, but this is not a coping mechanism for you to be like, oh, this is going to scale me.
+00:43 --> 00:44
+
+Like, I knew my ads were good.
+00:44 --> 00:51
+
+Like, no, like, guys, trust me, like, this is not going, at least from what we've seen, this is not going to, like, scale the account 200K days.
+00:51 --> 00:54
+
+But what this can do is this can help you get some extra spend.
+00:54 --> 00:55
+
+Now, how incremental is it?
+00:55 --> 01:01
+
+We're still kind of doing tests to figure that out, and we're testing this a lot more right now as you watch this video to see, like, how incremental it actually is.
+01:01 --> 01:06
+
+But for the most part, like, this is just an extra campaign that can essentially help you get more from each creative test.
+01:06 --> 01:12
+
+Because in case you guys forgot, there is a cost per creative, you know, however much your creative team costs versus how many creatives they make.
+01:12 --> 01:21
+
+If you divide how many creatives they make by your team's cost, or even if you value your own time by how much time you spend and whatever your hourly rate is, you have a certain cost per creative.
+01:21 --> 01:24
+
+And the goal is to try to be ROI positive from each creative test.
+01:24 --> 01:25
+
+Now, you won't always be it that way.
+01:26 --> 01:39
+
+But back to the point here, as you can see, again, we want to try to acquire purchases at the best CPA we can, and not in the account, but just the best CPA we can, and try to milk these creatives or wait until Meta sees an opportunity to push them.
+01:39 --> 01:39
+
+Okay?
+01:39 --> 01:41
+
+So the way to set this up is it's very simple.
+01:41 --> 01:46
+
+You just have a CBO campaign for the cost per result goal, and I'll show you guys how to do this too.
+01:46 --> 01:50
+
+And then we have an ad set level where we set the cost cap just, like, tightly.
+01:50 --> 01:53
+
+So usually below whatever your target CPA is, about 20% below.
+01:54 --> 01:55
+
+And you can play with this if you want.
+01:55 --> 01:57
+
+But again, don't spend a whole day playing with cost caps.
+01:57 --> 02:00
+
+Like, if you notice it's not spending anything, maybe try to adjust it.
+02:00 --> 02:02
+
+But again, this is a graveyard zombie campaign.
+02:02 --> 02:06
+
+This is just supposed to be something that gets a little bit of extra spend.
+02:06 --> 02:06
+
+Okay?
+02:06 --> 02:08
+
+And I've got some data that I'll show you guys as well.
+02:08 --> 02:13
+
+And then we have the ad level where we just put all the ads inside of one ad set.
+02:13 --> 02:15
+
+I believe Meta still has a rule.
+02:15 --> 02:20
+
+We didn't max it up for this client specifically, but you can only put a max of, like, 50 ads per ad set.
+02:20 --> 02:23
+
+So if that's the case, then just start a new ad set and keep uploading ads in there.
+02:24 --> 02:25
+
+And again, the steps are very simple.
+02:25 --> 02:31
+
+So once the ad tests for seven days, if it is a loser, again, it's not hitting KPI and it's not getting spent,
+02:31 --> 02:36
+
+you can turn the ad set off in the main testing campaign and duplicate just the ad.
+02:36 --> 02:41
+
+So whatever ad got the most amount of spend in the instance when our media buyers were actually doing this,
+02:42 --> 02:47
+
+they were just duplicating whatever ad in the ad set, like, got the most amount of spend because most of our ads will always get spent now.
+02:48 --> 02:51
+
+But essentially, it's just like, it's not scaling.
+02:52 --> 02:56
+
+But if you want to duplicate all three of your variations from the 2-2, you can.
+02:57 --> 02:58
+
+But we're just kind of duplicating over one.
+02:59 --> 03:00
+
+Again, that's up to you.
+03:00 --> 03:01
+
+That's just how our media buyers are doing it.
+03:01 --> 03:04
+
+Again, we're testing whether or not it makes sense to duplicate all three versus just one.
+03:05 --> 03:07
+
+But it doesn't matter if you want to be, like, super safe.
+03:07 --> 03:12
+
+Like, I want to make sure every single creative gets, you know, inside the zombie or graveyard campaign.
+03:12 --> 03:19
+
+Then just duplicate all three from the ad level into this ad set that is in the graveyard campaign.
+03:19 --> 03:20
+
+And again, I'll show you guys how to do that.
+03:20 --> 03:24
+
+And then again, you're going to basically just let it rip and let it do its thing.
+03:25 --> 03:26
+
+So here's actually some data.
+03:26 --> 03:27
+
+So this is from August.
+03:27 --> 03:28
+
+And I'm just zoomed in.
+03:29 --> 03:30
+
+So I don't, like, show this client's data.
+03:30 --> 03:33
+
+But this is from, like, August 1st to August 31st.
+03:33 --> 03:38
+
+And you can see here this account in total spent around, it was $67,000.
+03:39 --> 03:42
+
+And you can see our losers campaign here spent $9,000.
+03:42 --> 03:44
+
+So it added a little bit of extra spend.
+03:44 --> 03:49
+
+And if we actually, like, zoom over just a little bit here, you can see that the ROAS was 1.22.
+03:49 --> 03:51
+
+And the main campaign was at 1.9.
+03:51 --> 03:53
+
+Overall account, this was actually below.
+03:53 --> 03:55
+
+I think we actually hijacked this.
+03:55 --> 03:59
+
+So this might have been not the entire month of it being a loser campaign.
+03:59 --> 04:00
+
+It might have been something else.
+04:00 --> 04:06
+
+But essentially here, you can see the frequency is quite high, which is, again, what we usually expect with this.
+04:06 --> 04:11
+
+Just because the fact that, again, like, these are ads that are not really doing much.
+04:11 --> 04:11
+
+Okay.
+04:11 --> 04:13
+
+I'm going to try to update this without breaking things here.
+04:14 --> 04:17
+
+These are ads that, like, aren't scalable, really, right?
+04:17 --> 04:20
+
+And so the thing is here, and now I've messed it up even more.
+04:20 --> 04:22
+
+But you can see losers campaign is still here.
+04:22 --> 04:24
+
+You can see this month we spent $66,000.
+04:24 --> 04:26
+
+And then it had $6,300 in spend.
+04:27 --> 04:29
+
+So again, about 10% of the account spend, which is not terrible.
+04:30 --> 04:31
+
+And the CPA was much better here.
+04:31 --> 04:34
+
+So I believe we tightened it up because we were playing with different bids.
+04:34 --> 04:37
+
+And as you can see, this had a $1.62 versus a $1.44.
+04:38 --> 04:40
+
+And you can see the conversion rate here is very, very high.
+04:41 --> 04:45
+
+This campaign here, by the way, is a promo campaign, which is why the conversion rate in ROAS is really good.
+04:46 --> 04:53
+
+And then if we go into October, you can see this month, again, losers campaign spent about, where is the spend here, if I go back?
+04:54 --> 04:56
+
+About $2,000 out of $40,000 in total spend.
+04:56 --> 04:57
+
+So now we're down to, like, 5%.
+04:57 --> 04:59
+
+And you can see the budget here is not that high.
+04:59 --> 05:01
+
+And by the way, these campaigns are now turned off.
+05:02 --> 05:04
+
+You can see the campaigns that are actually running here.
+05:04 --> 05:07
+
+And this client now actually has a different team managing things.
+05:07 --> 05:10
+
+But basically, they're running a ROAS goal campaign.
+05:10 --> 05:12
+
+And they're also running a cost per result campaign.
+05:12 --> 05:15
+
+So you can play with how much budget you want to put on it.
+05:15 --> 05:21
+
+We weren't putting an insane amount of budget because our cost cap wasn't sent extremely high.
+05:21 --> 05:24
+
+Or our CPA wasn't set extremely low.
+05:25 --> 05:32
+
+So basically, here, what we're doing is we're just telling Meta, like, hey, max you can spend is like $200 a day and letting it do its thing.
+05:32 --> 05:34
+
+And again, you can see the overall ROAS was higher.
+05:35 --> 05:38
+
+But again, the frequency here is at a 6, right?
+05:38 --> 05:41
+
+So you can tell this is very much a retargeting campaign.
+05:41 --> 05:44
+
+I mean, overall, the frequency was quite high here in October, to be fair.
+05:44 --> 05:46
+
+But it's going to be a little bit higher than the average.
+05:46 --> 05:49
+
+But again, the CPA is relatively good, okay?
+05:49 --> 05:51
+
+And so this is one account that we have data in.
+05:51 --> 05:58
+
+The other account that we did this in that had a little bit more spend, maybe it got up to one month where it had like 13% or 14% of spend.
+05:59 --> 06:02
+
+We don't have access to the ad accounting more, so I can't show it to you guys.
+06:02 --> 06:03
+
+We parted ways with them.
+06:03 --> 06:06
+
+And so anyways, my point is, like, we have been testing this.
+06:06 --> 06:07
+
+You know, I always try to show data.
+06:07 --> 06:10
+
+But to show you guys how to set this up, all you're going to do is click Create.
+06:10 --> 06:11
+
+You're going to go Sales Campaign.
+06:11 --> 06:13
+
+And again, we set this as a CBO.
+06:13 --> 06:16
+
+We're going to turn Advantage Catalog off.
+06:17 --> 06:18
+
+This is going to be Campaign Budget.
+06:18 --> 06:23
+
+And then down here, we're going to change the bid strategy to just Cost Per Result Goal.
+06:23 --> 06:26
+
+So down here, once you set that up, you're basically good to go.
+06:26 --> 06:30
+
+And then where you do all of the actual setting is on the ad set level.
+06:30 --> 06:32
+
+So again, maximize number of conversions.
+06:32 --> 06:34
+
+Again, I've just got random pixels here.
+06:34 --> 06:35
+
+So this is my data set.
+06:36 --> 06:38
+
+Again, we're going to go for purchases, as always.
+06:38 --> 06:39
+
+Hopefully, you guys know that by now.
+06:39 --> 06:43
+
+And then again, the Cost Per Result Goal is going to be based off of where you're at.
+06:43 --> 06:49
+
+So for example, if your target CPA is $100, we just would recommend a minimum of setting it 20% below.
+06:50 --> 06:54
+
+So if our cost per result was $100, well, then here, we would set it at $80.
+06:54 --> 06:58
+
+And that would be the CPA goal that we set.
+06:58 --> 07:06
+
+We personally, again, like we have played around if we go to the campaign level, we have played around with the different types of bid strategies where you could do a ROAS goal.
+07:06 --> 07:10
+
+There's obviously bid caps that we haven't really gotten into and bid caps can have some issues.
+07:10 --> 07:16
+
+But as long as you're using Cost Per Result or ROAS, I mean, for the most part, I've noticed that Cost Per Result is usually a little bit better than ROAS goal.
+07:17 --> 07:19
+
+But for the most part, that's how we set it.
+07:19 --> 07:22
+
+Again, we just have the one ad set and then we just dupe a bunch of ads in here.
+07:22 --> 07:24
+
+So for example, I'm just going to go ahead and close this.
+07:24 --> 07:31
+
+If whatever, you know, if this ad set specifically wasn't getting spanned, wasn't hitting our KPI, well, very simply, we would turn this off.
+07:31 --> 07:37
+
+Once we turn that off, we would then just come in here and we would duplicate, say these were the three ads that were in there.
+07:38 --> 07:43
+
+We would just duplicate these into the Cost Per Result or the zombie campaign, right?
+07:43 --> 07:51
+
+So this would, again, be called the EAM zombie, you know, whatever, if it's worldwide CBO campaign, right?
+07:51 --> 07:52
+
+You call it graveyard, whatever you want.
+07:52 --> 07:54
+
+But essentially, that's what that is, okay?
+07:54 --> 07:57
+
+And again, you can set this budget to, you know, whatever budget you're comfortable with.
+07:57 --> 08:02
+
+In that instance of that brand specifically, I think we're spending like $2,000 a day on the account.
+08:03 --> 08:06
+
+So we set our zombie campaign to like 200 bucks, okay?
+08:06 --> 08:08
+
+So we just did like a 10% rule there.
+08:08 --> 08:12
+
+Obviously, the more budget that you're at, you can go up or down with whatever you're comfortable with.
+08:12 --> 08:14
+
+And if you are noticing good performance, then again, scale it up.
+08:15 --> 08:18
+
+Same as everything else with our scaling protocol, nothing really changes.
+08:18 --> 08:22
+
+It's like, okay, if you have two good days of performance in your zombie campaign, just start scaling it up.
+08:22 --> 08:24
+
+And again, it's just to help get a little bit more spend.
+08:24 --> 08:30
+
+Now, again, we're not 100% sure on how incremental it is because it is kind of more retargeting,
+08:30 --> 08:35
+
+but it is a way for you guys to get a little bit more scale, a little bit more out of each creative without blowing a budget on it.
+08:36 --> 08:38
+
+How we set up the zombie campaign, it's pretty simple.
+08:38 --> 08:39
+
+It's pretty straightforward.
+08:39 --> 08:41
+
+So if you have a question about the zombie campaign, let us know.
+08:41 --> 08:42
+
+But that is how you set it up.

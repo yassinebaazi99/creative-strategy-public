@@ -1,0 +1,877 @@
+WEBVTT
+
+00:00:00.000 --> 00:00:03.429
+All right, in this video, it is time to jump into definitions.
+
+00:00:03.429 --> 00:00:06.000
+Now, I want to let you guys know that
+
+00:00:06.000 --> 00:00:13.000
+this little mini series here around basically extracting the angles and talking about these
+
+00:00:13.000 --> 00:00:20.000
+definitions is going to be a bit of a kind of like watch them all together and then kind of
+
+00:00:20.000 --> 00:00:24.000
+take the action item because I&#x27;m going to break these down kind of video by video to help you
+
+00:00:24.000 --> 00:00:29.000
+understand what is happening. And then at the end, I&#x27;m actually going to get into examples that will
+
+00:00:29.000 --> 00:00:31.105
+tie everything together. Okay. And so it&#x27;ll, it&#x27;ll make sense.
+
+00:00:31.105 --> 00:00:33.000
+Once I do it, I just want to avoid
+
+00:00:33.000 --> 00:00:39.000
+giving you examples before I actually explain everything that has to do with essentially the
+
+00:00:39.000 --> 00:00:45.000
+ad execution side of things. Okay. And when I say ad execution, it&#x27;s basically like the ad
+
+00:00:45.000 --> 00:00:49.737
+organization side of things, more or less the actual writing and the actual execution will be done in
+
+00:00:49.737 --> 00:00:50.000
+the
+
+00:00:50.000 --> 00:00:54.800
+follow-up steps. But I just want you to know that it really starts with defining terms.
+
+00:00:54.800 --> 00:00:56.000
+So that way we
+
+00:00:56.000 --> 00:01:02.000
+can communicate the same way, and then we can get into actually going deeper on each and every single
+
+00:01:02.000 --> 00:01:04.368
+one of these things that need slightly more context.
+
+00:01:04.368 --> 00:01:07.000
+So let&#x27;s go ahead and jump into the screen here.
+
+00:01:07.000 --> 00:01:11.000
+Please know that the definitions that follow are the ones that have are the ones that I have chosen to
+
+00:01:11.000 --> 00:01:14.000
+use. At the end of the day, I want you to use the definitions that make the most amount of sense to
+
+00:01:14.000 --> 00:01:19.000
+you. But hopefully these definitions will help guide you so that you can think less about terms and
+
+00:01:19.000 --> 00:01:21.471
+philosophies and just focus on pure execution.
+
+00:01:21.471 --> 00:01:25.000
+Okay. And so the first term that we need to
+
+00:01:25.000 --> 00:01:31.000
+essentially cover here is 322. Okay. And 322 stands for three creatives, two body copies and two
+
+00:01:31.000 --> 00:01:34.789
+headlines. Now, if you&#x27;re, most of you probably know what this is.
+
+00:01:34.789 --> 00:01:37.000
+But the 12 year old definition of
+
+00:01:37.000 --> 00:01:41.952
+this is, this is the testing structure that we use inside of meta.
+
+00:01:41.952 --> 00:01:45.000
+Okay. And so when we test with three
+
+00:01:45.000 --> 00:01:50.000
+creatives, the reason why we do three creatives is so that way we just have three variations of every
+
+00:01:50.000 --> 00:01:53.421
+concept. And I&#x27;m already using terms that we&#x27;re about to cover down below.
+
+00:01:53.421 --> 00:01:55.000
+But the point is, is the
+
+00:01:55.000 --> 00:02:00.667
+entire this entire thing, this 322 is essentially a concept that we would test inside of meta.
+
+00:02:00.667 --> 00:02:01.000
+Again,
+
+00:02:01.000 --> 00:02:03.250
+the three equals the variations of that one concept.
+
+00:02:03.250 --> 00:02:06.000
+And the two, two is just like the headlines and body
+
+00:02:06.000 --> 00:02:11.667
+copies that go around the Facebook ad. Okay. So I hope everybody can clearly understand what this
+
+00:02:11.667 --> 00:02:12.000
+means.
+
+00:02:12.000 --> 00:02:17.400
+We throw this term around a lot. It&#x27;s basically, it just stands for three total creatives, two total
+
+00:02:17.400 --> 00:02:18.000
+body copies,
+
+00:02:18.000 --> 00:02:20.609
+two headlines. Okay. And that is exactly how we set up ads inside of meta.
+
+00:02:20.609 --> 00:02:22.000
+So again, our goal is to make ads.
+
+00:02:22.000 --> 00:02:25.826
+So I need to make sure that I define this first.
+
+00:02:25.826 --> 00:02:29.304
+Now, the next thing here is concept or batch number.
+
+00:02:29.304 --> 00:02:30.000
+So this
+
+00:02:30.000 --> 00:02:33.818
+slash basically just means like you can use these like either or.
+
+00:02:33.818 --> 00:02:37.000
+Okay. So some people keep track of it by saying
+
+00:02:37.000 --> 00:02:40.333
+concept number. Some people say test number, some people say batch number.
+
+00:02:40.333 --> 00:02:42.000
+So I guess I&#x27;ll just go
+
+00:02:42.000 --> 00:02:44.750
+ahead and, and I should probably add those, uh, batch number.
+
+00:02:44.750 --> 00:02:47.000
+I&#x27;ve got to, I&#x27;ve got to zoom out here.
+
+00:02:48.000 --> 00:02:53.000
+Uh, batch number is one. And then test number, uh, is another at the end of the day, it doesn&#x27;t really
+
+00:02:53.000 --> 00:02:58.000
+matter what you use. Just know that this is the number that you&#x27;re using to keep track of the test.
+
+00:02:58.000 --> 00:03:01.000
+Okay. So the 12 year old definition is the number used to keep track of which test you&#x27;re on.
+
+00:03:01.000 --> 00:03:06.000
+Now this is important to do because at the end of the day, you want to see like, Oh, test number 27.
+
+00:03:07.000 --> 00:03:11.000
+Um, how did that do? Right. And I like it as like, okay, how long is it taking us to actually find a
+
+00:03:11.000 --> 00:03:16.000
+winning ad? So you can see kind of how many ads it took you to kind of unlock that winner once you hit
+
+00:03:16.000 --> 00:03:21.000
+it. Uh, and very simple. We would just say batch number one, batch number 29, batch number 133.
+
+00:03:21.000 --> 00:03:23.889
+You will see that coming through these, this term is, is stupid simple.
+
+00:03:23.889 --> 00:03:25.000
+If you don&#x27;t get this,
+
+00:03:25.000 --> 00:03:27.500
+we&#x27;re in trouble, but just now, like, this is how you keep track of it.
+
+00:03:27.500 --> 00:03:28.000
+Uh, when you&#x27;re,
+
+00:03:28.000 --> 00:03:31.000
+when you&#x27;re actually coming up with the concepts and we&#x27;ll show you how to organize those as well.
+
+00:03:32.000 --> 00:03:35.158
+Uh, the next one here is concept and swing. Okay.
+
+00:03:35.158 --> 00:03:38.000
+And so different from angle here, I&#x27;m going to
+
+00:03:38.000 --> 00:03:42.000
+explain, this is where like, I might lose some of you guys, but I promise it&#x27;s going to, it&#x27;s going
+
+00:03:42.000 --> 00:03:45.333
+to come back full circle, the concept or this swing.
+
+00:03:45.333 --> 00:03:49.000
+A lot of people say like, Oh, take, take this kind
+
+00:03:49.000 --> 00:03:52.400
+of swing, or we need to take a bigger swing. So I&#x27;ve thrown that word in there.
+
+00:03:52.400 --> 00:03:53.000
+I basically grabbed
+
+00:03:53.000 --> 00:03:57.000
+all of the different marketing terms or try to think of all the different common marketing terms that
+
+00:03:57.000 --> 00:04:00.333
+people use. And I&#x27;ve tried to define them for you, but we use concept.
+
+00:04:00.333 --> 00:04:02.000
+Okay. And I want you to know
+
+00:04:02.000 --> 00:04:08.632
+these little emojis are here to help you understand like what is happening and like what each one
+
+00:04:08.632 --> 00:04:09.000
+means.
+
+00:04:09.000 --> 00:04:13.000
+So for example, this is a folder, which means like, this is just like, this is for keeping things
+
+00:04:13.000 --> 00:04:16.684
+organized. Okay. This is an idea, which means like, that&#x27;s what a concept is.
+
+00:04:16.684 --> 00:04:18.000
+The concept is the test
+
+00:04:18.000 --> 00:04:21.882
+strategy. It&#x27;s what you&#x27;re choosing to test in that specific batch.
+
+00:04:21.882 --> 00:04:24.000
+Okay. Or the 12 year old
+
+00:04:24.000 --> 00:04:27.864
+definition that we have here is the big idea behind the ads that you want to test.
+
+00:04:27.864 --> 00:04:29.000
+Now I want you to
+
+00:04:29.000 --> 00:04:37.000
+understand that I will, I have an entire section coming up explaining how concept and how angle
+
+00:04:37.000 --> 00:04:43.632
+relates. Okay. Um, but just understand an example of a concept is test an iteration on a winning
+
+00:04:43.632 --> 00:04:44.000
+video.
+
+00:04:45.000 --> 00:04:48.000
+That&#x27;s a concept. That&#x27;s a, that&#x27;s an idea of something you want to test, right?
+
+00:04:48.000 --> 00:04:49.000
+Or I want to test
+
+00:04:49.000 --> 00:04:51.105
+superlative angles. That&#x27;s an idea that you have.
+
+00:04:51.105 --> 00:04:54.000
+If you don&#x27;t know what superlative is, um, I have a
+
+00:04:54.000 --> 00:04:59.000
+breakdown coming superlative is just like when you make a claim of like the world&#x27;s best or like the
+
+00:04:59.000 --> 00:05:01.333
+world&#x27;s first, like that&#x27;s, so it&#x27;s like, that&#x27;s an angle that you can take.
+
+00:05:01.333 --> 00:05:02.000
+And we&#x27;ll talk about
+
+00:05:02.000 --> 00:05:06.667
+angles as well. Another one we have here is like test UGC format, right?
+
+00:05:06.667 --> 00:05:08.000
+That&#x27;s a concept test,
+
+00:05:08.000 --> 00:05:10.250
+different avatars. We&#x27;re going to get into that, right?
+
+00:05:10.250 --> 00:05:12.000
+That&#x27;s a concept, right? These concepts are
+
+00:05:12.000 --> 00:05:14.105
+basically it&#x27;s like, what are we testing? Okay.
+
+00:05:14.105 --> 00:05:17.000
+Like what is kind of the goal of the test? That
+
+00:05:17.000 --> 00:05:25.000
+is what a concept is. Okay. Now this you&#x27;ll see, I have a key insight down here is where angle is,
+
+00:05:25.000 --> 00:05:27.941
+is different than concept, but sometimes can be the same.
+
+00:05:27.941 --> 00:05:30.000
+Now, if that&#x27;s confusing, I&#x27;m going to
+
+00:05:30.000 --> 00:05:35.353
+explain it very simply down below, but the angle is your selling strategy.
+
+00:05:35.353 --> 00:05:37.000
+Okay. As we&#x27;ve already
+
+00:05:37.000 --> 00:05:41.000
+defined before, or you should have seen before, it&#x27;s how you&#x27;re choosing to sell the product.
+
+00:05:42.000 --> 00:05:47.000
+Okay. And the 12 year old definition is this is the main reason you&#x27;re giving someone to buy.
+
+00:05:47.000 --> 00:05:51.333
+And so for example, how do, or let&#x27;s just keep it focused here.
+
+00:05:51.333 --> 00:05:53.000
+Examples, buy it for life,
+
+00:05:53.000 --> 00:05:57.400
+right? This is a reason for someone to buy your product.
+
+00:05:57.400 --> 00:05:59.000
+Postpartum weight, despite trying
+
+00:05:59.000 --> 00:06:03.235
+everything, right? This is a reason for someone to buy the product.
+
+00:06:03.235 --> 00:06:05.000
+Stain the steel, doctor design,
+
+00:06:05.000 --> 00:06:07.812
+cleanest, right? Reasons for people to buy your product.
+
+00:06:07.812 --> 00:06:10.000
+There&#x27;s something in it for the customer,
+
+00:06:10.000 --> 00:06:16.000
+but just understand that like, we&#x27;re giving the customer a reason for someone, or we&#x27;re giving that
+
+00:06:16.000 --> 00:06:19.429
+customer a reason to buy. Now this is different.
+
+00:06:19.429 --> 00:06:24.000
+Okay. From concept at times. And so if we read the key
+
+00:06:24.000 --> 00:06:27.810
+insight down here, it says every ad needs an angle.
+
+00:06:27.810 --> 00:06:32.000
+Okay. Very simple. This is, if you&#x27;re confused in any way,
+
+00:06:32.000 --> 00:06:35.789
+this is the number one way to unconfuse yourself.
+
+00:06:35.789 --> 00:06:40.000
+Every ad needs an angle period. Right? So if we&#x27;re
+
+00:06:40.000 --> 00:06:43.333
+testing UGC formats, right here, here we are right here.
+
+00:06:43.333 --> 00:06:46.000
+If our concept is testing formats, testing UGC
+
+00:06:46.000 --> 00:06:48.632
+format, you still need to find what you&#x27;re selling, right?
+
+00:06:48.632 --> 00:06:51.000
+Or like what, like, what is the reason for
+
+00:06:51.000 --> 00:06:56.176
+someone to buy it? Right? Because testing UGC formats of what?
+
+00:06:56.176 --> 00:06:59.000
+Right? And some of you guys,
+
+00:06:59.000 --> 00:07:01.000
+that&#x27;s the thing you don&#x27;t even think about that.
+
+00:07:01.000 --> 00:07:03.000
+You&#x27;re just like, Oh, let&#x27;s just test UGC videos.
+
+00:07:03.000 --> 00:07:06.421
+And that&#x27;s why your ads suck. Because you don&#x27;t even have an angle.
+
+00:07:06.421 --> 00:07:08.000
+You&#x27;re just thinking of like a
+
+00:07:08.000 --> 00:07:10.700
+format. Okay. Or you&#x27;re like, let&#x27;s just go ahead.
+
+00:07:10.700 --> 00:07:14.000
+And I see some people say like, let&#x27;s test us versus
+
+00:07:14.000 --> 00:07:19.000
+them. Us versus them of what? Right? And we&#x27;re going to get into this in the angle section as well,
+
+00:07:19.000 --> 00:07:21.222
+because we&#x27;re really going to hammer this home.
+
+00:07:21.222 --> 00:07:24.000
+But if your concept, right? So so that makes sense.
+
+00:07:25.000 --> 00:07:27.000
+Hopefully that&#x27;s clear. Because for a lot of you guys, like that should clear up a lot of things
+
+00:07:27.000 --> 00:07:32.000
+like concept doesn&#x27;t have to be testing angles, it can be testing formats, it could be testing
+
+00:07:32.000 --> 00:07:36.211
+iterations, it could be testing, it could be, it&#x27;d be a bunch of different things, right?
+
+00:07:36.211 --> 00:07:37.000
+But my point
+
+00:07:37.000 --> 00:07:41.000
+is, is that you still need to have an angle with every single ad.
+
+00:07:41.000 --> 00:07:43.000
+So in this instance, if your concept
+
+00:07:43.000 --> 00:07:48.000
+is testing x angle, like we have here, so texting, superlative angle or angles,
+
+00:07:48.000 --> 00:07:53.000
+okay, can also sometimes be multiple angles. And we&#x27;re going to get into that as well with different
+
+00:07:53.000 --> 00:07:57.000
+testing strategies. But the concept then becomes the angle.
+
+00:07:57.000 --> 00:08:01.000
+Okay. And so this is where, again, it gets
+
+00:08:01.000 --> 00:08:05.706
+slightly more confusing. But if you&#x27;ve ever thought like concept and angle meant the same thing,
+
+00:08:05.706 --> 00:08:06.000
+that&#x27;s
+
+00:08:06.000 --> 00:08:14.053
+the reason why. Because sometimes, if your concept is, I want to test, you know, marketing, how
+
+00:08:14.053 --> 00:08:15.000
+durable our
+
+00:08:15.000 --> 00:08:17.947
+product is, you know, you&#x27;re dirt, that&#x27;s a reason for someone to buy it.
+
+00:08:17.947 --> 00:08:19.000
+It&#x27;s like, great, you&#x27;ve got
+
+00:08:19.000 --> 00:08:25.650
+an angle. But just for the sake of tracking purposes, and for best practice, just make sure you drop
+
+00:08:25.650 --> 00:08:26.000
+down
+
+00:08:26.000 --> 00:08:31.700
+the angle again. So it&#x27;s like, okay, my concept is, I want to test superlative, or let&#x27;s just let&#x27;s
+
+00:08:31.700 --> 00:08:32.000
+just
+
+00:08:32.000 --> 00:08:37.000
+keep it stupid simple, right? We just say the concept is, is we want to test the durability angle.
+
+00:08:38.000 --> 00:08:43.000
+Okay. Well, then what I would just put down here, so like this would be concept, then what I would put
+
+00:08:43.000 --> 00:08:47.550
+down here for angle is I would say, well, the angle is durability.
+
+00:08:47.550 --> 00:08:50.000
+Okay, and we&#x27;re gonna, we&#x27;re gonna get
+
+00:08:50.000 --> 00:08:53.048
+into like how to make your angles more specific and that kind of stuff as well.
+
+00:08:53.048 --> 00:08:54.000
+But it&#x27;s like, these are
+
+00:08:54.000 --> 00:08:59.000
+technically the same thing. Right? But it&#x27;s just best practice for you guys to start jotting it down
+
+00:08:59.000 --> 00:09:03.000
+so that you&#x27;re always thinking about what is, how are we choosing to sell the product?
+
+00:09:03.000 --> 00:09:04.000
+Or like, what is
+
+00:09:04.000 --> 00:09:07.056
+the reason for someone to buy this product? Because it&#x27;s durable.
+
+00:09:07.056 --> 00:09:09.000
+Okay, cool. Makes sense. Right? But if
+
+00:09:09.000 --> 00:09:14.000
+you&#x27;re testing, for example, again, us versus them, and if you&#x27;re just like, you&#x27;re not even thinking
+
+00:09:14.000 --> 00:09:16.100
+about the angle, you&#x27;re like, oh, I&#x27;m just gonna test on us versus them.
+
+00:09:16.100 --> 00:09:17.000
+And then you just put random
+
+00:09:17.000 --> 00:09:19.824
+stuff in there. You&#x27;re like, oh, ours is better and their sucks.
+
+00:09:19.824 --> 00:09:21.000
+It&#x27;s like, dude, you&#x27;re not
+
+00:09:21.000 --> 00:09:23.824
+thinking. You&#x27;re thinking about the customer, which is the most important thing.
+
+00:09:23.824 --> 00:09:25.000
+You need to think about
+
+00:09:25.000 --> 00:09:29.750
+like, what is in it for the customer? Us versus them is, is just, it&#x27;s just an idea, right?
+
+00:09:29.750 --> 00:09:30.000
+It&#x27;s,
+
+00:09:30.000 --> 00:09:35.667
+it&#x27;s, it alludes to an angle that you&#x27;re comparing that you&#x27;re better than someone else, but better
+
+00:09:35.667 --> 00:09:36.000
+for
+
+00:09:36.000 --> 00:09:40.167
+in what way? For what? There&#x27;s so many different ways that you can frame that.
+
+00:09:40.167 --> 00:09:41.000
+And that&#x27;s why
+
+00:09:41.000 --> 00:09:43.333
+mentioning the angle is super important. Right?
+
+00:09:43.333 --> 00:09:47.000
+So for one of our brands that&#x27;s in the pet niche,
+
+00:09:47.000 --> 00:09:52.600
+we were testing like how our product is easier to put on versus others.
+
+00:09:52.600 --> 00:09:55.000
+Right? So the angle here is
+
+00:09:55.000 --> 00:10:02.579
+easier to put on, but we could also have an us versus them concept that talks about, again,
+
+00:10:02.579 --> 00:10:03.000
+durability.
+
+00:10:05.000 --> 00:10:10.000
+Okay. So hopefully, and I&#x27;m using us versus them as like, like, I think everybody knows that angle,
+
+00:10:10.000 --> 00:10:16.000
+right? Or for example, another, another like world famous one is like three reasons why.
+
+00:10:16.000 --> 00:10:24.000
+It&#x27;s like concept three reasons why great of what, and you&#x27;re like, well, and then you just like think
+
+00:10:24.000 --> 00:10:26.500
+like, oh, uh, because it&#x27;s, it&#x27;s durable, it&#x27;s easy.
+
+00:10:26.500 --> 00:10:29.000
+And you know, it looks cool. It&#x27;s like, great.
+
+00:10:29.000 --> 00:10:31.118
+But like, that&#x27;s like zero thought process at all.
+
+00:10:31.118 --> 00:10:33.000
+Like you just wing that you weren&#x27;t actually
+
+00:10:33.000 --> 00:10:36.000
+thinking about the angle when you were doing the concept.
+
+00:10:36.000 --> 00:10:39.000
+Okay. And so my point is, is you always need
+
+00:10:39.000 --> 00:10:44.250
+to think about the angle and that is where concept and angle can be different.
+
+00:10:44.250 --> 00:10:46.000
+But if you are testing
+
+00:10:46.000 --> 00:10:51.000
+specific angles, like testing superlative angles, then again, sometimes your angles will be like your
+
+00:10:51.000 --> 00:10:55.722
+concept will mention the angle that you&#x27;re testing, but just know we&#x27;re going to break this down
+
+00:10:55.722 --> 00:10:56.000
+further,
+
+00:10:56.000 --> 00:10:58.600
+but I just, I don&#x27;t want you guys to get confused on this.
+
+00:10:58.600 --> 00:11:00.000
+So hopefully this makes sense, but always
+
+00:11:00.000 --> 00:11:02.750
+just write out your concept. Hey, this is what we&#x27;re testing.
+
+00:11:02.750 --> 00:11:05.000
+And then the angle is like, here&#x27;s how we&#x27;re
+
+00:11:05.000 --> 00:11:11.000
+choosing to sell the product. Now the variations is the next step here, which is if I zoom out, um,
+
+00:11:11.000 --> 00:11:13.211
+individual executions of the angles or angle.
+
+00:11:13.211 --> 00:11:17.000
+Okay. And we&#x27;re going to talk about the S here as well.
+
+00:11:17.000 --> 00:11:21.000
+And in the next slide, cause the next slide, we&#x27;re just going all in on angles, but, um, the 12 year
+
+00:11:21.000 --> 00:11:27.000
+old definition of variation is different ways to communicate your selling reason.
+
+00:11:27.000 --> 00:11:29.000
+Okay. So if your
+
+00:11:29.000 --> 00:11:35.000
+angle is buy it for life, variations might be one harness lifetime adventures or buy it once adventure
+
+00:11:35.000 --> 00:11:42.000
+for life or in the replacement cycle. Okay. Now we&#x27;re going to get into, for example, testing multiple
+
+00:11:42.000 --> 00:11:45.579
+angles, which is a testing strategy that we do recommend for a lot of people starting out.
+
+00:11:45.579 --> 00:11:46.000
+And so
+
+00:11:46.000 --> 00:11:51.000
+we&#x27;re going to get into how we do that with the actual execution phase, but variations might be
+
+00:11:51.000 --> 00:11:58.000
+different angles. Right. And so if we go to this superlative angle, okay, this was like our concept
+
+00:11:58.000 --> 00:12:03.333
+was to test these broader, this broader idea of superlatives, which basically just means like claims
+
+00:12:03.333 --> 00:12:04.000
+that only
+
+00:12:04.000 --> 00:12:08.333
+we can make again, the world&#x27;s first, the, the world&#x27;s number one, whatever.
+
+00:12:08.333 --> 00:12:10.000
+And so here we were
+
+00:12:10.000 --> 00:12:17.000
+testing multiple angles for that concept. And so in the variations, we actually had stained the steel
+
+00:12:17.000 --> 00:12:23.000
+doctor designed and easiest to clean. And you guys are going to see the actual breakdown of this ad as
+
+00:12:23.000 --> 00:12:26.000
+well. Cause like, I know I&#x27;m not showing you guys any examples, but I promise that it&#x27;ll make sense,
+
+00:12:26.000 --> 00:12:31.526
+but just no variations are how you basically build out the three variations up here.
+
+00:12:31.526 --> 00:12:33.000
+Right. Cause for every
+
+00:12:33.000 --> 00:12:38.176
+concept. So for every concept, there&#x27;s going to be three creatives.
+
+00:12:38.176 --> 00:12:41.000
+Okay. And the variations. So these
+
+00:12:41.000 --> 00:12:43.000
+variations are basically the individual creative.
+
+00:12:43.000 --> 00:12:46.000
+Okay. Um, and then from there again, it&#x27;s just
+
+00:12:46.000 --> 00:12:51.000
+important to make sure that either we&#x27;re writing, we&#x27;re communicating the angle differently, which you
+
+00:12:51.000 --> 00:12:56.600
+guys will learn how to do, or we&#x27;re testing different angles in those variations as well.
+
+00:12:56.600 --> 00:12:58.000
+And now if that,
+
+00:12:58.000 --> 00:13:01.778
+that&#x27;s more like, I&#x27;m not going to say that&#x27;s more advanced, it&#x27;s still relatively simple, but you
+
+00:13:01.778 --> 00:13:02.000
+guys
+
+00:13:02.000 --> 00:13:06.000
+are going to see how that works. Again, you&#x27;re going to watch these videos in sequence before we start
+
+00:13:06.000 --> 00:13:10.000
+taking any action. But this video is just going to be used to be kind of like a, again, a dictionary
+
+00:13:10.000 --> 00:13:13.684
+for you to know what each term means. And the final one is format.
+
+00:13:13.684 --> 00:13:15.000
+Thankfully, this one&#x27;s very easy.
+
+00:13:15.000 --> 00:13:17.000
+Okay. This is just how you deliver the ad. Okay.
+
+00:13:17.000 --> 00:13:19.000
+It&#x27;s what we&#x27;re all definition of format is the type
+
+00:13:19.000 --> 00:13:24.000
+of ad that you&#x27;re making. So example, you could show the same message as a video of a real person
+
+00:13:24.000 --> 00:13:31.000
+talking a slideshow of pictures, or just, you know, text, or I&#x27;m just going to say, or just a product
+
+00:13:31.000 --> 00:13:36.333
+image. Okay. So I actually have an entire list of formats for you guys as well.
+
+00:13:36.333 --> 00:13:38.000
+But the format is just
+
+00:13:38.000 --> 00:13:41.000
+how you&#x27;re choosing to show everything in it, right?
+
+00:13:41.000 --> 00:13:44.000
+That&#x27;s, that&#x27;s how you&#x27;re choosing to show the ad.
+
+00:13:44.000 --> 00:13:50.000
+It&#x27;s very, very, very simple. So it&#x27;s like, it&#x27;s at a high level, it&#x27;s like image, video, carousel,
+
+00:13:51.000 --> 00:13:55.762
+GIF, if you want to add GIF, but then we&#x27;re going to get into specific types of videos like AI
+
+00:13:55.762 --> 00:13:56.000
+voiceovers,
+
+00:13:56.000 --> 00:14:01.000
+or UGC, or whatever it may be. Okay. And so we have all the different formats that we use,
+
+00:14:01.000 --> 00:14:04.000
+and I&#x27;m going to give those to you guys. And I&#x27;m also working on getting examples of every single
+
+00:14:04.000 --> 00:14:07.125
+format. So you guys can actually see how it&#x27;s executed.
+
+00:14:07.125 --> 00:14:09.000
+Okay. But these are the definitions
+
+00:14:09.000 --> 00:14:14.429
+that you guys need to know. Okay. So three, two, two, this is how we test ads and meta.
+
+00:14:14.429 --> 00:14:15.000
+It stands
+
+00:14:15.000 --> 00:14:17.222
+for three creatives, two body copies, two headlines.
+
+00:14:17.222 --> 00:14:20.000
+Okay. If we get into concept batch or test number,
+
+00:14:20.000 --> 00:14:22.941
+that&#x27;s just the, the, how we keep track of things.
+
+00:14:22.941 --> 00:14:25.000
+Okay. What number of tests we&#x27;re on.
+
+00:14:25.000 --> 00:14:30.000
+We then have concept or swing, which basically just means like, this is what we&#x27;re testing.
+
+00:14:30.000 --> 00:14:34.211
+Think of this as like your internal guider. It&#x27;s okay.
+
+00:14:34.211 --> 00:14:38.000
+I want to test, um, iterations, right? Or I
+
+00:14:38.000 --> 00:14:43.000
+want to test this angle, whether you choose something that&#x27;s just like a random, you know,
+
+00:14:43.000 --> 00:14:47.000
+like has nothing to do with angle, or you choose something that has something to do with the angle.
+
+00:14:47.000 --> 00:14:52.000
+That is just your concept. And then you need to make sure for every single ad, even if your concept
+
+00:14:52.000 --> 00:14:58.000
+mentions the angle that you&#x27;re testing, you still need to make sure that you clarify what the angle
+
+00:14:58.000 --> 00:15:03.000
+is. Okay. And I&#x27;m just going to get rid of this just so like you guys can actually understand and,
+
+00:15:03.000 --> 00:15:06.789
+and clearly move forward on this. And again, angles are what we&#x27;re going to, where we&#x27;re going to
+
+00:15:06.789 --> 00:15:07.000
+cover
+
+00:15:07.000 --> 00:15:11.211
+down below. Um, but the angle is again, it&#x27;s how you&#x27;re choosing to sell your product.
+
+00:15:11.211 --> 00:15:12.000
+Okay. So this
+
+00:15:12.000 --> 00:15:13.684
+is the reason why someone should, should buy.
+
+00:15:13.684 --> 00:15:16.000
+And then from there we have variations, which is how you
+
+00:15:16.000 --> 00:15:19.000
+communicate that the different ways that you communicate that.
+
+00:15:19.000 --> 00:15:21.000
+Okay. And then the format is
+
+00:15:21.000 --> 00:15:22.905
+just how you deliver the ad. It&#x27;s very, very simple.
+
+00:15:22.905 --> 00:15:25.000
+Okay. And so all in all, these are the, the one,
+
+00:15:25.000 --> 00:15:27.895
+two, three, four, five, six definitions that we need to know.
+
+00:15:27.895 --> 00:15:30.000
+Come back to this. If you guys need
+
+00:15:30.000 --> 00:15:36.000
+clarity. And again, we&#x27;re going to go through angles very intensely because angles are the biggest
+
+00:15:36.000 --> 00:15:39.889
+thing. Obviously three, two, two, everybody gets it or should get it test number.
+
+00:15:39.889 --> 00:15:41.000
+I hope everybody gets
+
+00:15:41.000 --> 00:15:46.000
+it. Concept and swing and angles are where, and I would say even variations a little bit as well.
+
+00:15:46.000 --> 00:15:48.250
+Like this area is where some people get confused.
+
+00:15:48.250 --> 00:15:51.000
+And I know I was getting confused as well early on.
+
+00:15:51.000 --> 00:15:55.000
+And even when I was trying to like find a way to properly define this, there&#x27;s so many different
+
+00:15:55.000 --> 00:16:00.000
+ways to say these things. And again, it just becomes a word vomit, but just no concept again,
+
+00:16:00.000 --> 00:16:07.000
+is your big idea. Angle is how you&#x27;re choosing to position that big idea basically to the customer.
+
+00:16:07.000 --> 00:16:10.438
+All right. And then variations is like how you execute it.
+
+00:16:10.438 --> 00:16:12.000
+And then format is again,
+
+00:16:12.000 --> 00:16:14.895
+how it actually comes out, uh, in the actual ad form.
+
+00:16:14.895 --> 00:16:17.000
+Okay. So like video image, uh, and again,
+
+00:16:17.000 --> 00:16:19.947
+we&#x27;re again, different types of that as well, but hopefully that all makes sense.
+
+00:16:19.947 --> 00:16:21.000
+And we can now move
+
+00:16:21.000 --> 00:16:25.000
+forward into the next step, which is going to be talking about angles a lot more in depth.

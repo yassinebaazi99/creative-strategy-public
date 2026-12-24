@@ -1,0 +1,649 @@
+How to Scale Facebook Ads Up Down
+
+1.How to Scale Facebook Ads Up Down - Evolve Start Here Evolve.docx
+
+00:00 --> 00:05
+
+So as you see on screen here, there are going to be specific levels that we go through in this video
+00:05 --> 00:11
+
+based on where your current daily spend is. Now, before we actually unlock the certain levels and
+00:11 --> 00:17
+
+the actual structural and tactical things that you will be doing in the ad account at each level in
+00:17 --> 00:22
+
+front of you, we first need to understand how to actually scale. Okay. And so how we actually scale
+00:22 --> 00:29
+
+is down here in the EAM scaling process. And this applies to the campaigns that are in your account
+00:29 --> 00:34
+
+and what you currently have an active budget on. Now I am going to go through this pretty quickly,
+00:34 --> 00:38
+
+but again, this process is pretty straightforward and you can go back in the video if you want to
+00:38 --> 00:42
+
+rewatch. Again, I will stop and emphasize the points that need to be emphasized. But for the most part,
+00:43 --> 00:47
+
+step one is pretty simple. Is this campaign hitting target KPI? And to add a caveat to that,
+00:48 --> 00:53
+
+I would add that is your entire ad account actually hitting target KPI? Because as we scroll up here
+00:53 --> 00:59
+
+into the specific levels, there are going to be some specific things that we add at each stage.
+00:59 --> 01:03
+
+So again, make sure you keep watching the video to see those next levels. But with that said,
+01:03 --> 01:07
+
+the first question is, are we hitting target KPI? Now, if the answer is yes, we're actually going to go
+01:07 --> 01:13
+
+down the yes train first. You need to ask yourself if you are in scaling protocol. Now you might be
+01:13 --> 01:18
+
+wondering what the heck is scaling protocol? Well, scaling protocol is essentially where you scale the
+01:18 --> 01:23
+
+ad account every 24 hours. Okay. If you are not in scaling protocol, you are going to go down the
+01:23 --> 01:27
+
+no train. And I'm actually going to explain what scaling protocol is. Again, it's not that hard to
+01:27 --> 01:33
+
+understand. Or you'll see here, if you are looking at a limited time promo or sale campaign, say, for
+01:33 --> 01:37
+
+example, you running a 4th of July campaign, or you're running a black Friday campaign, and that
+01:37 --> 01:45
+
+has a hard end date, then you are able to actually go straight into scaling protocol and you do not have
+01:45 --> 01:51
+
+to wait. So assuming you're not running a promo or sale campaign, and that you're just going to say
+01:51 --> 01:55
+
+no to this, I'm just running my regular campaign. And again, if you don't know what a promo or sale
+01:55 --> 02:00
+
+campaign is, I'm going to show you guys an ad account that we scaled to $100,000 a day with the promo
+02:00 --> 02:04
+
+structure. So again, we're going to tap into that. But again, if you said no, here, you can scroll down and
+02:04 --> 02:11
+
+you can see that we have updated this to say, has there been 48 to 72 hours of performance consistently
+02:11 --> 02:18
+
+above target KPI. Now, if you're wondering what scaling protocol is, this is what scaling protocol is. Okay, if you
+02:18 --> 02:24
+
+have seen two to three days of consistent performance above your target KPI, you are officially in scaling
+02:24 --> 02:30
+
+protocol, which means that you can start scaling your ad account every 24 hours. So for example, on Monday,
+02:30 --> 02:36
+
+if you check and you're at a 3x ROAS, and that is above your KPI, that would be the first 24 hours.
+02:36 --> 02:41
+
+Okay, so when you come down here and you see has there been 48 to 72 hours of consistent performance,
+02:41 --> 02:46
+
+you would say no. And then what you would do is you would just wait another 24 hours. So let's say Tuesday,
+02:46 --> 02:52
+
+we come back. And again, we see that there has now been another day at a 3x ROAS, and you have now had
+02:52 --> 03:00
+
+48 hours of consistent target KPI performance, then you can say yes, and go down the train of checking
+03:00 --> 03:05
+
+whether or not it is click based data. Now, I'm going to come back to this because the final thing that
+03:05 --> 03:11
+
+I wanted to mention here is recently, we've added a new step to this, which says, is there a new reason
+03:11 --> 03:18
+
+to be scaling? And what we mean by that is have you essentially found a new winning ad? Have you found
+03:18 --> 03:22
+
+a new winning offer? Or have you found a new winning landing page? Or has something happened
+03:22 --> 03:29
+
+inside of the ad account that is leading to dramatically better performance within that period?
+03:29 --> 03:34
+
+Because there have been times when we go through where we see this question, and we are not in scaling
+03:34 --> 03:40
+
+protocol, and we are not running a limited time promo campaign. But we have just launched a new winning ad.
+03:40 --> 03:46
+
+And the thing is taking off like a rocket ship. And it's taken our ROAS from a 2x to a 5x. Because in case
+03:46 --> 03:51
+
+you didn't know, winning ads and winning offers and winning landing pages can actually do that for your
+03:51 --> 03:57
+
+ad account, then there will be times where we will say yes, there is a new reason to be scaling. And again,
+03:57 --> 04:03
+
+we will confirm now whether or not it is all click based data. And for those of you that don't know what
+04:03 --> 04:09
+
+click based data is, essentially, when you go into your ad account. So for example, here is an ad account here
+04:09 --> 04:13
+
+that I'm actually going to pull up when it comes to the scaling level. So again, just a reminder, if you
+04:13 --> 04:19
+
+want to actually see the levels of scale over here, you got to keep on watching. But to see how much of
+04:19 --> 04:23
+
+your data is actually click based, what you're going to do is you're going to click on customs, you're going
+04:23 --> 04:28
+
+to click compare attribution settings, and you're going to take a look at your seven day click based data.
+04:28 --> 04:34
+
+And now this is assuming that you are going to be running seven day click one day view. So again, for the sake of
+04:34 --> 04:38
+
+this brand, that is what they're running, it says multiple attribution, but let me just go and show
+04:38 --> 04:43
+
+you the active ad sets. So as you can see, this brand is running seven day click one day view. And
+04:43 --> 04:46
+
+actually, on this champions ad set, we're running or one day engage view. Now, this is a whole other
+04:46 --> 04:53
+
+topic, just know, it doesn't really matter, you're just going to scroll over to make sure that all of
+04:53 --> 04:59
+
+the data or most of the data is actually click based. So as you can see here, there are 111 purchases,
+04:59 --> 05:05
+
+and out of those purchases, 104 are click based. And so if we scroll to our click based ROAS,
+05:05 --> 05:11
+
+you can see we're at a 2.4. Now, again, the reason that we do this is because we want to see that the
+05:11 --> 05:15
+
+ads are actually driving the performance. And it's not just collecting a bunch of view through
+05:15 --> 05:20
+
+attribution. Now I have gone back and forth on view through attribution, and I do think there is a
+05:20 --> 05:24
+
+place for it. However, when it comes to incrementality, and essentially like whatever
+05:24 --> 05:29
+
+provides an incremental lift, and what is going to drive the sales that you see on your actual store,
+05:29 --> 05:36
+
+I prefer to look at click based data. And so this is where we look to see if 60% or more of the
+05:36 --> 05:42
+
+purchases are click based, or click based data is actually meeting KPI, then you can go ahead and
+05:42 --> 05:47
+
+scale. Okay. And so in this instance, when it comes to the actual buttons, because we've made it this far
+05:47 --> 05:54
+
+now, we are either going to increase the budget by 20% flat. Okay, so again, if you're spending $100 a day,
+05:54 --> 06:01
+
+you would increase it by 20%, which puts you to 120. Now, if you have very big budgets, and say you're
+06:01 --> 06:09
+
+spending $10,000 a day, or $100,000 a day, obviously, a 20% budget increase is quite a lot, right? That goes up
+06:09 --> 06:16
+
+to $2,000 additional, and up to $20,000, if you're actually spending $100,000 a day. So unless you're at those
+06:16 --> 06:23
+
+budgets, again, you can scale by 20%. Now, if you are at those budgets, we have at times scaled by 15%
+06:23 --> 06:30
+
+or 10% or 5%, but it really does depend on the brand. For most people, you can actually scale 20%. If you
+06:30 --> 06:35
+
+notice that you have overscaled, and again, when you come back to check, and you're not hitting target KPI,
+06:36 --> 06:39
+
+then you can of course scale down. And again, we're going to talk about the process for that as well.
+06:39 --> 06:47
+
+But as you can see here on the other side, if you are at 50 to 100% above KPI, so say your target is a
+06:47 --> 06:54
+
+2x, and you are actually getting a 4x return on ad spend, there are times where we will double or 1.5x
+06:54 --> 06:59
+
+the actual budget. So again, as another example down here, if your target is 2.5, and performance is
+06:59 --> 07:06
+
+at 3.75, aka 50% above your target. And just as a reminder, that is actually happening consistently,
+07:06 --> 07:10
+
+and it's not just one day, well, then what you can do is you can actually increase your budget by
+07:10 --> 07:15
+
+however much you are above just know, do this at your own risk. And if you are dealing with bigger
+07:15 --> 07:21
+
+budgets, obviously, Chad scaling from 10k a day to 20k per day is a massive jump, right? But if you're
+07:21 --> 07:27
+
+spending $200 a day, 200 to $400 a day, not really that big of a difference. Okay, so just understand
+07:27 --> 07:32
+
+that as you play with bigger numbers, you are going to want to be less aggressive. But if you are less
+07:32 --> 07:37
+
+than $1,000 a day, or even less than two or $3,000 a day, you're probably fine to be more aggressive
+07:37 --> 07:43
+
+with how you scale. Just again, make sure you see where your KPI is at. Now, if we climb back up here,
+07:43 --> 07:50
+
+I just want to emphasize this again, if there is a new reason to be scaling, you can scale within 24 hours,
+07:50 --> 07:57
+
+but we still a lot of times, even if we hit a new winning ad, or a new winning offer, we will wait 48 hours
+07:57 --> 08:03
+
+just to see how it's doing or we'll wait like 36 hours. So we'll let it run for a day. And then if we check it
+08:03 --> 08:07
+
+the next day, and it's still crushing or off to a really good start, then sometimes we will scale. But I just want to
+08:07 --> 08:12
+
+clarify that. And then again, if you are not in scaling protocol, there's no new reason to be scaling, wait
+08:12 --> 08:19
+
+another 24 hours. And same thing here, if more than 60% of purchases are not click based, so basically, a lot of
+08:19 --> 08:23
+
+data is coming in, wait another 24 hours. And at this point, I would actually check and potentially
+08:23 --> 08:28
+
+switch to seven day click only. But that's a topic for another video. Now, let's go down the no train
+08:28 --> 08:33
+
+here. Okay, so if you are not hitting target KPI, then the first question that you need to ask yourself
+08:33 --> 08:39
+
+is, are you below breakeven KPI for 24 to 48 hours? Now, this is a question that we recently added,
+08:39 --> 08:44
+
+because we have seen some people ultimately Chad scale and just tank their account. And for a lot of you
+08:44 --> 08:49
+
+guys, you'll scale up. And then all of a sudden, your row has just tanks. And so you want to give
+08:49 --> 08:55
+
+meta time to figure itself out. Because when you increase budget, it has to expand its reach, and it
+08:55 --> 09:00
+
+has to serve your ads to more people. And what ends up happening, and the reason why your ads can't scale
+09:00 --> 09:06
+
+when you do this majority of the time is because the creatives are just not good enough, right? So you
+09:06 --> 09:11
+
+have creatives that are able to say, reach, you know, 10,000 people a day and get them to convert. But as soon as you try to
+09:11 --> 09:17
+
+scale beyond those 10,000 people, meta is now having to show your ads to colder and colder people. And
+09:17 --> 09:22
+
+because your ads are not good enough to convert those colder and colder people, you see your return
+09:22 --> 09:29
+
+on ad spend tank, right and spend becomes really inefficient. So if you are below breakeven KPI for
+09:29 --> 09:34
+
+whatever reason, so after 24 or 48 hours, what we would recommend doing is checking if you're at minimum
+09:34 --> 09:39
+
+daily spend, and again, minimum daily spend, I'm gonna come back to in a second, but then likely just scale
+09:39 --> 09:45
+
+down and decrease the budget 20%. Okay, the minimum that we usually scale is around 20%. It's very,
+09:45 --> 09:50
+
+very rare that we'll scale down like 10%. And there are times where we will scale down more aggressively,
+09:50 --> 09:54
+
+it really depends on the scenario. And again, we're going to get more into that. But if for whatever
+09:54 --> 09:58
+
+reason, you're not at breakeven, or you're not below breakeven, but you are not really hitting your
+09:58 --> 10:04
+
+KPI. So again, for example, if your target is a 2.5, and you're at a two, obviously, you're not losing
+10:04 --> 10:09
+
+money, but it's not your ideal target. So in that instance, what you can ask yourself is again,
+10:09 --> 10:14
+
+has there been 48 to 72 hours of performance consistently below your target? And again,
+10:14 --> 10:19
+
+we're emphasizing this on a seven day click based data. So if you have seen two to three days of poor
+10:19 --> 10:24
+
+performance, then what we would recommend doing is again, checking if you're at minimum spend. But if
+10:24 --> 10:29
+
+you're not again, wait 24 hours, very, very simple. But if you are, then check if you're at minimum daily
+10:29 --> 10:34
+
+spend and likely again, decrease your budget down. Now, what is minimum daily spend? Well,
+10:34 --> 10:38
+
+minimum daily spend is essentially how much you're willing to spend no matter what. Okay. And this
+10:38 --> 10:43
+
+changes as you get bigger as a brand. Okay. Because you likely have more cash for a lot of you guys,
+10:43 --> 10:47
+
+when you're just starting out, you're probably maybe spending 50 to $100 a day. And so that is likely
+10:47 --> 10:51
+
+your minimum daily spend where no matter what, that is what you're going to spend for 30 days.
+10:51 --> 10:55
+
+Now for some of our brands, because we're spending a lot more, say we're spending 10, 15, 20,
+10:55 --> 11:00
+
+or 30 K a day, our minimum spend for a brand spending 20 K a day might be 10, meaning that no
+11:00 --> 11:05
+
+matter what, like we're spending 10 K a day and we better figure it out. Right. And so calculating
+11:05 --> 11:09
+
+your minimum daily spend is more of an exercise that you can do based off of the cashflow and the
+11:09 --> 11:12
+
+reserves that you have. But for most of you guys, I would say like your minimum daily spend should
+11:12 --> 11:17
+
+be like a hundred or $200 a day. And if you continue to go down, down, down, down, down, well,
+11:17 --> 11:21
+
+then you're going to have to really figure some things out here, which is why we have this updated
+11:21 --> 11:26
+
+area down here. Okay. So whether or not you're decreasing budget or you are at your minimum
+11:26 --> 11:31
+
+daily spend and you can't decrease anymore, it's very, very, very important for you to actually
+11:31 --> 11:37
+
+take action outside of the ad account. Okay. And I cannot stress this enough because if you are
+11:37 --> 11:42
+
+scaling down, you need to focus on the things that actually allow you to scale. Okay. Which is number
+11:42 --> 11:47
+
+one, launching new DCTs. Okay. Number two, double checking the funnel for bugs or errors. You wouldn't
+11:47 --> 11:52
+
+believe how many times that we've seen brands break something on their website. We check the ad
+11:52 --> 11:56
+
+account the next day performance is totally tanked. And now we're trying to figure out what's going on,
+11:56 --> 12:02
+
+but because we have a process for double checking the entire funnel, what we actually do is we go and
+12:02 --> 12:05
+
+check the website and boom, all of a sudden we found that the client accidentally removed a piece of
+12:05 --> 12:10
+
+code for their cart or change something on their product page or they're out of stock. Okay. And so it's
+12:10 --> 12:15
+
+very, very important to make sure that your media buyers specifically, or you specifically have a process for
+12:15 --> 12:19
+
+double checking your funnel. If you see performance going down. Okay. This is actually something I'd
+12:19 --> 12:23
+
+recommend doing every day, especially if you see a dramatic change in the funnel. Most of you guys do
+12:23 --> 12:28
+
+this automatically because you just spam your ad account and spam your Shopify, but for the most part,
+12:28 --> 12:31
+
+make sure you double check your funnel. Now, the other thing that you should be doing is conducting
+12:31 --> 12:37
+
+data analysis on ads that are getting spend and processing learnings and completing feedback loops to
+12:37 --> 12:43
+
+understand, okay, meta is liking this angle or meta is liking this avatar or meta is liking this style of
+12:43 --> 12:48
+
+creative. What can I learn from it? How can I make better ads and make sure that you complete those
+12:48 --> 12:53
+
+feedback loops? So you're not wasting your time when you go to create new DCTs, because again,
+12:53 --> 12:57
+
+you need to learn from what is happening in the account. But from there, you can also conduct deep
+12:57 --> 13:02
+
+research for new avatars and new mechanisms. And this is something that I really want to double click
+13:02 --> 13:07
+
+into because I think some of you guys start to panic when meta is tanking and you're constantly
+13:07 --> 13:12
+
+looking in the ad account for answers. But the truth is the reason why your ad account is taking
+13:12 --> 13:18
+
+is because what's actually inside of it. And this is where it's so confusing because you see that the
+13:18 --> 13:22
+
+inside of the ad account is tanking. And so you want to try to fix the inside of the ad account,
+13:22 --> 13:26
+
+AKA you want to fix the campaigns and the structure and all that kind of stuff. But what is actually
+13:26 --> 13:32
+
+going to fix the inside of your ad account is everything outside. And so if you are seeing that
+13:32 --> 13:36
+
+performance is going down and that every time you scale, you get hit and punched in the face,
+13:36 --> 13:42
+
+well, it's probably time for you to spend more time outside of the ad account, focusing on deep
+13:42 --> 13:47
+
+research, finding new mechanisms and new ways to position your product, finding new avatars and
+13:47 --> 13:53
+
+people with specific pain points that you can go after and finding new creatives and studying existing
+13:53 --> 13:58
+
+creatives or even looking at creatives. And this is what I love so much about Evolve because the first
+13:58 --> 14:03
+
+thing that we show people when they join Evolve is a winning ads document of ads that have spent
+14:03 --> 14:09
+
+millions of dollars. And so they right away are able to adjust their lens of what a good ad looks like
+14:09 --> 14:14
+
+so they can go and create them. So if you're struggling in your ad account, you need to understand
+14:14 --> 14:19
+
+what a great ad is. And then from there, you need to put in the work again, outside of the ad account
+14:19 --> 14:24
+
+to actually get the inside of the ad account to start working better. Wanted to go full screen just to
+14:24 --> 14:27
+
+make sure I emphasize that. And then from there, the final thing that you can do, and this is something
+14:27 --> 14:32
+
+that we again started doing recently, and it's so, so important for you to understand is to start
+14:32 --> 14:37
+
+offer testing. Okay. If you are a brand that has been plateaued for a few months and you haven't been
+14:37 --> 14:41
+
+able to scale, or maybe you're scaling back down, or even then you're at your minimum daily budget,
+14:41 --> 14:46
+
+you should likely start testing some new offers, right? The market is going to get sophisticated.
+14:46 --> 14:52
+
+The offer that you ran in January is probably not as powerful as it is now in June. And on top of
+14:52 --> 14:58
+
+that, desires are shifting. Desires are changing. Unless you live in the Arctic, it's also summer right now.
+14:58 --> 15:02
+
+So again, when I say desires are shifting and changing, people have different buying habits.
+15:02 --> 15:07
+
+People are outside more, people are traveling more. You need to figure out how you can create offers that
+15:07 --> 15:11
+
+are going to appeal to those specific types of people. And you also need to understand how to make
+15:11 --> 15:17
+
+offers that can scale through specific seasons and specific periods where everything might not be in
+15:17 --> 15:23
+
+your favor. Okay. And so my favorite way to do offer testing is again, to do it inside of your one
+15:23 --> 15:29
+
+campaign and test brand new ads with a brand new offer in that campaign to see if it gets spent.
+15:29 --> 15:34
+
+Now, if you are a brand that is a little bit more scale, maybe you're spending 10 to 15 K per day,
+15:34 --> 15:39
+
+you likely have enough data to go and split test it formally on your store. But with that said,
+15:39 --> 15:44
+
+I still love just creating new offers, focusing on the avatar, which again, why deep research is so
+15:44 --> 15:49
+
+important and coming up with different pricing strategies, different bundles, and all of that
+15:49 --> 15:53
+
+good stuff, actually be able to test it inside of your ad account and see if that can give you
+15:53 --> 15:58
+
+the lightning bolt that you need to get you out of your minimum daily spend or to get you off of this
+15:58 --> 16:05
+
+plateau or decreased budget protocol that you are in. So that is the entire scaling SOP up to date with
+16:05 --> 16:11
+
+exactly what we do. Now, if you hung in there to the end, you're going to get the sauce over here of
+16:11 --> 16:17
+
+something that we've recently just put together. That is our levels of scaling. Okay. And so level
+16:17 --> 16:23
+
+one of scaling is zero to 50 K per day. Now I know this sounds ridiculous and this sounds super weird.
+16:23 --> 16:29
+
+Like how can my scaling setup be the same at $0 to 50 K? Well, it's because that's where meta is
+16:29 --> 16:35
+
+pushing everything and there's proof of it. So again, if you are a brand that is spending a hundred dollars
+16:35 --> 16:40
+
+per day, this is what your ad account should look like. And again, you should apply scaling protocol to this
+16:40 --> 16:46
+
+campaign. As you can see here, $360 a day budget. If we are hitting KPI, we are going to scale. It's very,
+16:46 --> 16:51
+
+very simple. Okay. So you just follow everything that we went through for that one campaign. Now, for those of you
+16:51 --> 16:56
+
+that are running, well, why 50 K per day, right? How come this one campaign is spending 360? And as I'm about to show
+16:56 --> 17:06
+
+you, here's an actual screenshot of a brand spending $50,000 on a single campaign. Okay. How is that
+17:06 --> 17:11
+
+possible? It's because it's all about the things that are outside of your ad account. Okay. So if you are
+17:11 --> 17:16
+
+from the belief that you need all of this different ad account strategy, you need this campaign and that
+17:16 --> 17:20
+
+campaign, you need to launch new CBOs with every single ad that you test, whatever dumb thing you guys
+17:20 --> 17:26
+
+think is actually going to get you to scale further, you don't need to do that. Okay. This is an ad account that
+17:26 --> 17:33
+
+was spending 50 K per day at a two X ROAS. Okay. So it is very, very, very possible. And we've actually seen ad
+17:33 --> 17:37
+
+accounts further than this. I just don't have permission to share them. Unfortunately, with how much things have
+17:37 --> 17:42
+
+grown over this year, which I am very grateful for, I can't share a lot of these things anymore with you guys, but I'm
+17:42 --> 17:47
+
+doing my best to show you as much as I can. And so just know this is very, very possible. Okay, you can
+17:47 --> 17:52
+
+literally scale this to 50 K plus a day with one campaign. Now, again, if you haven't clicked off yet, and you want to
+17:52 --> 18:00
+
+see level two, well, that is now going to get revealed and it is actually CBOs plus raw content. Okay, so this is level
+18:00 --> 18:07
+
+two scaling. So if you are spending three to 10 K per day, you can start to introduce some more campaigns. Now, the reason
+18:07 --> 18:13
+
+why I recommend just one campaign for people that are spending less than three K per day, is because you just don't need it.
+18:13 --> 18:17
+
+You just need to lock in on your creatives, you know, lock in on your landing pages, and whether you're running
+18:17 --> 18:23
+
+a CBO or an ASC, I literally don't care, you need to focus on getting up to three K per day and spend. And in
+18:23 --> 18:29
+
+one campaign, you can definitely do it. Okay, so that is level one. But now jumping into level two, we're
+18:29 --> 18:34
+
+introducing what is called a raw content campaign. Now, what is raw content, it's just the word that we've
+18:34 --> 18:39
+
+came up with for low intent testing campaigns. And this is because as a brand spending three to 10 K per
+18:39 --> 18:44
+
+day, you likely have potentially some UGC coming in, or maybe you're doing some TikTok shop, and you're likely
+18:44 --> 18:49
+
+getting more content because you've realized content is important. So at this stage, what we actually do is
+18:49 --> 18:55
+
+we introduce a raw content campaign. But as you can see right here, the main spending campaign is still
+18:55 --> 19:00
+
+our one campaign. All right, our raw content campaign is barely spending $200 a day. And this testing
+19:00 --> 19:06
+
+campaign is just something that we're doing for purposes of ABO versus CBO, which is going to be an insane video.

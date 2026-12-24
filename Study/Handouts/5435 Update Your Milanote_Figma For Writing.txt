@@ -1,0 +1,49 @@
+Update Your Milanote_Figma For Writing
+
+Remember, how your copy looks is CRUCIAL:
+Sign Up For CreativeOS
+Milanote Video Template
+Milanote Static Template
+Step By Step Instructions For Milanote
+
+Image 1 · Text recognition
+Allow others to create a copy of your template (but not edit the
+original)
+5. They can click the link to view the template
+6. They can click Save to Home in the top left to copy the template for editing (as
+seen below)
+Home
+t. Save to Home
+WIP: Documentation
+Note
+Link
+v=
+To-do
+Line
+
+Image 2 · Text recognition
+Clicking on this button will save a shortcut to the board into the Unsorted Notes section
+on their home board (as below).
+Unsorted
+Close
+WIP: Documentation
+O cards
+Now, they can right-click on this tile and select Duplicate the board it links to. This will
+create a new, standalone version of the board, which will look just like the shortcut
+(minus the arrow in the lower-left corner).
+(2)
+503
+Unsorted
+Close
+WIP: Documentation
+Cut
+Copy
+Duplicate this shortcut
+Duplicate the board it links to
+Delete
+Rename
+Create a shortcut to this board
+Delete
+Return
+
+External links have been removed from this handout.

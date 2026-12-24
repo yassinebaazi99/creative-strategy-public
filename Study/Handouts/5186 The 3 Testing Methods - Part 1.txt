@@ -1,0 +1,754 @@
+The 3 Testing Methods - Part 1
+
+4.The 3 Testing Methods - Part 1 - Evolve Start Here Evolve.docx
+
+00:00 --> 00:03
+
+All right guys, so in this video, we're going to be talking about the three different types
+00:03 --> 00:08
+
+of testing methods that you can use to test all of the angles that ideally you have now found.
+00:08 --> 00:11
+
+This is take two. I'm going to try to keep this one a little bit more straight to the point. The
+00:11 --> 00:14
+
+last one I got a little bit carried away. We should be able to get through all this relatively
+00:14 --> 00:20
+
+quick. So here we are. Here are the three testing methods that I recommend for you guys to follow.
+00:21 --> 00:26
+
+Now, the biggest thing to just note before we get into this is that when it comes to how you test
+00:26 --> 00:30
+
+the angles and actually turning the information and the angles that you found from the avatar
+00:30 --> 00:38
+
+training into ads is just knowing that no matter what, you are now aware of the angle and you are
+00:38 --> 00:45
+
+aware of where the angle came from, right? The person that you found and that you built essentially
+00:45 --> 00:52
+
+gave you the angle. And so when you know a specific angle is working, you know that it's because of,
+00:52 --> 00:55
+
+you know, it's likely to do with the person that you're targeting. All right. And so
+00:55 --> 01:00
+
+no matter what, as you go through this training, this is the biggest thing right here. Okay. You
+01:00 --> 01:07
+
+are now aware, right? Being aware of this stuff is 99% of the battle. Most people don't, are not aware
+01:07 --> 01:12
+
+of the angles that they come up with. And you're going to see that in the video below this, that goes
+01:12 --> 01:15
+
+to the example. Like even the beginning, we weren't really aware. We just knew like, Hey, we needed to
+01:15 --> 01:20
+
+go deeper. But for the sake of this, I just want you to understand that even if you're like, I don't
+01:20 --> 01:25
+
+know which testing method to choose, it doesn't matter. If you have like this analysis paralysis after
+01:25 --> 01:28
+
+going through this, we're like, I don't know if I should do this method or that, but it doesn't
+01:28 --> 01:32
+
+matter. Just like, just pick one and go and be aware of it. Okay. With that said, I feel like
+01:32 --> 01:37
+
+I've broken this down pretty simply for you guys to be able to understand what is going on. And so
+01:37 --> 01:42
+
+we're going to go through that. Okay. So at the end of the day, the point of doing the avatar work
+01:42 --> 01:46
+
+that we just did is so that you have angles that are actually relatable for your concepts. But the
+01:46 --> 01:50
+
+question is, and I've seen a lot of people asking this, how do you actually go about testing all of
+01:50 --> 01:54
+
+these angles that we have in an organized way? Because a lot of you guys have built all these
+01:54 --> 01:57
+
+different sub avatars, and then you have all these different angles and you're like, Spencer, what do
+01:57 --> 02:03
+
+right? And so that's why I want to discuss the two types of ways that you can test angles or really
+02:03 --> 02:07
+
+in general test ads. If you ask me, there are so many different ways to do it, but this is just the
+02:07 --> 02:14
+
+most simplified way that, you know, I have been able to develop based on looking at the winning ads
+02:14 --> 02:20
+
+that we have made for brands, and then saying, hey, what did we do here? Okay. And so the first method that you
+02:20 --> 02:24
+
+can use is what's called the marksman method. Okay. And this is basically where you test a lot of things
+02:24 --> 02:30
+
+at once to see what sticks, but you do it in a controlled environment. And now the reason why it's called
+02:30 --> 02:37
+
+the marksman, the marksman method is that for some reason, I don't know why I don't know why I says
+02:37 --> 02:42
+
+someone, but for some reason, I refer to advertising strategies using gun analogies. Okay. Anybody who's played
+02:42 --> 02:47
+
+Call of Duty, this is going to really land. But most of you are probably aware of the two most common gun
+02:47 --> 02:52
+
+analogies, which are shotgun and sniper. Okay. And we're going to get into those because those are
+02:52 --> 02:57
+
+the other two testing methods that you can use. But the marksman method is basically the middle ground
+02:57 --> 03:03
+
+of them both. Okay. And so with this method, you're not as honed in as a sniper, but you're also not as
+03:03 --> 03:08
+
+careless as a shotgunner. You are the best of both. And now, so I want you guys to understand,
+03:08 --> 03:15
+
+like in real life, um, most like rifles that they're in three round bursts. So when you shoot
+03:15 --> 03:20
+
+it, it's like, and then you pull a trigger again, it was like, and I love that as it's sorry for my
+03:20 --> 03:25
+
+gun sounds, but I love that for our example specifically, because what do we do? We follow
+03:25 --> 03:30
+
+a three, two, two strategy, which means that when we pull the trigger on an angle, what do we get?
+03:30 --> 03:35
+
+We get three bursts. We get three variations of it. Okay. And so in the marksman's method,
+03:35 --> 03:42
+
+basically, I know we're getting crazy into analogies here. You're, you're just shooting out in one go
+03:42 --> 03:46
+
+three different angles. So it's like, boom, boom, boom, boom. You get to test three different angles
+03:46 --> 03:53
+
+with this method. Okay. And so that's why the pros of the marksman method is that it is much more fluid.
+03:54 --> 03:59
+
+Okay. Means you can kind of like, you can do this, this angle here, this angle there, and this angle
+03:59 --> 04:04
+
+over there. Okay. It's less like we have to stay in the lines of this angle specifically for this
+04:04 --> 04:11
+
+concept. And it's much more just like, Hey, let me make the best ad I can for this angle. Okay. Or
+04:11 --> 04:16
+
+write the best headline or the best hook that I can for this angle. And then you essentially do the
+04:16 --> 04:22
+
+same thing for the other two variations. Okay. Now the whole goal. And, and, and so you guys can
+04:22 --> 04:27
+
+understand this. If we go into this example here, okay, this is what you guys are going to see in
+04:27 --> 04:31
+
+the next video is that here we have something called a superlative concept, which is just like
+04:31 --> 04:35
+
+a broader concept. At the end of the day, we were testing different angles. Okay. So we were testing
+04:35 --> 04:41
+
+three different angles in this concept. One was staying the steel, one was easy to clean, and one
+04:41 --> 04:46
+
+is doctor designed. Okay. And so what I mean by that is in the variation. So in the three variations,
+04:46 --> 04:50
+
+rather than doing three ways of saying this thing of just saying, staying the steel,
+04:51 --> 04:55
+
+we just did one variation for staying the steel, one variation for easiest to clean,
+04:55 --> 05:01
+
+and one variation for doctor designed. That is the marksman method. Okay. And so again,
+05:01 --> 05:06
+
+the whole goal of this method, again, you're going to see this in the video down below,
+05:06 --> 05:13
+
+because I've already filmed it is to learn which direction you should go in faster when you don't
+05:13 --> 05:19
+
+have significant data, or I'll add an extra one here. If you are plateaued. Okay. So direction,
+05:19 --> 05:25
+
+just to define this, because this is a new term is identifying the specific angle that you should
+05:25 --> 05:31
+
+be going deeper on aka doing more research and iterating on to create more scalable ads. And again,
+05:31 --> 05:38
+
+there's going to be examples coming down below. Okay. The cons of the marksman method is you aren't
+05:38 --> 05:43
+
+always able to test things all the way through is what I'll say. I say the best way possible, but you're
+05:43 --> 05:47
+
+not able to test things all the way through. And it can be hard to confidently say like, Oh, yeah,
+05:47 --> 05:54
+
+this angle is not going to work. Okay. Now that's hard regardless. But the truth is, is that you are just
+05:54 --> 06:00
+
+not able to go as deep into a specific ad angle, I should say, just to correct myself here,
+06:00 --> 06:08
+
+with the marksman's method to fully validate and test it. Okay. But the trade off is you can test more at
+06:08 --> 06:15
+
+once in order to find a direction that you can go deeper on. And so what your goal is with the
+06:15 --> 06:21
+
+marksman's method is to essentially find three angles that are kind of going after even if you have one
+06:21 --> 06:27
+
+sub avatar, and there's three angles that you want to test for that sub avatar. Or maybe you just group
+06:27 --> 06:33
+
+three sub avatars, and you have an angle for each one that you want to test. Again, when we go back to
+06:33 --> 06:37
+
+this concept, which is superlative concept, it doesn't have to be superlatives. Okay, so I'm not
+06:37 --> 06:42
+
+saying test world's best angle here, world's best angle there, world's best angle over there. What I'm
+06:42 --> 06:48
+
+saying is, is like, just try to find three angles that you can group under one concept, and then test
+06:48 --> 06:54
+
+them in the variation. So again, the goal of this is to test more angles at once. And you're only
+06:54 --> 06:59
+
+going to do one variation for that angle. And so that is the only downside, like I mentioned,
+06:59 --> 07:04
+
+the only con here is that you're not testing, you know, that angle to its fullest extent. But you are
+07:04 --> 07:09
+
+just going to be able to get some kind of direction. And again, with the newest Andromeda updates and the
+07:09 --> 07:13
+
+way that everything is moving with AI content, how much people are spamming, all these tiny little
+07:13 --> 07:19
+
+iterations to stuff like that, I'd rather see you do this, instead of, you know, for example, testing,
+07:19 --> 07:24
+
+you know, the sniper approach, which we're about to get into on every single ad. Okay, so I'm going to
+07:24 --> 07:29
+
+show you how the marksman and sniper method work together. But just to move on to the next one here,
+07:29 --> 07:33
+
+the next one is the sniper method. Okay, so this is when you test within a strict environment to get
+07:33 --> 07:39
+
+closer to significant learnings as fast as possible. Okay, so now, unlike the marksman method above,
+07:40 --> 07:44
+
+where you are essentially testing multiple angles at once, the sniper method is all about testing
+07:45 --> 07:50
+
+different executions, or different styles or different headlines, different hooks of a specific
+07:50 --> 07:55
+
+angle. Okay, and we're going to show more examples of this as well. But essentially, once you find an
+07:55 --> 08:01
+
+angle that you know, is working, you then leverage the sniper method to go all in on that angle,
+08:01 --> 08:10
+
+in order to create the best ads, okay, best ads or best ad possible. Okay. Now, the pros of the sniper
+08:10 --> 08:15
+
+method is you will have a clearer understanding of what works, you will be more organized,
+08:15 --> 08:19
+
+and you will learn what works faster. Okay, not on top of that, you're also just going to have more
+08:19 --> 08:25
+
+confidence that you have validated specific angles. And what I mean by that is like, you're going to
+08:25 --> 08:29
+
+basically have an angle. And instead of just testing one variation, I mean, like, oh, yeah,
+08:29 --> 08:34
+
+that angle doesn't work, you will likely test three very you're not likely you will test three variations
+08:34 --> 08:41
+
+of that specific angle. Okay, and so you're just going to be able to eliminate this idea of something
+08:41 --> 08:45
+
+that is called the execution problem, which is also coming down below. So you will be able to learn not
+08:45 --> 08:51
+
+in this doc, but in another module about what why execution is the biggest factor. But the end of
+08:51 --> 08:58
+
+the day, the sniper method really crushes if you ask us, once you gain direction from the marksman's
+08:58 --> 09:04
+
+method, and again, direction is when you identify what angle meta is liking, okay, once meta tells you by
+09:04 --> 09:10
+
+what essentially the what angle is working well, and apologies for the different ways that I spell
+09:10 --> 09:16
+
+marksman, you can then get the most out of that angle with the sniper method. Okay, so the cons of
+09:16 --> 09:21
+
+this is it's much, much less fluid, okay, it can restrict creativity at times and can hold you back
+09:21 --> 09:25
+
+from just trying to make the best ads that you can. But most people are unable to stay this focus on
+09:25 --> 09:31
+
+one specific direction, and can honestly, at times put you into iteration overload, where you're just
+09:31 --> 09:36
+
+constantly iterating on the same angle, over and over and over again. And you just honestly don't
+09:36 --> 09:40
+
+really, you know, you don't get you don't get out of it. And you're stuck in this funk. Okay. But
+09:40 --> 09:46
+
+overall, you're able to go much deeper on a specific ad concept to fully validate and test it. But you
+09:46 --> 09:51
+
+can lack the ability to break to find breakthroughs on other angles because of how specific you are being
+09:51 --> 09:56
+
+and only limiting yourself to testing one angle. And again, this is also a slower approach. Think about a
+09:56 --> 10:01
+
+sniper, right? A sniper doesn't shoot three bullets at once, you shoot one bullet, boom, you got to go,
+10:01 --> 10:05
+
+you got to reload, right? Boom, you do it again. Right. And so you got to think about that. If I'm
+10:05 --> 10:08
+
+using the marksman method where I'm like, three angles here, three angles there, three angles there,
+10:08 --> 10:13
+
+like I'm just testing a lot more at once and doing it faster. Whereas this is much slower. Okay,
+10:13 --> 10:18
+
+this is much more accurate, but it's going to be a lot slower. Now, if it wasn't obvious,
+10:18 --> 10:23
+
+here are the two ways that we leverage these testing strategies at the agency. And just to show you an
+10:23 --> 10:26
+
+example of the, of the sniper method for the sake of this, let me go ahead and pull that up. All right.
+10:26 --> 10:32
+
+So again, just to emphasize this one more time, the marksman method is again, here, you can see we
+10:32 --> 10:36
+
+are taking three big swings, right? Different angle, angle one, angle two, angle three, we're testing
+10:36 --> 10:42
+
+multiple angles, the sniper approach, and this is just a smaller secondary swing. And you're gonna have
+10:42 --> 10:46
+
+to watch the next video down below to see how we took this even further is where again, now all of these
+10:46 --> 10:52
+
+ads are all focused on one angle, right? It's all focused on this stainless steel angle. And so we're
+10:52 --> 10:56
+
+testing different things here. That is a sniper approach. Okay, we're doing different executions
+10:56 --> 11:02
+
+of this angle. Okay, so hopefully that makes sense. But if it wasn't obvious, again, here are the two
+11:02 --> 11:06
+
+testing strategies that we leverage, or here's how we leverage these two testing strategies. The
+11:06 --> 11:12
+
+marksman method is used first to find direction of what angles can be winners. Okay, the sniper method
+11:12 --> 11:18
+
+is then used second to go deeper and find winners once a direction has been found or identified. And then
+11:18 --> 11:23
+
+the marksman method is used again, when performance plateaus on an angle, and we feel like we've
+11:23 --> 11:27
+
+sniped our hearts out. But you know, we've just we've got to try to find a new angle that we can go
+11:27 --> 11:31
+
+deeper on. Okay, so just know that when you have one angle, you're taking more of a sniper approach.
+11:32 --> 11:36
+
+Okay, same angle, different ways to show it. When you have multiple angles, you're taking more of a
+11:36 --> 11:40
+
+marksman approach, different angles, and usually only one way to show it or say. Now, the number one
+11:40 --> 11:47
+
+takeaway before we get into the third and final method is that regardless of this approach, just please make the best
+11:47 --> 11:51
+
+ads that you can because at the end of the day, you're making an ad for a customer, what we're talking about here is all
+11:51 --> 11:56
+
+strategy and philosophy, but the customer doesn't care about this. Okay, the customer just cares about seeing a good
+11:56 --> 12:03
+
+ad. Okay, so if you just focus on making the best ads that you can, then when you're processing feedback loops and
+12:03 --> 12:07
+
+completing learnings, and again, you're going to be aware, right, that was the number one thing that we said above, you
+12:07 --> 12:13
+
+no matter what, you are now aware of like what you need to look for. Okay, when you're processing your feedback loops and
+12:13 --> 12:18
+
+doing learnings, you're going to find and figure out what avatar is essentially working. Okay, and just so you guys know,
+12:18 --> 12:26
+
+nowadays, it's nearly impossible to do perfect single variable testing as a result of meta's updates. Okay, and the teeny tiny
+12:26 --> 12:31
+
+swings that you guys take at times are just not significant enough for meta to actually care or actually see them as
+12:31 --> 12:37
+
+different than the one ad that you put in. So if the marksman method and sniper method for some reason is still not making sense,
+12:37 --> 12:45
+
+the easiest way that I can put it is we test a lot of new angles early on. Okay, and then when we find angles that pick
+12:45 --> 12:53
+
+up traction, aka get spend, we go more into that single angle that appear, you know, is catching people's attention. Okay,
+12:54 --> 13:01
+
+so step one, test multiple angles to find something that gets sales or can be a bit of a winner. Step two is make a hypothesis on
+13:01 --> 13:07
+
+why that thing is winning and why the customer cares. Okay, we're going to get more into that as well. And then step three is
+13:07 --> 13:12
+
+test those guesses. If you don't know what hypothesis means, I talk about that later, test those guesses to
+13:12 --> 13:17
+
+narrow down why something is winning to optimize it even more. Okay, the first step is the hardest step. And
+13:17 --> 13:21
+
+we're going to talk about that more in the next video, as I mentioned. But once you do that, steps two and
+13:21 --> 13:26
+
+three become the easy part. And at the end of the day, this is where when you see guys scale from like
+13:26 --> 13:34
+
+5k a day to like 80k a day in like a month and a half, it's because of this, they crack the code on why
+13:34 --> 13:38
+
+their ad is working. And then they just keep making the ads better and better and better because now
+13:38 --> 13:42
+
+they're not worrying about the angle, they know the angle works. Now they're just trying to communicate
+13:42 --> 13:48
+
+the angle even better. And that's when marketing becomes a lot of fun. Okay. And so at the end of
+13:48 --> 13:52
+
+the day, when you're doing learnings, just as a final little note here, and I know I'm kind of skipping
+13:52 --> 13:58
+
+over some of this text, but most people, when they do learnings on their ads, they're like, Oh, video ads.
+13:58 --> 14:02
+
+This is the reason why this ad is working is because it's a video. Or the reason why this ad is working
+14:02 --> 14:07
+
+is because it has a good hook rate. Or we should reuse this clip. Or we should test the UGC version.
+14:07 --> 14:12
+
+These are the learnings that people make. But when you process learnings, as a result of going through
+14:12 --> 14:19
+
+this training, you're going to be able to identify who the sub avatar is, what the angle is. And then
+14:19 --> 14:23
+
+you're also going to be like, Oh, I should go do more research on that. So I can write new ads for this
+14:23 --> 14:30
+
+specific person. Okay. And you, as a result of this are going to be focused on the customer rather than
+14:30 --> 14:36
+
+structural components. This stuff doesn't matter that much guys. Okay. It's so much more about the
+14:36 --> 14:42
+
+customer. What the customer needs to hear will influence the structural components. And so instead
+14:42 --> 14:46
+
+of you saying, Oh, this is a video. That's why it's working. You might be like, Oh, I think it's
+14:46 --> 14:51
+
+because we drive curiosity in the hook. Or I think it's because we're educating the person about this
+14:51 --> 14:57
+
+specific thing. Or you might say, you know, I feel like in this clip specifically, we're, we're, we're
+14:57 --> 15:02
+
+basically grabbing their attention because we're showing them the outcome that they want. Right.
+15:02 --> 15:06
+
+And so it's like, you're trying to think from the perspective of like, why does someone care to
+15:06 --> 15:10
+
+watch this? Or why is this getting someone's attention? Or you might take the learning of like,
+15:10 --> 15:15
+
+wow, we've really positioned ourselves as an authority in this video. We should probably do more of that.
+15:15 --> 15:20
+
+Okay. The faster you figure out why something is not winning, the faster you can scale,
+15:20 --> 15:25
+
+the faster you figure out why something is winning again, the faster you can scale. Now the final,
+15:25 --> 15:28
+
+and the reason why I added that context first is because those two methods is what you should be
+15:28 --> 15:32
+
+following. Okay. But the final method down here is the shotgun method. And you see, we got granny
+15:32 --> 15:37
+
+with a shotgun. And this is where we just touched, we just test a bunch of random things at once and
+15:37 --> 15:41
+
+see what sticks. Okay. Now the shotgun method is when you basically just launch a bunch of ads and
+15:41 --> 15:45
+
+hope something hits. And that's what most, most of you guys are doing. But just even then, if you're
+15:45 --> 15:49
+
+kind of confused, and again, you're doing this analysis paralysis, like, Oh, should I do marksman here?
+15:49 --> 15:53
+
+Should I do sniper here? Just know if you want to follow what we do, we do marksman's first,
+15:53 --> 15:57
+
+and then we go into sniper whenever we get a direction. That's what we do. But if you're still
+15:57 --> 16:03
+
+confused by that, then go ahead, just just chat it up, just shotgun a bunch of shit into your ad
+16:03 --> 16:08
+
+account. And that's fine. But here's the thing, when something hits, you need to take everything that
+16:08 --> 16:13
+
+you've learned from this training and apply it and just do what we talked about above. Because this is
+16:13 --> 16:18
+
+actually where we do use the shotgun method. It's just not with our creative strategy team,
+16:18 --> 16:23
+
+the right way to do the shotgun method is through TikTok shop or our incense product seeding strategy
+16:23 --> 16:27
+
+that we use, which obviously, for those of you involved, you know about it, but you get a bunch
+16:27 --> 16:31
+
+of content coming in from a bunch of different creators, you don't really have time to go through
+16:31 --> 16:34
+
+and strategize every single one of those videos. I mean, some of you might, but like for us,
+16:34 --> 16:37
+
+it's just a different objective. When we're working with creators, we're like, just, hey,
+16:37 --> 16:41
+
+here's a bit of guidance, go ahead, just do whatever you want, just shotgun, right? And then when we get
+16:41 --> 16:46
+
+that content back, we just blast it in the ad account. And if something hits, guess what? Well,
+16:46 --> 16:51
+
+then we apply the marksman method or the sniper method to try to refine and create more winning ads.
+16:51 --> 16:56
+
+But we do that once we process learnings against the most important piece. And so this is actually
+16:56 --> 17:04
+
+something that we did recently to scale a brand of $40,000 a day and spend 40,000 guys. Okay. I,
+17:04 --> 17:09
+
+I actually did show this video, but I had to take it down because the client was not very happy about
+17:09 --> 17:13
+
+it. But I promise you that if you do set up a shotgun engine, and that doesn't mean like if
+17:13 --> 17:16
+
+you're doing less than a hundred K per month, you probably don't need to, you don't even need to
+17:16 --> 17:20
+
+think about that. But obviously if you're at more scale and you don't have a shotgun engine or a
+17:20 --> 17:26
+
+shotgun strategy in your business, it could probably help because you're just getting a bunch of random
+17:26 --> 17:29
+
+things thrown in your account. And then when something sticks, you can apply this training,
+17:29 --> 17:34
+
+apply your knowledge to understand why it's working. Okay. Now the number one mistake I see brands
+17:34 --> 17:38
+
+make, and this is where if you do have a team with you, like the wrong way to do creative strategy,
+17:38 --> 17:44
+
+if you ask me is the shotgun strategy. Okay. Like do not use shotguns in 2025 when it comes to
+17:44 --> 17:48
+
+creative strategy. Don't just blast dozens of iterations or dozens of videos with teeny tiny
+17:48 --> 17:53
+
+little hook changes and just hope and pray that something hits because at the end of the day,
+17:53 --> 17:58
+
+you are going to get crushed not only by meta's algorithm because they're just not going to care
+17:58 --> 18:02
+
+about all those other little iterations. So you're just like doing a bunch of extra work for no reason.
+18:02 --> 18:06
+
+But on top of that, you're competing against people that actually understand what they're doing and are
+18:06 --> 18:12
+
+actually applying a marksman method or a sniper method on their ads. And they are calculated with
+18:12 --> 18:16
+
+the ads that they make. And if you're just chatting it up, hoping something sticks, the odds of that
+18:16 --> 18:21
+
+working for you, if that's your only and main objective are not very high. Okay. And a lot of
+18:21 --> 18:25
+
+people, this is for those of you that think volume is the only answer. Yes. Volume is great,
+18:25 --> 18:32
+
+but this kind of volume where you're just doing a bunch of random shit is stupid. Okay. And it's not
+18:32 --> 18:37
+
+the strategy that meta is really allowing or rewarding, especially with its new algorithm.
+18:37 --> 18:42
+
+And so the shotgun method, if you ask us should only be used in your content strategy with creators.
+18:42 --> 18:47
+
+And then if you're doing it, if you're applying this to your creative strategy, like it's just not smart.
+18:47 --> 18:51
+
+Okay. If you understand, if you want to know the right way to scale volume, it's with manpower.
+18:52 --> 18:58
+
+Okay. So the people that are making 20 ads a day usually have an in-house team, sometimes even two.
+18:58 --> 19:03
+
+And then they usually have an agency or two creative agencies that also make ads for them. Okay. So
+19:03 --> 19:08
+
+like that's a lot of manpower. And like, to give you guys context at our agency, we have a creative
+19:08 --> 19:12
+
+director. We have a creative strategist. We have two video editors and a graphic design, right? So we have
+19:12 --> 19:19
+
+five people. Those five people with, with very high intent can make 15 concepts a week. Okay.
+19:20 --> 19:26
+
+There's five days in a week, right? So that means we're making three per day, right? And so we're
+19:26 --> 19:34
+
+doing pretty decent volume. Now, three concepts per day is going to be nine ads, right? And so for those
+19:34 --> 19:38
+
+of you that are like, okay, well, how I don't have that big of a team, or maybe if you do have a big
+19:38 --> 19:42
+
+team that gives you a benchmark, but if you don't have a team like that, then all you should really be
+19:42 --> 19:47
+
+focused on doing is just making one concept a day. That's it. The last two people that are
+19:47 --> 19:50
+
+interviewed, and I'm going to go full screen for this because like, I'm being dead serious.
+19:50 --> 19:55
+
+Last two people that I interviewed who hit a hundred K per day and evolve tested one concept per day.
+19:56 --> 20:03
+
+That's five to seven concepts per week, which is 15 to seven times three is 21. They test 15 to 20 ads
+20:03 --> 20:08
+
+a week. That's it. You know? And it seems like a, like right now it might seem like a lot depending
+20:08 --> 20:11
+
+on your volume, or if you're doing more than that, well, now you've got your answer.
+20:12 --> 20:17
+
+You probably need to come back down and correct and go forward with intent because if you're just
+20:17 --> 20:21
+
+shotgunning, right? It's, it's, and guys just notice that like, it's about the concepts. It's more about
+20:21 --> 20:27
+
+concepts than it is about ads, right? Because if you think about it, one concept with the marksman
+20:27 --> 20:32
+
+strategy is like almost three concepts that you're testing. You see what I'm saying? Like, you see how
+20:32 --> 20:36
+
+much faster you can get data when you do that? And then how much faster you can scale when you find a
+20:36 --> 20:41
+
+direction, you understand, oh, this is the direction that's working. I should double down on that with the
+20:41 --> 20:45
+
+sniper method. And then you make concepts with a sniper method and you test different executions
+20:45 --> 20:49
+
+of it, different formats, different headlines, different ways of saying it, or maybe even going
+20:49 --> 20:54
+
+deeper down on the specific sub avatar to understand more about them. And then you start pumping those
+20:54 --> 21:00
+
+out and boom, it's like winner, winner, winner. And you just can't miss, right? That is how it's about
+21:00 --> 21:06
+
+intent. So hopefully that makes sense. Those are the three different types of testing methods that we use
+21:06 --> 21:10
+
+to test. And again, this is just based on what we do. There's no right or wrong way to do it,
+21:10 --> 21:15
+
+but hopefully this makes sense to you guys. And I cannot wait for you to apply this testing method
+21:15 --> 21:21
+
+to your strategy. And again, the video down below is going to go a lot deeper into about how to review
+21:21 --> 21:26
+
+this stuff and really just how this strategy works in an actual case study of it as well.

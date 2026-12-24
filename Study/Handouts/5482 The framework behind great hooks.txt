@@ -1,0 +1,324 @@
+The framework behind great hooks
+
+All right, now in this video, we're going to talk about the framework behind great hooks.
+Now, I want to talk about this before we actually get into the actual writing of hooks,
+because I think it's important for you guys to understand these frameworks.
+Now, I didn't put this into a fancy slide, just because we're kind of getting more into
+some of the tactical stuff here.
+But essentially, the hook is the number one job of the writer.
+If your ad is not working, it is 98%, probably 99% of the time due to your hook, okay?
+And the number one thing that I need you guys to understand, and I have this great example
+here to help it kind of hit home, is your hook has to be sticky, okay?
+And I'm going to give full credit to Adley here.
+You guys will see kind of her information, some of her stuff down below.
+Your hook has to create an itch, okay?
+And then you can't scratch that itch, okay?
+And what that does is that keeps the user engaged.
+I want to use the example of phishing, because it is going to be a great, like a very visual
+example for you guys.
+But when you're phishing, you don't just want the fish to bite on the hook and then fall
+off, right?
+Like, imagine you're fishing and you get the fish on the hook.
+You're like, oh, we got a fish on the hook, right?
+And then it's like, you do one reel and it's like, and then the fish falls off.
+And then you do it again, you get, oh, we got a bite.
+You do one reel and the fish falls off.
+It's like, it doesn't matter if you have the best hook in the world for getting the fish
+to grab on.
+If it can't keep them on, it's a terrible hook, okay?
+So I need you guys to understand that.
+Like, some of you guys are so obsessed, and I was too.
+It was the exact same way.
+I was so obsessed with high hook rates.
+But it does not matter if they don't keep watching, okay?
+And so again, you want the fish to stay on the hook so you can fully reel it in, right?
+The same idea applies to hooks on your ads, all right?
+You might have a great hook that gets a lot of bites, but you don't want bites.
+You want sales, right?
+And so if you can't reel it in, then who cares, right?
+So again, content creator goals.
+I want you guys to understand that for me to kind of develop this framework, or not even
+me develop it.
+This is actually fully credit to Adley.
+I'm just kind of sharing it with you guys.
+And I've kind of added my own examples and stuff like that and stolen one of hers.
+But essentially here, like when you study some of the people who are the best in the world
+at creating hooks, you start to pick things up, okay?
+And so you have to understand that content creators, like their content is not forced to audiences
+like we are forcing to audience with our ads, okay?
+We have an advantage as marketers because we are forcing our content onto people.
+Content creators don't have that luxury.
+They have to just compete in the freaking auction of just millions and millions of videos
+at this point every single day, right?
+And so you have to understand like their goal and their success metrics are insane, okay?
+So what they actually want is 90% retention for the first six seconds.
+So I want you guys to think how like one second, two second, three second, four seconds, five
+seconds, six, like six full seconds where 90% of people are watching.
+Like that is astronomically high compared to what most of you guys are able to actually get
+with your ads, okay?
+And so when I study from these people, I'm like, hey, you know what?
+If I could even just get 45% of people, that's going to like probably be a banging ad, okay?
+But we have to strive high, okay?
+And so my point with this is hook must haves are emotions, curiosity gaps, and high stakes.
+Now, not every single hook that works has to have all three of these.
+Again, there are obviously hooks that don't have all three, but a lot of great hooks do.
+They have emotion, they have curiosity gap, and they have high stakes, okay?
+And we're going to break some of this stuff down.
+Emotion not so much.
+You guys kind of know what that is.
+But curiosity gaps and high stakes, as you guys can probably see down below, we're going
+to get a lot into those in their own modules.
+But first example here, and this is one that I'm stealing from Adley because I love it so
+much.
+The hook is this 25-year-old knows exactly how I'm going to die just from this.
+Okay.
+Does that have emotion?
+Yeah.
+That kind of scares me.
+Like, okay, I have like this fear emotion.
+Like this guy knows I'm going to die, right?
+Curiosity gap.
+How does a 25-year-old know how I'm going to die?
+That's kind of, that's a huge gap that we have to bridge.
+And is dying high stakes?
+Yeah, it's pretty high stakes.
+Okay.
+And what this is, is this is an entertainment wrapper that funnels all the way down to a
+genetic testing kit.
+Okay.
+At the end of the day, they're selling a genetic testing kit.
+There's nothing that crazy or that unique about it.
+But this one tells you how you're going to die.
+That is how they have positioned it.
+You guys are going to, you guys are going to hear positioning over and over and over again
+because positioning is everything.
+All right.
+That's an insane example, but they essentially made themselves their own category of like,
+Hey, here's, you know, exactly how you're going to find out when you're going to die.
+Now, this is an actual video.
+This is not made up.
+Like this is an actual video that went super viral.
+I tried to find the example.
+I couldn't find it.
+But anyways, like this is a legitimate video.
+Okay.
+Full credit to Adley here.
+I fully stole this from her.
+It's actually in her thing as well, which you guys will find down below.
+But I want to share this because it's so powerful.
+Here's one that I stole from the authority one, right?
+This is how my nonverbal toddler found his voice.
+What kind of emotion does that create?
+That creates hope.
+Kind of creates a sympathy.
+Like, oh my goodness.
+Like, wow, this is, this is an incredible story.
+Like this is possible.
+Right?
+How did a nonverbal toddler find its voice?
+It's nonverbal.
+How, how did it find its voice?
+Right?
+And then high stakes.
+The, the kid was diagnosed, or at least that's what this is communicating as nonverbal.
+So it's like, that's pretty high stakes.
+Like this kid was essentially done for.
+Right?
+And then it found his voice.
+Right?
+Very high stakes, especially for parents that potentially think that their kid might be nonverbal.
+Right?
+And again, if this works for a nonverbal toddler, don't you think it's going to work for ones that aren't?
+Yeah.
+Right?
+All of these copywriting pencils, as you can see,
+they're starting to come together.
+Here's another amazing one that I love.
+I've had four cats in my life and I'm embarrassed to say, I just learned this.
+Now, does this have emotion?
+Yeah.
+It literally says embarrassed.
+Right?
+I'm embarrassed.
+Right?
+It's a, that's a motion that so many people can tap into curiosity.
+What did this authority just learn?
+Okay.
+This person has four cats and like, they just learned this.
+Like what, what did they learn?
+And then high stakes.
+Where's the high stakes here?
+Well, it's actually in the visual.
+Okay.
+This is literally a video of this guy.
+Like the hook starts with him throwing four cats into a boat.
+And it's like, whoa, whoa, whoa, whoa.
+Wait a second.
+What is this catch just like flying in the air in a lake?
+Like what is going on?
+Right?
+That is the high stakes.
+So high stakes aren't always in the text.
+It can also be in the visual, which is important.
+Why your editors need to understand this stuff as well.
+And for you, where it's like, you don't have to incorporate all of these things into your
+written hook.
+Some of it can be supported with the visual as well.
+Even though this cat being thrown in the boat has nothing to do with the fact that, you know,
+this guy saying I've had four cats in my life.
+I'm embarrassed to say, I just learned this.
+It just creates high stakes.
+It's like, whoa, what's going on?
+Like what's going to happen to this cat?
+Like, and then they're kind of like locked in.
+Now, this might be more of a bite hook where a lot of people stop to just watch this,
+like make sure the cat's okay.
+And then they don't care.
+And they scroll on.
+But again, there's high stakes here because like, what's going to happen to this cat?
+Right?
+Visual high stakes.
+Okay.
+Another great thing over here when it comes to like the framework behind great hooks is
+starting in the action.
+Don't overly explain what you're talking about.
+Just, just start it right in the action.
+And this applies even to yap sessions here.
+Now I'm going to show you guys a very extreme example of this.
+That is again, like a pretty large winning ad, but this ad is just titled choking incident.
+And this guy is literally like the first 12 seconds is choking.
+Like, is this not high stakes?
+Uh, yeah.
+Is there emotion in this?
+A hundred percent.
+Like you're freaking out right now.
+And then again, is there a curiosity gap?
+It's like, yeah.
+Like what is, what's going on?
+Like what's going to happen to this guy?
+Like this guy's literally choking.
+And then it goes, Hey, I'm Spencer.
+Great name.
+Uh, Spencer Kelly.
+I'm an emergency technician.
+Boom.
+Authority.
+Right.
+I get countless emergency calls and there's one type of call that still haunts me.
+It's the choking one.
+Right.
+And so again, they started right in the action and then they start to explain it.
+Right.
+So, you know, add these framework is you'll get,
+to the point eventually.
+Right.
+But even for yap sessions here, like here's another one of just like this authority, again,
+talking about pros and cons.
+He's not saying like, I'm going to pause it here.
+He's not saying here are, you know, here's our, here, I'm going to explain to you today
+what the pros and cons of this thing are.
+If you want to learn.
+It's like, no, he just, he just gets straight to it.
+He's like, drink alcohol.
+If you want to destroy your liver.
+Right.
+So boom, he goes straight to the point and he starts comparing these things one-to-one.
+Right.
+And so you have to think about that.
+Like that's right in the action.
+Even though he's just talking, there's no like actual action.
+There's no person actually joking, but he's getting straight to the point.
+He's starting it in the action and he's not overly explaining it.
+Okay.
+The next one down here is have zero backstory.
+I'm just going to scroll down so you can see all this has your backstory.
+So again, we are making videos that users were not planning on watching, right?
+They're scrolling through their feed.
+They're just trying to be entertained.
+They're not planning on watching.
+And they didn't specifically go on Netflix and be like, I want to learn about it's crazy
+as this is like, I don't, I wanted to learn about Epstein files.
+You don't like, you don't go watch that documentary on Netflix.
+Like you didn't personally choose to do that.
+You are being interrupted.
+Okay.
+And so you can't make them feel like they're missing something about you or that like, they
+don't like, they don't know.
+It's not like, if you know, you know, sort of thing, right?
+There has to be zero backstory.
+Everybody has to just be able to get it.
+Or at least the person that you're targeting has to be able to get it just by seeing it.
+Right.
+If they feel like they're missing something, they're like, wait, what, what is going on?
+Like, they're just going to scroll.
+Okay.
+Zero chaos.
+This is another one that is super important, right?
+A lot of you guys do this crazy editing.
+There's so many things to focus on.
+There's like this sensory overload.
+And at the end of the day, a confused brain will scroll again.
+You might get bites, but if, if the person was just confused and like, what is going on?
+They're just going to scroll.
+And the biggest, biggest, biggest, biggest thing here.
+And I love that Abby calls this out.
+And cause it applies so much to marketing is we want people to be curious, curious, not confused.
+I just made up my own word.
+We want them curious, not confused.
+Right.
+So when in doubt, dumb it down, right?
+Just try to simplify it down.
+And again, we want people to be curious, but we do not want them to be confused.
+Okay.
+And then another, just a good note from Adley.
+And again, you guys can check out Violish.
+It's full credit to them for this framework.
+And there's a lot of other things that I've taken from there to apply and share with you
+guys here.
+But I always try to give credit where credit is due.
+Adley is a killer.
+I've seen her speak, uh, at, on stages and stuff like that.
+I've, you know, I've gone through her programs multiple times and, you know, she is just a
+killer when it comes to just creating content and you can check out her profile and all that
+kind of stuff.
+I'll actually link it here.
+So you guys go check her out and just watch her videos too.
+It's she, she literally practices what she preaches.
+And I want to show you one video specifically that like really hit home for me.
+All right.
+Amazing.
+So here's Adley here again, 1.2 million followers.
+Like she practices what she preaches 62 million views, a hundred million views guys.
+Like, you know, she knows how to create curiosity gaps, but I want to share this video specifically.
+Cause when I first watched this video, I was like, I get it.
+So let's go ahead and play this video.
+Video using pregnancy test for.
+I got it.
+Do you have a hammer?
+So if I was going to make a video first, I would probably start doing something like this.
+Now I'm taking something that people associate with happiness and I'm destroying it in order
+to stop the scroll, grab attention, immediately spark an emotion and installing a curiosity gap to keep that emotion in the forefront of their minds.
+Next, I'll do something intentional, like setting this aside to anchor something that will make sense later as a retention tactic.
+Next, I'll take the blue pieces here and drop them in something useful to me, but doesn't add up yet to the viewer.
+I obviously don't have the materials or know how for this niche.
+So I found some videos online.
+I would show how I've molded these items into a gold setting and memorialized one of the most important moments in someone's life into a beautiful keepsake.
+Because if 99% of us are just mindlessly scrolling Instagram and you come across a girl trying to promote her small jewelry business, you're probably not going to care.
+I'm probably not going to care.
+But with this model, you see that way more of us are willing to watch this video and slowly be psychologically funneled into an emotional connection with this jewelry company that we never would have been open to learning about or discovering otherwise.
+So that's maybe one of the ways that I would market a small jewelry company on Etsy using the BillionView formula.
+So absolutely savage, right?
+When we think about that and we, you know, just to zoom out here and going to kind of scroll back up and wrap this up.
+When you think about that, it's like, oh, wow.
+Yeah, that is very clear.
+It's very obvious rather than, hey, I'm Sarah and I have this jewelry company.
+It's like they do something that, again, has emotion, has a curiosity gap, has high stakes, right?
+And they're able to funnel people through.
+And we're going to talk about that as well and the two different types of hooks that you can use.
+Because obviously that's a hook that applies to essentially everybody or at least people who, you know, care about pregnancy tests.
+But again, anybody can watch that hook, right?
+And so, again, that's the framework behind great hooks.
+Huge, huge shout out to Adley.
+I'm not even going to pretend that, like, this is all 100% me.
+She is an incredible content creator.
+And again, when you study some of the best content creators and what they do and the systems and the processes that they follow, it can be applied to ads and it can absolutely crush for you.

@@ -1,0 +1,10 @@
+Understanding Unaware ＋ Awareness Levels
+
+Prompts:
+Leveraging the information from the market awareness section of Eugene Schwartz's breakthrough advertising, please provide a headline to sell a YOUR PRODUCT + YOUR ANGLE for each level of awareness.
+Prompt For Mistake:
+It looks like you made a mistake: the unaware headline:
+INSERT UNAWARE HEADLINE
+That is not unaware, it is problem aware because you are mentioning the X problem which would indicate that this person is aware of the problem
+#1 - please provide 3-5 new headlines for the unaware stage
+#2 - please explain why you messed this up & make sure to note it moving forward so we do not confuse unaware and problem aware again

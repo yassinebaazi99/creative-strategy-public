@@ -1,0 +1,3 @@
+Figma - The Base
+
+A beginner walkthrough of Figma, and how to set up your workspace for designing static ads.

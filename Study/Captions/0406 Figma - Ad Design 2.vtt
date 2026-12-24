@@ -1,0 +1,556 @@
+WEBVTT
+
+00:00:00.000 --> 00:00:04.000
+Bust out the light because it&#x27;s getting kind of dark in here.
+
+00:00:04.000 --> 00:00:05.600
+Been yapping for too long guys.
+
+00:00:05.600 --> 00:00:11.760
+So the light is on so you can now see my beautiful hair that I need to go and cut.
+
+00:00:11.760 --> 00:00:12.960
+But all right.
+
+00:00:12.960 --> 00:00:18.960
+Now that you understand like the very basics of the basics of a static ad,
+
+00:00:18.960 --> 00:00:22.000
+you know how to create your own static ad frame.
+
+00:00:22.000 --> 00:00:26.800
+You know how to batch your ads and then you know how to actually follow a safe zone.
+
+00:00:26.800 --> 00:00:33.360
+Well, now we got to move to some more essential pieces so that you&#x27;re actually able to construct
+
+00:00:33.360 --> 00:00:36.240
+beautiful ads like these done by yours truly.
+
+00:00:37.600 --> 00:00:38.160
+No, just playing.
+
+00:00:38.160 --> 00:00:42.160
+But yeah, what I mean by this and I&#x27;m going to switch to Figma right now,
+
+00:00:42.160 --> 00:00:46.640
+you know how to create a frame like so and I show you how to batch ads.
+
+00:00:46.640 --> 00:00:50.400
+But I didn&#x27;t actually show you how to build ads like actual ads.
+
+00:00:50.400 --> 00:00:54.720
+So we are going to start again from the very top here.
+
+00:00:54.720 --> 00:00:57.680
+I&#x27;m just going to take a simple template move it here.
+
+00:00:58.240 --> 00:01:06.720
+I&#x27;m going to remove all this crap and we&#x27;re going to start working on the first ad right here.
+
+00:01:06.720 --> 00:01:11.280
+Your very first piece of ad created your template batch.
+
+00:01:11.280 --> 00:01:13.200
+You created your frame.
+
+00:01:13.760 --> 00:01:17.280
+Now you need to build inside of it for demonstration purposes.
+
+00:01:17.280 --> 00:01:21.200
+And what I would encourage you to do as well when you&#x27;re building your first ads is you can just
+
+00:01:21.200 --> 00:01:26.720
+toggle visibility of the safe zone here just to make it easier for you to understand how you&#x27;re
+
+00:01:26.720 --> 00:01:29.920
+going to build inside of the ads.
+
+00:01:29.920 --> 00:01:33.392
+Okay, the very first feature that I want to emphasize
+
+00:01:33.392 --> 00:01:36.800
+you already shown you in the first Figma walkthrough
+
+00:01:37.840 --> 00:01:39.120
+is fill types.
+
+00:01:39.120 --> 00:01:40.880
+We&#x27;ve got solid colors.
+
+00:01:40.880 --> 00:01:45.120
+We&#x27;ve got gradients and we&#x27;ve got images that you need to be concerned with.
+
+00:01:45.120 --> 00:01:53.200
+So I&#x27;m going to do this I will create this ad right here to be solid color fill.
+
+00:01:53.920 --> 00:01:57.200
+I&#x27;m going to do another variation where it&#x27;s going to be a gradient.
+
+00:01:57.200 --> 00:02:04.800
+You just toggle this and then you can pretty much customize gradients and make cool shit like this.
+
+00:02:05.360 --> 00:02:11.360
+And then number three you have image fill we&#x27;re going to do that.
+
+00:02:12.400 --> 00:02:18.160
+Those are like the most common fill types that you&#x27;re going to use for statics because when
+
+00:02:18.160 --> 00:02:23.280
+you&#x27;re doing like product renders for example as you saw there in my presentation you&#x27;re going
+
+00:02:23.280 --> 00:02:29.760
+to typically do either solid colors or you will do gradients like this.
+
+00:02:29.760 --> 00:02:34.480
+And then you can place products as P and G&#x27;s here inside of the frames which we will show you.
+
+00:02:35.440 --> 00:02:39.840
+Or third one is just a random picture that&#x27;s either going to generate with AI or you can
+
+00:02:39.840 --> 00:02:45.440
+source from the actual brand and you can just fill the image right here for demonstration.
+
+00:02:45.440 --> 00:02:48.160
+Again I&#x27;m going to leave this frame empty.
+
+00:02:49.840 --> 00:02:54.400
+And that is how you work with fill types how you work with images to show you what you can do
+
+00:02:54.400 --> 00:02:59.280
+with images and how you can work with them further is I&#x27;m just going to screenshot this
+
+00:03:00.560 --> 00:03:04.000
+and then use our reference tab here for that.
+
+00:03:04.000 --> 00:03:12.720
+So we&#x27;ve got this image that I just took all the blank fill here and this is different from
+
+00:03:12.720 --> 00:03:19.280
+the actual frame because right now we have a frame that we created that is filled with an image.
+
+00:03:19.280 --> 00:03:23.520
+The difference here is that this is an actual image element as you can see by the icon right
+
+00:03:23.520 --> 00:03:28.160
+here that&#x27;s an important thing as well. If you want to know what type of the element that you&#x27;re
+
+00:03:28.160 --> 00:03:32.880
+looking at is you can just look at their image their icons here we know that&#x27;s a frame we know
+
+00:03:32.880 --> 00:03:39.680
+that&#x27;s an image clearly these are groups and you can just also if you&#x27;re not sure just hover and
+
+00:03:39.680 --> 00:03:45.760
+you&#x27;ll see yourself but we&#x27;ve got images here and I have these AI features here some of which are
+
+00:03:45.760 --> 00:03:50.800
+AI features select area remove background edit with prompt that are pretty cool that
+
+00:03:51.440 --> 00:03:54.000
+are fortunately not available in the free plan.
+
+00:03:55.760 --> 00:04:02.480
+Actually yeah as you can see you get log you need to get here with the AI paywall but
+
+00:04:03.840 --> 00:04:09.280
+what you can do on the free plan as a beginner what you should learn how to do is first and foremost
+
+00:04:11.040 --> 00:04:20.560
+modifying the type the fill setting right here the default is you just fill a simple image like so
+
+00:04:20.560 --> 00:04:29.200
+so it&#x27;s now fully fill like native resolution if it&#x27;s for example this image is a
+
+00:04:30.480 --> 00:04:37.840
+it&#x27;s perfectly because it&#x27;s a screenshot it&#x27;s a perfect example but what happens if I do this
+
+00:04:39.520 --> 00:04:49.040
+it&#x27;s a perfect example of a fully filled image but what happens is if I take this and I just zoom
+
+00:04:49.040 --> 00:04:55.920
+out a bit like so and then add another color which by the way you can have multiple fills and then
+
+00:04:55.920 --> 00:05:04.000
+have them all overlay for each element as well as you can see but now if I copy this as a png
+
+00:05:04.000 --> 00:05:10.160
+so that I just show you here in a second so now as you can see we&#x27;ve got these images like so but
+
+00:05:10.160 --> 00:05:18.960
+now this image is cropped because I&#x27;ve basically selected it right here and then when you select
+
+00:05:18.960 --> 00:05:23.440
+crop you can actually take the image that is filling the frame and then move around like so
+
+00:05:23.440 --> 00:05:28.560
+then it&#x27;s going to do that and what happened here is I zoomed out and I added a color underneath as
+
+00:05:28.560 --> 00:05:38.640
+you can see but if I go back to fill it fills up the frame like so and there&#x27;s like a bunch of
+
+00:05:38.640 --> 00:05:45.120
+stuff for example if we were to select here to crop what happens now is as you saw you can do this
+
+00:05:45.120 --> 00:05:54.080
+you can do that you can also now extend the frame like this when you select crop you can extend it
+
+00:05:54.800 --> 00:06:03.680
+and then depending on like if you have the picture actually zoomed in through crop like so then you&#x27;re
+
+00:06:03.680 --> 00:06:10.800
+able to mess around so like typical crop features are not going to go into much deeper than that
+
+00:06:10.800 --> 00:06:19.200
+if you select let&#x27;s see fit sorry fit you can see that it wasn&#x27;t like the original the resolution
+
+00:06:19.200 --> 00:06:26.240
+of the image isn&#x27;t the original of this element so it fits what that means is it just reverts to
+
+00:06:26.240 --> 00:06:31.520
+to its native resolution depending on like the it doesn&#x27;t matter what the resolution of the actual
+
+00:06:31.520 --> 00:06:38.320
+element is you got fit you&#x27;ve got crop those will be the most common that you&#x27;re going to use tile
+
+00:06:38.320 --> 00:06:46.800
+it just creates like tiles of that same image on the element as you can see here it just compiles
+
+00:06:46.800 --> 00:06:52.800
+them into multiple tiles so now you have like hundreds of these small images all compiled into
+
+00:06:52.800 --> 00:07:02.080
+like a almost like a grid and you can optimize you can like select the size of this tile however
+
+00:07:03.200 --> 00:07:08.320
+typically you&#x27;re going to keep it at fill so that is what you can do when working with images
+
+00:07:08.320 --> 00:07:13.200
+helpful tip when you&#x27;re doing static ads you want to make sure that you select the image and make
+
+00:07:13.200 --> 00:07:19.680
+sure if you&#x27;re using the if you&#x27;re using the native resolution of the image you want to make sure that
+
+00:07:19.680 --> 00:07:27.120
+it&#x27;s filling and even if you are cropping say you want to zoom into this rectangle for specifically
+
+00:07:27.120 --> 00:07:32.800
+for the image you want to zoom in but you want to make sure that when you deselect everything is
+
+00:07:32.800 --> 00:07:38.400
+properly filling there are no empty spaces like so because a lot of times what we see throughout
+
+00:07:38.400 --> 00:07:45.760
+the bounty system is we&#x27;ll get submissions like this for example where it&#x27;s not properly filling
+
+00:07:45.760 --> 00:07:49.920
+and then when you export let&#x27;s look look at how that looks and i&#x27;m just gonna
+
+00:07:51.120 --> 00:07:55.600
+for this demonstration i&#x27;m going to switch this to black real quick and then you can see that
+
+00:07:55.600 --> 00:08:01.360
+there is a black line right there and that is visible in the export and that we don&#x27;t definitely
+
+00:08:01.360 --> 00:08:05.920
+don&#x27;t want to have these errors ever because that just speaks bad for the brand and when you&#x27;re
+
+00:08:05.920 --> 00:08:11.200
+approaching as someone who when you&#x27;re approaching your work as someone who is building towards a
+
+00:08:11.200 --> 00:08:17.600
+brand not just designing ads these types of errors just give off a message that you don&#x27;t
+
+00:08:17.600 --> 00:08:26.160
+necessarily care and are involved enough in order to spot these errors so it just gives off a vibe
+
+00:08:26.160 --> 00:08:30.800
+where you&#x27;re not caring that much about your designs personally as a designer and then the
+
+00:08:30.800 --> 00:08:33.920
+brand actually putting out those ads you&#x27;re just going to communicate a message of
+
+00:08:34.720 --> 00:08:39.040
+poor work and we don&#x27;t want that so you always want to make sure that your images or whatever
+
+00:08:39.040 --> 00:08:44.320
+it is that you&#x27;re doing is properly filling always double check you export your files and then you
+
+00:08:44.320 --> 00:08:49.040
+open them up in the file explorer and just preview that everything is nicely formatted and nicely
+
+00:08:49.040 --> 00:08:56.400
+visible so that nothing is cut out nothing there&#x27;s no formatting lines none of those errors because
+
+00:08:56.400 --> 00:09:04.240
+we want to maintain a stupidly high standard always okay now another cool feature when working with
+
+00:09:04.240 --> 00:09:10.640
+images is that you can select any type of shape really you can take a shape like this for example
+
+00:09:10.640 --> 00:09:16.480
+like whatever it is that you create then you can pretty much either take an image like this so like
+
+00:09:16.480 --> 00:09:21.840
+the layer right here and then click command C command select the layer that you want and command V
+
+00:09:22.480 --> 00:09:28.880
+and then you&#x27;ll have this pretty much for like different shapes filled with images or you can
+
+00:09:28.880 --> 00:09:36.080
+obviously do this route go here and then upload directly from the computer and yeah that&#x27;s pretty
+
+00:09:36.080 --> 00:09:41.040
+much like the very basics obviously I don&#x27;t want to throw too many informations that you immediately
+
+00:09:41.040 --> 00:09:46.560
+here because we&#x27;re still not actually building ads we are learning how to use components that you
+
+00:09:46.560 --> 00:09:53.120
+actually build the ads with so a lot of this will make a lot more sense when we actually sit down
+
+00:09:53.120 --> 00:09:58.800
+and put together our very first batches of ads but like actual creatives you know so I think I
+
+00:09:58.800 --> 00:10:05.600
+went through like some major features that you&#x27;re gonna use most commonly obviously I would encourage
+
+00:10:05.600 --> 00:10:12.720
+you to study Figma yourself and follow through some online resources that you find the most stuff
+
+00:10:12.720 --> 00:10:17.680
+that you&#x27;re gonna do the most of the actual design and how to design static ads the most of that
+
+00:10:17.680 --> 00:10:23.680
+workful you&#x27;re gonna learn from first checking us out how we build ads which is coming in the
+
+00:10:23.680 --> 00:10:29.040
+later modules in the in the later videos obviously but in order to get there you need to understand
+
+00:10:29.040 --> 00:10:34.240
+how these baseline features work so I would definitely encourage you to sit and follow me
+
+00:10:34.960 --> 00:10:40.560
+building this out you know and just kind of following through as I click through this workspace you
+
+00:10:40.560 --> 00:10:45.280
+just follow my steps and see what it what it does and then also trying some stuff on your own
+
+00:10:45.840 --> 00:10:51.920
+in order to figure out the tool like personally how I learned Figma because I know that every single
+
+00:10:51.920 --> 00:10:57.680
+course there&#x27;s people who are gonna just sit down and just yap about how they use this tool and how
+
+00:10:57.680 --> 00:11:03.360
+they&#x27;re this great designer and and whatever but what you what I think that you want to understand
+
+00:11:03.360 --> 00:11:07.440
+is how did I get into this position and how did I learn the tool and this is exactly how
+
+00:11:08.400 --> 00:11:14.320
+I&#x27;ve that out on my own and then looked for these tutorials on YouTube and the most important thing
+
+00:11:14.320 --> 00:11:19.520
+is that I&#x27;ve consumed a little and then I&#x27;ve moved straight into action I&#x27;ve downloaded the
+
+00:11:19.520 --> 00:11:24.320
+tool and I tried it to figure it out myself I tried to learn how does it actually work
+
+00:11:24.960 --> 00:11:31.040
+what do I want to use it for how do we actually use it and then I just whatever types of questions
+
+00:11:31.040 --> 00:11:35.120
+or anything like that that I had I just typed it into YouTube it showed me how to do it and then I
+
+00:11:35.120 --> 00:11:42.080
+would learn that on my own try it and it was just a constant loop of me trying it on my own
+
+00:11:42.080 --> 00:11:47.120
+coming into a problem seeking how to actually solve the problem and then going back into the
+
+00:11:47.120 --> 00:11:53.360
+tool and just going back and forth in between action learning action learning way better than if you
+
+00:11:53.360 --> 00:11:58.000
+were to just sit down and relax go through this entire program and then be like all right now
+
+00:11:58.000 --> 00:12:04.080
+I&#x27;m gonna take action if you&#x27;re that guy don&#x27;t do that right try and take some sort of action
+
+00:12:04.800 --> 00:12:09.680
+immediately after the video that you&#x27;ve watched try and seek answers to the questions that you
+
+00:12:09.680 --> 00:12:14.480
+have because obviously if you&#x27;re watching this for the first time you are someone who is gonna
+
+00:12:14.480 --> 00:12:19.120
+have a lot of questions naturally that&#x27;s okay leverage the community that we have within the
+
+00:12:19.120 --> 00:12:24.560
+program also simply ask a question like if you ask a question in community there&#x27;s a chance that
+
+00:12:24.560 --> 00:12:28.480
+someone is going to respond immediately with everything what you&#x27;re looking for so you you need to
+
+00:12:28.480 --> 00:12:34.480
+leverage that access to this network of people and then also seek information on your own
+
+00:12:34.480 --> 00:12:40.320
+fine answers on your own information that I learned in this way was truly what stuck with me the
+
+00:12:40.320 --> 00:12:46.480
+hardest like everything else you learn you forget about it but for example Figma like I wanted to
+
+00:12:46.480 --> 00:12:51.760
+learn how to actually create cool gradients or I don&#x27;t know like just some baseline stuff so I
+
+00:12:51.760 --> 00:12:56.480
+would literally type that into YouTube learn and then we&#x27;ll be like okay then I would come back into
+
+00:12:56.480 --> 00:13:01.520
+the tool try to do that run into a couple of problems figure out how to go around them how to
+
+00:13:01.520 --> 00:13:07.600
+solve them and that then you would have that aha moment that oh like that&#x27;s how it actually works
+
+00:13:07.600 --> 00:13:12.880
+and that is pretty much the best way to learn anything really but in this case when you&#x27;re looking
+
+00:13:12.880 --> 00:13:17.680
+at mastering a new tool sitting back and then watching all these videos and then trying it out
+
+00:13:17.680 --> 00:13:22.160
+for yourself is just you&#x27;re just gonna sabotage yourself you&#x27;re not gonna learn it at the level
+
+00:13:22.160 --> 00:13:27.280
+that you do whereas you&#x27;re actively learning you&#x27;re someone that consumes new information and then
+
+00:13:27.280 --> 00:13:34.240
+puts it to the test right and to top of this video I would put emphasis on this slide right here which
+
+00:13:34.240 --> 00:13:41.680
+is the batch which is how you structure your ads your batches and the the actual system that you
+
+00:13:41.680 --> 00:13:46.800
+build over time again this will probably make a lot more sense when we&#x27;re in the trenches like
+
+00:13:46.800 --> 00:13:51.440
+actually showing you how to build an ad but I want to talk about it now to just get you get
+
+00:13:51.440 --> 00:13:57.600
+you started get you thinking towards that direction you need to develop a structure a system that
+
+00:13:57.600 --> 00:14:01.680
+you&#x27;re gonna consistently follow throughout your work and that is extremely important because
+
+00:14:01.680 --> 00:14:06.800
+the most important factor when it comes to design for static ads and e-commerce in general is
+
+00:14:06.800 --> 00:14:12.720
+insistent efficiency I would put it like that every single input that you give towards your
+
+00:14:12.720 --> 00:14:18.720
+design here towards your work can be slightly better systemized so that next time that you return
+
+00:14:18.720 --> 00:14:23.680
+to the file to your work you&#x27;re not starting from zero that&#x27;s the number one takeaway this will allow
+
+00:14:23.680 --> 00:14:29.360
+you to move incredibly fast with angles and with different ads so that you&#x27;re making a learning on
+
+00:14:29.360 --> 00:14:34.320
+an ad that afternoon and then tonight you have a batch of ads ready to test and see if it actually
+
+00:14:34.320 --> 00:14:40.960
+works or not that is like how you need to be thinking about designing especially for static ads so it
+
+00:14:40.960 --> 00:14:44.960
+is why I encourage you to develop some sort of a structure that you can follow putting together
+
+00:14:44.960 --> 00:14:51.760
+batches of ads and most importantly optimizing every single frame that you build in a way so that
+
+00:14:51.760 --> 00:14:57.200
+you can reuse it later what that means is naming your your layers every single layer for example
+
+00:14:57.200 --> 00:15:02.800
+this frame you you got a name that this is v1 inside of this is some sort of a headline you can put in
+
+00:15:03.680 --> 00:15:10.560
+next to the on the head on the left left hand panel you can put in that it&#x27;s a headline so that
+
+00:15:10.560 --> 00:15:16.800
+next time when you&#x27;re building you simply copy this batch you copy that specific frame right here
+
+00:15:16.800 --> 00:15:22.720
+into your new batch and then you can know what&#x27;s a headline and just reuse the text reuse the
+
+00:15:22.720 --> 00:15:30.400
+visual or whatever because if you try and execute these static ads from scratch every single time
+
+00:15:30.400 --> 00:15:36.560
+it works but you&#x27;re losing on time on putting together the initial frames the initial batch
+
+00:15:37.360 --> 00:15:42.800
+sourcing the visuals whereas when you have everything in one file and it&#x27;s all neatly batched like this
+
+00:15:42.800 --> 00:15:46.640
+you can create this batch and then tomorrow if you want to do an iteration you can just copy
+
+00:15:46.640 --> 00:15:52.160
+this entire batch extract v1 delete these two and then use that same visual just replace copy in
+
+00:15:52.160 --> 00:15:56.720
+the headline just replace the button remove the button or something like that and then from there
+
+00:15:56.720 --> 00:16:01.600
+build your second and your third variation I want I want to leave you with that just as something to
+
+00:16:01.600 --> 00:16:06.960
+think about right now but that is the premise of our design workflow and how we&#x27;re able to put out
+
+00:16:06.960 --> 00:16:12.960
+four to five batches a day of static ads depending on like our learnings that day on our takeaways
+
+00:16:12.960 --> 00:16:17.600
+from the ad account and whatnot and that ensures that you are able to rapidly scale a brand that
+
+00:16:17.600 --> 00:16:22.320
+you&#x27;re working with or your own brand because you are then someone who can come in and recognize
+
+00:16:22.320 --> 00:16:27.280
+an angle take action on it immediately while the account is still hot while there&#x27;s engagement
+
+00:16:27.280 --> 00:16:31.360
+because there&#x27;s there&#x27;s been a situation where I was putting off an angle for a week and then I
+
+00:16:31.360 --> 00:16:36.080
+wouldn&#x27;t like execute on that angle like the learning that I made a made a previous week I would wait
+
+00:16:36.080 --> 00:16:40.560
+on it for like a week simply because I was doing something else when I would actually execute it
+
+00:16:40.560 --> 00:16:45.440
+nothing would happen and I cannot certainly tell you that if the timing was different if I actually
+
+00:16:45.440 --> 00:16:50.480
+executed that day there would have been like an actual winner there or not because you can never
+
+00:16:50.480 --> 00:16:55.200
+know for certain but at least this way when you&#x27;re moving faster moving efficient you can know for
+
+00:16:55.200 --> 00:16:59.600
+certain that you did your best and trust me performance will follow so that is what I want to leave
+
+00:16:59.600 --> 00:17:05.600
+you with in this video and this walkthrough when you&#x27;re designing ads in Figma it&#x27;s not just a
+
+00:17:05.600 --> 00:17:10.160
+workflow of how you leverage these features it&#x27;s how you think about it it&#x27;s just gonna
+
+00:17:10.160 --> 00:17:15.040
+unlock your personal workflow it&#x27;s gonna be super efficient super quick and will allow you to
+
+00:17:15.040 --> 00:17:20.410
+move much faster execute much more and and find much more much more winning creatives

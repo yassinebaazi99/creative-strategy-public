@@ -1,0 +1,541 @@
+WEBVTT
+
+00:00:00.000 --> 00:00:05.833
+Alright guys, so in this loom, I&#x27;m going to be walking you through the new static ads prompt that I
+
+00:00:05.833 --> 00:00:07.000
+have been working on.
+
+00:00:07.000 --> 00:00:13.750
+This one, honestly, is got a little bit more sauce to it, if you ask me, because it is really about
+
+00:00:13.750 --> 00:00:19.214
+creating bold and, you know, really like eye-catching statics that some of them are going to be
+
+00:00:19.214 --> 00:00:25.000
+humorous, some are going to be witty, some are going to be, you know, kind of like controversial.
+
+00:00:25.000 --> 00:00:31.000
+But the goal of these statics is to be bold and definitely not be ones that get scrolled by.
+
+00:00:31.000 --> 00:00:37.909
+So again, this static prompt is inside of here and you can see some of these are basically referencing
+
+00:00:37.909 --> 00:00:39.000
+some incredible ads.
+
+00:00:39.000 --> 00:00:44.429
+So it&#x27;s quite a long prompt, almost a 20-page prompt here, but it is something that is very, very,
+
+00:00:44.429 --> 00:00:45.000
+very powerful.
+
+00:00:45.000 --> 00:00:49.000
+So what I&#x27;m going to go ahead and do is just walk through the entire process with you.
+
+00:00:49.000 --> 00:00:52.958
+So the first thing here is obviously we&#x27;re going to have to upload our research doc, we&#x27;re going to
+
+00:00:52.958 --> 00:00:54.000
+have to upload everything else.
+
+00:00:54.000 --> 00:00:56.000
+So I will go ahead and upload that now.
+
+00:00:56.000 --> 00:01:02.417
+And just a reminder, guys, if you need a specific avatar in this chat, you can always go back into the
+
+00:01:02.417 --> 00:01:07.000
+program, go to how to make personas and avatars, and obviously just copy this section.
+
+00:01:07.000 --> 00:01:11.742
+And then when you go into Claude, you can just upload that and say, I will need you to actually create
+
+00:01:11.742 --> 00:01:14.000
+a new avatar for the Viking Spark following this prompt.
+
+00:01:16.000 --> 00:01:20.000
+And then we can move on to the next step.
+
+00:01:20.000 --> 00:01:24.444
+Okay. So if you don&#x27;t have the right avatar, again, you can always come in, reuse that prompt, and it
+
+00:01:24.444 --> 00:01:26.000
+will write a new avatar for you.
+
+00:01:26.000 --> 00:01:28.000
+And again, it should work super smooth.
+
+00:01:28.000 --> 00:01:32.000
+So now what we&#x27;re going to do is we&#x27;re going to go ahead and upload the product information.
+
+00:01:32.000 --> 00:01:35.000
+We&#x27;re actually going to be using this product specifically.
+
+00:01:35.000 --> 00:01:36.000
+So I&#x27;m going to go ahead and paste this in.
+
+00:01:37.000 --> 00:01:41.565
+All right. And so now just raw first take here, you can see some of the headlines that are going to
+
+00:01:41.565 --> 00:01:42.000
+come together.
+
+00:01:42.000 --> 00:01:44.000
+For some reason, Claude format.
+
+00:01:44.000 --> 00:01:45.000
+These are a little weird. Sometimes it will do that.
+
+00:01:45.000 --> 00:01:49.792
+But as you can see here, what this is going to output to you is it&#x27;s going to say what it was inspired
+
+00:01:49.792 --> 00:01:50.000
+by.
+
+00:01:50.000 --> 00:01:53.000
+So there is a lot of basically world-class ads.
+
+00:01:53.000 --> 00:01:56.000
+I&#x27;ve scraped almost a lot of the internet to find some of these ads.
+
+00:01:56.000 --> 00:01:59.000
+Some of them you may recognize, some you may not.
+
+00:01:59.000 --> 00:02:04.000
+But essentially inside of here, as you can see, the first headline is a dull knife and no fire can
+
+00:02:04.000 --> 00:02:05.000
+ruin your entire adventure.
+
+00:02:05.000 --> 00:02:09.889
+And again, something like this here, you can see I actually messed up and I put in the spark necklace
+
+00:02:09.889 --> 00:02:14.533
+when it was actually meant to be the Viking spark necklace, which is kind of like this tandem product
+
+00:02:14.533 --> 00:02:16.000
+here, which is kind of cool.
+
+00:02:17.000 --> 00:02:20.765
+Anyhow, you can see this headline plays on our avatar&#x27;s fear of being unprepared while creating
+
+00:02:20.765 --> 00:02:21.000
+urgency.
+
+00:02:22.000 --> 00:02:24.000
+And it will then give you two alternate versions as well.
+
+00:02:25.000 --> 00:02:28.000
+And so in these alternate versions, you can see your knife is dull, your fire&#x27;s dead.
+
+00:02:28.000 --> 00:02:29.000
+Now what?
+
+00:02:29.000 --> 00:02:33.000
+Right. And so again, like these, these statics are pretty intense, right?
+
+00:02:33.000 --> 00:02:36.000
+Don&#x27;t let a dull blade and your adventure early.
+
+00:02:36.000 --> 00:02:37.000
+Pretty bold as well.
+
+00:02:37.000 --> 00:02:38.000
+Here&#x27;s another one here.
+
+00:02:38.000 --> 00:02:42.000
+You can see inspired by example ad number one, Ryanair&#x27;s value comparison.
+
+00:02:43.000 --> 00:02:45.000
+Your survival kit weighs two ounces.
+
+00:02:45.000 --> 00:02:47.000
+Your peace of mind priceless.
+
+00:02:47.000 --> 00:02:50.000
+Right. Emphasize the lightweight practical nature while hitting emotional benefits.
+
+00:02:51.000 --> 00:02:52.000
+Alternate versions.
+
+00:02:52.000 --> 00:02:54.000
+Survival gear that weighs less than your wallet.
+
+00:02:54.000 --> 00:02:57.000
+Two ounces of readiness you&#x27;ll never leave behind.
+
+00:02:57.000 --> 00:02:58.000
+Pretty cool there. Right.
+
+00:02:58.000 --> 00:03:00.000
+Here&#x27;s another one. Inspired by example ad number six.
+
+00:03:00.000 --> 00:03:01.000
+Chipotle is usually when you roll.
+
+00:03:02.000 --> 00:03:04.000
+The only survival tool you can wear to a wedding.
+
+00:03:05.000 --> 00:03:06.000
+Pretty cool. Right.
+
+00:03:06.000 --> 00:03:09.000
+Plays on the style and function aspect that appears to our avatar.
+
+00:03:10.000 --> 00:03:13.000
+Alternate versions. Finally, survival gear that doesn&#x27;t scream prepper.
+
+00:03:13.000 --> 00:03:15.000
+And survival gear that looks as good as it performs.
+
+00:03:16.000 --> 00:03:18.000
+Inspired by example ad number eight, the cooling comforter.
+
+00:03:19.000 --> 00:03:20.000
+Sharp blade. Hot fire.
+
+00:03:20.000 --> 00:03:21.000
+One necklace.
+
+00:03:21.000 --> 00:03:24.000
+Right. Direct benefit focus headline highlighting dual functionality.
+
+00:03:24.000 --> 00:03:25.000
+Alternate versions.
+
+00:03:25.000 --> 00:03:27.000
+The Swiss army knife of necklaces.
+
+00:03:27.000 --> 00:03:30.000
+And more capable than your entire survival kit.
+
+00:03:30.000 --> 00:03:32.000
+Like some pretty banger headlines in here.
+
+00:03:32.000 --> 00:03:34.000
+Here&#x27;s one from Nutella.
+
+00:03:34.000 --> 00:03:35.000
+This is jewelry.
+
+00:03:35.000 --> 00:03:36.000
+This is survival gear.
+
+00:03:37.000 --> 00:03:39.000
+Creates intrigue through contrast and transformation.
+
+00:03:40.000 --> 00:03:41.000
+Alternate versions. Looks like jewelry.
+
+00:03:42.000 --> 00:03:43.000
+Works like survival gear.
+
+00:03:43.000 --> 00:03:45.000
+When jewelry meets survival gear.
+
+00:03:45.000 --> 00:03:46.000
+Pretty cool stuff.
+
+00:03:46.000 --> 00:03:48.000
+Inspired by example ad number four.
+
+00:03:48.000 --> 00:03:51.000
+Patron. Because Amazon doesn&#x27;t deliver to the wilderness.
+
+00:03:52.000 --> 00:03:53.000
+Like that is fire.
+
+00:03:54.000 --> 00:03:56.000
+Uses humor to address the serious concern.
+
+00:03:56.000 --> 00:03:57.000
+Alternate versions.
+
+00:03:58.000 --> 00:03:59.000
+When plan A fails.
+
+00:03:59.000 --> 00:04:00.000
+Wear plan B.
+
+00:04:00.000 --> 00:04:01.000
+When things go wrong.
+
+00:04:01.000 --> 00:04:02.000
+Be ready.
+
+00:04:02.000 --> 00:04:03.000
+Like that&#x27;s, you know, that&#x27;s actually crazy.
+
+00:04:04.000 --> 00:04:06.000
+This would actually. So this is something where you guys can take this as well.
+
+00:04:06.000 --> 00:04:09.000
+Where you can say because Amazon doesn&#x27;t deliver to the Amazon.
+
+00:04:10.000 --> 00:04:11.000
+Right. So you could play.
+
+00:04:11.000 --> 00:04:13.000
+You could play on words with that.
+
+00:04:13.000 --> 00:04:16.000
+And again, like these ads that it&#x27;s pulling from are fire.
+
+00:04:16.000 --> 00:04:19.000
+Okay. Like these are crazy fire ads.
+
+00:04:19.000 --> 00:04:20.000
+So inside of here.
+
+00:04:20.000 --> 00:04:21.000
+Some really good headlines.
+
+00:04:21.000 --> 00:04:23.000
+Inspired example ad number 11 by Huel.
+
+00:04:23.000 --> 00:04:24.000
+So adventures ready.
+
+00:04:24.000 --> 00:04:25.000
+Style ready.
+
+00:04:25.000 --> 00:04:26.000
+You ready.
+
+00:04:26.000 --> 00:04:28.000
+Question mark. Super fire there.
+
+00:04:28.000 --> 00:04:29.000
+Alternate versions.
+
+00:04:29.000 --> 00:04:30.000
+Ready for anything. Built for everything.
+
+00:04:31.000 --> 00:04:32.000
+Gear up. Stand out.
+
+00:04:32.000 --> 00:04:35.000
+Be ready. This one is inspired by the zero stars.
+
+00:04:35.000 --> 00:04:36.000
+Would not record.
+
+00:04:36.000 --> 00:04:38.000
+So zero stars would not recommend.
+
+00:04:38.000 --> 00:04:41.000
+Mother Nature uses clever reverse psychology to highlight effectiveness.
+
+00:04:42.000 --> 00:04:44.000
+Alternate versions. Camping&#x27;s worst nightmare.
+
+00:04:44.000 --> 00:04:45.000
+Bears.
+
+00:04:45.000 --> 00:04:46.000
+One star. Too effective.
+
+00:04:46.000 --> 00:04:47.000
+The elements.
+
+00:04:47.000 --> 00:04:48.000
+That one&#x27;s okay.
+
+00:04:49.000 --> 00:04:51.000
+Inspired by example ad number 10.
+
+00:04:51.000 --> 00:04:53.000
+Wear bear grills.
+
+00:04:53.000 --> 00:04:56.000
+Wear. Wear bear grills.
+
+00:04:56.000 --> 00:04:58.000
+Favorite necklace. Maybe that one&#x27;s not that good.
+
+00:04:58.000 --> 00:05:00.000
+Actually just a really capable survival tool.
+
+00:05:00.000 --> 00:05:01.000
+So that one&#x27;s okay.
+
+00:05:01.000 --> 00:05:03.000
+This ad is actually really good as well.
+
+00:05:03.000 --> 00:05:04.000
+Your dad&#x27;s survival kit.
+
+00:05:05.000 --> 00:05:06.000
+Got jealous. Their survival tool.
+
+00:05:07.000 --> 00:05:08.000
+Your gear wishes it was.
+
+00:05:08.000 --> 00:05:10.000
+Some pretty decent one there as well.
+
+00:05:10.000 --> 00:05:15.000
+So again you guys can take inspo from this and you know have some fun and play with it.
+
+00:05:15.000 --> 00:05:19.722
+But there&#x27;s definitely some headlines in here that compared to the basic static ad prompt are super
+
+00:05:19.722 --> 00:05:20.000
+fire.
+
+00:05:20.000 --> 00:05:23.000
+And now from here what you&#x27;re going to do is you&#x27;re going to pick your favorite.
+
+00:05:23.000 --> 00:05:25.000
+So I&#x27;m going to go ahead and pick my favorite.
+
+00:05:25.000 --> 00:05:28.520
+All right. So these are the three headlines that I go with or that I&#x27;m going to go with and I didn&#x27;t
+
+00:05:28.520 --> 00:05:29.000
+even adjust these.
+
+00:05:29.000 --> 00:05:31.000
+But when plan A fails, wear plan B.
+
+00:05:31.000 --> 00:05:32.000
+That is super fire.
+
+00:05:33.000 --> 00:05:36.500
+So I&#x27;m going to go through with this and now you&#x27;ll see the next part of the prompt is actually going
+
+00:05:36.500 --> 00:05:38.000
+to go ahead and start describing this for you.
+
+00:05:38.000 --> 00:05:42.000
+So it&#x27;s going to say I&#x27;ll now develop concepts for each of these headlines focusing on imagery and
+
+00:05:42.000 --> 00:05:44.000
+supporting text that will resonate with our target avatar.
+
+00:05:44.000 --> 00:05:47.000
+So concept number one, your knife is dull, your fire is dead.
+
+00:05:47.000 --> 00:05:49.000
+Now what? Add visual description.
+
+00:05:49.000 --> 00:05:53.000
+So this could be a split screen image set in a dramatic wilderness setting at dusk.
+
+00:05:53.000 --> 00:05:56.000
+Left side, a frustrated outdoorsman trying to cut through rope with a visible dull knife.
+
+00:05:57.000 --> 00:05:58.000
+Pile of wet matches nearby.
+
+00:05:59.000 --> 00:06:02.810
+Right side, the same scene showing the Viking spark necklace in use, creating brilliant sparks and
+
+00:06:02.810 --> 00:06:04.000
+featuring the wetstone sleek surface.
+
+00:06:05.000 --> 00:06:09.000
+The contract should be immediate and striking with the right side showing confidence and capability.
+
+00:06:09.000 --> 00:06:10.000
+Never be caught unprepared.
+
+00:06:10.000 --> 00:06:15.625
+The Viking spark combines premium Arkansas wetstone and ferro rod necklace, blah, blah, blah, blah,
+
+00:06:15.625 --> 00:06:16.000
+blah.
+
+00:06:16.000 --> 00:06:18.000
+Concept number two, the only survival tool you can wear to a wedding.
+
+00:06:18.000 --> 00:06:22.412
+Add description, a sophisticated lifestyle shot showing the Viking spark warm with both formal and
+
+00:06:22.412 --> 00:06:23.000
+outdoor attire.
+
+00:06:24.000 --> 00:06:27.789
+You know, main focus, the Viking spark necklace worn with a suit looking like an intentional piece of
+
+00:06:27.789 --> 00:06:28.000
+jewelry.
+
+00:06:29.000 --> 00:06:32.000
+Instant images, small action shots showing the necklace creating sparks.
+
+00:06:32.000 --> 00:06:33.000
+Style meets survival.
+
+00:06:33.000 --> 00:06:34.000
+This isn&#x27;t just jewelry.
+
+00:06:34.000 --> 00:06:35.000
+It&#x27;s a premium whatever.
+
+00:06:36.000 --> 00:06:38.000
+Concept number three, when plan A fails, wear plan B.
+
+00:06:39.000 --> 00:06:40.000
+Add visual description.
+
+00:06:40.000 --> 00:06:43.000
+So this would be a clever montage showing everyday scenarios turning unexpected.
+
+00:06:44.000 --> 00:06:46.000
+So center, the Viking spark necklace prominently displayed.
+
+00:06:46.000 --> 00:06:49.000
+Around it, three small vignettes showing real world uses.
+
+00:06:49.000 --> 00:06:51.000
+A camp stove failing, but the necklace creating sparks.
+
+00:06:52.000 --> 00:06:53.000
+A dull knife being quickly sharpened.
+
+00:06:53.000 --> 00:06:55.000
+And someone wearing it with everyday clothes.
+
+00:06:55.000 --> 00:06:57.000
+The overall tone should be confident and capable, not alarming.
+
+00:06:57.000 --> 00:07:01.000
+So again, pretty crazy that it can come up with a lot of these descriptions as well.
+
+00:07:02.000 --> 00:07:03.000
+And so you guys can see this.
+
+00:07:03.000 --> 00:07:06.000
+Obviously, you can let your visual designers cook with this too.
+
+00:07:06.000 --> 00:07:08.000
+And this might, again, just spark ideas.
+
+00:07:08.000 --> 00:07:11.000
+But as you can see, this static ad prompt is super, super fire.
+
+00:07:12.000 --> 00:07:14.000
+And if you wanted to run it back, you totally can.
+
+00:07:14.000 --> 00:07:18.577
+This prompt will continue to get better as we&#x27;re obviously going to continue to add actually better
+
+00:07:18.577 --> 00:07:21.000
+statics and more winning statics to it as well.
+
+00:07:21.000 --> 00:07:23.000
+But with that said, hopefully you guys like this.
+
+00:07:23.000 --> 00:07:24.000
+Really, really excited about this.
+
+00:07:24.000 --> 00:07:26.000
+Our team is going to be pumping out statics with this.
+
+00:07:27.000 --> 00:07:28.000
+And pretty excited to go through it.
+
+00:07:28.000 --> 00:07:30.000
+So that&#x27;s the new static ad prompt.

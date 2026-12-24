@@ -1,0 +1,1186 @@
+WEBVTT
+
+00:00:00.000 --> 00:00:04.800
+All right, welcome, welcome, welcome to the second section of the module from my side as well.
+
+00:00:04.800 --> 00:00:09.920
+I will be walking you through the very first video of the design execution chapter that we
+
+00:00:09.920 --> 00:00:14.720
+prepare here for you. So the very first thing that you need to take into consideration is for you
+
+00:00:14.720 --> 00:00:19.440
+actually build your own ad, we&#x27;re going to take one apart. We&#x27;re going to dissect every single
+
+00:00:19.440 --> 00:00:25.040
+element that exists on this ad. We&#x27;ll pull up an actual ad that we already ran for a client
+
+00:00:25.680 --> 00:00:32.320
+and break down every single component. Most importantly, explain why it&#x27;s there and what purpose does
+
+00:00:32.320 --> 00:00:39.760
+it serve that way you get a glimpse into absolutely every single layer that makes up a static ad
+
+00:00:39.760 --> 00:00:46.320
+creative and give you full transparent context on it. So you can think of this as almost like step
+
+00:00:46.320 --> 00:00:51.680
+zero towards you executing your very first static ad because once you understand the placement of
+
+00:00:51.680 --> 00:00:57.360
+every single element and what makes up a proper creative, you&#x27;ll get a way better sense, a way
+
+00:00:57.360 --> 00:01:02.160
+better idea of how to create one yourself. And we know that you can now do that because you&#x27;re
+
+00:01:02.160 --> 00:01:07.840
+equipped with the technical fundamentals. So this step naturally makes sense if you truly want to
+
+00:01:07.840 --> 00:01:13.600
+understand what you&#x27;re about to build. And to get straight into it, I want to talk about the
+
+00:01:13.600 --> 00:01:19.520
+feed placement of the ad. We already mentioned that in the first section of this module. I just kind
+
+00:01:19.520 --> 00:01:25.200
+of briefly broke it down. If you recall the visual that I&#x27;ve created where we essentially visualized
+
+00:01:25.200 --> 00:01:31.040
+the 300 feet of a social media feed that your average social media tumor is going through on the
+
+00:01:31.040 --> 00:01:38.320
+daily, we wanted to touch back into that and dive even deeper than that. Instead of zooming out the
+
+00:01:38.320 --> 00:01:42.160
+see all the creatives that are around you and how you need to optimize that, we&#x27;re going to show
+
+00:01:42.160 --> 00:01:48.480
+you exactly how to focus on your specific creative so that it can stand out and stop the scroll within
+
+00:01:48.480 --> 00:01:52.880
+the feed. And to tell you straight away, you&#x27;re not going to figure out how to stop the scroll,
+
+00:01:52.880 --> 00:01:58.640
+how to stand out from that pool of creatives that is a social media feed by looking around and looking
+
+00:01:58.640 --> 00:02:02.800
+at all the other ads that are out there, all the other social media posts that you have to compete
+
+00:02:02.800 --> 00:02:10.080
+with for attention. You will figure it out by focusing on your specific ad on your specific design.
+
+00:02:10.080 --> 00:02:14.720
+And how does it look in the feed? What goes on in the human brain? And most importantly,
+
+00:02:14.720 --> 00:02:20.240
+how to leverage that placement and that behavior that is scrolling to your advantage. Okay, so what
+
+00:02:20.240 --> 00:02:25.760
+you&#x27;re looking at here is the viewport timeline. And this visual is inspired by a research paper
+
+00:02:25.760 --> 00:02:30.400
+that was done. And we found throughout our research, when we were preparing for this program, of course,
+
+00:02:30.400 --> 00:02:34.720
+you have the link within this video to go ahead and check out the research itself, which is a pretty,
+
+00:02:34.720 --> 00:02:40.240
+pretty cool research. But what you&#x27;re looking at essentially is a timeline measuring exactly when
+
+00:02:40.240 --> 00:02:46.400
+the ad is deemed viewable by a person. And this was done through extensive research where the sample
+
+00:02:46.400 --> 00:02:51.040
+of people that were measured in the research, we&#x27;re instructed to just basically scroll the
+
+00:02:51.040 --> 00:02:58.080
+social media feed. And then they were measuring exactly when and how is a certain post deemed
+
+00:02:58.080 --> 00:03:03.120
+viewable. And so what we took with that is the same applies to ads because ads can appear in the
+
+00:03:03.120 --> 00:03:07.600
+social media feed in the same way. And there were quite a few interesting learnings that we made.
+
+00:03:07.600 --> 00:03:12.640
+So we wanted to share that here and start off this anatomy video kind of funny, but we&#x27;re first
+
+00:03:12.640 --> 00:03:18.960
+gonna zoom out into the actual placement of the ad in the feed when we&#x27;re talking about the actual
+
+00:03:18.960 --> 00:03:23.600
+anatomy and all the elements that they go alongside it. So to break down this exact visual and why I
+
+00:03:23.600 --> 00:03:27.920
+included it here, it essentially consists of two parts. You&#x27;ve got the top part right here,
+
+00:03:27.920 --> 00:03:32.640
+which is the visual and then the bottom, which is the actual timeline. And so in the visual here,
+
+00:03:32.640 --> 00:03:38.800
+you&#x27;ve got the central viewport, I guess we could call it like this field right here where it consists
+
+00:03:38.800 --> 00:03:44.640
+of like the main area of visibility of a certain post, like this is the center position right there.
+
+00:03:44.640 --> 00:03:51.280
+And you can see the post clearly in the center of the actual feed. And then we&#x27;ve got these lines
+
+00:03:51.280 --> 00:03:56.800
+right there that pretty much defined the edges of visibility in a social media feed, I guess you
+
+00:03:56.800 --> 00:04:03.360
+say because as you&#x27;re scrolling down, for example, the creative is going to get cut off by the UI.
+
+00:04:03.360 --> 00:04:07.280
+And you can think of this as just like your typical social media platforms are there.
+
+00:04:07.280 --> 00:04:13.040
+This is pretty much the UI screen. This is what you can see on your screen without scrolling that
+
+00:04:13.040 --> 00:04:18.960
+sort of nine by 16 layout. That is a resolution of your phone, anything else that is below these
+
+00:04:18.960 --> 00:04:25.360
+lines simply gets cut off by the UI and is not visible. So think of this as 100% visibility of
+
+00:04:25.360 --> 00:04:30.160
+what&#x27;s going on in the in the frame right here, which in this case is a post of social media,
+
+00:04:30.160 --> 00:04:36.480
+more specifically to our context here, it&#x27;s an ad that is displayed on the feed, not on story.
+
+00:04:36.480 --> 00:04:41.920
+And so how much of the actual ad in a scrolling state could you deem as actually viewable?
+
+00:04:41.920 --> 00:04:48.640
+And why this is important to you as a static ad designer is because knowing exactly how the
+
+00:04:49.200 --> 00:04:55.200
+creative that you&#x27;re designing is going to get perceived in a social media feed is crucial to your
+
+00:04:55.200 --> 00:05:00.000
+placement and to your design and how you&#x27;re going to structure the entire creative how you&#x27;re going
+
+00:05:00.000 --> 00:05:04.320
+to communicate the message. And this will make a lot more sense in a few minutes. But the
+
+00:05:04.320 --> 00:05:10.560
+timeline here defines pretty much these variables, T one all the way to T five, which pretty much
+
+00:05:10.560 --> 00:05:17.360
+contain the amount of the creative that is visible within this central viewport within this exact
+
+00:05:17.360 --> 00:05:22.800
+field right here. So as we can see right now, less than 50% on the very first scroll right here,
+
+00:05:22.800 --> 00:05:27.920
+which is when you&#x27;re vertically scrolling when the actual ad is going to come up to your visible
+
+00:05:27.920 --> 00:05:32.800
+field, which is again defined by these lines right here. And so when you&#x27;re scrolling as it
+
+00:05:32.800 --> 00:05:37.600
+starts to come up, you&#x27;re already seeing less than 50% of the creative right here, we can see
+
+00:05:37.600 --> 00:05:42.320
+where the center of the creative is right here as well. Right now on T one, less than 50% of the
+
+00:05:42.320 --> 00:05:47.680
+creative is visible. So we cannot actually find that the ad is deemed viewable. However, when we get
+
+00:05:47.680 --> 00:05:54.640
+to T two, this is where now more than 50% of the creative starts to enter this visibility field
+
+00:05:54.640 --> 00:05:59.680
+on this viewport, I guess. And we can now start to consider that the ad is deemed viewable because
+
+00:05:59.680 --> 00:06:05.920
+more than 50% of the creative is actually visible. So now your brain naturally on this stage slowly
+
+00:06:05.920 --> 00:06:11.280
+starts to perceive what the ad is about. It slowly starts to get context around the entire
+
+00:06:11.280 --> 00:06:17.920
+creative as a whole. And remember, it takes 13 milliseconds to perceive an image. So on this stage
+
+00:06:17.920 --> 00:06:22.320
+already, if you structure everything properly and communicate everything, the human brain will
+
+00:06:22.320 --> 00:06:27.600
+already process what the message is and send. So then we get to the main part here, which is T three,
+
+00:06:27.600 --> 00:06:34.560
+and this is where again, more than 50% is still viewable within the UI here. In this case, 100%
+
+00:06:34.560 --> 00:06:40.160
+of the creative that the entire ad is visible within the UI. Next up, T four, we can see that the
+
+00:06:40.160 --> 00:06:46.160
+ad slowly starts to leave the visible area right here, the area where it can be deemed as viewable.
+
+00:06:46.160 --> 00:06:52.880
+This is where it starts to leave that area because scrolling onto the next one. And T four basically
+
+00:06:52.880 --> 00:06:58.560
+contains less than 50% of the ad that is deemed viewable. So in this specific stage,
+
+00:06:59.200 --> 00:07:04.640
+less than half of the creative is visible. Therefore, we can&#x27;t claim that it&#x27;s viewable.
+
+00:07:04.640 --> 00:07:10.800
+And then finally, T five, same as T four, less than 50% is viewable. So we cannot actually say that
+
+00:07:10.800 --> 00:07:16.400
+the eye can perceive the ad. And this is where it gets interesting for static ads specifically,
+
+00:07:16.400 --> 00:07:21.680
+because when you would compare this to a regular social media post, I would definitely agree that
+
+00:07:21.680 --> 00:07:27.200
+you would need at least more than half of the entire visual to be visible in order for the brain
+
+00:07:27.200 --> 00:07:32.560
+to slowly start figuring out what&#x27;s going on on this creative. However, when it comes to static ads,
+
+00:07:32.560 --> 00:07:37.360
+we can leverage the fact that it&#x27;s a vertical scroll that all the contents are going upwards.
+
+00:07:37.360 --> 00:07:42.560
+And in this case, you can see the clear importance of the headline and why it&#x27;s crucial to place it
+
+00:07:42.560 --> 00:07:48.800
+at the very top of your ad, because as you can see, even here on T one, where it&#x27;s less than 50%
+
+00:07:48.800 --> 00:07:54.720
+of the ad visible, we can already communicate our clear message. And at least at this stage,
+
+00:07:54.720 --> 00:08:00.240
+ignite some curiosity on what the ad is about so that we catch attention and then eventually stop
+
+00:08:00.240 --> 00:08:04.800
+the scroll in the third stage right here. But the main learning, the main takeaway we&#x27;ve got from this,
+
+00:08:05.360 --> 00:08:09.920
+it just doubles down on everything that we&#x27;ve been saying so far. You need to be clear, you need
+
+00:08:09.920 --> 00:08:15.200
+to be concise, you need to use as few words as humanly possible. And then another takeaway that
+
+00:08:15.200 --> 00:08:20.080
+you always want to have within your batches is placement of the headline. You always want the
+
+00:08:20.080 --> 00:08:26.480
+dominant version within your variations within a batch to have the headline right at the top,
+
+00:08:26.480 --> 00:08:31.360
+because look at how much more time you&#x27;re getting to communicate the core message of the ad, which
+
+00:08:31.360 --> 00:08:36.560
+as you recall is one of the most important elements on a creative and it&#x27;s where you can communicate
+
+00:08:36.560 --> 00:08:41.280
+pretty much the entire gist of the ad, pretty much the entire message that you have the angle, the
+
+00:08:41.280 --> 00:08:46.800
+targeting the avatar, it can all be done through the headline. And so much so that in most of the
+
+00:08:46.800 --> 00:08:51.520
+times it is the only thing that&#x27;s going to catch attention. And so just by placing it right here,
+
+00:08:51.520 --> 00:08:58.320
+you get some more time to give the brain and catch the core message of the ad earlier than usual,
+
+00:08:58.320 --> 00:09:02.000
+especially when you compare the fact that if the headline is right here on the bottom, then
+
+00:09:02.000 --> 00:09:07.280
+essentially it only becomes visible once it enters right here. So your display time pretty much,
+
+00:09:07.280 --> 00:09:13.520
+you can call it like that, is very, very limited by these factors. And it&#x27;s why it&#x27;s so crucial to
+
+00:09:13.520 --> 00:09:18.080
+be aware of these elements and have the product come up next. And then eventually in this area
+
+00:09:18.080 --> 00:09:24.080
+here, you would include the CTA so that in this scenario, the brain perceives the entire message
+
+00:09:24.080 --> 00:09:29.280
+of the ad and then we ignite some sort of action for them to take, whether that&#x27;s a purchase or
+
+00:09:29.280 --> 00:09:36.000
+visiting the website itself and whatnot. But the key element here, they classify within the research
+
+00:09:36.000 --> 00:09:42.720
+that the piece of content can be deemed viewable when when this variable right here, T is more than
+
+00:09:42.720 --> 00:09:47.760
+one second. And so what they define here with their research is that an added, as I mentioned, an A,
+
+00:09:47.760 --> 00:09:55.760
+a piece of content on on a feed is deemed viewable when more than 50% of its contents is actually being
+
+00:09:55.760 --> 00:10:04.480
+shown within the visible area right here of the UI. So in this case, T2, T3 and T4 all show more
+
+00:10:04.480 --> 00:10:11.040
+than 50% of the entire creative. Therefore, these are the stages where an A piece of content is deemed
+
+00:10:11.040 --> 00:10:16.480
+viewable. And in this particular case, when you convert that to the average time, it takes someone
+
+00:10:16.480 --> 00:10:24.160
+to scroll, you would get around a second of visibility of your entire piece of content. And so again,
+
+00:10:24.160 --> 00:10:31.120
+that is for regular content within a social media feed. When it comes to ads and designing static ads,
+
+00:10:31.120 --> 00:10:36.800
+we can extend that. And what I would even do is edit this visual further and stretch it out to this
+
+00:10:36.800 --> 00:10:42.080
+part right here. Because if you place the headline here, the only reason why I didn&#x27;t actually do
+
+00:10:42.080 --> 00:10:46.640
+that within the visual is because you cannot really say that it&#x27;s viewable if you just only see the
+
+00:10:46.640 --> 00:10:52.240
+headline. But you can definitely communicate the entire message of the ad and just a headline. And
+
+00:10:52.800 --> 00:10:58.160
+at least ignite some curiosity so that they can stop right there and check out the entire ad.
+
+00:10:58.160 --> 00:11:03.840
+And then your job naturally is depending on if they continue scrolling or not, you&#x27;re gonna have
+
+00:11:03.840 --> 00:11:09.120
+the CTA button right here that&#x27;s gonna bridge that context towards taking an action and making sure
+
+00:11:09.120 --> 00:11:15.360
+that they actually do, they do take some sort of action. But this is very, very incredible research
+
+00:11:15.360 --> 00:11:21.760
+that we found. And it has been really interesting to see that everything we&#x27;ve been doing so far,
+
+00:11:21.760 --> 00:11:27.920
+all the actual learnings and optimizations for designing ads are backed by legit research.
+
+00:11:27.920 --> 00:11:33.040
+And so from this point, when we discovered this, we basically had on every single batch,
+
+00:11:33.040 --> 00:11:37.520
+the headline be at the very top, at least for two out of the three variations that we do,
+
+00:11:38.240 --> 00:11:44.960
+that is the main takeaway because you can pretty much extend this time frame of visibility when it
+
+00:11:44.960 --> 00:11:49.360
+comes to static ads, but just placing the headline right there at the top, then including the visual
+
+00:11:49.360 --> 00:11:55.120
+right after it, and then placing a call to action at the end. Yeah, those are just some of like the
+
+00:11:56.320 --> 00:12:00.960
+main learnings that we made when it comes to this research, I would definitely suggest you go ahead
+
+00:12:00.960 --> 00:12:05.600
+and check it out because it&#x27;s really, really cool to see on the way that they conducted this research
+
+00:12:05.600 --> 00:12:10.960
+and how it&#x27;s all done. But yeah, another important factor is you&#x27;ve got a second, maybe a second and
+
+00:12:10.960 --> 00:12:17.280
+a half of visibility for your static ad. And that&#x27;s plenty, plenty of time when you consider that it
+
+00:12:17.280 --> 00:12:24.960
+takes 13 milliseconds for the human brain to perceive an image. So it is more than enough time for you
+
+00:12:24.960 --> 00:12:31.680
+to communicate clearly the message of the ad and sell the product. So yeah, nothing to concern you
+
+00:12:31.680 --> 00:12:37.040
+too much within your everyday workflow, but just something to think about and zooming out to see
+
+00:12:37.040 --> 00:12:42.320
+exactly how a static ad creative actually lands within a feed, within a scrolling feed of an
+
+00:12:42.320 --> 00:12:48.080
+engaged mind is really interesting and something that just makes everything make a lot more sense
+
+00:12:48.080 --> 00:12:54.080
+than before. As I said, they&#x27;re in the intro before we actually build our own static ad,
+
+00:12:54.080 --> 00:13:00.080
+we need to break one apart to truly double down on the very fundamentals that you just learned in
+
+00:13:00.080 --> 00:13:06.800
+the first chapter, we&#x27;re going to slowly move from the fundamentals and just pure technicalities into
+
+00:13:07.680 --> 00:13:13.280
+more ecom static ad design tailored structures, still keeping it very fundamental and very
+
+00:13:13.280 --> 00:13:18.640
+technical. But this is just the process that you need to go through in order to properly learn how
+
+00:13:18.640 --> 00:13:23.600
+to design static ad creative. And so the way we&#x27;re going to do that is you&#x27;ve seen this visual before
+
+00:13:23.600 --> 00:13:30.160
+it&#x27;s just a very basic breakdown of what every single ad should consist of. But I think it&#x27;s a
+
+00:13:30.160 --> 00:13:34.800
+very good representation for this video as well. And the ad that we&#x27;re going to break down in this
+
+00:13:34.800 --> 00:13:41.120
+case is this keepsad that I designed a way back. And so I&#x27;m just now going to switch to Figma and
+
+00:13:41.120 --> 00:13:46.000
+break it down in there. All right, so what I did here is pretty much grab a screenshot of every
+
+00:13:46.000 --> 00:13:50.960
+single element that this creative contains. And we&#x27;ve got the headline, we&#x27;ve got the product
+
+00:13:50.960 --> 00:13:56.080
+visual itself alongside the Forbes health badge right there. Then we got the sub headline. And
+
+00:13:56.080 --> 00:14:03.280
+then we got the CTA button as well as the disclaimer text in there. So I just kind of extracted them
+
+00:14:03.280 --> 00:14:08.960
+so that we can go ahead and break down every single one. Okay, the very first thing that we&#x27;re
+
+00:14:08.960 --> 00:14:16.880
+going to break down here is the background itself as the almost like layer zero type of thing where
+
+00:14:16.880 --> 00:14:21.360
+it&#x27;s not the actual creative, but it&#x27;s definitely fundamentals of every single ad out there. And in
+
+00:14:21.360 --> 00:14:26.960
+this particular case, we went with a solid color that is true to their brand. And out of all the
+
+00:14:26.960 --> 00:14:32.240
+colors that they have within their brand, and we&#x27;ll discuss this later, but this is one of the most
+
+00:14:32.240 --> 00:14:36.480
+neutral colors that they had in their brand brand guidelines shows just something to consider when
+
+00:14:36.480 --> 00:14:40.960
+you&#x27;re actually designing ads is when you&#x27;re extracting colors from a brand and we&#x27;ll break
+
+00:14:40.960 --> 00:14:45.680
+down how you can do that too as well. But you want to pick the most neutral colors for backgrounds,
+
+00:14:45.680 --> 00:14:51.360
+for some neutral areas, and then you want to keep the most striking colors for stuff like highlights,
+
+00:14:51.360 --> 00:14:57.680
+which in this case is this bright red, as you can see. But we&#x27;re using solid colors as backgrounds
+
+00:14:57.680 --> 00:15:03.360
+and some slight gradients when we want to recreate a studio type of shot of the product. And when we
+
+00:15:03.360 --> 00:15:10.240
+just want to remove any background noise, anything going on, and just purely focus, shift the focus
+
+00:15:10.240 --> 00:15:16.400
+of the eye onto the creative and on the ad itself, this creates absolutely zero friction between
+
+00:15:16.960 --> 00:15:22.960
+the background and the actual creative, and it shifts the focus purely onto the things that matter,
+
+00:15:22.960 --> 00:15:29.360
+which is the copy itself, the visual of, or in this case, the product itself as well,
+
+00:15:29.360 --> 00:15:37.120
+and the call to action. The very next element right here is the headline itself. And it&#x27;s
+
+00:15:37.120 --> 00:15:43.920
+one of the most essential elements of every single static art creative, because it&#x27;s sort of like
+
+00:15:43.920 --> 00:15:50.960
+the core of the message. It&#x27;s what we use to communicate the entire angle, the entire idea behind the
+
+00:15:50.960 --> 00:15:54.960
+what&#x27;s the message that we want to communicate, we want to do that with the headline. And as you
+
+00:15:54.960 --> 00:15:59.840
+can see, in this case, it&#x27;s forwards fits within that three to five word limit, where you want to
+
+00:15:59.840 --> 00:16:07.440
+have headlines and just make it as easier to glance over as possible. Forwards right here mean that
+
+00:16:07.440 --> 00:16:11.680
+the brain is not going to think too hard about what we want to say there is just going to glance
+
+00:16:11.680 --> 00:16:17.040
+over at the words and figure out immediately what&#x27;s going on around this ad. Specifically,
+
+00:16:17.040 --> 00:16:21.360
+regarding the copy, we ignite some sort of curiosity here, because we&#x27;re saying you get
+
+00:16:21.360 --> 00:16:27.040
+hair growth, but without surprises. And now typically, what happens in your brain, it perceives the
+
+00:16:27.040 --> 00:16:34.320
+no surprises as something that it wants to learn more on. And then naturally, if it sounds interesting
+
+00:16:34.320 --> 00:16:37.680
+to them, they&#x27;re going to consume the rest of the attitude, they&#x27;re going to check a look at the
+
+00:16:37.680 --> 00:16:44.160
+visual, and then figure out what we mean by that in the sub headline here. So just double down on
+
+00:16:44.160 --> 00:16:51.040
+the headline, we want this to stick out the most achieve most contrast and just communicate the
+
+00:16:51.040 --> 00:16:56.800
+key aspect, the key message behind the ad within the headline. And then we can play around with the
+
+00:16:56.800 --> 00:17:01.200
+copy if we want to ignite some curiosity if we want to do like a supportive and say, like, this is
+
+00:17:01.200 --> 00:17:05.600
+the best product that exists out there. This is the first in the world and whatnot. More on that
+
+00:17:05.600 --> 00:17:11.760
+later, what you need to know now is that the key message of the ad is within the actual headline.
+
+00:17:11.760 --> 00:17:19.040
+And it&#x27;s what 99% of the time is going to do the heavy pulling of a creative next up. The actual
+
+00:17:19.040 --> 00:17:26.880
+visual that we went for this creative is a simple product render alongside this Forbes health badge
+
+00:17:26.880 --> 00:17:31.680
+right there that just and we&#x27;ll touch on that one right after the product here. But in this
+
+00:17:31.680 --> 00:17:37.120
+particular case, this brand has very good product packaging. You can see a lot of text on the actual
+
+00:17:37.120 --> 00:17:43.280
+visual as well on the packaging itself is just doing the job for us. Instead of us having to go
+
+00:17:43.280 --> 00:17:48.160
+ahead and include all that text right there that this is a product for progressive hair loss,
+
+00:17:48.160 --> 00:17:53.600
+that these are the ingredients, the task rhyme and oxetyl biotin vitamin C zinc. That would be
+
+00:17:53.600 --> 00:17:59.520
+just a lot of content and we would essentially overcrowd the creative with tons of information.
+
+00:17:59.520 --> 00:18:06.320
+And when you have packaging like this, it just makes the it just does the job way better because
+
+00:18:06.320 --> 00:18:11.840
+naturally your brain processes this as an image. It doesn&#x27;t actually register it as text as
+
+00:18:11.840 --> 00:18:17.520
+you&#x27;re someone who&#x27;s looking at the creative. You&#x27;re naturally gonna learn what is this product for,
+
+00:18:17.520 --> 00:18:21.600
+what&#x27;s the name of the product, what are the ingredients, what&#x27;s the brand behind it. So all
+
+00:18:21.600 --> 00:18:28.000
+this happens by perceiving a simple image in a split second pretty much. And it&#x27;s wide so crucial
+
+00:18:28.000 --> 00:18:32.560
+to and again, that&#x27;s something that&#x27;s that falls a bit out of your scope. But it&#x27;s really really
+
+00:18:32.560 --> 00:18:37.200
+helpful when you&#x27;ve got a brand that has packaging like this that they understand how important it
+
+00:18:37.200 --> 00:18:43.520
+is to communicate clear unique mechanisms and selling points onto their actual packaging.
+
+00:18:43.520 --> 00:18:48.240
+However, if that&#x27;s not the case, a good thing that you could do is feature the product. If it&#x27;s
+
+00:18:48.240 --> 00:18:53.360
+some sort of product that doesn&#x27;t really have anything on it like, I don&#x27;t know, like pills,
+
+00:18:53.360 --> 00:18:59.120
+candy and food and whatnot. What you can do then is leverage call out to you can have call outs
+
+00:18:59.120 --> 00:19:04.480
+like lines, dots and whatnot, and then add a bit of text there to just kind of break down what are
+
+00:19:04.480 --> 00:19:09.680
+the ingredients inside of that food and whatnot. And again, the human brain is going to perceive
+
+00:19:09.680 --> 00:19:15.760
+that as an image first. So it just does the job clearly. It just helps, it just helps communicate
+
+00:19:15.760 --> 00:19:19.760
+more information without necessarily engaging the mind too much. Like your brain is not going to
+
+00:19:19.760 --> 00:19:23.760
+think about the ingredients, but it&#x27;s going to know that what are the ingredients. Another crucial
+
+00:19:23.760 --> 00:19:29.280
+element here that we&#x27;ve seen work pretty decent for us up until this point is this Forbes Health
+
+00:19:29.280 --> 00:19:35.280
+badge. And what it does is just adds an additional layer of social proof to the creative, to the
+
+00:19:36.080 --> 00:19:41.760
+whole brand really because as we can see, this is the topic of 2026 by Forbes Health. You just
+
+00:19:41.760 --> 00:19:47.360
+got a recommendation from a massive company that pretty much endorses your product in a simple,
+
+00:19:47.360 --> 00:19:53.760
+visual way. Now imagine if we were to write this in pure copy and say, picked as the best hair loss
+
+00:19:53.760 --> 00:20:00.560
+option in 2026 by Forbes Health, blah, blah, sure, we can do that. But that&#x27;s just way more text.
+
+00:20:00.560 --> 00:20:05.040
+And then it just pretty much defeats the purpose of this creative where we want to have a catchy
+
+00:20:05.040 --> 00:20:10.240
+headline with hair growth, no surprises. And then elaborating in the sub headline of what we mean by
+
+00:20:10.240 --> 00:20:15.120
+no surprises, you either get your hair back or you get your money back. And then we clearly
+
+00:20:15.120 --> 00:20:20.800
+communicate the offer. If we were to add a piece of text like that, it would just divert the attention,
+
+00:20:20.800 --> 00:20:24.960
+make more confusion, which would create more friction and the brain would then have to engage
+
+00:20:24.960 --> 00:20:29.280
+with naturally, then naturally, the person would just scroll away because they are in a state,
+
+00:20:29.280 --> 00:20:34.160
+what their brain is in a lazy state where it&#x27;s not looking to think is just looking to chill.
+
+00:20:34.800 --> 00:20:39.760
+But very, very cool. If you can leverage any sort of social proof like this, if a brand that
+
+00:20:39.760 --> 00:20:45.760
+you&#x27;re working with has these sort of achievements, you can figure out how to feature them in form
+
+00:20:45.760 --> 00:20:52.800
+of stickers in form of certain overlays. A good example is the trust pilot badge. A lot of brands
+
+00:20:52.800 --> 00:20:58.080
+like to use that one and then add just how much positive reviews they actually have. So that&#x27;s
+
+00:20:58.080 --> 00:21:03.440
+another great way you can even communicate offers with these stickers as well. You&#x27;ll also see that
+
+00:21:03.440 --> 00:21:09.520
+later down throughout the module, but you can get pretty creative with these badges. And again,
+
+00:21:09.520 --> 00:21:16.320
+it&#x27;s another form of simply communicating more information visually so that the brain doesn&#x27;t
+
+00:21:16.320 --> 00:21:21.760
+engage in reading more and therefore thinking more is just perceiving the image would happen,
+
+00:21:21.760 --> 00:21:28.800
+which happens a lot quicker than reading actual text. And so it&#x27;s another trick to just add a
+
+00:21:28.800 --> 00:21:35.600
+layer of trust, a layer of social proof to the product and then build more trust and achieve the
+
+00:21:35.600 --> 00:21:42.480
+sale. Alright, next up, we have the sub headline text right here. This one is relatively optional
+
+00:21:42.480 --> 00:21:49.520
+because most of the time you want to achieve a creative where it doesn&#x27;t even need further
+
+00:21:49.520 --> 00:21:55.200
+explanations. You want the headline to be so powerful and be so straight to the point in as
+
+00:21:55.200 --> 00:22:00.320
+few words as possible so that it doesn&#x27;t even need further explanation because most frequently
+
+00:22:00.320 --> 00:22:07.280
+sub headlines serve as simply that further explanations adding more context besides just the image.
+
+00:22:07.280 --> 00:22:11.920
+Obviously, the visual itself is going to add a lot more context to the headline and that&#x27;s the
+
+00:22:11.920 --> 00:22:17.920
+way you want it. You want the visual, the headline, you want all the other elements simply apply more
+
+00:22:17.920 --> 00:22:23.600
+context to the headline. That&#x27;s simply how it works. And most frequently, you don&#x27;t even want
+
+00:22:23.600 --> 00:22:28.400
+to feature it. However, when you want to introduce wordplay like this, for example, no surprises,
+
+00:22:28.400 --> 00:22:35.120
+it can get confusing and turn people away instead of igniting their curiosity. And by doing something
+
+00:22:35.120 --> 00:22:40.800
+like this where you&#x27;re again in a playful way, catchy way, very, very short and punchy, we just
+
+00:22:40.800 --> 00:22:47.040
+say that they&#x27;re either going to get their hair back or their money. And it clearly elaborates on
+
+00:22:47.040 --> 00:22:51.760
+this headline right here. It makes a lot more sense. Now we fully understand what the message,
+
+00:22:51.760 --> 00:22:57.360
+what the core message of this added is. And that is that we present keeps as the ultimate
+
+00:22:57.360 --> 00:23:02.960
+safe solution towards getting your hair back and not having not having to worry about the other
+
+00:23:02.960 --> 00:23:09.200
+surprising errors and problems that can come up along the way of the hair loss treatment journey.
+
+00:23:09.200 --> 00:23:14.240
+And so yeah, the element of the sub headline is there to just add further context whenever
+
+00:23:14.240 --> 00:23:20.960
+that&#x27;s needed. But ideally, you don&#x27;t even need that. Ideally, you create an ad that just doesn&#x27;t
+
+00:23:20.960 --> 00:23:27.440
+even need more text than it already has in headline. Yeah, so moving on right right there, we want to
+
+00:23:27.440 --> 00:23:34.480
+top it off with the CTA with the call to action. If you recall the visual that I did a couple of
+
+00:23:34.480 --> 00:23:39.680
+minutes ago that I just broke down how it looked like in the feed, when you&#x27;re scrolling the ad,
+
+00:23:39.680 --> 00:23:46.240
+then already at that T1 factor, which is where still less than 50% of the creative is visible.
+
+00:23:46.240 --> 00:23:51.760
+We already got the whole core message of the ad. So okay, we&#x27;re gonna see, we&#x27;re gonna learn about
+
+00:23:51.760 --> 00:23:57.840
+hair growth without surprises. That does that mean? Then we see the product and we can, we get even
+
+00:23:57.840 --> 00:24:04.160
+more context because now you&#x27;ve got what the product is that it&#x27;s five ingredients into one
+
+00:24:04.160 --> 00:24:08.560
+that it&#x27;s for progressive hair loss. We see the brand right there. We see the social proof,
+
+00:24:08.560 --> 00:24:14.160
+just more and more context around what is the brand behind this actual claim. And then we get
+
+00:24:14.160 --> 00:24:19.360
+further context on what we mean by no surprises. You either get your hair back or your money. And
+
+00:24:19.360 --> 00:24:26.400
+then finally, we land at the call to action. Now, from a design standpoint, from a design
+
+00:24:26.400 --> 00:24:31.600
+execution standpoint, most frequently you&#x27;ll have the call to action be a simple button. And that is
+
+00:24:31.600 --> 00:24:37.200
+because the modern individual that is on the internet, which is pretty much everyone nowadays,
+
+00:24:37.200 --> 00:24:41.920
+our brains are gonna associate buttons with taking action. And that is because of our
+
+00:24:41.920 --> 00:24:47.440
+simply of our interaction with websites and how we learn how we use the computer. You know that
+
+00:24:47.440 --> 00:24:52.160
+you instinctively know that when you press a button, there&#x27;s some something&#x27;s gonna happen. So
+
+00:24:52.160 --> 00:24:59.200
+naturally, we leverage that, that intuition within our creatives as well. Typically, you&#x27;ll see CTA&#x27;s
+
+00:24:59.200 --> 00:25:05.360
+structured as buttons simply because of that because we want to again visually portray that
+
+00:25:05.360 --> 00:25:10.400
+they&#x27;re supposed to take action and then double down on that with the actual contents of the button,
+
+00:25:10.400 --> 00:25:15.120
+which is going to most frequently be some sort of an offer. In this case, the offer that made
+
+00:25:15.120 --> 00:25:20.640
+more most sense to just top of this entire concept of hair growth without surprises is
+
+00:25:21.200 --> 00:25:27.440
+the actual money back guarantee by this brand, which is 180 days, they get 180 days to try this
+
+00:25:27.440 --> 00:25:32.160
+out. If it doesn&#x27;t work, they get their money back. And it&#x27;s just yet another form of social
+
+00:25:32.160 --> 00:25:39.200
+proof as well of of building more trust with the customer by offering them this type of this type
+
+00:25:39.200 --> 00:25:45.760
+of a solution. So your job as a designer is to make sure that you study every single offer that
+
+00:25:45.760 --> 00:25:50.880
+my brand has so that you can then leverage them all within your creatives and intentionally place
+
+00:25:50.880 --> 00:25:58.720
+every single one of them. And not just randomly slap, I don&#x27;t know, 30% off to this to this building
+
+00:25:58.720 --> 00:26:03.520
+trust, the guarantee type of creative, you know. But when you&#x27;re looking at these scrolling state
+
+00:26:03.520 --> 00:26:08.240
+again, the call to action button comes last here at the bottom, most usually you want to you don&#x27;t
+
+00:26:08.240 --> 00:26:12.800
+want to have it at top because we still didn&#x27;t give them a reason to take action when they go
+
+00:26:12.800 --> 00:26:18.960
+through the entirety of this creative like the in this in this order like this, they consume
+
+00:26:19.600 --> 00:26:25.120
+the headline, then the visual then this and by the up until this point, they fully get the message
+
+00:26:25.120 --> 00:26:30.800
+of the creative. And again, I&#x27;m just breaking down what happens here in literal frame by frame,
+
+00:26:30.800 --> 00:26:39.520
+because this the entirety of this breakdown happens in like 13 milliseconds and in less than a second.
+
+00:26:39.520 --> 00:26:44.720
+And I&#x27;m just going frame by frame what happens the brain is going to fully have the context around
+
+00:26:44.720 --> 00:26:50.000
+what you&#x27;re trying to communicate to them. If you did a good job, obviously, what is the angle,
+
+00:26:50.000 --> 00:26:55.600
+what is the product? And then naturally when they have all that context, if it sounds interesting
+
+00:26:55.600 --> 00:27:02.480
+to them, meaning if they&#x27;re the targeted avatar of the ad, their natural question is going to be,
+
+00:27:02.480 --> 00:27:08.800
+okay, what happens next? What do I need to do next? So we answer that question with the call to action,
+
+00:27:08.800 --> 00:27:15.360
+and it is why it&#x27;s in the bottom of the creative, because not only are we wanting to shift their
+
+00:27:15.360 --> 00:27:19.520
+attention towards taking an action, they&#x27;re naturally going to come to it. And then this
+
+00:27:19.520 --> 00:27:25.280
+button right here will just make even more sense to them. And it&#x27;s going to answer another question
+
+00:27:25.280 --> 00:27:29.280
+that they might have potentially had. And when you&#x27;re hitting them with an offer, when you&#x27;re doing
+
+00:27:29.280 --> 00:27:33.520
+the different types of creatives where you want to ignite more curiosity, maybe lead to like a
+
+00:27:33.520 --> 00:27:36.730
+product page or some sort of a listicle or something,
+
+00:27:36.730 --> 00:27:40.000
+you&#x27;ll typically see something that ignites curiosity.
+
+00:27:40.000 --> 00:27:47.120
+Like, did you know that there&#x27;s this, but we would put something like, did you know that there&#x27;s this
+
+00:27:47.120 --> 00:27:52.480
+hair loss solution that actually doesn&#x27;t train your bank account and whatnot, just kind of try
+
+00:27:52.480 --> 00:28:00.000
+obviously into the three words, but try to communicate more of a feasible way to just show what we&#x27;re
+
+00:28:00.000 --> 00:28:03.760
+talking about that there&#x27;s this product. And then actually, instead of an offer, you would then have
+
+00:28:03.760 --> 00:28:08.880
+here something like learn more, which again, when they go through the entire creative, they&#x27;re going
+
+00:28:08.880 --> 00:28:13.440
+to be like, all right, I don&#x27;t know about that one. But what&#x27;s next? What happens next? How do I,
+
+00:28:13.440 --> 00:28:20.480
+how do I learn more about that product that you just claiming can do that? And then you answer
+
+00:28:20.480 --> 00:28:26.560
+their question with a legitimate next step, you&#x27;re like, click here in order to see what happens next
+
+00:28:26.560 --> 00:28:33.360
+click here to get more information. Most common call to actions will be either some sort of offers
+
+00:28:33.360 --> 00:28:38.480
+if you&#x27;re directly selling and building full context within the creative, it&#x27;ll mostly be
+
+00:28:39.200 --> 00:28:45.200
+shop now get now and just these hard offers get 10% off, get free shipping, money back guarantee
+
+00:28:45.200 --> 00:28:51.520
+and whatnot. Or if you want to ignite some sort of curiosity and just get them simply levers the
+
+00:28:51.520 --> 00:28:56.480
+creative to get into the next step, which is usually some sort of a listical product page or
+
+00:28:56.480 --> 00:29:01.840
+something like that, or just simply get into the website has more of an opt in so that we simply
+
+00:29:01.840 --> 00:29:07.440
+ignite curiosity and then the buttons here will usually say learn more, find out now and stuff like
+
+00:29:07.440 --> 00:29:12.000
+that so that they click on the button, it opens the page and then you do more selling on the actual
+
+00:29:12.000 --> 00:29:17.280
+page. But that isn&#x27;t necessarily important for our context right now, you don&#x27;t need to worry
+
+00:29:17.280 --> 00:29:22.560
+about what happens after they click the ad you just simply understand the different types of
+
+00:29:22.560 --> 00:29:29.280
+elements that we leverage and why we why we use them. So yeah, those are like the main core elements
+
+00:29:29.280 --> 00:29:36.000
+of a static ad creative. Notice that we&#x27;re going back to the same layout that I had there in the
+
+00:29:36.000 --> 00:29:40.800
+presentation visual, which is you&#x27;ve got a headline, you&#x27;ve got a product visual and you&#x27;ve got a call
+
+00:29:40.800 --> 00:29:46.880
+to action as like the core three elements that every single creative should have. Some have
+
+00:29:46.880 --> 00:29:52.160
+sub headlines, some don&#x27;t, some have some additional pop ups badges, different visuals, what not,
+
+00:29:52.160 --> 00:29:57.920
+it all depends on on context. I would personally say that every single creative needs to contain
+
+00:29:57.920 --> 00:30:03.920
+these three essential layers and that&#x27;s the headline that&#x27;s the visual and that&#x27;s the call to action.
+
+00:30:03.920 --> 00:30:09.840
+And why I classify these three as like the essentials is because the headline will communicate the
+
+00:30:09.840 --> 00:30:15.040
+message, whether that&#x27;s selling, whether that&#x27;s curiosity, whether that&#x27;s whatever, the visual is
+
+00:30:15.040 --> 00:30:19.920
+going to double down and add more context to the headline just explain it further. And then the call
+
+00:30:19.920 --> 00:30:27.120
+to action will answer their question on what&#x27;s next, what do we need to do next. So that&#x27;s sort of
+
+00:30:27.120 --> 00:30:33.360
+like the sequence that happens internally within those 13 milliseconds, which is incredibly crazy
+
+00:30:33.360 --> 00:30:38.880
+to say, but yeah, additional element that I excluded from this breakdown is this disclaimer
+
+00:30:38.880 --> 00:30:44.400
+text here. And that is because it very, very hardly relies on the actual product and the and the
+
+00:30:44.400 --> 00:30:50.880
+actual brand behind the creative. In this particular case, keeps is a very big brand and they just
+
+00:30:50.880 --> 00:30:57.040
+want to guard themselves from any potential lawsuits or anything like that because there are people
+
+00:30:57.040 --> 00:31:02.080
+out there that will literally sue you for false marketing for false claims within your marketing
+
+00:31:02.080 --> 00:31:07.760
+and it&#x27;s just their way again, just very much depends on the product. If you&#x27;re clearly communicating
+
+00:31:07.760 --> 00:31:13.840
+your marketing truthfully, you shouldn&#x27;t worry about that. And it&#x27;s more of a cautionary measure
+
+00:31:13.840 --> 00:31:20.000
+that these brands like to take. And so if you ever get instructed to place disclaimers, you want them
+
+00:31:20.000 --> 00:31:26.720
+at the bottom visible, of course, but as as small as they could get so that they don&#x27;t catch any
+
+00:31:26.720 --> 00:31:32.720
+additional attention attention to the main components of the creative. But still, as a cautionary measure
+
+00:31:32.720 --> 00:31:36.960
+again, because for example, in this particular case, a person could literally come in and if we
+
+00:31:36.960 --> 00:31:42.000
+don&#x27;t have this disclaimer, they can come in and pretty much sue the brand by saying, here growth,
+
+00:31:42.000 --> 00:31:47.280
+no surprises. I got a pimple when I was using it and that was a surprise to me. Now I want to
+
+00:31:47.280 --> 00:31:52.400
+drain your bank accounts. I want to sue you for millions of dollars because it&#x27;s false advertising.
+
+00:31:54.000 --> 00:31:58.320
+But yeah, it&#x27;s more of a like cautionary measure to just make sure you&#x27;re
+
+00:31:59.760 --> 00:32:04.640
+guarding yourself from from those types of accusations. Again, very, very specific to the
+
+00:32:04.640 --> 00:32:10.160
+brand and to the product. Not something that you should personally worry about that will come as
+
+00:32:10.160 --> 00:32:15.680
+an instruction from a creative strategies from the brand themselves, if needed. But if you ever do
+
+00:32:15.680 --> 00:32:20.640
+need to execute it, this is how you would do it in terms of a design executions that point.
+
+00:32:20.640 --> 00:32:25.760
+You would include that text at the bottom of the creative as small as humanly possible thing,
+
+00:32:25.760 --> 00:32:30.560
+so that it&#x27;s still there and can be readable. If you really want to seek it and just kind of
+
+00:32:31.120 --> 00:32:36.400
+specifically look for the disclaimer, but usually you don&#x27;t want this to take up attention from
+
+00:32:36.400 --> 00:32:41.360
+the main components of the creative that is definitely a no go because it can divert the
+
+00:32:41.360 --> 00:32:46.640
+attention to this and the eye is not paying attention to the core elements that we want to
+
+00:32:46.640 --> 00:32:52.080
+highlight. And so there you have it guys. That was a literal layer by layer breakdown of every
+
+00:32:52.080 --> 00:32:58.160
+single element of every single layer of a static ad creative. And you just see at a glance, when
+
+00:32:58.160 --> 00:33:03.120
+you look at this ad, you just think, right, what&#x27;s there to talk about here is just a few words and
+
+00:33:03.120 --> 00:33:09.360
+a creative, but when you strip it down and dissect it like this element by element, you just get such
+
+00:33:09.360 --> 00:33:15.520
+a deeper understanding on why each element is there and what type of a purpose does it serve.
+
+00:33:15.520 --> 00:33:21.120
+And it&#x27;s so crucial to do this. It&#x27;s how you go from someone who&#x27;s just building ads into someone
+
+00:33:21.120 --> 00:33:26.720
+who deeply understands how they work. You know what every single element is there. And that just
+
+00:33:26.720 --> 00:33:34.000
+unlocks a whole different level of a skill set and knowing when to use what type of element,
+
+00:33:34.000 --> 00:33:38.960
+why to use it, and then most importantly, unlocking new layouts, new patterns, something that no one
+
+00:33:38.960 --> 00:33:44.720
+is thinking about all with the goal of stopping the scroll and making the actual sales. So yeah,
+
+00:33:44.720 --> 00:33:51.360
+that that has been like a very, very detailed layer by layer breakdown of what each element does
+
+00:33:51.360 --> 00:33:57.440
+and why it&#x27;s placed exactly where it is. And so I hope this brings you a lot more clarity. And I
+
+00:33:57.440 --> 00:34:04.720
+hope that you&#x27;re starting to understand a bit more on just the amount of detail that it takes
+
+00:34:04.720 --> 00:34:10.240
+in order to put together a winning creative, something that can truly, truly scale and have a
+
+00:34:10.240 --> 00:34:15.760
+legit impact on the brand. And only then once you&#x27;ve broke down every single layer and you truly
+
+00:34:15.760 --> 00:34:20.800
+understand its purpose, when you actually zoom out, you start to see why it works as a whole.
+
+00:34:20.800 --> 00:34:26.160
+You&#x27;ve got one message, you&#x27;ve got one product, you&#x27;ve got one action, nothing else competes.
+
+00:34:26.160 --> 00:34:31.040
+White space is going to isolate every single piece on the creative so that every single one of them
+
+00:34:31.040 --> 00:34:35.920
+reads nicely reads properly. It&#x27;s native enough to blend in, but it&#x27;s different enough to stop you.
+
+00:34:36.560 --> 00:34:42.160
+Something that can catch your attention, especially if you&#x27;re someone who is the targeted avatar.
+
+00:34:42.160 --> 00:34:46.160
+And so that is that type of tension that you try and create is what we&#x27;re exactly what we&#x27;re
+
+00:34:46.160 --> 00:34:50.800
+going for. You want to achieve a creative that&#x27;s different, not that&#x27;s louder. That&#x27;s the key
+
+00:34:50.800 --> 00:34:57.680
+distinction, different not louder. And before I let you go to the next one, again, going back to the
+
+00:34:57.680 --> 00:35:03.280
+core essential layout of what every single ad should contain. And that is a clean headline,
+
+00:35:03.280 --> 00:35:08.320
+that is a visual, and that is a call to action. With the headline, we want to communicate the core
+
+00:35:08.320 --> 00:35:14.880
+message of the ad with the visual, we&#x27;re building more context around that headline around the message.
+
+00:35:14.880 --> 00:35:22.000
+And then we answer the question to what&#x27;s next, we give them a clear action to take and just guide
+
+00:35:22.000 --> 00:35:28.400
+the guide there and almost guide their attention towards the product so that the brain doesn&#x27;t even
+
+00:35:28.400 --> 00:35:35.360
+need to engage. You&#x27;re almost leading their brain by hand, if that makes sense, because that&#x27;s the
+
+00:35:35.360 --> 00:35:40.960
+game that you have to play. Remember, you&#x27;re in a social media setting where the brain is in its
+
+00:35:40.960 --> 00:35:45.440
+lazy mode and it doesn&#x27;t want to be disturbed, it doesn&#x27;t want to think it just wants to see what&#x27;s
+
+00:35:45.440 --> 00:35:51.600
+next on the feed, it just wants to keep scrolling and basically have constant information being fed
+
+00:35:51.600 --> 00:35:56.880
+to the brain so that it can be more stimulated. That&#x27;s pretty much the neuroscience behind scrolling.
+
+00:35:56.880 --> 00:36:02.320
+Whenever the brain actually recognizes any friction, anything like that in plain English,
+
+00:36:02.320 --> 00:36:06.480
+whenever the brain recognizes that it needs to think about something, about the creative that
+
+00:36:06.480 --> 00:36:10.560
+they&#x27;re seeing, they&#x27;re just going to go to the next one because it&#x27;s the easier way out. And
+
+00:36:10.560 --> 00:36:16.080
+remember, your mind is in lazy mode during these stages of scrolling. So I hope you now got a bit
+
+00:36:16.080 --> 00:36:21.040
+of a deeper glimpse into how every single element is in there. And my biggest goal for this video was
+
+00:36:21.040 --> 00:36:26.800
+for you to understand that there&#x27;s a lot more details that come with making a proper static
+
+00:36:26.800 --> 00:36:30.480
+ad than you might have thought. So yeah, that&#x27;s what we&#x27;re going to leave it at. If you need to
+
+00:36:30.480 --> 00:36:35.360
+embed one thing in your mind, you need to start thinking about the core essential elements of
+
+00:36:35.360 --> 00:36:40.320
+every single static and that&#x27;s a headline visual and call to action. You&#x27;ll soon start to build
+
+00:36:40.320 --> 00:36:45.200
+your own ads. And when you&#x27;re doing that, just refer back to this visual and ask yourself, okay,
+
+00:36:45.200 --> 00:36:50.320
+what is the headline here? What is the visual here? And then what is the call to action here?
+
+00:36:50.320 --> 00:36:56.240
+Meaning, what is the headline talking about? Does the visual actually double down and create context
+
+00:36:56.240 --> 00:37:02.960
+around that headline? And then are we giving them the right set of action that just kind of connects
+
+00:37:02.960 --> 00:37:07.040
+to the rest of the creative there? So yeah, just something to keep in mind as you&#x27;re moving
+
+00:37:07.040 --> 00:37:10.620
+throughout this module and yeah I&#x27;ll see you in the next one.

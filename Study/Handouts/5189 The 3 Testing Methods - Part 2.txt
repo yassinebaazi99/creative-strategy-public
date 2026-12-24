@@ -1,0 +1,1480 @@
+The 3 Testing Methods - Part 2
+
+5.The 3 Testing Methods - Part 2 - Evolve Start Here Evolve.docx
+
+00:00 --> 00:05
+
+All right, guys, I'm making this super quick to let you know that I have pulled the clip from the very end of this video and put it into the front.
+00:05 --> 00:11
+
+It's about a minute, and I want this to really land for you to understand the importance of what we're about to go through.
+00:11 --> 00:13
+
+And then it's going to take you through the rest of the training.
+00:13 --> 00:17
+
+But I wanted to pull this clip in front because of how powerful it is.
+00:17 --> 00:18
+
+You guys can apply this to your competitors.
+00:19 --> 00:24
+
+You guys can go and follow the strategies that we teach about getting in and finding the best winning ads.
+00:24 --> 00:35
+
+And rather than just copying them brainlessly or rather than ripping them, which is illegal, what you can do is you can study them and you can look for, huh, it's actually going after this desire.
+00:35 --> 00:41
+
+It's maybe going after someone who has this behavior or had this specific product experience.
+00:42 --> 00:43
+
+There's their avatar.
+00:43 --> 00:45
+
+I wonder how I could say it better.
+00:45 --> 00:51
+
+Or I wonder how I could potentially look for someone similar or maybe I could make it more relatable, right?
+00:52 --> 00:53
+
+That's what I want you guys to do.
+00:53 --> 00:55
+
+That's what a good marketer does, okay?
+00:56 --> 01:01
+
+And that is like the gold of this training is to give you guys the skill set to be able to do that.
+01:01 --> 01:09
+
+Because if you do that, you're going to make a lot more money for a lot longer compared to the people that just get lucky and use someone else's content.
+01:09 --> 01:11
+
+And then all of a sudden, a couple of months later, they don't know what to do.
+01:12 --> 01:12
+
+All right.
+01:12 --> 01:16
+
+For you nerds out there, and this is a big shout out to Nick Shackleford.
+01:16 --> 01:20
+
+I love Shack because he just calls everybody a nerd, which is so true.
+01:20 --> 01:26
+
+Like the fact that I'm in a Google Doc talking about breaking down an ad and identifying an avatar is so nerdy.
+01:26 --> 01:27
+
+But I love it.
+01:27 --> 01:28
+
+The nerds make the money.
+01:28 --> 01:30
+
+So let's break this down, okay?
+01:30 --> 01:36
+
+And let's get deep around how the testing strategies used plus how we figure out what avatar we're actually targeting.
+01:36 --> 01:39
+
+And this is going to be some sauce in here as a real live example.
+01:39 --> 01:42
+
+I already showed you some examples of this as well.
+01:42 --> 01:48
+
+And so, again, I just want to clarify, we did not have this avatar training when we initially created these ads.
+01:49 --> 01:49
+
+Okay.
+01:49 --> 01:50
+
+We didn't know what we were doing.
+01:50 --> 01:50
+
+All right.
+01:50 --> 01:52
+
+Well, we did know, but we didn't have it documented.
+01:53 --> 01:55
+
+But the good news is, is we have it now.
+01:55 --> 01:55
+
+Okay.
+01:55 --> 02:03
+
+And like some of you who have may already made winning ads as a result of, you know, watching the other videos,
+02:03 --> 02:10
+
+this video is going to help you understand how you can analyze your ads to identify potential avatars to help you create more super winners.
+02:10 --> 02:16
+
+Super winners for us are ads that pull all, basically pull off the spend and allow us to increase budget.
+02:16 --> 02:19
+
+Because not only do they pull spend, they also increase your ROAS.
+02:19 --> 02:21
+
+And if you have a higher ROAS, guess what?
+02:21 --> 02:21
+
+You can scale.
+02:22 --> 02:22
+
+Okay.
+02:22 --> 02:23
+
+That is a super winner.
+02:23 --> 02:25
+
+Some people call them breakthroughs, whatever it is.
+02:25 --> 02:26
+
+Okay.
+02:26 --> 02:32
+
+One of the problems you're likely going to face is trying to understand what your avatar or what your best ads now,
+02:32 --> 02:35
+
+obviously, because you didn't have this training before.
+02:35 --> 02:40
+
+But one of the problems you might be facing is like, you're trying to figure out what avatar is in your best ads,
+02:40 --> 02:43
+
+or even better, what avatar is in your competitor ads.
+02:43 --> 02:47
+
+And this is some sauce that like nobody talks about, but we're going to get into it.
+02:47 --> 02:48
+
+Okay.
+02:48 --> 02:49
+
+Who are they targeting?
+02:49 --> 02:53
+
+And how can you identify it from just the angle and the headline?
+02:53 --> 02:54
+
+Okay.
+02:54 --> 03:01
+
+Which means if you see an angle is working in your account or again, in others, you need to go deeper to understand why.
+03:01 --> 03:08
+
+And that's why having this knowledge to understand and identify avatars that are being targeted in the angle is so powerful.
+03:08 --> 03:08
+
+Okay.
+03:08 --> 03:13
+
+Unlike other marketers, when you see an angle working, it will now provide you with a direction to go deeper in.
+03:13 --> 03:19
+
+And when you do that, it allows you to write more relatable ads, as we all know, relatable ad scale.
+03:19 --> 03:22
+
+So let's talk about this superlative concept.
+03:22 --> 03:28
+
+And I've mentioned it a couple of times, and I promise there's going to be more examples than this, but I think this one's just very simple and easy for you guys to understand.
+03:29 --> 03:34
+
+Because at the end of the day, like when we were, when we made this ad, we were just kind of winging it.
+03:34 --> 03:43
+
+But again, if you go back and process learnings on what you were doing and try to identify the patterns in it, you're able to then do that more, more and more.
+03:44 --> 03:44
+
+Okay.
+03:44 --> 03:50
+
+Like once you start to identify how you did something and you can systemize it, all of a sudden creating winning ads becomes a lot easier.
+03:50 --> 03:50
+
+Okay.
+03:50 --> 03:52
+
+And so what you guys are watching is the system.
+03:53 --> 03:54
+
+Now, concept explanation.
+03:54 --> 03:58
+
+So leverage multiple angles using superlatives to sell the humidifier.
+03:58 --> 04:06
+
+Again, if you don't know what a superlative is, it just means like when you say that like you're the best or it's the world's first or it's just, it's a big claim.
+04:06 --> 04:06
+
+It's what it is.
+04:06 --> 04:07
+
+Okay.
+04:07 --> 04:16
+
+Now I want to call this out here because the angles, not the angle, the angles that we are targeting, the more actionable ones, right?
+04:16 --> 04:19
+
+Because at the end of the day, using superlatives is kind of an angle.
+04:19 --> 04:20
+
+It's a broader angle, right?
+04:21 --> 04:24
+
+But the angles that we're targeting here are much more actionable.
+04:25 --> 04:25
+
+Okay.
+04:25 --> 04:28
+
+And so the first angle that we were targeting is staying the steel.
+04:28 --> 04:30
+
+The second is easiest to clean.
+04:30 --> 04:32
+
+And the third is doctor designed.
+04:32 --> 04:33
+
+Okay.
+04:33 --> 04:38
+
+Now the variations of this, because again, we're using angles, not angle.
+04:38 --> 04:40
+
+We're using multiple angles.
+04:40 --> 04:43
+
+We have one unique way of communicating each of these individual angles.
+04:43 --> 04:47
+
+And so what I meant by the three different ways is like, here's our three variations.
+04:47 --> 04:51
+
+And so we picked the best one for stainless steel, which is world's first stainless steel.
+04:51 --> 04:55
+
+We then picked the variation number two, which is world's easiest to clean.
+04:55 --> 04:55
+
+Right.
+04:55 --> 04:59
+
+And then we picked variation number three, which is world's first doctor designed humidifier.
+04:59 --> 04:59
+
+Okay.
+04:59 --> 05:01
+
+You can see these are different swings.
+05:02 --> 05:02
+
+Okay.
+05:02 --> 05:07
+
+And so the execution strategy here, because we're testing multiple angles is the marksman's
+05:07 --> 05:07
+
+method.
+05:07 --> 05:13
+
+So this concept superlative angles was originally done because our client actually mentioned that
+05:13 --> 05:18
+
+it would be good for us to try to make some bold claims thinking very surface level, right?
+05:18 --> 05:24
+
+However, as you can see, each variation of this superlative angle is a different angle in itself.
+05:24 --> 05:26
+
+And again, this is where it's like the angle matrix, right?
+05:26 --> 05:28
+
+And a lot of you guys are getting confused.
+05:28 --> 05:33
+
+What this means, though, is that now that we've been able to break down how you can approach
+05:33 --> 05:37
+
+this is that we were testing multiple angles in this test.
+05:37 --> 05:40
+
+And if we're testing multiple angles, it means that we're using the marksman's method.
+05:41 --> 05:41
+
+Okay.
+05:41 --> 05:43
+
+We're testing multiple angles to see what hits.
+05:43 --> 05:48
+
+Again, if your concept is focused on testing angles, which we recommend in the beginning,
+05:48 --> 05:54
+
+depending on the variations that you use, you will also likely target different avatars.
+05:54 --> 05:58
+
+And so in the beginning, I wish I could have told you guys that we were like, Hey, we identified
+05:58 --> 06:02
+
+people who care about stainless steel and we identified people who care about things that
+06:02 --> 06:03
+
+are easy to clean.
+06:03 --> 06:06
+
+And we, we identified people who care about doctors, but we didn't.
+06:06 --> 06:06
+
+Okay.
+06:07 --> 06:13
+
+But if you did, this concept could just be like, Hey, I'm just going to test different sub
+06:13 --> 06:13
+
+avatars.
+06:13 --> 06:17
+
+And then what I'm going to actually get into later is like the execution type.
+06:17 --> 06:22
+
+It's like, Hey, how can we say this using superlatives is how we chose to say it.
+06:22 --> 06:26
+
+So even though we called this concept, the superlative concept, basically what this is,
+06:26 --> 06:28
+
+is like testing different sub avatars.
+06:28 --> 06:29
+
+Okay.
+06:29 --> 06:31
+
+That care about these specific things.
+06:31 --> 06:37
+
+And then from there, this is how we used superlatives to communicate it or to execute it.
+06:37 --> 06:41
+
+And I cannot wait for you guys to see the execution section because the sauce that I have in there
+06:41 --> 06:42
+
+is going to be insane.
+06:42 --> 06:47
+
+But again, let's, let's kind of talk about this down here, which is again, to explain what
+06:47 --> 06:51
+
+I mean, let's break down each variation further to see which avatar connects to.
+06:51 --> 06:51
+
+Okay.
+06:52 --> 06:55
+
+So variation number one, world's first stainless steel humidifier.
+06:56 --> 06:59
+
+The angle here is this stainless steel new mechanism.
+06:59 --> 06:59
+
+Okay.
+06:59 --> 07:03
+
+And this is something that we identified where we're like, Hey, this is something that most
+07:03 --> 07:04
+
+humidifiers don't have.
+07:04 --> 07:05
+
+They don't have stainless steel.
+07:05 --> 07:06
+
+So let's talk about it.
+07:06 --> 07:06
+
+Okay.
+07:07 --> 07:10
+
+So you'll notice that this angle here, we're actually leveraging a new mechanism, which is
+07:10 --> 07:11
+
+stainless steel.
+07:11 --> 07:15
+
+Now, just because this angle is leveraging a new mechanism, and this is where I want to
+07:15 --> 07:15
+
+double down.
+07:15 --> 07:18
+
+This does not mean it's not targeting an avatar.
+07:19 --> 07:19
+
+Okay.
+07:19 --> 07:24
+
+The angle here might be targeting an avatar that has a desire of wanting a plastic free
+07:24 --> 07:25
+
+humidifier.
+07:25 --> 07:30
+
+However, it could also be targeting someone who has a broader desire of wanting to get rid
+07:30 --> 07:32
+
+of dry air, which is what humidifiers do.
+07:32 --> 07:38
+
+Then narrowed down by a behavior of avoids using plastic products because of micro plastics.
+07:38 --> 07:39
+
+Okay.
+07:39 --> 07:44
+
+Now, which is a very small side note reminder, because I know that we're getting a little
+07:44 --> 07:44
+
+bit all over the place.
+07:45 --> 07:48
+
+Technological technological problems create desires.
+07:48 --> 07:49
+
+Okay.
+07:49 --> 07:54
+
+When someone has a problem with a product technology, new desires, like wanting a plastic free humidifier
+07:54 --> 07:55
+
+are created.
+07:55 --> 07:55
+
+Okay.
+07:55 --> 07:59
+
+These are the fundamentals that we went over way back in the desire section.
+07:59 --> 08:00
+
+Okay.
+08:00 --> 08:05
+
+Now, this is where it can get confusing when trying to review ads and why you always need
+08:05 --> 08:10
+
+to formulate a hypothesis on why you think something is working.
+08:10 --> 08:16
+
+For those of you that didn't pay attention in science class, again, a hypothesis is an educated
+08:16 --> 08:16
+
+guess.
+08:16 --> 08:22
+
+So the reason why you need to make educated guesses is because the avatar may not be the
+08:22 --> 08:23
+
+first avatar that you assume.
+08:24 --> 08:24
+
+Okay.
+08:24 --> 08:27
+
+It may be a different avatar, which I will explain below.
+08:27 --> 08:29
+
+I'm pumped for you to do this now.
+08:29 --> 08:32
+
+So this desire of, let's just say we took the learning.
+08:32 --> 08:34
+
+And again, there's no right or wrong learning guys.
+08:34 --> 08:35
+
+I'm going to be very, very clear.
+08:35 --> 08:38
+
+Like when you're reviewing ads, there is no right and wrong.
+08:38 --> 08:40
+
+I would say, actually, I would say there is right and wrong.
+08:40 --> 08:43
+
+The right learning is the one that actually makes you a winning ad.
+08:43 --> 08:43
+
+Okay.
+08:43 --> 08:45
+
+That's how you know you've made a good learning.
+08:45 --> 08:48
+
+But in the beginning, it's like, you're just, you're guessing.
+08:48 --> 08:51
+
+You're like, okay, I'm guessing that this is what people care about.
+08:51 --> 08:52
+
+That's a hypothesis.
+08:52 --> 08:53
+
+And then guess what?
+08:53 --> 08:55
+
+You go and make ads around that hypothesis.
+08:56 --> 08:57
+
+That's how it works.
+08:57 --> 08:57
+
+Okay.
+08:57 --> 09:00
+
+That is how you make progress in your ad account.
+09:00 --> 09:01
+
+You don't blindly test things.
+09:01 --> 09:02
+
+Okay.
+09:02 --> 09:06
+
+But again, for the sake of this, you might be looking at stainless steel humidifier and
+09:06 --> 09:07
+
+think of a completely different desire.
+09:07 --> 09:11
+
+Maybe we're thinking to someone who maybe you came up with a desire of like someone who wants
+09:11 --> 09:12
+
+a stainless steel humidifier.
+09:12 --> 09:14
+
+Now, again, that is a very, very niche thing.
+09:14 --> 09:18
+
+And most people, because stainless steel is a new mechanism, are not going to come up
+09:18 --> 09:20
+
+with that or sorry, are not going to have that desire.
+09:20 --> 09:20
+
+Okay.
+09:20 --> 09:26
+
+But my point is, is like, you can come up with whatever learning you have there.
+09:26 --> 09:29
+
+Obviously, the more that you do this, the more accurate that you're going to get with
+09:29 --> 09:31
+
+your learnings of why people care.
+09:31 --> 09:34
+
+But the most important thing is, is just to just do them.
+09:34 --> 09:34
+
+Okay.
+09:34 --> 09:38
+
+The first month that you do learnings, the first two months that you do learnings, you
+09:38 --> 09:39
+
+might be like, I have no idea what I'm doing.
+09:39 --> 09:43
+
+I remember sitting on a shot on a call with Sean and we were trying to identify awareness
+09:43 --> 09:44
+
+levels on ads.
+09:44 --> 09:45
+
+And we were like, I have no idea.
+09:46 --> 09:46
+
+Okay.
+09:46 --> 09:50
+
+And so like, it takes time guys, it takes time, but it's good because again, you're in
+09:50 --> 09:53
+
+this for the long run, but let's jump back in the screen here.
+09:53 --> 09:58
+
+So again, the reason why you need to make educated guesses because the avatar may not be
+09:58 --> 09:59
+
+what you first assume.
+09:59 --> 09:59
+
+Okay.
+10:00 --> 10:02
+
+It may be a different avatar.
+10:02 --> 10:07
+
+So the desire of wanting a plastic free humidifier could be the wrong desire or the behavior of
+10:07 --> 10:12
+
+avoids using plastic products because of microplastics could be the wrong behavior.
+10:12 --> 10:17
+
+The reason, the most important thing for you to know is that people are buying from this
+10:17 --> 10:20
+
+headline or from this hook or from this angle for a reason.
+10:20 --> 10:23
+
+And it's your job to find that reason.
+10:24 --> 10:30
+
+The first best thing for you to do though, is logically just think to yourself based off
+10:30 --> 10:31
+
+the research that you've done.
+10:31 --> 10:32
+
+Why would someone care?
+10:33 --> 10:33
+
+Okay.
+10:33 --> 10:37
+
+However, I will show you down below in the example, how you can accurately find the true
+10:37 --> 10:39
+
+desire or experience that is driving the purchase.
+10:39 --> 10:41
+
+And that's just really done through research.
+10:41 --> 10:47
+
+But again, um, to come now, to some extent, you know, for sure that they're buying this product
+10:47 --> 10:50
+
+due to the more obvious core desire that exists.
+10:50 --> 10:50
+
+Okay.
+10:50 --> 10:55
+
+Which in this case is this person wants to be healthier just because of what our product
+10:55 --> 10:56
+
+does.
+10:56 --> 10:57
+
+Again, don't get too lost in the sauce guys.
+10:57 --> 11:01
+
+Remember that you have a product that does certain things that deliver certain desires.
+11:01 --> 11:03
+
+Your product can only attend to so many desires.
+11:03 --> 11:04
+
+Okay.
+11:04 --> 11:09
+
+And so the pro tip here is that if you need help figuring what your core desire is, just
+11:09 --> 11:10
+
+keep asking why.
+11:11 --> 11:11
+
+Okay.
+11:11 --> 11:15
+
+So if you come up with a surface level desire, like wants a plastic free humidifier or wants
+11:15 --> 11:18
+
+to stain the steel humidifiers even better, just keep asking why.
+11:18 --> 11:18
+
+Okay.
+11:18 --> 11:20
+
+Wanting a plastic free humidifier.
+11:20 --> 11:21
+
+Why does someone want that?
+11:21 --> 11:24
+
+The answer could be because I don't want microplastics being humidified.
+11:24 --> 11:27
+
+I don't even know if that's a word, uh, into my house again.
+11:27 --> 11:28
+
+Why?
+11:28 --> 11:31
+
+Because that's dangerous to my health.
+11:31 --> 11:33
+
+Core desire wants to be healthier.
+11:33 --> 11:33
+
+There we go.
+11:34 --> 11:36
+
+We just got down to the core desire by simply asking why.
+11:36 --> 11:40
+
+So it's a really great practice for you guys to figure out what the core desire is.
+11:40 --> 11:41
+
+Just keep asking why.
+11:41 --> 11:41
+
+Okay.
+11:42 --> 11:46
+
+Now, whatever the desire is, it's important to push deeper, to try to understand it to
+11:46 --> 11:46
+
+its core.
+11:46 --> 11:51
+
+And a lot of the time this can be found by going through the why question process.
+11:51 --> 11:55
+
+Again, there's no right or wrong way to get there, but eventually if you keep asking why
+11:55 --> 11:56
+
+you will get there.
+11:56 --> 11:56
+
+Okay.
+11:57 --> 12:01
+
+But again, going back to what we're talking about here, which is the different testing
+12:01 --> 12:01
+
+methods.
+12:01 --> 12:01
+
+Okay.
+12:01 --> 12:07
+
+And breaking down this example as a result of gaining direction from this marksman method
+12:07 --> 12:07
+
+test.
+12:07 --> 12:08
+
+Okay.
+12:08 --> 12:12
+
+We found that this headline is specifically working.
+12:12 --> 12:19
+
+And this is where you can begin to launch additional ad tests around this angle of stain the steel
+12:19 --> 12:26
+
+using the sniper method to again, test what underlying desires, behaviors, or experiences are truly
+12:26 --> 12:27
+
+driving the conversions.
+12:28 --> 12:32
+
+And so as a result of that, we then launch additional tests around it.
+12:32 --> 12:35
+
+I'm going to get to, I'm going to get to that down below, but first we've got to look at
+12:35 --> 12:36
+
+variation number two.
+12:36 --> 12:39
+
+Now, variation number two is the world's easiest to clean humidifier.
+12:39 --> 12:42
+
+Now, again, this angle takes us to a bit of a different avatar.
+12:42 --> 12:46
+
+This has more of a benefit focused headline versus a feature driven one, like stain the
+12:46 --> 12:46
+
+steel.
+12:47 --> 12:51
+
+And so it's a little bit simpler to, to identify basically the avatar.
+12:52 --> 12:52
+
+Okay.
+12:52 --> 12:53
+
+That we are targeting here.
+12:53 --> 12:58
+
+This is likely someone who has a surface level desire of wanting an easier to clean humidifier,
+12:58 --> 13:02
+
+which likely came from a product experience with a hard to clean humidifier, right?
+13:02 --> 13:03
+
+Mass tech problem.
+13:03 --> 13:07
+
+Or maybe this avatar has a behavior of not cleaning their humidifier.
+13:07 --> 13:13
+
+Either way, the same process that we outlined above is the same process that we apply here.
+13:13 --> 13:18
+
+My main point is with variation number two, we are now actually targeting a different sub avatar
+13:18 --> 13:20
+
+because we are taking a different angle.
+13:20 --> 13:21
+
+Okay.
+13:21 --> 13:26
+
+Again, we are using the marksman's method here, which means we are mixing angles.
+13:26 --> 13:28
+
+And just as a reminder, this is not chaos.
+13:28 --> 13:29
+
+This is controlled chaos.
+13:29 --> 13:34
+
+The most important thing here is to remember, unlike other marketers who are not going through
+13:34 --> 13:38
+
+this training, you will be looking deeper into the avatars that you are targeting.
+13:38 --> 13:39
+
+Okay.
+13:39 --> 13:44
+
+And if you are looking deeper, you have ability to actually make iterations of variations with
+13:44 --> 13:49
+
+strategy that matters instead of brainless chat GPT iterations and random clips that you
+13:49 --> 13:49
+
+rip.
+13:49 --> 13:54
+
+So I want to really focus on this here because something that I want to call out is like all
+13:54 --> 13:55
+
+of these things that I've just drawn.
+13:55 --> 13:58
+
+And again, just so you know, like this didn't work.
+13:58 --> 13:58
+
+Okay.
+13:58 --> 14:01
+
+Like this headline specifically didn't land.
+14:01 --> 14:02
+
+Right.
+14:02 --> 14:08
+
+The stainless steel one is the one that got most of the actual, um, spent and, and actually
+14:08 --> 14:10
+
+got most of the performance, which you guys will see.
+14:10 --> 14:14
+
+But my point is, is like, you can still have learnings.
+14:14 --> 14:18
+
+Like, so say for example, if this was the headline that, that was doing the best, these are some
+14:18 --> 14:20
+
+of the learnings that I would have.
+14:20 --> 14:24
+
+Like, Hey, these are some of the behaviors that I potentially need to go deeper on, or these
+14:24 --> 14:27
+
+are some of the desires that I think, or these are some of the product experiences that
+14:27 --> 14:28
+
+I believe people have had.
+14:28 --> 14:32
+
+And so now I'm processing learnings and now I'm thinking again about customers and avatars
+14:32 --> 14:35
+
+first, rather than just like, Oh, this headline sucks.
+14:35 --> 14:36
+
+Okay.
+14:36 --> 14:37
+
+That is the goal.
+14:37 --> 14:41
+
+Now, if we get into variation number three, which is the world's first doctor design humidifier.
+14:41 --> 14:45
+
+And on this final variation, this angle targets an avatar who has likely had a positive experience
+14:45 --> 14:46
+
+with doctors.
+14:46 --> 14:49
+
+Now, could this be now again, could there be other behaviors?
+14:49 --> 14:52
+
+And I'm sorry, guys, it just flips my page over every single time I do that.
+14:52 --> 14:57
+
+But now could this be other behaviors or experiences that have led to people who want a humidifier
+14:57 --> 15:00
+
+that's designed by a doctor a hundred percent.
+15:00 --> 15:04
+
+And that's why doing research to try to analyze this is important.
+15:04 --> 15:10
+
+But considering that this headline didn't work and for future angles that we tested still
+15:10 --> 15:10
+
+didn't work.
+15:11 --> 15:17
+
+This kind of tells us that in this instance, particularly people don't care if the humidifier
+15:17 --> 15:18
+
+has been designed by a doctor.
+15:18 --> 15:20
+
+They just want a humidifier that doesn't suck.
+15:21 --> 15:21
+
+Okay.
+15:21 --> 15:27
+
+So sometimes the angles that you think are really good angles that work well, people just don't
+15:27 --> 15:27
+
+care about.
+15:28 --> 15:30
+
+And I want to bold this because like, it's so important.
+15:30 --> 15:32
+
+Like these angles that you, you think are super sick.
+15:33 --> 15:37
+
+People just might not care about like, you know, we were talking about this the other day
+15:37 --> 15:40
+
+and I'm not going to go on a tangent, but it's like, you know, we, we have as marketers
+15:40 --> 15:43
+
+think like we know what people want.
+15:43 --> 15:47
+
+And when you, when you see that your ads are getting spent and scaling, you definitely do.
+15:47 --> 15:52
+
+But if your ads are not getting spent and they're not scaling, you're just making ads in a way
+15:52 --> 15:56
+
+that one, people don't care to listen, which is execution, which we're going to talk about.
+15:56 --> 15:59
+
+Or two, you're just making things that people don't care about.
+16:00 --> 16:02
+
+People don't care that this was designed by a doctor.
+16:02 --> 16:02
+
+Cool, bro.
+16:03 --> 16:05
+
+I just want, like, that's not the main selling point.
+16:05 --> 16:07
+
+I just want a humidifier that doesn't suck.
+16:07 --> 16:08
+
+Okay.
+16:08 --> 16:14
+
+So again, this is why doing research is important because it gives you angles that people actually
+16:14 --> 16:14
+
+care about.
+16:15 --> 16:18
+
+And that's why the research that you guys have done is important because the research that
+16:18 --> 16:20
+
+we did to come up with these angles were product first.
+16:20 --> 16:22
+
+They were product first angles.
+16:22 --> 16:23
+
+We were like, Hey, our doctor designed it.
+16:23 --> 16:24
+
+Let's talk.
+16:24 --> 16:25
+
+Let's tell people about that.
+16:25 --> 16:26
+
+Hey, it's stainless steel.
+16:26 --> 16:27
+
+Let's tell people about that.
+16:28 --> 16:28
+
+Or, Hey, it's easy to clean.
+16:29 --> 16:30
+
+Let's tell people about that.
+16:30 --> 16:31
+
+That's how we came up with those angles.
+16:32 --> 16:33
+
+Those are not, that's not the right way to do it.
+16:34 --> 16:34
+
+Now, can it work still?
+16:35 --> 16:35
+
+Yes, of course.
+16:35 --> 16:40
+
+But when the angles that you guys are coming up with is, should be, and are about things
+16:40 --> 16:41
+
+that people care about.
+16:41 --> 16:42
+
+Okay.
+16:42 --> 16:48
+
+So when you do it that way, again, unlike our situation, we were able to, you know, we were
+16:48 --> 16:55
+
+able to, or you are going to be able to rather identify that it's probably not,
+16:55 --> 16:58
+
+the angle of to why something is not working.
+16:58 --> 17:00
+
+It's probably how you executed it.
+17:00 --> 17:03
+
+Because again, you did research to find this stuff.
+17:03 --> 17:07
+
+So if you did research the right way, then, you know, it's likely just an execution problem,
+17:07 --> 17:08
+
+which we're going to get into.
+17:08 --> 17:11
+
+But at the end of the day, I just want to let you guys know that sometimes if you're doing
+17:11 --> 17:14
+
+like, Hey, let's talk about how our product does this.
+17:14 --> 17:17
+
+And you think people are going to care about it.
+17:17 --> 17:18
+
+And if it doesn't work, guess what?
+17:18 --> 17:19
+
+People just don't care.
+17:19 --> 17:19
+
+Okay.
+17:20 --> 17:24
+
+Now, my main point with all of this is look how deep we've gone, right?
+17:24 --> 17:29
+
+We're 15 minutes in and to just trying to understand what is actually happening with
+17:29 --> 17:30
+
+this concept.
+17:31 --> 17:31
+
+Okay.
+17:31 --> 17:35
+
+So just by testing this superlative concept, which again is the big idea.
+17:35 --> 17:40
+
+And at the variation level, we were testing multiple angles.
+17:40 --> 17:45
+
+We can begin to narrow down what avatars we need to go deeper on based on what performs.
+17:46 --> 17:51
+
+In this instance, we're targeting quite a few different sub avatars, even though we didn't
+17:51 --> 17:52
+
+know it at the time.
+17:52 --> 17:56
+
+And I'm here to say that it's okay if you have made ads and you didn't know what your
+17:56 --> 17:57
+
+sub avatars are.
+17:58 --> 18:04
+
+The point is, is that you are going to be able to actually identify this now because you have
+18:04 --> 18:04
+
+this training.
+18:04 --> 18:08
+
+And when you write these angles and when you write these variations, you're actually going
+18:08 --> 18:10
+
+to know what is going on.
+18:11 --> 18:11
+
+Okay.
+18:12 --> 18:17
+
+And so considering that at the time we had no idea, again, as I've mentioned before,
+18:17 --> 18:19
+
+we were just spamming angles and a lot of you might be in that place.
+18:19 --> 18:24
+
+But if you have not gone deep to try to understand it, like I just did on your best performing
+18:24 --> 18:29
+
+ad, you are potentially a couple of swings away or a couple of creative tests away from
+18:29 --> 18:30
+
+finding a super winner.
+18:30 --> 18:30
+
+Okay.
+18:31 --> 18:36
+
+Now, in this instance of this brand, we ended up taking this new mechanism angle of stainless
+18:36 --> 18:40
+
+steel and we narrowed it down, you know, even further with a demographic.
+18:40 --> 18:44
+
+So calling out parents and we applied a different format, AI voiceover.
+18:44 --> 18:48
+
+And as a result, we went from an ad that was spending 10,000 per week to an ad that could
+18:48 --> 18:53
+
+spend $80,000 per week with this same return on ad spend.
+18:53 --> 18:53
+
+Okay.
+18:53 --> 18:55
+
+And that is the power of understanding this training.
+18:55 --> 19:00
+
+And so you guys already saw this in the original video, but again, here's the marks and method.
+19:00 --> 19:02
+
+Here was the initial big swing that we took.
+19:02 --> 19:02
+
+Dr.
+19:03 --> 19:06
+
+Design world, staying of worlds for stainless steel and cleanest.
+19:06 --> 19:07
+
+Okay.
+19:08 --> 19:12
+
+Sniper method, secondary, smaller thing or smaller swing.
+19:12 --> 19:12
+
+Okay.
+19:12 --> 19:15
+
+We tested granular things around the ad.
+19:15 --> 19:16
+
+Okay.
+19:16 --> 19:17
+
+So we tested different images.
+19:17 --> 19:19
+
+We tested different sub text down here.
+19:19 --> 19:25
+
+And you'll notice that this ad was then able to spend $18,000 per week at a time.
+19:25 --> 19:28
+
+2.8 X return on ad spend.
+19:28 --> 19:29
+
+Pretty good.
+19:29 --> 19:34
+
+Now we get into phase three, which is the sniper method again, but this is a bigger swing.
+19:34 --> 19:36
+
+We did more research.
+19:36 --> 19:39
+
+And by the way, this was just like, this is where most people stop.
+19:39 --> 19:41
+
+They just do an iteration like this.
+19:41 --> 19:43
+
+And then they're like, oh, Hey, I found a new iteration that works.
+19:43 --> 19:44
+
+And I got double the spend.
+19:44 --> 19:44
+
+And that's great.
+19:45 --> 19:48
+
+But take a look at the exponential leap that we took here.
+19:48 --> 19:54
+
+As a result of doing more research, we were then able to execute it differently in a more
+19:54 --> 19:59
+
+scalable storytelling, storytelling version that provided more context.
+19:59 --> 20:03
+
+And again, we're going to talk about how to write storytelling ads and all this kind of
+20:03 --> 20:03
+
+stuff later.
+20:03 --> 20:04
+
+It's going to get to the execution phase.
+20:04 --> 20:08
+
+Again, we have to take this one step at a time, but the sniper method here by taking a
+20:08 --> 20:14
+
+bigger swing, we are able to make an ad that spent $80,000 per week again at the exact same
+20:14 --> 20:15
+
+row as.
+20:15 --> 20:15
+
+Okay.
+20:15 --> 20:19
+
+And so the main takeaway here is this, okay?
+20:19 --> 20:26
+
+It is okay to test multiple angles, but only if you are aware of them, because if you are
+20:26 --> 20:31
+
+aware of them, once you find the winning angle, you can go further into a specific avatar by
+20:31 --> 20:36
+
+refining it, understanding more about them and trying to be more relatable and then test
+20:36 --> 20:40
+
+different formats for them, which in turn will allow you to scale further.
+20:41 --> 20:41
+
+Okay.
+20:41 --> 20:48
+
+So my goal of this breakdown of this ad, and again, guys, we spent basically 20 minutes breaking
+20:48 --> 20:49
+
+down this ad.
+20:49 --> 20:52
+
+Now I'm obviously talking and going on tangents and all that kind of stuff, but like this was
+20:52 --> 20:53
+
+just one ad.
+20:53 --> 20:59
+
+Like if this doesn't show you how deep you can go to understand your ads and like what
+20:59 --> 21:00
+
+is happening, I don't know what does.
+21:00 --> 21:03
+
+Now, do you need to go this deep on every single ad?
+21:04 --> 21:04
+
+Probably not.
+21:05 --> 21:05
+
+Okay.
+21:05 --> 21:11
+
+But my point is, is by using the Marston's method, we were able to get direction, the direction
+21:11 --> 21:13
+
+of stainless steel being something that people care about.
+21:14 --> 21:20
+
+So short term, very quickly, next couple of days, we did iterations around stainless steel
+21:20 --> 21:21
+
+and that worked.
+21:21 --> 21:26
+
+But longer term, so thinking more of on like, Hey, give us a week or week and a half.
+21:26 --> 21:29
+
+Let us do more research to find out why people care about stainless steel.
+21:30 --> 21:35
+
+Let us then make a more scalable ad type, which is going to be like an AI voiceover, like
+21:35 --> 21:37
+
+a storytelling version, which we are going to get into.
+21:38 --> 21:38
+
+Okay.
+21:38 --> 21:40
+
+Because again, statics can scale.
+21:40 --> 21:40
+
+Don't get me wrong.
+21:41 --> 21:45
+
+Statics can scale like crazy, but we found a lot of times that when we put it in like a
+21:45 --> 21:47
+
+storytelling type of ad, like it can rip even harder.
+21:48 --> 21:48
+
+Okay.
+21:48 --> 21:49
+
+Just provides more context.
+21:50 --> 21:55
+
+And so by doing that, by understanding what's going on, but by being able to identify the
+21:55 --> 22:00
+
+avatar and basically use the methods that I'm teaching you from marksman to sniper, you'll
+22:00 --> 22:01
+
+notice we didn't use shotgun here.
+22:01 --> 22:02
+
+It was marksman.
+22:02 --> 22:07
+
+And then sniper, we were able to make a super winner ad that absolutely murdered for this
+22:07 --> 22:07
+
+brand.
+22:08 --> 22:08
+
+Okay.
+22:08 --> 22:09
+
+And so that is it.
+22:10 --> 22:10
+
+That is the training.
+22:10 --> 22:11
+
+That is the breakdown.
+22:11 --> 22:12
+
+I hope you guys enjoyed this.
+22:12 --> 22:14
+
+This is like definitely much more of like an example type.
+22:14 --> 22:18
+
+I didn't really touch much on it at the end there, but you guys can apply this to your
+22:18 --> 22:19
+
+competitors.
+22:19 --> 22:24
+
+You guys can go and follow the strategies that we teach about getting in and finding best
+22:24 --> 22:25
+
+winning ads.
+22:25 --> 22:30
+
+And rather than just copying them brainlessly or rather than ripping them, which is illegal,
+22:30 --> 22:35
+
+what you can do is you can study them and you can look for, huh, it's actually going after
+22:35 --> 22:35
+
+this desire.
+22:36 --> 22:41
+
+It's maybe going after someone who had, who has this behavior or had this specific product
+22:41 --> 22:42
+
+experience.
+22:42 --> 22:43
+
+There's their avatar.
+22:44 --> 22:49
+
+I wonder how I could say it better, or I wonder how I could potentially look for someone
+22:49 --> 22:51
+
+similar, or maybe I can make it more relatable, right?
+22:52 --> 22:53
+
+That's what I want you guys to do.
+22:54 --> 22:55
+
+That's what a good marketer does.
+22:55 --> 22:56
+
+Okay.
+22:56 --> 23:01
+
+And that is like the gold of this training is to give you guys a skillset to be able to
+23:01 --> 23:01
+
+do that.
+23:01 --> 23:06
+
+Because if you do that, you're going to make a lot more money for a lot longer compared
+23:06 --> 23:09
+
+to the people that just get lucky and use someone else's content.
+23:10 --> 23:12
+
+And then all of a sudden, a couple of months later, they don't know what to do.
+23:12 --> 23:12
+
+Okay.
+23:13 --> 23:15
+
+So I hope that that lands for you guys.
+23:15 --> 23:20
+
+And again, I'm very, very excited for you to apply this and hopefully it helps you make
+23:20 --> 23:21
+
+a lot more winning ads.

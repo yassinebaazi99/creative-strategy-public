@@ -1,0 +1,1435 @@
+WEBVTT
+
+00:00:00.000 --> 00:00:03.640
+I guess I&#x27;m very excited to record this specific video because in this video,
+
+00:00:03.640 --> 00:00:07.400
+I&#x27;m going to walk you through of the current version of TrenchOS,
+
+00:00:07.680 --> 00:00:12.960
+which is the software that I built for our team specifically to actually make
+
+00:00:13.000 --> 00:00:17.560
+banger AI ads. And we did, we printed AI ads with that,
+
+00:00:17.600 --> 00:00:20.720
+with this tool that has like absolutely ripped.
+
+00:00:21.200 --> 00:00:26.880
+And you are now able to use this specific tool as it is right now for free.
+
+00:00:27.200 --> 00:00:31.840
+And in the description, I will have all the links so you can watch it and see
+
+00:00:31.840 --> 00:00:33.040
+how to actually set it up.
+
+00:00:33.040 --> 00:00:36.600
+But this video is specifically for you to understand how it works,
+
+00:00:36.600 --> 00:00:39.200
+whether this and basically just give you a short walkthrough.
+
+00:00:39.760 --> 00:00:43.640
+And you need to understand that people are actually paying thousands of dollars
+
+00:00:43.680 --> 00:00:49.560
+to use this with their team, but you now can use this for yourself for free.
+
+00:00:49.920 --> 00:00:53.480
+And there are actually two versions of it that are available to you right now.
+
+00:00:53.480 --> 00:00:57.800
+So first we have the private version, so you can use it by yourself with your own
+
+00:00:57.800 --> 00:01:01.560
+[private detail omitted]. So you will pay for like everything that you do.
+
+00:01:01.760 --> 00:01:05.640
+Or if you have a client that pays it for you, you can just use it.
+
+00:01:06.120 --> 00:01:07.760
+And we have the bounty version.
+
+00:01:07.760 --> 00:01:11.520
+So you can actually use this tool as it is right now for free,
+
+00:01:11.920 --> 00:01:14.280
+create ads for free.
+
+00:01:14.320 --> 00:01:18.440
+So brands will pay for your generations to actually make AI ads for them.
+
+00:01:18.640 --> 00:01:22.880
+And then absolutely if you print with bounty, so it basically make free AI ads,
+
+00:01:22.920 --> 00:01:27.440
+they pay for your own like they pay for your generations, which is insane.
+
+00:01:27.560 --> 00:01:28.400
+This is insane.
+
+00:01:28.400 --> 00:01:29.800
+Opportunity will definitely take it.
+
+00:01:30.080 --> 00:01:34.720
+And that&#x27;s why I&#x27;m just going to record a short walkthrough as it is right now.
+
+00:01:34.760 --> 00:01:37.840
+Maybe by the time you&#x27;re seeing it, I have done a couple of updates.
+
+00:01:37.840 --> 00:01:41.520
+We have new features or I don&#x27;t know it will be outdated,
+
+00:01:41.520 --> 00:01:46.120
+but I will always keep you up to date with, you know, what&#x27;s coming and the new updates.
+
+00:01:46.440 --> 00:01:48.800
+But I just want to show you what it is right now.
+
+00:01:49.040 --> 00:01:54.600
+And in the next videos, I have used this tool in order to make sort of banger AI ads.
+
+00:01:54.800 --> 00:01:59.120
+But you will notice that this is a previous version and it looks a bit different.
+
+00:01:59.120 --> 00:02:00.720
+The workflow is still the same.
+
+00:02:00.920 --> 00:02:03.680
+But yeah, I don&#x27;t think I want to yep enough.
+
+00:02:03.680 --> 00:02:05.320
+I don&#x27;t want to yep anymore.
+
+00:02:05.320 --> 00:02:08.080
+Just going to show you like what it has and how it works.
+
+00:02:08.320 --> 00:02:14.520
+And yeah, I mean, without clicking on anything, let me just explain to you what you actually see.
+
+00:02:14.760 --> 00:02:16.440
+I mean, the interface is pretty simple.
+
+00:02:16.440 --> 00:02:19.320
+So you will also like understand what everything is.
+
+00:02:19.320 --> 00:02:21.840
+So we have the chats right here and open them.
+
+00:02:22.080 --> 00:02:24.400
+You can close them here is like a status bar.
+
+00:02:24.400 --> 00:02:26.600
+So you can always see where you at planning,
+
+00:02:26.600 --> 00:02:30.440
+Dalingen, storyboarding, casting, generations and final review.
+
+00:02:30.960 --> 00:02:33.880
+You have the dashboard.
+
+00:02:33.880 --> 00:02:35.400
+This is where we are in right now.
+
+00:02:35.400 --> 00:02:36.520
+We have the history.
+
+00:02:36.680 --> 00:02:38.280
+This is the history of all of your work.
+
+00:02:38.440 --> 00:02:39.600
+Then we have the library.
+
+00:02:39.760 --> 00:02:41.960
+So this has two different versions.
+
+00:02:41.960 --> 00:02:45.200
+So for bounty, you can see all of your generations.
+
+00:02:45.240 --> 00:02:49.040
+And with a click of a button, you can see everybody else&#x27;s generation.
+
+00:02:49.400 --> 00:02:53.720
+And for the private version, so for your version, you can just see your generation
+
+00:02:53.720 --> 00:02:55.080
+and you can filter by everything.
+
+00:02:55.080 --> 00:02:58.200
+So everything that you want to save going to show in a second, how it works.
+
+00:02:58.400 --> 00:03:01.080
+You can just revisit it and reuse it in different projects.
+
+00:03:01.320 --> 00:03:04.320
+You have cinema, something that is not out yet.
+
+00:03:04.520 --> 00:03:06.760
+So I&#x27;m going to record a different video for it.
+
+00:03:06.760 --> 00:03:07.720
+It&#x27;s basically drama.
+
+00:03:07.720 --> 00:03:10.800
+It&#x27;s another high quality animations you have create.
+
+00:03:10.800 --> 00:03:13.280
+So when we&#x27;re on it, let me just explain you what it is.
+
+00:03:13.600 --> 00:03:19.040
+It is a very simple interface that lets you make a lot of generations
+
+00:03:19.040 --> 00:03:21.800
+with your own prompts, with class prompts, whatever you want to do.
+
+00:03:22.360 --> 00:03:23.640
+You have different workspaces.
+
+00:03:23.640 --> 00:03:24.760
+So you have the general.
+
+00:03:24.840 --> 00:03:28.720
+This is where, as you can see, I generated a couple of designs
+
+00:03:28.720 --> 00:03:30.240
+that I want to use for the action items.
+
+00:03:30.480 --> 00:03:34.240
+You have, for example, the brands, we have Docker and Deco, we have Keeps.
+
+00:03:34.240 --> 00:03:37.000
+So everything is like need to organized.
+
+00:03:37.000 --> 00:03:42.600
+And one nice thing that comes with having the workspaces is the product images.
+
+00:03:42.800 --> 00:03:46.120
+So once you have a built a brand and there is a video on how to do this as well.
+
+00:03:46.320 --> 00:03:48.360
+Once you&#x27;ve built your brand, you have your product saved.
+
+00:03:48.560 --> 00:03:56.800
+You can just say, for example, create me a dog that is sleeping on the dog.
+
+00:03:57.000 --> 00:04:01.840
+Bum. Now we have a typed in dog bed and it&#x27;s going to are wearing Keeps.
+
+00:04:02.280 --> 00:04:02.680
+All right.
+
+00:04:02.880 --> 00:04:03.920
+This won&#x27;t work.
+
+00:04:04.120 --> 00:04:09.560
+But once we are in the dog friendly co where the product actually exists,
+
+00:04:09.560 --> 00:04:14.200
+we can type in, create me a dog sleeping on the dog bed.
+
+00:04:14.400 --> 00:04:17.440
+It&#x27;s going to realize, OK, dog bed, this is a product that we have.
+
+00:04:18.120 --> 00:04:19.720
+It&#x27;s going to attach it as a reference image.
+
+00:04:19.720 --> 00:04:23.560
+So you can create a dog sleeping on the product or a man interacting with the
+
+00:04:23.560 --> 00:04:27.680
+product. You can basically just attach your product as a reference or you can
+
+00:04:27.680 --> 00:04:32.160
+also click this button right here and use all of the products that you have.
+
+00:04:32.440 --> 00:04:38.040
+You can create or use images from the library as references or as characters.
+
+00:04:38.240 --> 00:04:41.960
+You can improve your brand or enhance your prompts with AI.
+
+00:04:42.000 --> 00:04:46.280
+So for example, the dog is sleeping on the bed.
+
+00:04:46.280 --> 00:04:47.760
+This is a very general prompt.
+
+00:04:47.960 --> 00:04:49.280
+You can enhance it with AI.
+
+00:04:49.280 --> 00:04:50.840
+So it&#x27;s a bit better.
+
+00:04:50.960 --> 00:04:57.120
+This also like only really works if you have a bit of a more enhanced
+
+00:04:57.240 --> 00:05:02.760
+enhanced prompt and you just want to make it a bit better, a bit more dialed in.
+
+00:05:02.760 --> 00:05:04.360
+You can do this as well.
+
+00:05:04.560 --> 00:05:07.120
+But now for now, we can just turn this off.
+
+00:05:07.240 --> 00:05:11.520
+You can upload images as attachments by just dragging and dropping or uploading
+
+00:05:11.520 --> 00:05:15.920
+them. You have your model, you have your resolution, ratio images, and you have more
+
+00:05:15.920 --> 00:05:22.400
+right here, like the provider or some models have like, I would say, like
+
+00:05:22.400 --> 00:05:23.680
+special quirks that you can use.
+
+00:05:24.280 --> 00:05:27.760
+But if you actually generate the image, you can do a couple of different things.
+
+00:05:27.760 --> 00:05:31.760
+You can select it to give feedback to it or basically merge them with different
+
+00:05:32.440 --> 00:05:38.760
+images. So basically you just use them as attachment reference images.
+
+00:05:39.280 --> 00:05:44.280
+You are based on it can give prompts or just use them as attached reference images.
+
+00:05:44.280 --> 00:05:48.000
+You can animate, which is basically turn them into videos and bookmark them, which is
+
+00:05:48.000 --> 00:05:48.920
+saving the library.
+
+00:05:49.120 --> 00:05:50.480
+You can save them as creators.
+
+00:05:50.480 --> 00:05:55.000
+You can download them and you can see every information that you can have or
+
+00:05:55.000 --> 00:05:56.520
+that you basically want.
+
+00:05:56.800 --> 00:06:01.720
+You can animate them, which then brings you to the videos panel where you can use
+
+00:06:01.720 --> 00:06:04.160
+different models. You can use the different types of models.
+
+00:06:04.160 --> 00:06:06.200
+It&#x27;s going to explain you what the difference is.
+
+00:06:06.640 --> 00:06:08.680
+Then you can use your end frames.
+
+00:06:08.680 --> 00:06:09.680
+You can drag and drop them.
+
+00:06:09.920 --> 00:06:12.240
+You can basically put in your prompt.
+
+00:06:12.280 --> 00:06:14.080
+You can also use a voice model.
+
+00:06:14.080 --> 00:06:15.560
+So this is going to something.
+
+00:06:15.560 --> 00:06:19.040
+This is something that I&#x27;m going to show you later, but you can use it as well.
+
+00:06:19.280 --> 00:06:24.120
+But again, with models that actually allow it, but I will come to that later.
+
+00:06:24.240 --> 00:06:27.840
+You can do the duration, have sounds, you have ratios and you have more.
+
+00:06:27.840 --> 00:06:33.000
+So you can pick the provider, you can pick the mode, you can choose how many
+
+00:06:33.000 --> 00:06:34.440
+clips you want to generate at once.
+
+00:06:35.200 --> 00:06:39.200
+And from here, you can just download everything, can play it or you can download
+
+00:06:39.200 --> 00:06:39.880
+as well as here.
+
+00:06:39.880 --> 00:06:41.120
+You can see the information.
+
+00:06:41.800 --> 00:06:45.200
+Basically, everything that you want to do, you can do it right here manually.
+
+00:06:45.200 --> 00:06:49.760
+If you don&#x27;t want to use the workflow that I&#x27;m about to show you, but yeah, that&#x27;s
+
+00:06:49.760 --> 00:06:50.640
+the create feature.
+
+00:06:51.400 --> 00:06:52.440
+Then we have admin.
+
+00:06:52.440 --> 00:06:54.960
+This is basically where you put in your brand or create your brand.
+
+00:06:54.960 --> 00:06:56.680
+Let me just show you briefly how it works.
+
+00:06:56.720 --> 00:07:01.160
+So you go in here, you have your brands, you create a new brand, let&#x27;s just call it
+
+00:07:01.560 --> 00:07:02.560
+test.
+
+00:07:02.560 --> 00:07:07.000
+And then it&#x27;s going to be a very simple interface that&#x27;s going to ask you a
+
+00:07:07.000 --> 00:07:08.920
+bunch of stuff about your product.
+
+00:07:09.120 --> 00:07:11.920
+So it&#x27;s going to create you a master problem that you can then tweak.
+
+00:07:12.160 --> 00:07:15.360
+You can add your customers and then you can just upload your product images and
+
+00:07:15.360 --> 00:07:15.880
+you&#x27;re done.
+
+00:07:15.880 --> 00:07:20.960
+And then you can actually go ahead and use your product in here, which also
+
+00:07:20.960 --> 00:07:22.400
+brings us to the next step.
+
+00:07:22.400 --> 00:07:23.880
+Let me just close those chats.
+
+00:07:23.920 --> 00:07:25.840
+So in here, you can choose your brand.
+
+00:07:25.840 --> 00:07:27.400
+For example, now I have created tests.
+
+00:07:27.480 --> 00:07:31.600
+If I would have, you know, like integrated master problems, uploaded images, I could
+
+00:07:31.600 --> 00:07:32.320
+have used it now.
+
+00:07:32.720 --> 00:07:34.400
+But for now, we&#x27;re going to use keeps.
+
+00:07:35.200 --> 00:07:37.120
+And then you&#x27;re going to pick your style.
+
+00:07:37.120 --> 00:07:38.760
+For example, we have animation ads.
+
+00:07:38.760 --> 00:07:40.600
+We have a lot of different styles in here.
+
+00:07:41.160 --> 00:07:42.320
+Can also do B-roll.
+
+00:07:42.560 --> 00:07:43.840
+You can do UGC.
+
+00:07:44.000 --> 00:07:47.960
+I won&#x27;t go into that that deep because I have three videos following explaining
+
+00:07:47.960 --> 00:07:49.080
+those workflows.
+
+00:07:49.080 --> 00:07:51.440
+I&#x27;m just going to show you like how it works and what it is.
+
+00:07:51.840 --> 00:07:55.680
+And for example, now you can pick AI, you see, you have a lot of
+
+00:07:55.680 --> 00:07:56.760
+ready made characters.
+
+00:07:56.920 --> 00:07:59.000
+You have your own characters that you can just use.
+
+00:07:59.200 --> 00:08:02.640
+For example, now I want to use uncle Charlie bomb use him.
+
+00:08:02.640 --> 00:08:07.200
+And then this is a new interface that you don&#x27;t see in the next videos.
+
+00:08:07.440 --> 00:08:11.760
+So I&#x27;m not going to go too deep into this, but you can put in your hooks.
+
+00:08:11.840 --> 00:08:15.080
+You can put in your body, your general instruction, which is your prompt.
+
+00:08:15.360 --> 00:08:19.040
+And you can choose the like the product can read it from the copy, which usually
+
+00:08:19.040 --> 00:08:23.040
+works as what I do mostly, but you can also choose it by hand.
+
+00:08:23.120 --> 00:08:25.720
+You can do something similar for animation.
+
+00:08:25.720 --> 00:08:30.960
+So for example, now if we pick a dog friendly, go, we can go ahead, go to
+
+00:08:30.960 --> 00:08:32.760
+animations, use claymation.
+
+00:08:33.000 --> 00:08:35.360
+And then you obviously don&#x27;t pick a character.
+
+00:08:35.600 --> 00:08:38.760
+You actually go ahead and create your own script.
+
+00:08:38.760 --> 00:08:42.240
+So let me just show you how this works, put in test everywhere.
+
+00:08:43.440 --> 00:08:44.760
+Just use the dog bad.
+
+00:08:45.320 --> 00:08:48.400
+This is a test guide me through.
+
+00:08:50.280 --> 00:08:52.160
+Dial in boom.
+
+00:08:52.800 --> 00:08:54.160
+This is basically your prompt.
+
+00:08:54.160 --> 00:08:59.080
+And I really, really would recommend you to take your time to actually like
+
+00:08:59.080 --> 00:09:02.640
+pull in your thoughts, what you want to do, explain what you want to do.
+
+00:09:02.960 --> 00:09:05.240
+And based on that, you can continue.
+
+00:09:05.280 --> 00:09:06.160
+You have two options.
+
+00:09:06.200 --> 00:09:08.840
+You can skip or you can dial it in.
+
+00:09:09.080 --> 00:09:12.960
+Dialing it in always takes about five to seven minutes.
+
+00:09:12.960 --> 00:09:18.320
+Here it says two, but that&#x27;s I would say generously guessed, but always do
+
+00:09:18.320 --> 00:09:20.960
+high intent, because that&#x27;s what I like to do.
+
+00:09:21.000 --> 00:09:24.440
+You can also do the speed route, but then the quality of the images and your
+
+00:09:24.440 --> 00:09:30.160
+ad will be a bit lower, still good, but not as good as you&#x27;ve done it right here.
+
+00:09:30.200 --> 00:09:32.400
+So the first question is always the audience.
+
+00:09:32.440 --> 00:09:34.040
+So who you&#x27;re creating this ad for.
+
+00:09:34.280 --> 00:09:38.960
+If you have somebody already picked, for example, we have Linda, you can just
+
+00:09:38.960 --> 00:09:41.520
+use Linda and you get to the next step instantly.
+
+00:09:41.760 --> 00:09:46.920
+But then we can just, for example, now I&#x27;m going to do a different person.
+
+00:09:46.920 --> 00:09:50.680
+So you can see how it looks like the system is going to ask a bunch of
+
+00:09:50.680 --> 00:09:53.960
+questions, like who is the person we were creating this ad for.
+
+00:09:54.760 --> 00:09:57.160
+Basically, it&#x27;s going to ask you a bunch of informations.
+
+00:09:57.360 --> 00:10:01.160
+And once everything is done, it&#x27;s going to look something like this.
+
+00:10:01.160 --> 00:10:03.080
+Let me just, yeah, perfect.
+
+00:10:03.240 --> 00:10:07.240
+We have Maya, we see the name, we see the problem once pain points, who they are,
+
+00:10:07.400 --> 00:10:08.320
+can be feedback.
+
+00:10:08.400 --> 00:10:11.120
+And once this is dialed in, you can save this to the brand.
+
+00:10:11.120 --> 00:10:12.280
+For example, we had Linda.
+
+00:10:12.480 --> 00:10:18.120
+We also did this, save this to the brand and reuse it like as much as we need.
+
+00:10:18.880 --> 00:10:23.200
+Once this is dialed in, you go to the next step, which is basically adding
+
+00:10:23.200 --> 00:10:26.720
+ideas and rules to your actual copy, which is, I think the best part.
+
+00:10:26.960 --> 00:10:30.240
+For example, we have a hook one, hook two, hook three, then we have the body.
+
+00:10:30.560 --> 00:10:34.080
+Now, if you want to have something specific for each scene, you can add the idea.
+
+00:10:34.120 --> 00:10:35.600
+If you have a rule, add the rule.
+
+00:10:35.800 --> 00:10:39.160
+I usually only go with idea because this is what works best for me.
+
+00:10:39.360 --> 00:10:41.240
+You can also add a scene below this.
+
+00:10:41.440 --> 00:10:42.280
+Delete the scene.
+
+00:10:42.480 --> 00:10:46.840
+If you have a bit of a longer, I would say this is usually what they have.
+
+00:10:46.840 --> 00:10:50.520
+You have a longer, like a longer scene and you want to split it.
+
+00:10:50.600 --> 00:10:51.520
+You can just split it.
+
+00:10:51.720 --> 00:10:55.720
+Usually it will give you a suggestion because this is just a bunch of nonsense.
+
+00:10:55.920 --> 00:10:59.640
+It will look something like this and you can split it into or you can adjust it
+
+00:10:59.840 --> 00:11:01.360
+how you want it to.
+
+00:11:01.560 --> 00:11:06.560
+You can also, if you want to basically merge, you can take this scene and merge it
+
+00:11:06.560 --> 00:11:10.720
+with this above or, well, okay, it only merges above because this is what makes
+
+00:11:10.720 --> 00:11:14.600
+sense. You can merge above or you can merge down.
+
+00:11:14.640 --> 00:11:18.760
+So it basically combines these scenes, merge anyway.
+
+00:11:18.960 --> 00:11:21.080
+And then that&#x27;s basically it.
+
+00:11:21.280 --> 00:11:25.360
+You can also use the guide, which is basically your little helper that is always
+
+00:11:25.560 --> 00:11:29.040
+present, that knows everything that you&#x27;re doing and can help you out anywhere.
+
+00:11:29.240 --> 00:11:34.360
+For example, now, even later, if you now dial this in, which is looks like this,
+
+00:11:34.360 --> 00:11:35.240
+you can lock the plan.
+
+00:11:35.440 --> 00:11:38.800
+Now, if you remember, oh, fuck, I forgot to give an idea to scene two.
+
+00:11:39.000 --> 00:11:43.240
+You can go ahead into this little helper to the guide and say, I forgot something
+
+00:11:43.440 --> 00:11:44.200
+on scene two.
+
+00:11:44.400 --> 00:11:45.440
+I want to add this idea.
+
+00:11:45.640 --> 00:11:49.720
+The idea is then you tell it and it goes back for you for you and basically locks
+
+00:11:49.920 --> 00:11:51.840
+it without you having to do anything.
+
+00:11:52.040 --> 00:11:56.240
+And from then it&#x27;s going to ask you a bunch more question about your goal, what
+
+00:11:56.440 --> 00:11:57.840
+you want to do, the visual style.
+
+00:11:58.040 --> 00:12:03.440
+And we basically ask a bunch of questions, but for now we can skip this because
+
+00:12:03.640 --> 00:12:04.800
+this is individual.
+
+00:12:05.000 --> 00:12:09.920
+So based on what you&#x27;re making, who you&#x27;re making it for, for it will ask you
+
+00:12:10.120 --> 00:12:10.680
+different questions.
+
+00:12:10.880 --> 00:12:12.440
+So I would just skip this.
+
+00:12:12.640 --> 00:12:16.600
+And at the end, you will have something like this, the world that is going to play
+
+00:12:16.800 --> 00:12:21.800
+in the goal on screen, then what you decided or for needs also decided this,
+
+00:12:22.000 --> 00:12:24.880
+then it&#x27;s going to give you three ideas based on what you give it.
+
+00:12:25.080 --> 00:12:26.440
+You don&#x27;t have to pick one.
+
+00:12:26.640 --> 00:12:29.920
+You can skip or create your own idea.
+
+00:12:30.120 --> 00:12:33.680
+But for example, now this looks good for me.
+
+00:12:33.880 --> 00:12:38.640
+Then I can explore a bit more on what this actually is, the story, the scenes.
+
+00:12:38.840 --> 00:12:43.760
+For example, now if we had if we would add ideas to Hook2, we can see
+
+00:12:43.960 --> 00:12:48.760
+like our idea or if you didn&#x27;t put in an idea, which you don&#x27;t have to do,
+
+00:12:48.960 --> 00:12:50.680
+the AI will decide it for you.
+
+00:12:50.880 --> 00:12:52.560
+We see what&#x27;s going to happen.
+
+00:12:52.760 --> 00:12:57.040
+You see the world, you see the standard moments and then you can refine this with
+
+00:12:57.240 --> 00:12:57.360
+the guy.
+
+00:12:57.360 --> 00:13:01.880
+So if you don&#x27;t like anything, you can just tell the guy like, yo, I don&#x27;t like
+
+00:13:02.080 --> 00:13:06.560
+this in the sinking bed valley, we need to change it up and make it like this.
+
+00:13:06.760 --> 00:13:09.160
+And it&#x27;s going to do it do it this for you.
+
+00:13:09.360 --> 00:13:12.440
+And after that, you&#x27;re going to create the cast.
+
+00:13:12.640 --> 00:13:16.880
+So what this is going to do is it&#x27;s going to understand, OK, which characters are
+
+00:13:17.080 --> 00:13:21.440
+being used more often in this specific ad than it&#x27;s going to create you an image
+
+00:13:21.640 --> 00:13:22.120
+for that.
+
+00:13:22.320 --> 00:13:24.440
+And based on that, you can create a character sheet.
+
+00:13:24.640 --> 00:13:27.880
+So you don&#x27;t have to like put them as references all the time.
+
+00:13:28.080 --> 00:13:32.760
+You just do them once, dial them in, the system understands in which scenes they
+
+00:13:32.960 --> 00:13:35.160
+need to be visible and it does it for you.
+
+00:13:35.360 --> 00:13:38.320
+But I&#x27;m just going to show you in a second how it works.
+
+00:13:38.520 --> 00:13:42.480
+Then you can also add characters because sometimes the system just misses a
+
+00:13:42.680 --> 00:13:46.360
+character, then you can add it by yourself, how it looks like very simple.
+
+00:13:46.560 --> 00:13:50.600
+You give it a name, give it a role in description and create the picture yourself.
+
+00:13:50.800 --> 00:13:53.640
+And let&#x27;s just wait until these are done.
+
+00:13:53.840 --> 00:13:57.680
+Now they are done and we can see we have the senior lab and we have Maya.
+
+00:13:57.880 --> 00:14:01.880
+And now we want to turn them into character sheets because this is what&#x27;s going to
+
+00:14:02.080 --> 00:14:05.640
+help you to basically improve your character consistency.
+
+00:14:05.840 --> 00:14:07.040
+You can also use it like this.
+
+00:14:07.240 --> 00:14:11.320
+You don&#x27;t have to spend the extra 12 pennies, but you can in order to make your
+
+00:14:11.520 --> 00:14:14.200
+add a bit better, but trust me, you can also use it like this.
+
+00:14:14.400 --> 00:14:18.040
+I&#x27;ve done it a lot and it still works, but this is just the extra step that I
+
+00:14:18.240 --> 00:14:19.040
+always like to do.
+
+00:14:19.240 --> 00:14:24.240
+So we are going to draw the reference sheets and once this is done or while
+
+00:14:24.440 --> 00:14:26.760
+this is loading, you can reroll basically again.
+
+00:14:26.960 --> 00:14:31.760
+So it&#x27;s going to generate a different character or you can do a more controlled
+
+00:14:31.960 --> 00:14:33.160
+approach, feedback and edit.
+
+00:14:33.360 --> 00:14:36.960
+So you can go in here, you can give your feedback, you can attach reference
+
+00:14:37.160 --> 00:14:40.920
+images to this character, you can give her the bat in the hand, the front
+
+00:14:41.120 --> 00:14:42.040
+clip horns, everything.
+
+00:14:42.240 --> 00:14:46.920
+You can just drag and drop this in your full control or you can also add the
+
+00:14:47.120 --> 00:14:51.840
+dock in here if you want to or just give feedback, make her sweater green, red.
+
+00:14:52.040 --> 00:14:53.080
+I don&#x27;t know, give her a gun.
+
+00:14:53.280 --> 00:14:55.880
+Maybe I don&#x27;t know, you can just do everything you want to.
+
+00:14:56.080 --> 00:15:00.960
+And you can also delete a character if it hallucinates a character or, for example,
+
+00:15:01.160 --> 00:15:05.120
+if it now forgot to add claymation style, which usually don&#x27;t happen, but you can
+
+00:15:05.320 --> 00:15:09.680
+give a feedback to the whole cast, which then applies this specific feedback to
+
+00:15:09.880 --> 00:15:10.280
+everything.
+
+00:15:10.480 --> 00:15:10.560
+All right.
+
+00:15:10.760 --> 00:15:12.320
+Now we have the character sheet for Maya.
+
+00:15:12.520 --> 00:15:15.800
+You can press on it and we see, all right, this is how her sheet looks like.
+
+00:15:16.000 --> 00:15:17.520
+All right, that looks perfect.
+
+00:15:17.720 --> 00:15:22.480
+And then we can, all right, we need to wait for for the senior lab until this is
+
+00:15:22.680 --> 00:15:24.760
+finished, but should be finished any second.
+
+00:15:24.960 --> 00:15:27.000
+And then we can approve.
+
+00:15:27.200 --> 00:15:27.360
+All right.
+
+00:15:27.560 --> 00:15:27.920
+Now it&#x27;s done.
+
+00:15:28.120 --> 00:15:30.200
+Let&#x27;s just open it, see how it looks.
+
+00:15:30.400 --> 00:15:31.760
+Loads for a second.
+
+00:15:31.960 --> 00:15:32.520
+All right.
+
+00:15:32.720 --> 00:15:33.120
+Looks good.
+
+00:15:33.320 --> 00:15:33.800
+Approve it.
+
+00:15:34.000 --> 00:15:34.280
+Boom.
+
+00:15:34.480 --> 00:15:39.080
+And then you&#x27;re going to come into the storyboarding step where you actually generate,
+
+00:15:39.280 --> 00:15:43.280
+which is basically if you skip the whole dial in process, this is where you&#x27;re
+
+00:15:43.480 --> 00:15:47.680
+going to go instantly without like the character reference images.
+
+00:15:47.880 --> 00:15:53.400
+So that&#x27;s why I always want or I always suggest to do the dial in process because
+
+00:15:53.600 --> 00:15:57.000
+you have everything ready and it perfectly understands what you need to do or what
+
+00:15:57.200 --> 00:15:57.440
+you want.
+
+00:15:57.640 --> 00:16:01.240
+And from here, you can just generate everything.
+
+00:16:01.440 --> 00:16:04.440
+So let me guide you through everything that we have right here because it may look
+
+00:16:04.640 --> 00:16:07.000
+like a lot, but trust me, it&#x27;s actually very simple.
+
+00:16:07.200 --> 00:16:09.320
+So you have the numbers of the scenes.
+
+00:16:09.520 --> 00:16:13.520
+You have, you have the copy, you have the visual description, you have the product.
+
+00:16:13.720 --> 00:16:16.960
+If it&#x27;s in frame or not, if you, for example, now want this to be in frame,
+
+00:16:17.160 --> 00:16:19.680
+press it, boom, product is in frame.
+
+00:16:19.880 --> 00:16:22.640
+Then we have the splitting feature again.
+
+00:16:22.840 --> 00:16:25.280
+We have the, we have still the merging feature.
+
+00:16:25.480 --> 00:16:29.480
+We have the character reference auto.
+
+00:16:29.680 --> 00:16:32.680
+So you can press this or basically it&#x27;s a force reference.
+
+00:16:32.880 --> 00:16:37.360
+If, for example, now you have a external thing that you maybe have forgotten.
+
+00:16:37.560 --> 00:16:40.960
+So let me just pull in something from my other thing.
+
+00:16:41.160 --> 00:16:46.360
+So for example, now I want this gummy bear to be in the video as well.
+
+00:16:46.560 --> 00:16:51.400
+As I don&#x27;t know, maybe I forgot it or I just want to have it as well.
+
+00:16:51.600 --> 00:16:55.720
+Use this as a reference, boom.
+
+00:16:55.920 --> 00:16:59.200
+OK, now it detects the gummy bear as a character.
+
+00:16:59.400 --> 00:17:02.440
+That&#x27;s funny. So we can name him gummy bear.
+
+00:17:02.640 --> 00:17:04.200
+Boom, he is now a character as well.
+
+00:17:04.400 --> 00:17:08.720
+And now we can see right here he&#x27;s also in the reference images, can press it.
+
+00:17:08.920 --> 00:17:12.000
+And now he&#x27;s going to show up in this specific scene.
+
+00:17:12.200 --> 00:17:14.640
+Then we have first frame last frame.
+
+00:17:14.840 --> 00:17:15.480
+Very simple.
+
+00:17:15.680 --> 00:17:18.320
+Again, you can just create first and last frames.
+
+00:17:18.520 --> 00:17:21.040
+This is possible when you have an actual image generated,
+
+00:17:21.240 --> 00:17:22.800
+which we will come to in a second.
+
+00:17:23.000 --> 00:17:24.600
+You have two different options here.
+
+00:17:24.800 --> 00:17:25.920
+Again, we have the voice over.
+
+00:17:26.120 --> 00:17:30.040
+So let me just show you how it works as soon as we have an image generated.
+
+00:17:30.240 --> 00:17:31.960
+I think that makes the most sense.
+
+00:17:32.160 --> 00:17:33.160
+Same goes for this.
+
+00:17:33.360 --> 00:17:38.720
+Basically, this is the video idea because the AI doesn&#x27;t really know what you want
+
+00:17:38.920 --> 00:17:42.720
+or how you want this video to go because again, AI can read minds.
+
+00:17:42.920 --> 00:17:47.240
+You can give it a video idea and just give it instructions on how it should look like.
+
+00:17:47.440 --> 00:17:50.520
+And based on that, it will do it, for example,
+
+00:17:50.720 --> 00:17:51.920
+we had now Maya with a gun.
+
+00:17:52.120 --> 00:17:56.760
+We can tell the video or the AI model to make her shoot the gun.
+
+00:17:56.960 --> 00:17:59.240
+Maybe by itself, it wouldn&#x27;t have registered that.
+
+00:17:59.440 --> 00:18:03.280
+But by you telling what you want to do, what you want to see, it does it.
+
+00:18:03.480 --> 00:18:07.480
+But from here, we have, let me just see what we have else.
+
+00:18:07.680 --> 00:18:12.640
+We have the hooks, we have the body and now we have the ability to open all scenes,
+
+00:18:12.840 --> 00:18:14.600
+close all scenes or generate all.
+
+00:18:14.800 --> 00:18:19.360
+So for example, now it tells me if I want to generate two images for each scene,
+
+00:18:19.560 --> 00:18:22.440
+this will be done six images in total.
+
+00:18:22.640 --> 00:18:24.520
+It will cost me 36 cents.
+
+00:18:24.720 --> 00:18:27.600
+So I&#x27;m going to do that and generate two images for each scene.
+
+00:18:27.800 --> 00:18:29.800
+Then it&#x27;s going to think a bit and generate those.
+
+00:18:30.000 --> 00:18:34.240
+And once this is done, you can actually go ahead with your whole project and let&#x27;s
+
+00:18:34.440 --> 00:18:35.960
+just skip towards that.
+
+00:18:36.160 --> 00:18:37.920
+Now the images are done, we can take a look.
+
+00:18:38.120 --> 00:18:41.240
+So for example, we have because we don&#x27;t really have a copy.
+
+00:18:41.440 --> 00:18:42.880
+We don&#x27;t have that gave him ideas.
+
+00:18:43.080 --> 00:18:48.840
+So he just generated anything and you can see the can be various also there as well.
+
+00:18:49.040 --> 00:18:55.040
+And now, for example, if we want to make the dog bad, add the dog,
+
+00:18:55.240 --> 00:19:00.040
+I don&#x27;t know, feel uncomfortable and show signs of joint pain, we can add this as
+
+00:19:00.240 --> 00:19:04.440
+a idea or make him like turn around the whole time because he&#x27;s uncomfortable.
+
+00:19:04.640 --> 00:19:08.440
+We can do that and then generate the video and it will be able to do that.
+
+00:19:08.640 --> 00:19:12.240
+And then we also have like this, these videos.
+
+00:19:12.440 --> 00:19:19.000
+And for example, now this one looks a bit weird or let&#x27;s give feedback to something.
+
+00:19:19.280 --> 00:19:24.120
+So you can see like less, for example, now use this as a as an example.
+
+00:19:24.320 --> 00:19:27.000
+So we can not worry about this.
+
+00:19:27.200 --> 00:19:28.240
+It&#x27;s not really important now.
+
+00:19:28.440 --> 00:19:32.240
+But if you want to have a completely different image, you can just type it in
+
+00:19:32.440 --> 00:19:33.840
+here without selecting anything.
+
+00:19:34.040 --> 00:19:36.080
+It will regenerate like the whole scene.
+
+00:19:36.280 --> 00:19:40.320
+If you want to give specific image to this, like we have two options now, we have
+
+00:19:40.520 --> 00:19:45.600
+tweak and rework tweak is something like something simple, like make him lay down
+
+00:19:45.800 --> 00:19:48.920
+and rework is change to whole room.
+
+00:19:49.120 --> 00:19:50.920
+So for example, this is how you do feedback.
+
+00:19:51.120 --> 00:19:54.360
+Then you can also attach reference images to feedback and then you&#x27;re just going
+
+00:19:54.560 --> 00:19:57.400
+to generate it and that&#x27;s pretty much it with this button.
+
+00:19:57.600 --> 00:19:59.280
+You actually turn this into a video.
+
+00:19:59.480 --> 00:20:02.120
+Now I&#x27;m going to show you the certain end frame.
+
+00:20:02.320 --> 00:20:07.200
+So you press this, you can use or you can maybe like use this as a start frame,
+
+00:20:07.400 --> 00:20:11.280
+this as an end frame and then you&#x27;re or to actually generate the end frame,
+
+00:20:11.480 --> 00:20:16.880
+you&#x27;re going to press this and then you have a couple of options, describe a change
+
+00:20:17.080 --> 00:20:18.560
+different person pick from the board.
+
+00:20:18.760 --> 00:20:23.640
+So for example, now you can use this as a reference use as or sorry, there was no
+
+00:20:23.840 --> 00:20:31.920
+it used a new end frame, and then you can for example, now we will use this as a
+
+00:20:32.120 --> 00:20:36.880
+first frame and then you see keep everything from the start frame, which basically
+
+00:20:37.080 --> 00:20:41.800
+means that whenever you&#x27;re going to generate a end frame, the start frame will be
+
+00:20:42.000 --> 00:20:43.000
+the attached reference image.
+
+00:20:43.200 --> 00:20:47.600
+So now we can say that the dog is in the middle of the room and then in this image,
+
+00:20:47.800 --> 00:20:50.960
+the dog will be in the middle of the room and then you can make like a like
+
+00:20:51.160 --> 00:20:52.440
+animation, you can sometimes do this.
+
+00:20:52.640 --> 00:20:55.880
+If you know that you need to use start and end frames, this will be will be very
+
+00:20:56.080 --> 00:20:59.520
+helpful. I use them rarely, but if you need to, this is how.
+
+00:20:59.720 --> 00:21:04.200
+And that&#x27;s pretty much it now for the voice over how it works.
+
+00:21:04.400 --> 00:21:09.280
+So for example, now we have Maya in the scene and she will be talking and she
+
+00:21:09.480 --> 00:21:14.040
+will have to sound a certain way all the time or you have a voice for her ready.
+
+00:21:14.240 --> 00:21:16.200
+You can use this button right here.
+
+00:21:16.400 --> 00:21:19.480
+You can upload a file or you can add your own voice.
+
+00:21:19.680 --> 00:21:25.400
+So now we can choose, as you can see, we have this similar, this simple interface.
+
+00:21:25.600 --> 00:21:26.720
+We can change the voice.
+
+00:21:26.920 --> 00:21:30.880
+For example, now if we have a voice for Maya, maybe we use this one.
+
+00:21:31.080 --> 00:21:31.760
+Hello, I&#x27;m in.
+
+00:21:31.960 --> 00:21:35.680
+All right, we can or we can&#x27;t use this one because this is not API supported,
+
+00:21:35.880 --> 00:21:37.960
+but we can use Anna, but we use Anna.
+
+00:21:38.160 --> 00:21:42.640
+We make a voice line, maybe say, Hey, doggo.
+
+00:21:42.840 --> 00:21:43.760
+I don&#x27;t know.
+
+00:21:43.960 --> 00:21:45.320
+This will be your copy.
+
+00:21:45.520 --> 00:21:47.640
+Whatever you will have here will be here as well.
+
+00:21:47.840 --> 00:21:50.560
+So this will be always be your copy.
+
+00:21:50.760 --> 00:21:55.280
+I hope this makes sense, but then you&#x27;re going to generate this voice line and then
+
+00:21:55.480 --> 00:21:59.560
+you can use it in the scene and Maya will have perfect lip sync and say, no,
+
+00:21:59.760 --> 00:22:01.800
+for example, hey, doggo.
+
+00:22:01.960 --> 00:22:02.840
+I think that&#x27;s very simple.
+
+00:22:03.040 --> 00:22:08.480
+I will make a bit of a deeper video on this in the more advanced like section,
+
+00:22:08.680 --> 00:22:10.360
+how to make a I just see with perfect voices.
+
+00:22:10.560 --> 00:22:14.040
+This will be like one of the next videos that I&#x27;m going to record, but this is
+
+00:22:14.240 --> 00:22:18.240
+basically a level apps can generate the voice and put it into your video.
+
+00:22:18.440 --> 00:22:21.520
+And you can also change the models.
+
+00:22:21.720 --> 00:22:24.960
+For example, 11 laps has a couple you can use before,
+
+00:22:25.160 --> 00:22:29.280
+for a tourable with three 11 laps multi lingual with two, this is like the standard
+
+00:22:29.480 --> 00:22:34.120
+version and then besides that you have this one right here.
+
+00:22:34.320 --> 00:22:35.480
+So you have trenchless help.
+
+00:22:35.680 --> 00:22:39.680
+So whenever you&#x27;re stuck in the general app, you can just ask questions.
+
+00:22:39.880 --> 00:22:42.720
+You can ask questions like what&#x27;s the best model for AI,
+
+00:22:42.920 --> 00:22:46.400
+you see for video for images or where to find this feature?
+
+00:22:46.600 --> 00:22:47.680
+How do I do a transition?
+
+00:22:47.880 --> 00:22:50.800
+How do I do this can help you with legit everything?
+
+00:22:51.000 --> 00:22:53.960
+And other than that, we have a copy format.
+
+00:22:54.160 --> 00:22:57.080
+Not sure if this is out yet for everybody,
+
+00:22:57.280 --> 00:23:00.800
+but or I think this is only like for the private version right now.
+
+00:23:01.000 --> 00:23:04.800
+But basically what it is, you can copy a format by uploading a video that you
+
+00:23:05.000 --> 00:23:07.680
+want to copy and it&#x27;s going to break it down.
+
+00:23:07.880 --> 00:23:10.200
+You can chat with the eye and then copy the format.
+
+00:23:10.400 --> 00:23:15.040
+You do this before dialing it in and then you can basically copy the format,
+
+00:23:15.240 --> 00:23:19.320
+create a similar video or you have the voice studio again.
+
+00:23:19.520 --> 00:23:23.880
+And besides that, let me just show you a couple of need features that you have
+
+00:23:24.080 --> 00:23:27.480
+that you don&#x27;t necessarily need, but it&#x27;s just great to have.
+
+00:23:27.680 --> 00:23:31.280
+For example, this one right here, you can see every image that you
+
+00:23:31.480 --> 00:23:35.960
+every image that you generated in the whole storyboard.
+
+00:23:36.160 --> 00:23:38.680
+And then you can also see we have these two buttons right here.
+
+00:23:38.880 --> 00:23:44.040
+So whenever we have multiple storyboards, you can deactivate one and you won&#x27;t be
+
+00:23:44.240 --> 00:23:47.880
+able to see right here or you can see like storyboard one activate, then you can see
+
+00:23:48.080 --> 00:23:49.280
+and also press on this one.
+
+00:23:49.480 --> 00:23:53.200
+Then you see the videos, we don&#x27;t have any video, so we don&#x27;t see anything.
+
+00:23:53.400 --> 00:23:57.840
+And this is just a little tool that lets you like see your whole storyboard
+
+00:23:58.040 --> 00:24:00.560
+without you having to go through every scene.
+
+00:24:00.760 --> 00:24:02.040
+Then we have this one right here.
+
+00:24:02.240 --> 00:24:03.800
+This is basically a mini library.
+
+00:24:04.000 --> 00:24:08.360
+So you can maybe you have this character that you saved that you want to reuse here
+
+00:24:08.560 --> 00:24:10.800
+again, put it into this scene.
+
+00:24:11.000 --> 00:24:15.200
+You can also put it him as a character by, you know,
+
+00:24:15.400 --> 00:24:19.920
+putting him not into the scene, but like a bit further now, dropping as a character.
+
+00:24:20.120 --> 00:24:22.640
+And then you can do this with basically everything else.
+
+00:24:22.840 --> 00:24:25.720
+And yeah, that&#x27;s basically it for the storyboard.
+
+00:24:25.920 --> 00:24:30.840
+I don&#x27;t want to go too deep into this because three videos after this one follow
+
+00:24:31.040 --> 00:24:32.680
+where I actually use this tool.
+
+00:24:32.880 --> 00:24:37.240
+Like I said, again, this is a bit of an older version, but still the same principle.
+
+00:24:37.440 --> 00:24:41.360
+So you can learn there and see how this like really works in action.
+
+00:24:41.560 --> 00:24:43.160
+And besides that we have updates.
+
+00:24:43.360 --> 00:24:48.200
+So every time I drop an update, which is really frequently, you can just see what
+
+00:24:48.400 --> 00:24:52.040
+changed and just so to be up to date at all times.
+
+00:24:52.240 --> 00:24:54.320
+We also have dark mode, light mode.
+
+00:24:54.520 --> 00:24:58.200
+If you like to use what like if you like to use white mode, you can use this.
+
+00:24:58.400 --> 00:24:59.840
+I don&#x27;t really use it that much.
+
+00:25:00.040 --> 00:25:04.880
+But besides that also a very big point, if you find a bug or you have an idea,
+
+00:25:05.080 --> 00:25:09.240
+you can always submit it by using the feedback button and let me show you how
+
+00:25:09.440 --> 00:25:11.520
+where this is this is the team version that we have.
+
+00:25:11.720 --> 00:25:14.760
+So it&#x27;s not visible visible here, but here it is.
+
+00:25:14.960 --> 00:25:19.120
+This is the version that you will have so you can press feedback, you can report back,
+
+00:25:19.320 --> 00:25:24.120
+you can report like bad quality, like bad prompt quality, you can have an idea or
+
+00:25:24.320 --> 00:25:27.840
+you have something else that you want to tell me, always do is in here.
+
+00:25:28.040 --> 00:25:32.320
+This is the best way to actually report bugs because then it stores in my system
+
+00:25:32.520 --> 00:25:35.320
+and I can instantly like pull it and work on it.
+
+00:25:35.520 --> 00:25:38.920
+And I mean, that&#x27;s pretty much it to the whole system that we have.
+
+00:25:39.120 --> 00:25:42.400
+Like I said, in the next videos, I&#x27;m actually using it so you can learn a bit
+
+00:25:42.600 --> 00:25:46.520
+better, but in this video, I just showed you everything that you need to know.
+
+00:25:46.720 --> 00:25:47.720
+And yeah, that&#x27;s pretty much it.
+
+00:25:47.920 --> 00:25:51.720
+And if you have any questions, feel free to DM me, ping me the discord or whatever
+
+00:25:51.920 --> 00:25:56.720
+you want to do just, you know, just to get in contact with me to report a bug,
+
+00:25:56.920 --> 00:25:58.600
+for example, just do that.
+
+00:25:58.800 --> 00:25:59.920
+And yeah, that&#x27;s pretty much it.
+
+00:26:00.120 --> 00:26:01.440
+And yeah, see you guys in the next one.

@@ -1,0 +1,457 @@
+WEBVTT
+
+00:00:00.000 --> 00:00:04.320
+So now we&#x27;ll be discussing the overlooked art of asset management.
+
+00:00:04.600 --> 00:00:08.360
+So this lesson is going to be pretty simple and straightforward, but it can
+
+00:00:08.360 --> 00:00:11.400
+carry like a huge impact when it comes to like editing with, you know,
+
+00:00:11.400 --> 00:00:13.600
+multiple clients and like multiple batches.
+
+00:00:14.520 --> 00:00:17.840
+So the reason why I&#x27;m saying that is let&#x27;s say one of your clients,
+
+00:00:17.840 --> 00:00:21.760
+they want like a rework of a batch that you did like six months ago.
+
+00:00:21.800 --> 00:00:24.360
+So if you haven&#x27;t like, you know, organize those stuff.
+
+00:00:24.520 --> 00:00:26.920
+So what might happen there is like you might not have the files.
+
+00:00:26.920 --> 00:00:29.840
+And even if you do, it can be like, you know, jumbled and it can be
+
+00:00:29.840 --> 00:00:31.960
+a nightmare to do that rework.
+
+00:00:32.080 --> 00:00:33.680
+So that&#x27;s like one example.
+
+00:00:33.680 --> 00:00:37.040
+And there was a time where I learned something the hard way.
+
+00:00:37.240 --> 00:00:40.600
+So like back in the day, like I was working on a very big project,
+
+00:00:40.600 --> 00:00:42.320
+like it was all motion design.
+
+00:00:42.400 --> 00:00:45.800
+So every single thing was like animated in After Effects.
+
+00:00:45.840 --> 00:00:48.360
+So one of three long cuts, because holidays was approaching.
+
+00:00:48.360 --> 00:00:51.960
+And I was like almost done with the project and I was like prepping myself up
+
+00:00:52.280 --> 00:00:55.960
+for the vacation, but After Effects decided to fuck up.
+
+00:00:56.040 --> 00:01:02.320
+It just got corrupted and I lost all the progress, all the files that I had.
+
+00:01:02.520 --> 00:01:05.680
+So the reason why that happened is because the project was a little heavy.
+
+00:01:05.960 --> 00:01:08.560
+My After Effects crash and I was like fucking impatient.
+
+00:01:08.680 --> 00:01:09.800
+I kind of like closed it.
+
+00:01:10.200 --> 00:01:14.680
+But the problem with that is I even lost the files that I had inside,
+
+00:01:15.120 --> 00:01:18.520
+like all of the images and stuffs that I wanted to animate,
+
+00:01:18.720 --> 00:01:20.840
+all of them gone back to square one.
+
+00:01:21.040 --> 00:01:24.200
+So that was one of the toughest periods in my career.
+
+00:01:24.360 --> 00:01:28.240
+So I had to talk to my CEO and I had to tell him, bro, I fucked up.
+
+00:01:28.960 --> 00:01:30.640
+So he was okay about it.
+
+00:01:30.640 --> 00:01:35.400
+So I had to like rework the entire motion design project from scratch.
+
+00:01:35.600 --> 00:01:38.040
+So that was like one of the toughest lessons that I learned.
+
+00:01:38.080 --> 00:01:43.240
+And ever since I have been like very careful on like how I manage my assets.
+
+00:01:43.240 --> 00:01:45.280
+And I never had a problem after that.
+
+00:01:45.640 --> 00:01:46.360
+Never again.
+
+00:01:46.680 --> 00:01:50.960
+So with that said, I&#x27;m going to give you a system that we built where we have like a folder
+
+00:01:50.960 --> 00:01:55.480
+structure and this thing can even work with Claude Code or codecs or whatever
+
+00:01:55.480 --> 00:01:56.600
+that you prefer to use.
+
+00:01:56.680 --> 00:01:58.760
+And let&#x27;s jump right into it.
+
+00:01:58.960 --> 00:01:59.400
+All right.
+
+00:01:59.400 --> 00:02:02.880
+So this is the folder system that we have to manage our assets better.
+
+00:02:03.320 --> 00:02:07.000
+So first off, when you load it up, what you&#x27;ll have is the client name
+
+00:02:07.520 --> 00:02:10.400
+and then this empty file, which is like the brand folder system.
+
+00:02:11.080 --> 00:02:14.880
+So this is kind of important because this is the knowledge that knows like, you
+
+00:02:14.880 --> 00:02:17.440
+know, which files go into which folder.
+
+00:02:17.920 --> 00:02:19.680
+So that&#x27;s pretty important.
+
+00:02:20.520 --> 00:02:22.920
+And then over here, we have the client name.
+
+00:02:22.920 --> 00:02:26.120
+So basically you just rename this to the client that you have.
+
+00:02:27.640 --> 00:02:31.800
+So over here, we have keeps, maybe keeps hair loss to be a little specific.
+
+00:02:32.440 --> 00:02:35.480
+And then let&#x27;s say if you want to onboard a new client, you could either do it through
+
+00:02:35.480 --> 00:02:37.520
+Claude Code, codecs or whatever.
+
+00:02:37.920 --> 00:02:42.360
+Or if you would like to do manually, you could just like copy and paste, just duplicate it.
+
+00:02:42.520 --> 00:02:46.960
+And then you can like green him so that everything inside it is duplicated.
+
+00:02:47.480 --> 00:02:49.440
+So with that said, let&#x27;s have a look inside.
+
+00:02:50.520 --> 00:02:55.440
+So we&#x27;re going to go inside the client folder.
+
+00:02:55.440 --> 00:02:56.520
+This is what you see.
+
+00:02:56.520 --> 00:03:01.800
+So the index empty file, it&#x27;s basically a map on like, you know, what are the things
+
+00:03:01.800 --> 00:03:03.800
+that are inside each and every folder.
+
+00:03:04.000 --> 00:03:08.160
+So whenever you&#x27;re like adding things, make sure to ask Claude Code to like update the index
+
+00:03:08.160 --> 00:03:10.960
+file so that everything stays like up to date.
+
+00:03:11.200 --> 00:03:14.800
+So over here, we have the batches folder and this is where our ads go into.
+
+00:03:15.800 --> 00:03:19.000
+So if you go inside, you see the year, in this case, it&#x27;s 2026.
+
+00:03:19.040 --> 00:03:23.400
+So once you go inside the year folder, you get this template folder, which has like a
+
+00:03:23.400 --> 00:03:28.800
+special naming convention, it is very similar to what we do, but it&#x27;s a whole lot simplified
+
+00:03:28.800 --> 00:03:30.960
+so that anyone can use it.
+
+00:03:31.560 --> 00:03:35.920
+So if I have to break down the naming convention here, we have client, which is the client&#x27;s
+
+00:03:35.920 --> 00:03:40.440
+name batch number, which is basically the numbering system that we use so that you can
+
+00:03:40.680 --> 00:03:44.080
+track the batches that you make, like the number of outputs and stuff.
+
+00:03:44.920 --> 00:03:49.560
+And then over here, we have the concept name, which is like to give an idea on like what
+
+00:03:49.560 --> 00:03:51.400
+add it is or what it&#x27;s about.
+
+00:03:52.000 --> 00:03:55.640
+And then finally format, which is basically if it&#x27;s an image, video or whatever.
+
+00:03:56.400 --> 00:04:00.800
+So once you go inside, you have this folder structure that you use in our agency.
+
+00:04:01.480 --> 00:04:03.320
+So first up, we have export.
+
+00:04:03.360 --> 00:04:08.720
+So this is where like all of your final deliverables go into like all the ads that you make once
+
+00:04:08.760 --> 00:04:11.360
+everything is done, like when it&#x27;s ready to shift.
+
+00:04:11.640 --> 00:04:13.400
+So that&#x27;s the export folder.
+
+00:04:14.000 --> 00:04:15.720
+But over here, we have the projects folder.
+
+00:04:15.720 --> 00:04:20.800
+And when you go inside that, you would see like two files, which is the after fix file
+
+00:04:21.080 --> 00:04:23.760
+and the premium project file, which is like the most important one.
+
+00:04:23.920 --> 00:04:28.840
+So the reason why it&#x27;s there is so that every time you create a new batch, you could just
+
+00:04:29.320 --> 00:04:32.400
+duplicate this one and then everything else copies inside.
+
+00:04:32.400 --> 00:04:36.480
+You don&#x27;t have to be making new projects from like templates in Premiere Pro.
+
+00:04:36.520 --> 00:04:38.680
+All of it is done in like the folder level.
+
+00:04:39.080 --> 00:04:42.960
+So if you look at the naming of the Premiere project, you would see that it follows the
+
+00:04:42.960 --> 00:04:46.800
+same thing as like how we named the folder like the batch folder.
+
+00:04:47.080 --> 00:04:50.960
+So you just have to copy that and paste it, paste it here to update.
+
+00:04:51.440 --> 00:04:55.840
+So to simplify things, what goes into the project folder is basically any working files,
+
+00:04:55.840 --> 00:05:00.240
+like even if I using a miss paint to make an ad, that&#x27;s a file would go inside here.
+
+00:05:00.640 --> 00:05:05.200
+So next up, we have footages and what goes inside the footages folder is basically
+
+00:05:05.200 --> 00:05:06.840
+what every client gives you.
+
+00:05:07.120 --> 00:05:11.400
+For example, all of the b-ros, all of the ads and everything that comes from the client
+
+00:05:11.440 --> 00:05:13.680
+goes inside the footages folder.
+
+00:05:14.160 --> 00:05:16.480
+And then next up, we have assets.
+
+00:05:16.720 --> 00:05:22.000
+And when you go inside, you come across three sub folders, which is audio, image and video.
+
+00:05:22.280 --> 00:05:26.560
+So what goes inside the asset folder is basically all of the things that you download
+
+00:05:26.640 --> 00:05:32.720
+online, like b-ros, tiktok videos, Instagram videos, any images that you download, like
+
+00:05:32.720 --> 00:05:37.600
+some PNG files or even like a logo or something, all of them go into the image.
+
+00:05:37.640 --> 00:05:42.440
+And one more thing that I would always include inside the image folder is this safe zone file.
+
+00:05:43.000 --> 00:05:44.520
+So make sure to have that inside.
+
+00:05:44.560 --> 00:05:48.480
+It&#x27;s already in and every time you duplicate, you have your safe zones there.
+
+00:05:48.920 --> 00:05:53.960
+And then finally, we have audio and what goes inside audio is basically all the music that you
+
+00:05:53.960 --> 00:05:59.040
+used on the ad or maybe the sound effects and anything that is like audio related and
+
+00:05:59.080 --> 00:06:01.800
+downloaded from online grows inside this.
+
+00:06:01.920 --> 00:06:04.520
+And then finally, we have a other folder.
+
+00:06:04.560 --> 00:06:08.960
+And what goes inside this is basically any templates that you get, like anything that you
+
+00:06:08.960 --> 00:06:09.960
+can like really categorize.
+
+00:06:13.920 --> 00:06:17.040
+As into which is like more of like a one off thing.
+
+00:06:17.440 --> 00:06:23.200
+So this is just an extra folder so that you know, you stay a bit more organized.
+
+00:06:23.360 --> 00:06:25.480
+So that sums up the batch folders.
+
+00:06:25.480 --> 00:06:29.760
+And when we come back to the client folder, we have this thing called the market research folder.
+
+00:06:30.000 --> 00:06:35.200
+And this is where like most of the important documents go inside the client folder.
+
+00:06:35.400 --> 00:06:39.400
+Like for example, the market research document or any guidelines that you have to
+
+00:06:39.400 --> 00:06:42.520
+follow, like all of them are inside this folder.
+
+00:06:42.640 --> 00:06:44.720
+And then finally, we have this doc library.
+
+00:06:44.880 --> 00:06:46.800
+So this folder is pretty interesting.
+
+00:06:46.800 --> 00:06:53.200
+And the reason for that is it is like a collection of files and folders that you kind of like, you
+
+00:06:53.200 --> 00:06:54.960
+know, reuse again and again.
+
+00:06:55.320 --> 00:06:59.800
+So for example, for keeps hair loss, if they are like some product shots that you use
+
+00:06:59.800 --> 00:07:05.000
+in pretty much every single ad, you just put it inside the beer, all folder inside the
+
+00:07:05.000 --> 00:07:05.800
+stock library.
+
+00:07:06.400 --> 00:07:07.720
+The same thing applies to audio.
+
+00:07:07.720 --> 00:07:12.000
+Like for example, any sound effects that you use, like in pretty much every single ad, you
+
+00:07:12.000 --> 00:07:13.000
+could like have it here.
+
+00:07:13.720 --> 00:07:18.600
+And then the editing assets, it&#x27;s basically like the templates or any other plugins and
+
+00:07:18.600 --> 00:07:21.000
+stuff that you use, you can like have it here.
+
+00:07:21.480 --> 00:07:23.800
+And then we have the font folder, which is pretty straightforward.
+
+00:07:23.800 --> 00:07:28.920
+Any brand fonts or any fonts that you specifically used for this brand can go inside this so
+
+00:07:28.920 --> 00:07:32.960
+that you know, you can find them or like share them with anyone else easily.
+
+00:07:33.480 --> 00:07:36.360
+And then finally, we have product assets and product visuals.
+
+00:07:36.640 --> 00:07:38.320
+So this is pretty straightforward.
+
+00:07:38.320 --> 00:07:44.200
+Product assets basically means like the clients logo or any badges or, you know, some elements
+
+00:07:44.200 --> 00:07:47.400
+that they have, they can like go into this.
+
+00:07:47.960 --> 00:07:55.200
+And then product visuals is basically distills, any videos, any stills, like any end cards
+
+00:07:55.200 --> 00:08:00.680
+or like whatever, that&#x27;s like, you know, branded content that goes inside the product visual
+
+00:08:00.680 --> 00:08:01.200
+folder.
+
+00:08:02.000 --> 00:08:04.600
+And that pretty much sums up the asset management folder.
+
+00:08:04.880 --> 00:08:10.280
+And just to iterate, like this is something that it&#x27;s going to take you like a few minutes
+
+00:08:10.280 --> 00:08:14.040
+off of your editing time, but it&#x27;s going to save you like a whole lot of time.
+
+00:08:14.040 --> 00:08:17.680
+Like when you&#x27;re like deep in the trenches, making a lot of videos here and therefore
+
+00:08:17.680 --> 00:08:19.280
+like multiple clients.
+
+00:08:19.800 --> 00:08:24.680
+So this will definitely come in handy and it&#x27;s a very good habit to have like from the
+
+00:08:24.680 --> 00:08:25.200
+start.
+
+00:08:25.560 --> 00:08:29.320
+So it&#x27;s natural to think that this is going to be like something that slows you down while
+
+00:08:29.320 --> 00:08:30.000
+you&#x27;re editing.
+
+00:08:30.040 --> 00:08:31.800
+But I would say that is a short-term thing.
+
+00:08:31.800 --> 00:08:34.680
+It might slow you down in your first few batches.
+
+00:08:35.000 --> 00:08:40.520
+But when you&#x27;re like, you know, 20, 50, 100 batches deep, you will have like an entire library
+
+00:08:40.520 --> 00:08:43.320
+of visuals and that can save you a whole lot of time.
+
+00:08:43.960 --> 00:08:48.400
+Especially when you have to like find that one clip, that one clip that you used in a previous
+
+00:08:48.400 --> 00:08:51.960
+video, you will have it here and it&#x27;ll be like super dupeze it.
+
+00:08:51.960 --> 00:08:55.320
+Find especially with the use of Claude Code or Codex.
+
+00:08:55.840 --> 00:08:58.320
+Make sure to build this good habit from the start.
+
+00:08:58.480 --> 00:09:02.760
+And if you&#x27;re like deep into the editing space, like it&#x27;s always good to add up a good habit.
+
+00:09:03.520 --> 00:09:05.920
+So yeah, I hope this helps and I&#x27;ll see you soon.

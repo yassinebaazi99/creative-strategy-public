@@ -1,0 +1,10 @@
+Action Item - Brand Deck
+
+Build your source of truth before designing a single ad: Goal - Walk into a brand cold, extract its identity, and document it so every future ad you make for them stays consistent and is building on the mere exposure effect. What you'll deliver: A finished brand deck of a random brand of your choice, using the template provided; An analysis of 5 of the brand's ads, their favorite formats and layouts; Action item should be a Figma project with the template and the ad analysis. Why is this important? - This deck is the reusable source of truth for every ad you make for that client from here on. Consistency is non-negotiable, and this is how you hold it. This step is especially important when a brand doesn’t have an in-depth brand manual in place. FIGMA TEMPLATE [link removed]
+
+External links have been removed from this handout.
+
+Practice
+- Choose a brand and complete the supplied brand deck template.
+- Analyse five ads from the brand, including recurring layouts and formats.
+- Keep the deck and the analysis together in a Figma project.

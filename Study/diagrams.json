@@ -1,0 +1,45 @@
+{
+  "phases": ["Research", "Strategy", "Preparation", "Launch & review"],
+  "maps": {
+    "aware": {
+      "title":"Where does the message start?",
+      "rows":[
+        ["Unaware", "A familiar story", "Introduce the problem", "05.9"],
+        ["Problem aware", "A felt problem", "Show a way forward", "05.8"],
+        ["Solution aware", "Known alternatives", "Compare approaches", "05.7"],
+        ["Product aware", "A known product", "Answer an objection", "05.6"],
+        ["Most aware", "Ready to buy", "Present the offer", "05.5"]
+      ]
+    },
+    "method": {
+      "title":"What does each test compare?",
+      "rows":[
+        ["Marksman","One sub-avatar","Test three angles","1603.2"],
+        ["Sniper","One angle","Vary the hook, headline or execution","1603.3"],
+        ["Shotgun","Creator content","Explore creator-led ideas","1603@1117"]
+      ]
+    },
+    "variants": {
+      "title":"How the 3–2–2 test fits together",
+      "rows":[
+        ["One concept","One test ad set","Three separate ads","1803@659"],
+        ["Each ad","One creative","Two headlines and two text options","1803.3"],
+        ["Page comparison","Two URLs per creative","Six ads in the 3–2–2–2 example","1804.3"]
+      ]
+    }
+  },
+  "tree": {
+    "start": ["Are the campaign and the account hitting the target?", "Check both results against the target you recorded in step 9.", "1901@43", {"Yes":"stage","No":"loss"}],
+    "stage": ["Which situation fits?", "The instructor checks an account in the scaling protocol every 24 hours. A sale with a hard end date can enter that protocol immediately.", "1901@78", {"Already in the protocol":"click","Fixed-end sale":"click","Ordinary campaign":"window"}],
+    "window": ["Consistently above target for 48–72 hours?", "The instructor looks for two or three days of performance before entering the usual scaling protocol.", "1901@124", {"Yes":"click","No":"new"}],
+    "new": ["Is there a new reason to scale?", "A winning creative, offer or landing page can prompt an earlier review. Even then, the instructor often waits 36–48 hours to see if performance holds.", "1901@191 1901@463", {"New evidence":"click","No new evidence":"hold"}],
+    "click": ["Do clicks support the reported result?", "In the seven-day click and one-day view example, compare seven-day click results. Are at least 60% of purchases click-based, or do the click results meet the target on their own?", "1901@263 1901@329", {"Yes":"increase","No":"hold"}],
+    "increase": ["Increase and recheck", "The course example raises the budget by 20%, from $100 to $120. The instructor shows smaller changes for very large budgets and reviews performance again in 24 hours.", "1901@347 1901@365 1901@144", {}],
+    "loss": ["Below break-even for 24–48 hours?", "The lesson gives the campaign time to adjust after a budget change. Distinguish an actual loss from a result below the scaling target.", "1901@513", {"Yes":"floor","Still breaking even":"low","Too soon to tell":"hold"}],
+    "low": ["Consistently below target for 48–72 hours?", "For results still at or above break-even, the instructor checks two or three days of seven-day click performance.", "1901@609", {"Yes":"floor","No":"hold"}],
+    "floor": ["Already at minimum daily spend?", "Use the minimum the brand is prepared to maintain. The instructor relates it to cash flow and the brand’s reserves.", "1901@566 1901@632", {"At minimum":"repair","Above minimum":"decrease"}],
+    "decrease": ["Reduce and review", "Above the minimum, the instructor illustrates a reduction of around 20%. The lesson explains how the size of a change can vary.", "1901@566", {}],
+    "repair": ["Check the funnel and new tests", "At the minimum the lesson turns to new creatives, the website, cart, product page and stock. Review which angles and avatars received spend.", "1901@702 1901@751", {}],
+    "hold": ["Wait and check again", "This branch waits another 24 hours. If view-through credit dominated, revisit the click-based data.", "1901@487 1901@609", {}]
+  }
+}

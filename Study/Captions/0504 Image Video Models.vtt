@@ -1,0 +1,355 @@
+WEBVTT
+
+00:00:00.000 --> 00:00:04.393
+All right, so in this video, we are going to take a deeper look into image and video models,
+
+00:00:04.393 --> 00:00:08.360
+because by now you know how to prompt an AI, you know how to prompt an image model.
+
+00:00:08.760 --> 00:00:15.920
+And what is missing right now is the deep understanding on how to actually use these models.
+
+00:00:15.960 --> 00:00:20.860
+And no, I&#x27;m not going to talk about the best image and video models that there are
+
+00:00:20.860 --> 00:00:25.760
+right now on the market because this will be obsolete within a month or even less.
+
+00:00:25.800 --> 00:00:30.761
+So the goal here is to give you timeless information. And by the end of this video,
+
+00:00:30.761 --> 00:00:36.077
+you will truly understand what goes into creating an image, what different ways you have,
+
+00:00:36.077 --> 00:00:42.160
+and basically how to work with the model besides just prompting it and the same goes for video models.
+
+00:00:42.160 --> 00:00:48.562
+So the core basis of this video is basically how to create a good video,
+
+00:00:48.562 --> 00:00:53.560
+because or actually, of course, we will talk about both.
+
+00:00:53.760 --> 00:01:00.360
+But since we&#x27;re creating ads, the core goal most of the times is to create a good video.
+
+00:01:00.720 --> 00:01:08.713
+And in order to create a good video, we need to talk about image models first or image models first,
+
+00:01:08.713 --> 00:01:15.360
+just because the base or the core of a good video is always a good reference image.
+
+00:01:15.880 --> 00:01:20.550
+Now, if you ask yourself what a reference image is very simply put it is like
+
+00:01:20.550 --> 00:01:25.160
+the start frame that you animate into a video. So this is a reference image.
+
+00:01:25.200 --> 00:01:29.693
+And the base of a good video is always a good image input.
+
+00:01:29.693 --> 00:01:34.720
+All right. So by now, you already know one way to create a image.
+
+00:01:34.920 --> 00:01:40.416
+And this is by turning text into image. So this is the text to image model. Basically,
+
+00:01:40.416 --> 00:01:46.480
+have a prompt that you give the AI, the AI model, and it turns your words into a net new image.
+
+00:01:46.800 --> 00:01:50.138
+Now you have a different way to create a image.
+
+00:01:50.138 --> 00:01:54.240
+And this is by having a text prompt and a reference image.
+
+00:01:54.680 --> 00:01:58.800
+Now, again, what is a reference image? Very simply put a reference image
+
+00:01:58.800 --> 00:02:02.920
+is just a image that you attach that the model can look at and can take.
+
+00:02:03.560 --> 00:02:10.328
+It can basically take different aspects from the video based on your prompt. So just to give you an
+
+00:02:10.328 --> 00:02:16.960
+example, you can tell the image model to generate you a image of a woman looking into the camera.
+
+00:02:17.280 --> 00:02:25.149
+Now, without a reference, the AI model has almost infinite ways to generate a woman looking into the
+
+00:02:25.149 --> 00:02:29.435
+camera. But if you&#x27;re looking for a specific type or a
+
+00:02:29.435 --> 00:02:33.720
+specific shot that he needs to create for you, you can
+
+00:02:37.640 --> 00:02:44.132
+can use a reference image and give it the AI basically as a cheat sheet to look at it and
+
+00:02:44.132 --> 00:02:50.840
+tell the AI, I want to create an image looking at a woman, just like in the reference image.
+
+00:02:50.880 --> 00:02:55.568
+And then based on your reference image, it will generate you a net new image.
+
+00:02:55.568 --> 00:02:58.754
+And there are possible ways to use reference images.
+
+00:02:58.754 --> 00:03:02.360
+For example, you can attach two different reference images.
+
+00:03:02.720 --> 00:03:07.121
+The first one will be the style that you want to copy. So for example,
+
+00:03:07.121 --> 00:03:11.769
+if you want to create an image in a net new style, you can either describe
+
+00:03:11.769 --> 00:03:16.480
+it with a prompt or you can attach a reference and just say copy the style.
+
+00:03:16.560 --> 00:03:19.743
+And the best way is actually to combine both of those.
+
+00:03:19.743 --> 00:03:24.720
+So if you want to create, just for example, a new style, you can describe this style.
+
+00:03:25.000 --> 00:03:30.394
+Say, just look at the reference image and it will take a look at the reference image,
+
+00:03:30.394 --> 00:03:35.474
+combine both of those and your results or your result will be much more precise.
+
+00:03:35.474 --> 00:03:39.551
+And this goes for everything. So you can also attach a reference
+
+00:03:39.551 --> 00:03:43.000
+image of a lake and tell the AI to only copy the lake.
+
+00:03:43.320 --> 00:03:47.911
+And it will just look at the image at the reference image and copy the lake.
+
+00:03:47.911 --> 00:03:53.456
+So you basically just give the AI more information and more detailed information to work on.
+
+00:03:53.456 --> 00:03:59.180
+And the same thing works on basically giving feedback to your images, because most of the time,
+
+00:03:59.180 --> 00:04:03.771
+when you just have text to image, you&#x27;re basically limited to only a prompt.
+
+00:04:03.771 --> 00:04:08.720
+So if you have a prompt, you turn this into an image and you don&#x27;t like the image.
+
+00:04:08.920 --> 00:04:13.232
+Now you need to go back and adjust the prompt. But what you can do instead
+
+00:04:13.232 --> 00:04:17.890
+is you can take this image, give it back to the AI and tell it, remove the tree,
+
+00:04:17.890 --> 00:04:21.800
+remove the house. This needs to be better. That needs to be better.
+
+00:04:22.040 --> 00:04:25.413
+And by doing that, you will keep everything else the same
+
+00:04:25.413 --> 00:04:28.960
+and just adjust the part to have at the end a perfect image.
+
+00:04:29.280 --> 00:04:35.276
+So to sum it up, reference images are just images that you attach to the AI that it can work with.
+
+00:04:35.276 --> 00:04:40.000
+It can copy the styles and can copy certain elements. It can edit it for you.
+
+00:04:40.240 --> 00:04:46.600
+Or it can or can just use it as inspiration. So basically, a reference image just lets you lock certain
+
+00:04:46.600 --> 00:04:52.960
+parts, the subject, the style, the composition, whatever you want to lock or whatever you want to edit.
+
+00:04:53.160 --> 00:04:58.432
+But there&#x27;s one thing that you need to consider always and that is image drift.
+
+00:04:58.432 --> 00:05:03.638
+So I have a video here that I will play in a second. But to explain it to you,
+
+00:05:03.638 --> 00:05:08.317
+whenever you edit an image, the AI adds certain details that you might
+
+00:05:08.317 --> 00:05:12.600
+not see after the second or the third regeneration or iteration.
+
+00:05:12.840 --> 00:05:19.288
+But after a while, the AI can hallucinate certain details into it, making your image
+
+00:05:19.288 --> 00:05:25.280
+look bad and this can get specifically bad in AI, you will see it in a second.
+
+00:05:25.480 --> 00:05:32.050
+And this is if you have or better said, if you have like a really good realistic image of a of your
+
+00:05:32.050 --> 00:05:35.401
+subject and you try to change certain details over
+
+00:05:35.401 --> 00:05:39.080
+and over again, the human just will start to look fake.
+
+00:05:39.080 --> 00:05:44.757
+And this is where you actually get like a lot of bad AI you see from. And just to play this video,
+
+00:05:44.757 --> 00:05:50.320
+you can see what&#x27;s actually happening in a lot of iterations. Now, this was a test from 11 labs.
+
+00:05:50.560 --> 00:05:55.298
+After a lot of iterations, the AI model just starts to hallucinate and
+
+00:05:55.298 --> 00:06:00.436
+basically fuck up your image. And why I&#x27;m showing that is that so you so you
+
+00:06:00.436 --> 00:06:05.440
+are basically aware that feedback and drift can happen and it will happen.
+
+00:06:06.160 --> 00:06:10.570
+Maybe by the time you&#x27;re seeing this image models are so smart that this
+
+00:06:10.570 --> 00:06:14.920
+doesn&#x27;t happen. There are a couple that are better at this than others.
+
+00:06:15.240 --> 00:06:22.138
+But always consider that with a lot of feedback rounds, the image can get worse in certain parts.
+
+00:06:22.138 --> 00:06:26.080
+And almost all of this applies to video models as well.
+
+00:06:26.120 --> 00:06:30.374
+So we generally split them in four different parts. So we start with text video.
+
+00:06:30.374 --> 00:06:33.840
+This is basically, you have a prompt, you turn this into a video.
+
+00:06:34.040 --> 00:06:40.512
+Now, we don&#x27;t do this a lot because this just gives you a very, very limited control of your output.
+
+00:06:40.512 --> 00:06:46.408
+That&#x27;s why we try to always use some kind of reference and we can start with a start image,
+
+00:06:46.408 --> 00:06:52.880
+which is basically giving the AI the reference image and telling it to create a video based on that.
+
+00:06:53.040 --> 00:06:58.170
+So you can give it a start, it knows the style, it knows the person, whatever you want to do.
+
+00:06:58.170 --> 00:07:03.300
+And based on that, you can then animate or bring it to life, just saying what you want to do.
+
+00:07:03.300 --> 00:07:07.120
+And to give you a bit more of control, you can also add a last frame.
+
+00:07:07.160 --> 00:07:11.137
+So you have then a point where your video starts and a point where it ends
+
+00:07:11.137 --> 00:07:15.113
+and in between that, whatever you want to do, whatever you want to express
+
+00:07:15.113 --> 00:07:18.560
+or whatever you want to create, you can do that via your prompt.
+
+00:07:18.840 --> 00:07:25.290
+Now, this is a very common way to generate videos and I use it a lot, but I would say the
+
+00:07:25.290 --> 00:07:32.243
+best way is also to have reference to video. And I know the sounds basically the same as before,
+
+00:07:32.243 --> 00:07:38.335
+but the reference to video allows you to basically attach a lot of images into your,
+
+00:07:38.335 --> 00:07:45.000
+into the video prompt or into the video model and then use it as you like inside the prompt.
+
+00:07:45.000 --> 00:07:51.707
+So for example, you can see you can have in the prompt image one as the style image to is the character
+
+00:07:51.707 --> 00:07:57.253
+and then you can have, if you have like a scene with or a video with five characters,
+
+00:07:57.253 --> 00:08:03.896
+you can attach all of them and they will have a name and inside the prompt, you can just tell whenever
+
+00:08:03.896 --> 00:08:10.280
+to use what or what is shown basically giving you the full ability to express what you want to do.
+
+00:08:10.320 --> 00:08:16.365
+I won&#x27;t go as deep on that because I will do this in the videos where I actually create ads,
+
+00:08:16.365 --> 00:08:21.240
+but for you to understand it&#x27;s just you have the ability to attach a large
+
+00:08:21.240 --> 00:08:26.440
+amount of images that you then can use as references at any point in the video.
+
+00:08:31.080 --> 00:08:37.275
+However, you like and the last one is actually video to video. So this is very simple.
+
+00:08:37.275 --> 00:08:43.613
+It gives you the ability to use a video as a reference and most of the time it&#x27;s used to
+
+00:08:43.613 --> 00:08:49.880
+edit a specific part of the video change the object change a subject change a language.
+
+00:08:50.040 --> 00:08:55.432
+So basically it allows you to edit certain parts inside the video. I honestly don&#x27;t use it
+
+00:08:55.432 --> 00:09:00.646
+as much because inside econ, we don&#x27;t have a lot of use cases. The only use case that I
+
+00:09:00.646 --> 00:09:05.920
+can think of is if you have a AI, you see video and you want to change the crater in it.
+
+00:09:06.240 --> 00:09:10.507
+You can do that. Or if you want to change a subject or a item, you can do that.
+
+00:09:10.507 --> 00:09:15.947
+For example, if you have a video of a man holding a fork inside the video, you can upload this video.
+
+00:09:15.947 --> 00:09:20.000
+Tell the AI make sure he&#x27;s holding a spoon and then you will get the exact.
+
+00:09:20.040 --> 00:09:24.792
+Same video, but he will be holding a spoon. I guess you have seen a lot of
+
+00:09:24.792 --> 00:09:29.480
+memes where people are in different scenarios. For example, I don&#x27;t know.
+
+00:09:30.000 --> 00:09:36.401
+For example, the one meme where did the saying this is state property, I think I&#x27;ve seen 50
+
+00:09:36.401 --> 00:09:43.080
+variations of this with and rotate with Mark Zuckerberg, with Mike Riff Steve, with Sam Altman.
+
+00:09:43.080 --> 00:09:47.074
+I don&#x27;t know. This is basically the way that you create these videos.
+
+00:09:47.074 --> 00:09:51.240
+But again, for our use cases, we don&#x27;t really have a lot of integration.
+
+00:09:51.400 --> 00:09:55.702
+And again, to wrap this up, your video is only as good as your reference image.
+
+00:09:55.702 --> 00:09:59.897
+So make sure that your reference images, your images that you generate are as
+
+00:09:59.897 --> 00:10:04.360
+dialed in as possible because this will then allow you to create very good videos.
+
+00:10:04.680 --> 00:10:08.867
+And yeah, that&#x27;s pretty much everything that you need to know in order
+
+00:10:08.867 --> 00:10:12.819
+to understand how these models work and what you can do with them.
+
+00:10:12.819 --> 00:10:17.360
+And in the next videos, we will just go a bit deeper over everything on top.
+
+00:10:17.440 --> 00:10:20.880
+And yeah, that&#x27;s pretty much it for this video. And see you in the next one.

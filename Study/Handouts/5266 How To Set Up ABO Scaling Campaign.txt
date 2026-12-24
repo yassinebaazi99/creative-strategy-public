@@ -1,0 +1,643 @@
+How To Set Up ABO Scaling Campaign
+
+6.How To Set Up ABO Scaling Campaign - Evolve Start Here Evolve.docx
+
+00:00 --> 00:29
+
+Okay, so in this video, we are going to be breaking the one campaign strategy. No, I'm just kidding. I'm just going to show you guys the updated scaling methods that we've actually learned from working with a client of ours and has just kind of shown us that, you know, as you get to more scale, there's definitely a lot more that you can do on the media buying side. But as I mentioned in this, and I'll go ahead and jump to my screen here, this will not fix your bad ads. So if you have been plateaued, and you're like, gosh, I can't scale any further, like this might help you get a little bit of extra scale.
+00:29 --> 00:59
+
+But again, it is not going to like lead to breakthroughs for your account. Okay, so we still are following everything that we do in the one CBO structure, we're going to clean a little bit of this up, because there's some excess modules there. And it can just be kind of put into one. But listen, if you are less than like one or two K a day in span, like you should not be you should not watch this video at all. Okay, if you want to take anything from this video, if you do find a winner, then great, you can come back and watch this video. But for right now, like, just focus on winning ads. And this is not meant to be something that you as the creative strategist or lead person that
+00:59 --> 01:05
+
+you are, you know, like handling on the creative side, you should not be focusing on this stuff, right? If you have a media bar, send your media bar to watch this video
+01:05 --> 01:11
+
+instead. But essentially, what we're doing here is we have started launching an ABO scaling campaign. And now I'm going to pull up this
+01:11 --> 01:17
+
+account, I'm going to have some things blurred, and I blurred them myself, which is not very good. But I want to show you guys that one of our top
+01:17 --> 01:26
+
+spending campaigns over the last seven days, this brand on average right now is spending about $70,000 a day. And right here, you can see
+01:26 --> 01:37
+
+that this top testing and scaling ABO campaign, which I'm going to show you guys how to set up is essentially spending $166,000 at a 1.7x ROAS. Okay, and if you look
+01:37 --> 01:44
+
+down here, we didn't have our EAM main campaign, this is where we're doing our standard CBO testing. But you can see here, this has then spent the
+01:44 --> 01:51
+
+second most amount of $131,000 at a 2x ROAS. Okay, and then the other two campaigns that I'm gonna show you guys down
+01:51 --> 01:59
+
+below here, number one are essentially like this best ad scale, which I will explain what that is. And then the next one
+01:59 --> 02:03
+
+down here is like the incremental side of things. And I'm going to kind of explain how we're cleaning this up a little
+02:03 --> 02:09
+
+bit. And again, I know you probably can't read it because I have likely blurred it. But that's what they say. Okay, so we have
+02:09 --> 02:14
+
+like our testing and scaling ABO, we have our main EZA media campaign. And then here we have
+02:14 --> 02:20
+
+this kind of like best ads scaling campaign. And then here we have an incremental attribution campaign.
+02:20 --> 02:24
+
+Okay, so these top four are basically carrying the entire account. There's an extra I don't know,
+02:24 --> 02:28
+
+decent amount of spend just from other countries and things like that. But essentially, this is going
+02:28 --> 02:34
+
+to get into the structure that we have here. So going back to this here, you can see the number one thing
+02:34 --> 02:39
+
+that we're going to set up is this ABO. Depending on how you want to do it, we do testing and scaling.
+02:39 --> 02:44
+
+Although in this instance, this brand is actually creating separate testing campaigns. And I'll
+02:44 --> 02:47
+
+explain what I mean by that. But essentially, the first thing that you're going to do is you're set
+02:47 --> 02:51
+
+up an ABO scaling campaign. Now, why do we set up an ABO scaling campaign? Well, the first thing
+02:51 --> 02:57
+
+is to figure out if and the questions that I have here is like, you know, for every new ad, you know,
+02:57 --> 03:02
+
+do you just dump all the winners into one ad set? Do you create separate ad sets? Well, the first thing
+03:02 --> 03:07
+
+that you do is you take any of your breakthroughs. So any ads that are like clear winners that are sucking up a bunch
+03:07 --> 03:12
+
+of spend hitting your KPIs and allowing you to scale your one CBO or your one campaign further,
+03:12 --> 03:16
+
+you're going to take those breakthrough ads and you're going to put them in their own ad set so
+03:16 --> 03:21
+
+you can scale them further. Okay. And so again, inside of this ABO scaling campaign, if you find a new
+03:21 --> 03:25
+
+winning ad, and I'll show you guys how to do this, I'll do that the second half of the video, you just
+03:25 --> 03:31
+
+create an ad set for that breakthrough. And you set it as you see down here at five to 20% of your total
+03:31 --> 03:35
+
+daily budget. So again, if you're spending 10k a day, you could probably start that thing if you wanted to be
+03:35 --> 03:40
+
+aggressive at 2k a day, ad set level budget, or if you want to be more safer, you can start at 5%,
+03:40 --> 03:44
+
+which would be $500 a day. Okay. And so then that you're going to do this for breakthroughs. So
+03:44 --> 03:47
+
+anytime you find a breakthrough, you're going to put it into the ABO. The second thing that you're going
+03:47 --> 03:51
+
+to do is whenever you have a spend winner. So whenever you have an ad suck up a bunch of spend,
+03:51 --> 03:57
+
+but it doesn't hit the KPI that you're looking for, then what you can do is you can take that ad
+03:57 --> 04:02
+
+and you could put it into the ABO and just kind of restrain it on some spend. Start it at again,
+04:02 --> 04:06
+
+a hundred bucks or 200 bucks a day, whatever you're comfortable just spending. Again, say for
+04:06 --> 04:11
+
+example, that ad sucked up like a thousand dollars a day in spend, or, you know, if you're at more
+04:11 --> 04:16
+
+scale, like four or 5k a day in spend, and it was getting maybe slightly below your KPI. Well,
+04:16 --> 04:20
+
+then what you can do is you can just take that ad out, you can put it in an ABO and just set it to,
+04:20 --> 04:25
+
+let's just say like $400 a day or $500 a day, and just give it its own ad set and just let it run
+04:25 --> 04:29
+
+for seven days and just see what it does. Cause meta shows that it kind of likes it by giving it spend,
+04:29 --> 04:34
+
+but it might be getting too much spend and it can't maintain that performance. So now what we're
+04:34 --> 04:38
+
+doing is whenever we see that on like day one or day two, and this will be more clear once we have
+04:38 --> 04:42
+
+the breakthrough ad report as well, hopefully, depending on who you are, when you watch this,
+04:42 --> 04:47
+
+or how, how old this video is, when you watch it, um, we will have those definitions for you.
+04:47 --> 04:49
+
+And we'll be able to tell you guys like, Hey, if you ever see this, just put it straight in ABO.
+04:50 --> 04:55
+
+Uh, but essentially this allows us to throttle spend. Okay. So that's kind of the word that I
+04:55 --> 04:58
+
+want to put here instead. So spend winners get their own ad set to kind of throttle their spend.
+04:58 --> 05:02
+
+So we can just test them in a more controlled environment, right? KPI winners. These are ads
+05:02 --> 05:06
+
+that are hitting your KPIs, but not getting a lot of spend. Say you're spending 10 K a day in your
+05:06 --> 05:11
+
+one CBO campaign. And this ad's getting like 200 bucks or 300 bucks. And it's hitting KPI. Then again,
+05:11 --> 05:16
+
+what you can do is you can pull that out of your CBO, uh, and you can put it into the ABO and you
+05:16 --> 05:21
+
+can just test it in there and try to give it some more budget. Say maybe start at 200 or 300 bucks
+05:21 --> 05:25
+
+a day, whatever it was spending inside of your one CBO, just start it there. And then from there,
+05:25 --> 05:29
+
+just see if you can scale it up through ABO, because the reason why it might not be getting
+05:29 --> 05:33
+
+spend is because you just have some other savage ads crushing it. And so you could take that out and
+05:33 --> 05:38
+
+see how it does. The main thing here is that you will not turn off any of these ads. And I'm going to
+05:38 --> 05:46
+
+make this very clear, uh, never turn off any of these ads in the main CBO unless obviously performance
+05:46 --> 05:52
+
+is terrible, which is another video, uh, which is the, why the bad ads gets banned or whatever.
+05:52 --> 05:56
+
+You guys can check out that video, but you should never turn off, uh, any of these ads in the CBO
+05:56 --> 06:01
+
+when you launch them in the ABO, always keep them active. Okay. Uh, and then losers down here are very
+06:01 --> 06:06
+
+simple. Losers will just move into the zombie campaign, which you guys should have seen, uh, that module
+06:06 --> 06:10
+
+or before this or after this, where you just basically any losers. So ads that don't get a lot
+06:10 --> 06:14
+
+of spend and as they don't hit your KPIs, just pop them in a zombie campaign and see what they do.
+06:14 --> 06:19
+
+Okay. Uh, these ad sets, again, we'll have the exact same setup as the CBO ad sets. And that's going to
+06:19 --> 06:24
+
+be, uh, crucial because down below, we're going to get a little bit weird with some things. Um, but
+06:24 --> 06:28
+
+essentially that is the main thing that you're going to do inside this ABO scaling campaign.
+06:28 --> 06:32
+
+So if you have an ad set that is sucking up a bunch of spend in the CBO and it's a breakthrough
+06:32 --> 06:38
+
+spend winner or KPI winner, you will duplicate that ad set into your ABO and you will just control
+06:38 --> 06:42
+
+the budget. And again, how much budget do you started at five to 20% of total daily budget.
+06:42 --> 06:48
+
+Remember you can always scale up. Okay. Lower on initial spend on like KPI winners. So if you have
+06:48 --> 06:52
+
+an ad that's like hitting KPI, or if you have a spend winner, that's like getting a bunch of spend,
+06:52 --> 06:56
+
+but like not hitting KPI start those on the lower end. But if you have a breakthrough,
+06:56 --> 07:01
+
+that's absolutely ripping in the CBO again, you could probably start that on the higher end of
+07:01 --> 07:06
+
+like 10, 15 or 20%. Okay. And remember that if you guys are, you know, starting even at like a hundred
+07:06 --> 07:11
+
+dollars a day or $200 a day, even though you're spending like 10 or 15 K down on your, um, you know,
+07:11 --> 07:17
+
+main CBO, wherever, wherever you are in the account, uh, you can still like come in and start these at
+07:17 --> 07:21
+
+a hundred or $200 a day, but just remember, like you can scale that more aggressively, right?
+07:21 --> 07:24
+
+So if you start at like a hundred or $200 a day and you see two good days of performance,
+07:24 --> 07:28
+
+just double budget. Now you're at 400. If you see another good day of performance,
+07:28 --> 07:32
+
+just double budget again. Now you're at 800. So like you could scale these ABOs very aggressively
+07:32 --> 07:35
+
+because obviously you're starting them at smaller budgets, but again, make sure you're still
+07:35 --> 07:39
+
+following scaling protocol where you see at least like two or three solid days of performance
+07:39 --> 07:43
+
+before you start chat scaling. Okay. Uh, and then the final thing here, this is a big one that
+07:43 --> 07:46
+
+we're going to have to change inside the program as well. It's like, are we still using the
+07:46 --> 07:50
+
+champions ad set? Uh, and I just spoke with my media bar today and we're actually not going to
+07:50 --> 07:53
+
+continue to use the champions ad set because it just doesn't make sense. Um, obviously,
+07:53 --> 07:58
+
+you know, when you are considering the, the seasonal ads sort of thing. So for example,
+07:58 --> 08:04
+
+if you do over an ad into your ABO and say it stops performing in the CBO, so you turn it off
+08:04 --> 08:08
+
+or subscate spend the CBO. So you turn it off and then it stops performing in ABO. And then you turn
+08:08 --> 08:13
+
+it off there. Obviously that ad is kind of like gone. Um, and so if you want to throw that in your
+08:13 --> 08:18
+
+zombie campaign, you can. Uh, but for us, that's the only thing that we're still testing right now
+08:18 --> 08:23
+
+is whether or not it is worth to just have the champions ad set to see if like, Oh, randomly
+08:23 --> 08:27
+
+two months later, that ad just picks back up again. Um, and that's why we kind of have that
+08:27 --> 08:31
+
+seasonal ad section down here. So again, like if you want to just like try relaunching all the ads
+08:31 --> 08:36
+
+to see how they do, uh, you can definitely test that and do that. But, uh, for right now, we are not
+08:36 --> 08:40
+
+going to continue to use the champions campaign just because obviously there is going to be a lot of
+08:40 --> 08:44
+
+overlap here. But again, at the end of the day, people are duplicating ads all over the place.
+08:44 --> 08:48
+
+And again, in our spend report, what we were seeing is that honestly, if you did duplicate
+08:48 --> 08:53
+
+these ads, usually they are, you are allowed to get more spend out of them. Okay. And so that is
+08:53 --> 08:56
+
+kind of like the big three for the ABO scaling campaign. Again, I'm going to show you how to do
+08:56 --> 09:00
+
+that as well. I'll set that up at the end. Most of you guys will know how to do this. So you don't
+09:00 --> 09:03
+
+need to watch me set it up. And then the final thing down here is the ABO testing campaign.
+09:03 --> 09:08
+
+Now this is optional. We currently are just consolidating our testing and scaling ABO campaign
+09:08 --> 09:11
+
+just into one campaign. Cause again, we like things consolidated. So we would just have
+09:12 --> 09:17
+
+one CBO, you know, testing and scaling campaign, and then one ABO testing and scaling campaign,
+09:17 --> 09:21
+
+where this is how we're scaling the proven ads or just like the ads in general. And then down here,
+09:21 --> 09:25
+
+we're going to start to test some shit as well. Okay. And so the first thing that we're going to do
+09:25 --> 09:30
+
+is we're going to take any breakthroughs or any winning ads. So proven ads. So mainly breakthroughs,
+09:30 --> 09:35
+
+I would say, and we're going to pop them into an ad set with hard exclusions. So again, this can be
+09:35 --> 09:41
+
+in your testing only ABO, if you want to have two campaigns, or it can just be in your all in one
+09:41 --> 09:46
+
+testing slash scaling one. And inside of here, you're basically just going to go in there and set it to
+09:46 --> 09:51
+
+some very aggressive exclusions on the ad set level. And again, this is just one ad set. So you would
+09:51 --> 09:54
+
+have one ad set where you just plow all of your winning ads in there. And essentially what you're
+09:54 --> 09:58
+
+going to do is you're going to exclude website visitors, add to carts, page engagers, you know,
+09:58 --> 10:02
+
+past customers, basically every possible interaction that a user might have with the brand. And the goal
+10:02 --> 10:08
+
+with this hard, hard exclusion campaign is just to force meta to go after a bunch of new people and have it
+10:08 --> 10:13
+
+spend on new audiences with our best ads. Now it doesn't happen all the time. But this is an ad
+10:13 --> 10:17
+
+set that we are testing that we have seen some additional spend. And again, just a lot of like,
+10:17 --> 10:21
+
+for those of you that are using triple well, or North beam, you know, the percentage of new visitors
+10:21 --> 10:25
+
+is very high, and it kind of feeds the rest of the funnel. The second one down here is one day click
+10:25 --> 10:31
+
+attribution. So again, we are also setting this up in the same for us again, ours is like testing and
+10:31 --> 10:38
+
+scaling. So we're doing all of this in one, but some people like to segment it. So if you just want to do a
+10:38 --> 10:42
+
+separate testing campaign for this stuff, you can't totally up to you. But then inside of here, this one day
+10:42 --> 10:47
+
+click attribution is very simple. Again, one day click is naturally more conservative and tends to limit over
+10:47 --> 10:51
+
+attribution. So we don't need to be as aggressive with exclusions here. But essentially, this is just telling the
+10:51 --> 10:57
+
+algorithm to go after people who are, you know, basically going to purchase on day one. So this is something for you
+10:57 --> 11:01
+
+guys to test in asset number two. And again, you're plowing all of your winning ads in there. And then
+11:01 --> 11:05
+
+asset number three is incremental attribution. And again, this could be in your testing campaign or
+11:05 --> 11:10
+
+testing slash scaling one, whatever you guys want to do. And then again, same idea plow all of the
+11:10 --> 11:14
+
+winning ads in here. And this is test the same top ads using incremental attribution settings. This is
+11:14 --> 11:19
+
+a new one that meta launched. And you can see in this account here, although you probably can't,
+11:19 --> 11:24
+
+the incremental, we did this in a separate CBO. You guys don't need to do this. You can see the overall
+11:24 --> 11:29
+
+performance here on on meta report is not great. But actually inside of North beam, it's it's really
+11:29 --> 11:34
+
+good. And the percentage of net new visitors is very high. And so we're letting this thing rip. And as
+11:34 --> 11:38
+
+you can see, we had an extra 7.2k a day in spend, which you know, for this brand right now spending
+11:38 --> 11:44
+
+around 70k a day is, you know, about 10%. So it's not a little amount, right, especially this is for
+11:44 --> 11:48
+
+those of you guys that are at higher scale, you can start to see like you can do a lot more with
+11:48 --> 11:54
+
+media buy. Okay. And so again, this is the whole idea here is to put in the strong exclusions that
+11:54 --> 12:00
+
+we had from the seven day click and push Facebook towards net new acquisition. Again, this this here's
+12:00 --> 12:05
+
+like all of this, this is kind of in final notes here. This is not our core campaign, right? The
+12:05 --> 12:10
+
+main CBO is still the one that is protecting baseline revenue. So even if one of these aggressive test
+12:10 --> 12:14
+
+breaks, or just doesn't work, the overall business performance won't break, because we should be a lot
+12:14 --> 12:18
+
+more stable inside of CBO with everything that we're doing there. But this structure lets us again,
+12:19 --> 12:23
+
+push growth and see how much additional spend that we can that we can add in the account. Now, again,
+12:23 --> 12:29
+
+it's not just about adding spend, it's also about incremental, right? So we want to see, hey, is this
+12:29 --> 12:36
+
+are these ad sets actually driving additional growth, right? Like, are we seeing more total Shopify sales?
+12:36 --> 12:42
+
+Or are we just spending more and seeing that our overall blended is not as strong, right? So that's why
+12:42 --> 12:47
+
+having a tool like triple whale tool like North beam and keeping track of your blended numbers is very important to make
+12:47 --> 12:53
+
+sure that these, you know, ABO tests that you're doing, and these scaling campaigns are actually working. But for the
+12:53 --> 12:58
+
+most part, we are very confident in this that this is a great way for us to not only try to get more out of spend winners
+12:58 --> 13:04
+
+that we sometimes have to turn off because they just suck up too much budget, but also KPI winners who potentially we just
+13:04 --> 13:08
+
+have to give them a little bit more of a nudge and potentially they can scale harder. And then here with breakthroughs,
+13:08 --> 13:14
+
+obviously to just keep them continuously getting spent because for those of you guys that obviously know, a lot of
+13:14 --> 13:19
+
+times that I'll actually show you an example of a new recent super winner. So let me go ahead and pull this up.
+13:19 --> 13:25
+
+Okay, cool. So as you guys could probably see in this campaign, we had a new ad that we launched yesterday that
+13:25 --> 13:36
+
+sucked up $25,000 worth of spend at a 2.46 X. This thing is absolutely ripping. All right. This thing was literally
+13:36 --> 13:44
+
+launched, I think on the 21st or something like that. Yeah. 21st. This is the 22nd. It sucked up like 90%
+13:44 --> 13:50
+
+of a $30,000 per day campaign. So again, this just hopefully goes to show you guys that like your
+13:50 --> 13:56
+
+creative issue is just a creative issue. Okay. And, but my point is, is by doing this, none of these ads
+13:56 --> 14:01
+
+that were literally ripping before. So if I go back one day, uh, you could see that we had these other ads
+14:01 --> 14:07
+
+getting 3k, 2k, 2k, 1k, 1k, right? Like these were driving solid performance at around 16k per day
+14:07 --> 14:13
+
+in spend. Uh, but now as soon as this Titan ad kind of came in and sucked up all the spend, all of these
+14:13 --> 14:18
+
+started getting less spend. The ROAS is are obviously inflated, but in ABO with an ABO scaling campaign
+14:18 --> 14:23
+
+specifically, they could just continue to get spent. And so that's kind of the goal of it is that whenever
+14:23 --> 14:27
+
+you find new winners, you're not really punished. Although again, meta is like, Holy crap, this ad is
+14:27 --> 14:32
+
+cooking. Uh, but at the end of the day, we want to make sure those other ads that are still good are still getting
+14:32 --> 14:36
+
+spent. Now, again, sometimes they're going to compete. That's the only other thing that I want to, uh, note to
+14:36 --> 14:42
+
+you guys is that when you start scaling these, uh, harder in ABO, you might notice that they'll stop getting
+14:42 --> 14:47
+
+spent in CBO. And that's just because meta is favoring that, you know, specific campaign. Uh, that's basically
+14:47 --> 14:52
+
+how meta chooses. Like when there is overlap, like what to spend on, it's all a technical thing that you don't
+14:52 --> 14:57
+
+really have to worry about. But at the end of the day, this is the new ABO, uh, scaling campaign. And again, we are
+14:57 --> 15:02
+
+kind of using this as a testing and scaling campaign more or less. And the testing that we're doing is
+15:02 --> 15:06
+
+not creatives. It's this, it's the hard exclusions, one day click attributions, incremental attribution,
+15:06 --> 15:10
+
+just testing any kind of new stuff that meta throws in there. And again, if you guys are a bigger
+15:10 --> 15:15
+
+budget, so you can test turning enhancements off or turning enhancements on, like you can do all that
+15:15 --> 15:19
+
+kind of stuff in this ABO testing campaign. And I noticed that for us, cause we're always constantly
+15:19 --> 15:23
+
+testing stuff to try to give you guys the best strategies that some of you guys are at more scale.
+15:23 --> 15:27
+
+You have the budget to do this as well, especially if you have a media bar. So that is everything
+15:27 --> 15:32
+
+around the scaling campaign. You guys have questions again, please let me know. Uh, but hopefully this
+15:32 --> 15:36
+
+all makes sense. And again, for those of you guys who need handholding again, just to jump
+15:36 --> 15:40
+
+in here, we're going to go ahead, we're going to create a campaign. We're going to go sales continue. Uh,
+15:40 --> 15:45
+
+again, this is going to be ABO. So we're told, uh, we're going to turn that off. Uh, and then down
+15:45 --> 15:49
+
+here, we need to go to ad set budget level. Um, share some of your budget with other ad sets. So
+15:49 --> 15:52
+
+interesting. There you go. Uh, you probably just turn that off if you want. That is interesting.
+15:52 --> 15:57
+
+That's new though. Um, anyway, so here we would go in here and then again, this is where we set the
+15:57 --> 16:01
+
+budget. ABOs are very simple to set up. I think everybody gets it. Uh, and again, what you would do
+16:01 --> 16:06
+
+is you would have, you know, like winning ad, you know, number one, obviously give it the proper name
+16:06 --> 16:10
+
+and then you would have the winning ad in here. And then if you had another winning ad that started
+16:10 --> 16:15
+
+ripping again, you, you just quick duplicate this. Now we have, you know, winning ad number two,
+16:15 --> 16:19
+
+right? And maybe this was like a spend winner, right? So this spend winner, maybe we would set
+16:19 --> 16:22
+
+this at a lower budget. If we set the other one at 200, maybe we set this one at a hundred.
+16:23 --> 16:27
+
+Right. And so again, you can see, this is how we're going to do this. Um, moving forward again,
+16:27 --> 16:30
+
+don't call it spend winner, call it what the actual ad is. Cause you're going to want to keep
+16:30 --> 16:34
+
+consistent ad naming all the way through the account for you guys to be able to pull the reports that
+16:34 --> 16:39
+
+we want to, or that we're going to help you guys pull. Uh, but again, EAM, you can call this testing
+16:39 --> 16:45
+
+and scaling. Um, this is ABO, right? So very, very simple. Hopefully that makes sense. Testing and
+16:45 --> 16:49
+
+scaling ABO. Uh, this is where we're going to test all that stuff. And then again, just so you guys can
+16:49 --> 16:54
+
+fully understand this as well, if we're doing hard exclusions, so let's just say this is our, or just
+16:54 --> 16:59
+
+even our one day click campaign or one day click ad set. Uh, we can go here and I, sometimes I use those
+16:59 --> 17:03
+
+interchangeably. I don't know why, uh, one day click ad set. We would have this winning ad. So
+17:03 --> 17:09
+
+let me just go ahead and name this. So winning ad number one, and this is winning ad, uh, number two,
+17:09 --> 17:16
+
+we would actually have both of these ads inside of this. So existing campaign, uh, and we're going to
+17:16 --> 17:21
+
+move this into the one day click ad set. So again, for these, uh, additional ones over here, where we
+17:21 --> 17:25
+
+are doing these, you know, hard exclusions and one day click attribution incremental, all that kind of
+17:25 --> 17:31
+
+stuff, uh, we would have them here, right? So we have winning ad number one in here. So all winning
+17:31 --> 17:35
+
+ads are inside of here. So winning ad number one, winning ad number two, and you can see this is in
+17:35 --> 17:39
+
+its own ad set for this winning ad. This is in its own ad set for this winning ad, but this one day
+17:39 --> 17:44
+
+click ad set where we're just testing a bunch of stuff, uh, is where we put multiple of the winning
+17:44 --> 17:49
+
+ads. Okay. So hopefully that all makes sense. If you guys have any other questions, please let me know,
+17:49 --> 17:53
+
+but hopefully this helps you add some more spend that is actually incremental to your account,
+17:53 --> 17:57
+
+helps you scale harder. And again, I will see you guys in the modules to follow.

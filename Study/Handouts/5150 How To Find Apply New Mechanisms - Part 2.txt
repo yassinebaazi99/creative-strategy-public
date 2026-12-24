@@ -1,0 +1,328 @@
+How To Find Apply New Mechanisms - Part 2
+
+3.2 How To Find Apply New Mechanisms - Part 2 - Evolve Evolve.docx
+
+00:00 --> 00:04
+
+All right, now in this video, we're going to go through one of the most powerful things when it
+00:04 --> 00:09
+
+comes to marketing and one of the things that has probably made our clients the most amount of money
+00:09 --> 00:15
+
+and continues to make our clients an insane amount of money. And honestly, that is going to be new
+00:15 --> 00:19
+
+mechanisms. And so I am very, very excited to jump in. So let's go ahead and jump in. All right. So
+00:19 --> 00:24
+
+as you can see on screen, what we've done here, and thankfully, because of AI, we're going to make
+00:24 --> 00:30
+
+it's very easy for you guys, but this is how to find and apply new mechanisms on your product. Okay.
+00:30 --> 00:38
+
+And so literally all you guys will need to do is you will just need to copy this prompt right here.
+00:38 --> 00:45
+
+Okay. So you're going to copy this prompt and you're going to go into Claude so we can load up Claude.
+00:46 --> 00:51
+
+And what you're going to do is you're going to paste this prompt right here. If I don't mess it up
+00:51 --> 00:58
+
+into the chat and you're going to add your product name. So whatever your product name is, so we can
+00:58 --> 01:05
+
+use for an example, if we go to CarePod, we can grab the URL of this product specifically and paste it
+01:05 --> 01:10
+
+here underneath the product. Well, that's not product name, that's product URL. And then again, the product
+01:10 --> 01:16
+
+name is going to be the CarePod one. And from there, the only other thing that you'll need to do is you
+01:16 --> 01:23
+
+will also need to download the doc or the doc here. So if we go, let me just go ahead and save this and
+01:23 --> 01:28
+
+we go into the market sophistication document, we're going to go here. We're going to click download and
+01:28 --> 01:33
+
+we're going to download as a PDF. And then from there, you're going to drop that in there and you're
+01:33 --> 01:39
+
+just going to hit go. And that's all you need to do. Okay. And as a result of that, what will happen
+01:39 --> 01:46
+
+is you are going to have the AI basically spot the new mechanisms for you. Okay. And so what's cool
+01:46 --> 01:51
+
+is if you know how to use AI, you'll be able to find, it'll be able to find new mechanisms for you.
+01:51 --> 01:55
+
+If you know how to prompt it, rather, it'll be able to find the new mechanisms for you, which might save
+01:55 --> 02:01
+
+you a lot of time. Just know that even if you want to do this manually, the key point of this is,
+02:01 --> 02:08
+
+again, if we go back to what the, what the hell are new mechanisms, right? New mechanisms are basically
+02:08 --> 02:16
+
+new technologies that deliver something that people want in a new way. Okay. It provides new hope.
+02:16 --> 02:21
+
+Right. And even if you want to better understand it, you can actually scroll down here to see what I
+02:21 --> 02:26
+
+have told the AI, the new mechanism strategy introduces new processes, technology, or delivery
+02:26 --> 02:31
+
+systems that makes familiar promises, fresh, unbelievable. When analyzing new mechanisms,
+02:32 --> 02:35
+
+consider new delivery methods, innovative approaches, uncommon ingredients, technologies,
+02:36 --> 02:41
+
+or mythologies, specific combinations of existing elements and contrarian approaches that challenge
+02:41 --> 02:45
+
+conventional wisdom. And then here you can see the number one, most important thing. These new
+02:45 --> 02:52
+
+mechanisms give people new hope that this product will solve their problem, uh, or satisfy or satiate
+02:52 --> 02:58
+
+the targeted desire. Okay. And so if you want to learn more about how to do this stuff yourself,
+02:58 --> 03:01
+
+just read the prompt. Um, but essentially if we go back into my little overview doc here,
+03:01 --> 03:07
+
+I'm going to show you guys just actually like how, how insane this prompt is that I'm giving you.
+03:07 --> 03:13
+
+And the fact that this is, I mean, like, I'm not gonna lie. Like I, I, I did this as a test
+03:13 --> 03:22
+
+to see how good the AI would be. And it was literally 100% dead on, or I would say about like 90% dead on
+03:22 --> 03:30
+
+with the mechanisms that are literally working in the account. Okay. So it's, it's crazy. All right.
+03:30 --> 03:36
+
+And I want you to understand that we had worked with this brand for two years before we actually
+03:36 --> 03:41
+
+cracked this new mechanism of stainless steel. That's how bad at marketing we were. And you guys are
+03:41 --> 03:48
+
+basically getting two years of us being idiots and like the lessons that we learned. And then led to
+03:48 --> 03:53
+
+us creating an ad that did very, very, very well for this company. I can't say how much I can't say
+03:53 --> 03:58
+
+what it did. Just know it did well. Okay. And you guys are getting that for free and you're actually
+03:58 --> 04:03
+
+gonna have an AI that might be able to help you find that specific mechanism for you. Okay. And so
+04:03 --> 04:08
+
+again, if you go ahead and click that prompt, um, and before I even show you the windows, cause I
+04:08 --> 04:13
+
+actually already have the windows pulled up for care pod, uh, where I did the prompt, just like how I
+04:13 --> 04:18
+
+showed you here. So I actually already, uh, prompted this. Okay. Um, and because I have the
+04:18 --> 04:23
+
+cloud, you can see, I already did this. I'm not pulling a secret one here on you guys. Um, I already
+04:23 --> 04:28
+
+prompted it. I already went through this. Okay. And I want you guys to understand that the new mechanism
+04:28 --> 04:33
+
+that we had tested. So we, we tested this new mechanism back in January. This is actually before I even
+04:33 --> 04:37
+
+had the prompt. And the reason why I'm giving you guys this context is because this prompt that I
+04:37 --> 04:45
+
+have just made for you actually was able to identify the new mechanism that made this brand and was that
+04:45 --> 04:51
+
+led to a breakthrough for this brand. Okay. So that mechanism was stainless steel. And so this led to
+04:51 --> 04:57
+
+multiple winners and a lot of variations of this mechanism specifically. Okay. Um, attending to the
+04:57 --> 05:03
+
+desire of, I want a humidifier that is easy to clean. And essentially this was the new mechanism that took
+05:03 --> 05:09
+
+off for us. Okay. What happens when I asked Claude to do this for me? It did the research and guess
+05:09 --> 05:17
+
+what the first mechanism it gave me the medical grade stain, the steel mechanism. Okay. Most humidifiers
+05:17 --> 05:23
+
+use plastic. Okay. This all stain, the steel interior represents a fundamental material shift that most
+05:23 --> 05:28
+
+competitors haven't adopted, not another plastic humidifier that grows mold in places you can't
+05:28 --> 05:33
+
+see, but the first one built like medical equipment with surgical grade stainless steel that bacteria
+05:33 --> 05:39
+
+simply can't survive on hook. Why your humidifier might be making you sicker. It was actually a hook
+05:39 --> 05:44
+
+that worked well for us. I did, by the way, this is not in a project. This is a random clot. There's no
+05:44 --> 05:49
+
+project here. Okay, guys, this prompt did this all on its own. Okay. The next one, guess what?
+05:49 --> 05:56
+
+It also said 99.9% sterilization. Well, as a matter of fact, this was actually one of the other main
+05:56 --> 06:02
+
+selling points that we had in almost every single ad for this brand. Okay. So this prompt literally was
+06:02 --> 06:09
+
+able to identify the number one new mechanism that led to a winning ad for this brand that took us two
+06:09 --> 06:13
+
+years. Okay. So I'm just trying to help you guys understand, like, that's why I'm all geeked out right
+06:13 --> 06:17
+
+now. I'm kind of like kind of being weird, like Spencer chill. It's not that insane, but for me, it's insane
+06:17 --> 06:22
+
+because I was grinding for two years trying to find a breakthrough for this brand. And we finally came
+06:22 --> 06:25
+
+up with stainless steel. We actually worked with the client. The client was like, Hey, by the way,
+06:25 --> 06:29
+
+like, have we done anything around stainless steel? I was like, Oh, not really. And then as a result of
+06:29 --> 06:32
+
+doing that, we realized the power of new mechanisms, which I'm now sharing with you. And now this prompt
+06:32 --> 06:37
+
+likely will be able to help you find a new mechanism that could scale. So if this, you know, it's,
+06:37 --> 06:43
+
+it's just crazy. Okay. The next one on here, uh, for our dog, uh, friendly co harness brand. Uh,
+06:43 --> 06:48
+
+I don't want to show the new mechanism yet, but we ran the exact same thing for this brand specifically.
+06:48 --> 06:53
+
+Okay. Exact same prompt here. It is. Okay. And this says new mechanism analysis for this brand.
+06:54 --> 06:58
+
+The first one that it mentioned is one click freedom system. Okay. It's actually something that
+06:58 --> 07:05
+
+our team has not tested. So we are going to test this, but the second one here was the convertible
+07:05 --> 07:11
+
+D ring system. The second new mechanism that is suggested. I'm not making this up guys.
+07:13 --> 07:19
+
+This was the new mechanism that we just recently tested that led to a winning ad targeting the
+07:19 --> 07:23
+
+desire of, you know, dogs who, or people who wanted their dog to stop pulling this D ring mechanism.
+07:24 --> 07:29
+
+We had not fully tested this yet. We had not fully gone through and actually optimize an ad for this
+07:29 --> 07:34
+
+clearly that help people understand that this could help people. This could help gain control of your dog.
+07:34 --> 07:40
+
+Okay. By using this mechanism. And this AI listed it as the second best new mechanism for us to test.
+07:42 --> 07:48
+
+Pretty crazy. Okay. And again, I did not give this eye any, this AI, any context. The reason why you saw,
+07:48 --> 07:53
+
+uh, an additional PDF up here is because I accidentally gave it the wrong prompt. And I said, forget everything
+07:53 --> 07:58
+
+from this conversation. And then we started fresh. Uh, but I want you to understand that this prompt
+07:58 --> 08:04
+
+right here with your product might be able to help you find a new mechanism that could scale your brand
+08:04 --> 08:08
+
+today. Now, execution is important. Okay. Because we did some variations of this and we're going to get
+08:08 --> 08:13
+
+into that when it comes to how to make the ads. So execution is important. This won't just save your,
+08:13 --> 08:20
+
+your day, but this will help you see a mechanism. Okay. That can work because when we originally did a test,
+08:20 --> 08:24
+
+I did a video on this where I don't want to pull it up. Well, I'm pulling it up. So what?
+08:24 --> 08:27
+
+All right. So here's literally a video for my YouTube channel. This was six months ago, guys.
+08:27 --> 08:32
+
+So you guys can see that like, this is when we were, we started going over this, um, you know,
+08:32 --> 08:35
+
+how to make ads that scale 50 K per day. If you guys haven't watched this video, I'd highly recommend
+08:35 --> 08:39
+
+watching it. I'll actually include it in the link down below, but here you can see the world's first
+08:39 --> 08:43
+
+stainless steel humidifier, the first doctor design humidifier, the world's cleanest humidifier.
+08:43 --> 08:50
+
+We tested these and stainless steel was the one that actually worked. Okay. And this AI,
+08:50 --> 08:55
+
+again, just nailed it on the first try. Okay. And so what I'm trying to help you guys understand
+08:55 --> 09:01
+
+is that this specifically, you know, the, the process that we went through, uh, to test and make
+09:01 --> 09:06
+
+this ad, if we, if we had this prompt, we would be light years ahead. And we're actually now using
+09:06 --> 09:10
+
+this prompt at the agency to continue to find winners. But I wanted to let you guys know that
+09:10 --> 09:15
+
+these two here, we did not use this prompt for, we scrambled around, we figured, we try to figure it
+09:15 --> 09:19
+
+out. And then we finally came across these new mechanisms and we tested them and we got them to work.
+09:19 --> 09:25
+
+And this AI just nailed it on the first, the first try. Okay. And so that is the power of new
+09:25 --> 09:30
+
+mechanisms. That is how you can find, and that is how you can apply new mechanisms from your product
+09:30 --> 09:36
+
+or find them on your products and apply them into your ads to get them to, to essentially create ads
+09:36 --> 09:41
+
+that can scale. Okay. So there you go. That is the new mechanisms module. These modules are going to
+09:41 --> 09:45
+
+be straight to the point and like, try to be as value packed as possible. It's going to be a lot
+09:45 --> 09:50
+
+of prompts to help you guys, you know, basically use them in a way that is effective and again, give you

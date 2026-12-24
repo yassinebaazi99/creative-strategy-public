@@ -1,0 +1,1720 @@
+WEBVTT
+
+00:00:00.000 --> 00:00:03.571
+All right guys, so in this video, we are going to be writing image ads.
+
+00:00:03.571 --> 00:00:05.000
+Now, the way that you write
+
+00:00:05.000 --> 00:00:09.000
+for image ads and video ads is basically gonna be the exact same, but I just want you, well,
+
+00:00:09.000 --> 00:00:11.550
+not the exact same, but like the process of how you write is gonna be the same.
+
+00:00:11.550 --> 00:00:12.000
+It&#x27;s just when
+
+00:00:12.000 --> 00:00:14.000
+you do video ads, they&#x27;re gonna take a little bit longer because you gotta put a little bit more
+
+00:00:14.000 --> 00:00:19.000
+time into them. With that said, what I wanna do is I wanna basically show you guys how I would go
+
+00:00:19.000 --> 00:00:21.632
+through the process of making an ad after using everything.
+
+00:00:21.632 --> 00:00:24.000
+So let&#x27;s go ahead and jump in. So the
+
+00:00:24.000 --> 00:00:25.800
+first thing that you obviously need is you need your own document.
+
+00:00:25.800 --> 00:00:27.000
+So I kind of have what I call
+
+00:00:27.000 --> 00:00:30.421
+here, the master document, right? In this document, I have the product tab.
+
+00:00:30.421 --> 00:00:32.000
+I have a research tab here.
+
+00:00:32.000 --> 00:00:35.048
+I have an avatars tab, which I&#x27;m gonna get into and explain what I did here.
+
+00:00:35.048 --> 00:00:36.000
+I have a new information
+
+00:00:36.000 --> 00:00:41.000
+tab and a new mechanism tab, okay? And just as a pro tip for the chads out there, you gotta get a
+
+00:00:41.000 --> 00:00:44.056
+little retro jazz going while you&#x27;re getting lost in the sauce.
+
+00:00:44.056 --> 00:00:46.000
+Get some vibes. Get the vibes right.
+
+00:00:46.000 --> 00:00:47.833
+Get locked in. You know, this is that wealth building music.
+
+00:00:47.833 --> 00:00:49.000
+Why do they play jazz in the
+
+00:00:49.000 --> 00:00:50.882
+nicest restaurants and all this kind of shit?
+
+00:00:50.882 --> 00:00:53.000
+I actually don&#x27;t know why. Anyways, the point is,
+
+00:00:53.000 --> 00:00:55.727
+is like, jazz is how you lock the fuck in. All right.
+
+00:00:55.727 --> 00:00:58.000
+So now what we&#x27;re gonna do is we are going
+
+00:00:58.000 --> 00:01:00.222
+to grab this prompt. We&#x27;re gonna open Claude.
+
+00:01:00.222 --> 00:01:03.000
+We&#x27;re gonna drag this over here and we&#x27;re gonna copy
+
+00:01:03.000 --> 00:01:08.250
+this prompt. And we are going to insert our sub avatars in here as well.
+
+00:01:08.250 --> 00:01:10.000
+All right. I don&#x27;t even
+
+00:01:10.000 --> 00:01:15.000
+know how to use my own prompt, but let me go ahead and pull up what I wanted to pull up here,
+
+00:01:15.000 --> 00:01:19.000
+which was my sub avatars here. So I&#x27;m just gonna copy all this because I think there&#x27;s some sauce in
+
+00:01:19.000 --> 00:01:22.684
+here. So I&#x27;m gonna pull all this up and we&#x27;re gonna go into Claude.
+
+00:01:22.684 --> 00:01:24.000
+We&#x27;re gonna pace and we&#x27;re
+
+00:01:24.000 --> 00:01:26.750
+gonna go. So let&#x27;s see what Claude cooks up for us.
+
+00:01:26.750 --> 00:01:29.000
+I will pause until it&#x27;s done. All right. So
+
+00:01:29.000 --> 00:01:34.000
+let&#x27;s see what Claude cooked up. So right here, we&#x27;ve got sub avatars number one, which is the
+
+00:01:34.000 --> 00:01:36.353
+stressed eater. And here&#x27;s our three different angles.
+
+00:01:36.353 --> 00:01:39.000
+So angle number one is stop the stress eating
+
+00:01:39.000 --> 00:01:43.333
+cycle. Angle number two is feel or fills the empty pit without food.
+
+00:01:43.333 --> 00:01:45.000
+And angle number three is
+
+00:01:45.000 --> 00:01:51.000
+eliminates the regret cycle. Now again, if you want to do marksman here on this one sub avatar,
+
+00:01:51.000 --> 00:01:56.333
+you can, I&#x27;m actually just going to take honestly, a relatively bigger swing overall with this.
+
+00:01:56.333 --> 00:01:57.000
+And so
+
+00:01:57.000 --> 00:02:00.111
+the stress eating cycle lowers your cortisol levels.
+
+00:02:00.111 --> 00:02:04.000
+So food stops being your only comfort. Break the urge
+
+00:02:04.000 --> 00:02:07.750
+without needing our discipline. Love this one scoop, no more stress eating.
+
+00:02:07.750 --> 00:02:09.000
+This lowers cortisol. This
+
+00:02:09.000 --> 00:02:11.647
+stops the cycle. Stop needing discipline, start lowering cortisol.
+
+00:02:11.647 --> 00:02:14.000
+I really like this one. This is pretty
+
+00:02:14.000 --> 00:02:16.059
+good. Cortisol is a pretty popular mechanism.
+
+00:02:16.059 --> 00:02:19.000
+But angle number one here, because now we&#x27;re going to
+
+00:02:19.000 --> 00:02:22.200
+start to build out this concept. Okay, this is going to be our sub avatar test.
+
+00:02:22.200 --> 00:02:23.000
+So angle number one
+
+00:02:23.000 --> 00:02:25.571
+is going to be stops the stress eating cycle.
+
+00:02:25.571 --> 00:02:29.000
+I really do like that. We can jump into some of the
+
+00:02:29.000 --> 00:02:31.857
+other headlines here. So stop needing discipline, start lowering cortisol.
+
+00:02:31.857 --> 00:02:33.000
+This one&#x27;s pretty good.
+
+00:02:34.000 --> 00:02:38.000
+So angle one, I&#x27;m just going to pop this whoopsie, I hate sheets because it&#x27;s command for some reason.
+
+00:02:39.000 --> 00:02:42.000
+And then over here, we&#x27;ve got fills the empty pit without food.
+
+00:02:42.000 --> 00:02:43.000
+So tells your brain,
+
+00:02:43.000 --> 00:02:46.125
+you&#x27;re actually full by boosting the same hormone as Ozempic.
+
+00:02:46.125 --> 00:02:48.000
+This is getting into obviously what
+
+00:02:48.000 --> 00:02:52.000
+Diaglomera does not so much around the this is obviously stress eating, but touch your stomach
+
+00:02:52.000 --> 00:02:54.842
+full even when it&#x27;s not. I love that headline.
+
+00:02:54.842 --> 00:02:58.000
+Boost GLP one by 68% stops the empty pit filling.
+
+00:02:58.000 --> 00:02:59.750
+This isn&#x27;t collagen. This is appetite control.
+
+00:02:59.750 --> 00:03:02.000
+And then angle number three is eliminates the regret
+
+00:03:02.000 --> 00:03:05.000
+cycle. I actually like this one because the regret came up a lot when you&#x27;re not constantly fighting
+
+00:03:05.000 --> 00:03:08.158
+stress eating urgeses, you stop the binge regret shame spiral.
+
+00:03:08.158 --> 00:03:11.000
+And that makes you feel that makes you feel
+
+00:03:11.000 --> 00:03:15.000
+pathetic. So one ingredient zero regret after eating comes your cortisol in 30 minutes ends regret in
+
+00:03:15.000 --> 00:03:17.353
+seven days. Stop fighting the urge start lowering the hormone.
+
+00:03:17.353 --> 00:03:19.000
+Some of these are okay. I actually
+
+00:03:19.000 --> 00:03:25.000
+really like this eliminate the regret cycle. And again, the goal that we that we have here is the,
+
+00:03:26.000 --> 00:03:31.000
+you know, is to really figure out what angles we want to go with stress eating cycle is good.
+
+00:03:32.000 --> 00:03:34.667
+Um, this is stop needing a blister and start start lowering cortisol.
+
+00:03:34.667 --> 00:03:36.000
+I do like how emotionally powered
+
+00:03:36.000 --> 00:03:41.000
+this is comes your cortisol in 30 minutes ends regret in seven days, one ingredient zero regret after
+
+00:03:41.000 --> 00:03:48.600
+eating. Um, I do really like this idea of the regret that people feel, um, especially for people who
+
+00:03:48.600 --> 00:03:49.000
+are
+
+00:03:49.000 --> 00:03:52.800
+stressed, but that&#x27;s kind of more, I think for the people who are addicted to junk food, uh, makes
+
+00:03:52.800 --> 00:03:53.000
+1200
+
+00:03:53.000 --> 00:03:56.600
+calories feel easy, shuts up your stomach for good.
+
+00:03:56.600 --> 00:04:01.000
+Um, lets you say no without willpower. I kind of like
+
+00:04:01.000 --> 00:04:07.000
+this makes 1200 calories easy. The reason why I like this one is specifically because of the fact that
+
+00:04:07.000 --> 00:04:10.500
+it&#x27;s like 1200 eating 1200 calories a day is not easy.
+
+00:04:10.500 --> 00:04:14.000
+Um, let me just ask actually chat to PT, uh, on
+
+00:04:14.000 --> 00:04:19.333
+average, how many calories does a woman eat per day in their 35 plus age range?
+
+00:04:19.333 --> 00:04:22.000
+And now I know a lot of you
+
+00:04:22.000 --> 00:04:24.333
+guys were like, well, Spencer, you didn&#x27;t add this demographic to your sub avatar.
+
+00:04:24.333 --> 00:04:25.000
+Why is that? I&#x27;m
+
+00:04:25.000 --> 00:04:30.000
+just trying to get an idea. So for an average woman, uh, age 31 to 50, about six, 1600 to 2200
+
+00:04:30.000 --> 00:04:33.684
+calories per day. All right. And so boom, we&#x27;ve got this backed by science.
+
+00:04:33.684 --> 00:04:35.000
+Cause like, we just want
+
+00:04:35.000 --> 00:04:37.783
+to make it back by science back by Chad GPT, which is good enough for now.
+
+00:04:37.783 --> 00:04:39.000
+Um, we just want to make sure
+
+00:04:39.000 --> 00:04:42.158
+that what we&#x27;re saying is actually, you know, makes sense.
+
+00:04:42.158 --> 00:04:45.000
+Uh, so angle number two here, uh, that we&#x27;re
+
+00:04:45.000 --> 00:04:48.000
+going to go after is makes 1200 calories feel easy.
+
+00:04:48.000 --> 00:04:51.000
+And so I really just like this idea of, uh,
+
+00:04:52.000 --> 00:04:54.222
+calling out that something that is actually hard is easy.
+
+00:04:54.222 --> 00:04:56.000
+So it&#x27;s like two things that don&#x27;t go
+
+00:04:56.000 --> 00:05:01.000
+together. That&#x27;s a common theme that you&#x27;ll see, uh, in execution modules that, you know, just,
+
+00:05:01.000 --> 00:05:05.000
+it&#x27;s just a great way to grab someone&#x27;s attention where it&#x27;s like, that&#x27;s not supposed to be easy.
+
+00:05:05.000 --> 00:05:07.500
+How is it easy? And guess what? Now you&#x27;re curious.
+
+00:05:07.500 --> 00:05:10.000
+Um, so let&#x27;s go down here and take a look.
+
+00:05:10.000 --> 00:05:12.222
+1200 calories used to be torture. Not anymore.
+
+00:05:12.222 --> 00:05:15.000
+This tells your brain you&#x27;re full, even at 1200 calories.
+
+00:05:15.000 --> 00:05:18.474
+That&#x27;s kind of a banger. I&#x27;m a banger. I like that.
+
+00:05:18.474 --> 00:05:21.000
+I don&#x27;t know what mine was. Um, I&#x27;m,
+
+00:05:21.000 --> 00:05:24.000
+I&#x27;m having way too much fun guys. Sorry. I&#x27;ve got so many documents and tabs open all over the place.
+
+00:05:25.000 --> 00:05:31.000
+Uh, eating 1200 calories is easy. Um, I kind of just like that as a headline, to be honest,
+
+00:05:31.000 --> 00:05:34.250
+I might play with Ron with that. I might do a fourth one.
+
+00:05:34.250 --> 00:05:36.000
+I don&#x27;t know. Let&#x27;s see who&#x27;s smarter,
+
+00:05:36.000 --> 00:05:41.000
+you know, Claude or, um, Chad GPT, you know, tells your brain you&#x27;re full, even at,
+
+00:05:41.000 --> 00:05:43.800
+I might even say like tells your stomach you&#x27;re full, even at 1200 calories.
+
+00:05:43.800 --> 00:05:45.000
+So I kind of like that.
+
+00:05:45.000 --> 00:05:48.714
+Um, so that&#x27;s my second angle that I&#x27;m going to be going after.
+
+00:05:48.714 --> 00:05:51.000
+And then the next one in here that
+
+00:05:51.000 --> 00:05:54.750
+we have shut up your stomach for good, shut up your stomach in seven days.
+
+00:05:54.750 --> 00:05:56.000
+Super far. I, I honestly,
+
+00:05:56.000 --> 00:05:58.667
+like I would almost want to do a sniper approach just on this angle.
+
+00:05:58.667 --> 00:06:00.000
+So I might even come in here
+
+00:06:00.000 --> 00:06:06.400
+and just by Spencer, uh, this is going to be the, um, shut up stomach angle.
+
+00:06:06.400 --> 00:06:08.000
+Okay. Again, desire is
+
+00:06:08.000 --> 00:06:11.000
+still the same. Um, but let me paste that in there nicely.
+
+00:06:11.000 --> 00:06:14.000
+I lost it. Uh, I want to be in control of my
+
+00:06:14.000 --> 00:06:18.789
+appetite and the actual angle here is shutting up your stomach for good.
+
+00:06:18.789 --> 00:06:21.000
+And now here I might just
+
+00:06:21.000 --> 00:06:25.000
+be like hook one, uh, hook two and hook three.
+
+00:06:25.000 --> 00:06:29.000
+Okay. Um, and so this is just a specific angle.
+
+00:06:29.000 --> 00:06:34.000
+So angle shut up your stomach for good, um, is kind of what I would want to do a specific out on
+
+00:06:34.000 --> 00:06:37.684
+cause I really, really like it. I also really liked this 1200 calorie one.
+
+00:06:37.684 --> 00:06:39.000
+Uh, let&#x27;s just say no
+
+00:06:39.000 --> 00:06:42.200
+without willpower. This isn&#x27;t willpower. Someone&#x27;s not the biggest fan of that.
+
+00:06:42.200 --> 00:06:43.000
+Um, doesn&#x27;t really
+
+00:06:43.000 --> 00:06:45.824
+know what GLP one does. All right. So, Hey, look at that.
+
+00:06:45.824 --> 00:06:47.000
+Cloud actually ranked this last,
+
+00:06:47.000 --> 00:06:51.000
+which is kind of interesting. Um, the natural is epic alternative reason to buy, uh, you&#x27;ve
+
+00:06:51.000 --> 00:06:54.000
+heard GLP one controls appetite. That&#x27;s what&#x27;s in Ozempic.
+
+00:06:54.000 --> 00:06:56.000
+This boosted naturally by 68% without
+
+00:06:56.000 --> 00:06:59.714
+injections or prescriptions. So hook number one, same hormones as Ozempic, no needles.
+
+00:06:59.714 --> 00:07:00.000
+Uh,
+
+00:07:01.000 --> 00:07:04.250
+this is how Ozempic works. Heard of GLP one. This increases it naturally.
+
+00:07:04.250 --> 00:07:05.000
+Uh, I&#x27;m actually
+
+00:07:05.000 --> 00:07:09.000
+going to go in and copy some of the context that I put in here to work this, uh, which GLP one
+
+00:07:09.000 --> 00:07:12.176
+actually does. GLP one tells your brain you&#x27;re full.
+
+00:07:12.176 --> 00:07:15.000
+This boosted by 80, uh, 68%. Uh, one
+
+00:07:15.000 --> 00:07:16.875
+hormone controls cravings. This increases it.
+
+00:07:16.875 --> 00:07:20.000
+Um, this is in collagen. This is GLP one support
+
+00:07:20.000 --> 00:07:22.941
+the hormone that makes it work. Ozempic uses GLP one.
+
+00:07:22.941 --> 00:07:25.000
+So does this, uh, 68% more actually
+
+00:07:25.000 --> 00:07:28.000
+really like this. That&#x27;s good. It&#x27;s just, this brand doesn&#x27;t want to say Ozempic specifically,
+
+00:07:28.000 --> 00:07:31.250
+you know, what Ozempic does. This does it naturally pretty good as well.
+
+00:07:31.250 --> 00:07:32.000
+But again, we&#x27;re
+
+00:07:32.000 --> 00:07:33.882
+just saying naturally, we&#x27;re not showing anything cool.
+
+00:07:33.882 --> 00:07:36.000
+So again, this is why you guys need to
+
+00:07:36.000 --> 00:07:40.000
+know what AI is doing, but let me go ahead and actually pull some of the context to finish
+
+00:07:40.000 --> 00:07:41.833
+this angle. Number three, I&#x27;m going to pause, pull it over.
+
+00:07:41.833 --> 00:07:43.000
+And then you guys are going to
+
+00:07:43.000 --> 00:07:47.000
+see what I wrote just so you can see how I&#x27;m working with Claude to basically refine these
+
+00:07:47.000 --> 00:07:51.000
+angles. Cool. So basically what I said here, it says for the third avatar, can we refine
+
+00:07:51.000 --> 00:07:53.118
+the final angle, uh, based on the context here?
+
+00:07:53.118 --> 00:07:55.000
+And I basically just said like, Hey, here&#x27;s
+
+00:07:55.000 --> 00:07:57.316
+the specific sub avatar. Again, I&#x27;m already gave it to them.
+
+00:07:57.316 --> 00:07:59.000
+And I said, my idea is, is the
+
+00:07:59.000 --> 00:08:03.000
+avatar that we&#x27;re testing here has heard of GLP one and they know that it helps people lose
+
+00:08:03.000 --> 00:08:05.250
+weight, but they don&#x27;t really understand how it works.
+
+00:08:05.250 --> 00:08:07.000
+Now, this is basically where we want
+
+00:08:07.000 --> 00:08:11.000
+to dumb things down, simplify the language and explain how our product actually delivers
+
+00:08:11.000 --> 00:08:14.000
+the mechanism. Uh, and then I said some, some potential headlines that I thought of here
+
+00:08:14.000 --> 00:08:18.000
+is keep food in your stomach longer, trick your stomach into thinking it&#x27;s full and slow
+
+00:08:18.000 --> 00:08:22.000
+stomach emptying. Right. And so let&#x27;s just see what Claude comes back with for this third
+
+00:08:22.000 --> 00:08:26.000
+and final avatar, just to see if I can get, you know, this final angle, uh, really nailed
+
+00:08:26.000 --> 00:08:29.000
+down. Um, and this was like the sniper approach that I was mentioning to you guys
+
+00:08:29.000 --> 00:08:33.000
+before I had this idea of just really going deep on people, not knowing why GLP one works.
+
+00:08:33.000 --> 00:08:38.000
+But according to this, um, the sub avatar that, that Claude actually likes is the stress eater.
+
+00:08:38.000 --> 00:08:42.000
+Um, so it might even make sense again, based off of this initial test to go and do marksman
+
+00:08:42.000 --> 00:08:45.000
+as well. Um, and again, based on the ideas that you guys have, you just have to understand
+
+00:08:45.000 --> 00:08:49.000
+like, this is one day, like I&#x27;m doing this in, I&#x27;ve probably spent like two hours a little
+
+00:08:49.000 --> 00:08:53.000
+bit going through and doing this stuff. So like, this is giving me my one concept and your
+
+00:08:53.000 --> 00:08:55.400
+guys&#x27;s goal is to do like one to two concepts a day.
+
+00:08:55.400 --> 00:08:57.000
+Right. And so from there, if you really
+
+00:08:57.000 --> 00:08:58.833
+think about it, like, I don&#x27;t really need to do more.
+
+00:08:58.833 --> 00:09:00.000
+Like I could spend this much intent
+
+00:09:00.000 --> 00:09:05.000
+on this one marksman level concept. And obviously I still would need to edit the ad, which we&#x27;re
+
+00:09:05.000 --> 00:09:09.000
+going to get into. Uh, but basically this is just how I&#x27;m getting to the point where I&#x27;m
+
+00:09:09.000 --> 00:09:14.000
+like, okay, I&#x27;ve got a pretty good idea now of like, what is what, like what direction
+
+00:09:14.000 --> 00:09:18.000
+I want to go in. Um, I probably don&#x27;t need to add a ton more ideas, although you guys can
+
+00:09:18.000 --> 00:09:20.588
+add ideas. I&#x27;m just trying to help you guys stay focused.
+
+00:09:20.588 --> 00:09:22.000
+So, um, let&#x27;s just see what
+
+00:09:22.000 --> 00:09:28.000
+Claude responded to here. So again, new priority, um, angle one, how GLP actually works simplified.
+
+00:09:28.000 --> 00:09:31.889
+So again, this is great, uh, tricks your stomach into thinking it&#x27;s still full.
+
+00:09:31.889 --> 00:09:33.000
+This is really the
+
+00:09:33.000 --> 00:09:36.000
+main one that I wanted to go after because it&#x27;s just, it&#x27;s just like that, that is the whole idea.
+
+00:09:36.000 --> 00:09:40.000
+Like people who think they know what GLP one does, but they don&#x27;t really understand how,
+
+00:09:40.000 --> 00:09:44.000
+how it really works. And so this one here is tricks your stomach into thinking it&#x27;s full.
+
+00:09:44.000 --> 00:09:46.550
+It&#x27;s kind of like a headline, um, reason why you&#x27;ve heard GLP one helps you lose weight.
+
+00:09:46.550 --> 00:09:47.000
+Here&#x27;s how it,
+
+00:09:48.000 --> 00:09:51.000
+uh, here&#x27;s how it tricks your stomach into thinking you&#x27;re still full even hours after eating this.
+
+00:09:51.000 --> 00:09:54.000
+Uh, but this boost that hormone naturally. GLP one tricks your stomach.
+
+00:09:54.000 --> 00:09:55.000
+This boosts it. Uh,
+
+00:09:55.000 --> 00:09:58.421
+this keeps food in your stomach longer. This is how GLP one works.
+
+00:09:58.421 --> 00:10:00.000
+Uh, trick your, your stomach into
+
+00:10:00.000 --> 00:10:06.000
+thinking it&#x27;s full for hours. I might try to write a few more of these GLP one slows the stomach
+
+00:10:06.000 --> 00:10:08.118
+emptying. That&#x27;s why it works. This is just collagen.
+
+00:10:08.118 --> 00:10:10.000
+Everyone talks about GLP one. Nobody explains it
+
+00:10:10.000 --> 00:10:15.053
+until now. Uh, GLP one tricks your stomach. GLP one keeps food in your stomach longer.
+
+00:10:15.053 --> 00:10:16.000
+This is how
+
+00:10:16.000 --> 00:10:18.526
+Zempic works. One scoop food stays in your stomach three times longer.
+
+00:10:18.526 --> 00:10:20.000
+I like this one. I think this
+
+00:10:20.000 --> 00:10:23.238
+is pretty dope. Um, so I&#x27;m going to go with this one here inside of the roadmap.
+
+00:10:23.238 --> 00:10:24.000
+So angle number three,
+
+00:10:25.000 --> 00:10:28.421
+one scoop, um, and food stays in, in your stomach three times longer.
+
+00:10:28.421 --> 00:10:30.000
+Um, I would have to validate
+
+00:10:30.000 --> 00:10:34.211
+that claim. We have to double check if Claude, if we could actually make that claim.
+
+00:10:34.211 --> 00:10:35.000
+Um, but basically
+
+00:10:35.000 --> 00:10:37.200
+from what I&#x27;ve seen around the product, we should be good.
+
+00:10:37.200 --> 00:10:39.000
+But basically I, I kind of want to refine
+
+00:10:39.000 --> 00:10:45.000
+this a little bit further. I might ask Claude now to just say like, Hey, I really like this headline,
+
+00:10:45.000 --> 00:10:51.000
+but can we make it pack more of a punch and make it more shorter and to the point kind of like the
+
+00:10:51.000 --> 00:10:55.000
+example. And so again, this is me just taking inspiration as well from the static ads doc,
+
+00:10:55.000 --> 00:10:57.895
+right? Uh, so one scoop food stays in your stomach longer.
+
+00:10:57.895 --> 00:11:00.000
+Um, let&#x27;s just see what Claude cooks up.
+
+00:11:00.000 --> 00:11:04.000
+All right. So after going through it, honestly, I&#x27;m just going to go with trick your stomach into
+
+00:11:04.000 --> 00:11:07.294
+thinking it&#x27;s full. Uh, Claude came back with one scoop full three times longer.
+
+00:11:07.294 --> 00:11:08.000
+Eh, you know,
+
+00:11:09.000 --> 00:11:11.400
+but I&#x27;m really just a fan of just like trick your stomach into thinking it&#x27;s full.
+
+00:11:11.400 --> 00:11:12.000
+I kind of like
+
+00:11:12.000 --> 00:11:18.000
+that as a headline. Okay. Well, the good news is, is with statics, you basically have like we&#x27;re done.
+
+00:11:18.000 --> 00:11:25.000
+You know what I mean? Um, and so what we can do here is we can pull up, um, the new and optimize,
+
+00:11:25.000 --> 00:11:27.955
+uh, ideation concept. This is not the one it&#x27;s this one over here.
+
+00:11:27.955 --> 00:11:30.000
+Let me go ahead and pull it up for
+
+00:11:30.000 --> 00:11:33.158
+you guys. We&#x27;ve got the ideation concept or concept brief.
+
+00:11:33.158 --> 00:11:36.000
+Okay. And what you&#x27;re going to do is you&#x27;re
+
+00:11:36.000 --> 00:11:41.000
+gonna make a copy of this. All right. We can just call this brief template, uh, batch number one.
+
+00:11:42.000 --> 00:11:45.864
+Uh, and I&#x27;m going to call this S batch and this is the sub avatar test, right?
+
+00:11:45.864 --> 00:11:47.000
+So this is where we
+
+00:11:47.000 --> 00:11:50.611
+take our roadmap, right? Like, okay, well, we&#x27;ve got our sub avatar test.
+
+00:11:50.611 --> 00:11:52.000
+Guess what? We&#x27;re working on
+
+00:11:52.000 --> 00:11:54.200
+it. Let&#x27;s go. So this is the concept sub avatar test.
+
+00:11:54.200 --> 00:11:56.000
+We know the desire. Here&#x27;s our angles that we&#x27;re
+
+00:11:56.000 --> 00:11:58.353
+going after. So guess what? This makes it pretty easy.
+
+00:11:58.353 --> 00:12:00.000
+So we can go into our brief.
+
+00:12:00.000 --> 00:12:08.000
+What&#x27;s our concept. Our concept here is to test specific sub avatars to figure out what direction
+
+00:12:08.000 --> 00:12:12.200
+we should go further in from an execution standpoint.
+
+00:12:12.200 --> 00:12:15.000
+Oh, angle here, the selling strategy,
+
+00:12:15.000 --> 00:12:17.143
+how you&#x27;re choosing to sell the product. Well, guess what?
+
+00:12:17.143 --> 00:12:18.000
+We&#x27;re using multiple angles.
+
+00:12:19.000 --> 00:12:21.667
+Okay. Bada boom. There they are. Testing method.
+
+00:12:21.667 --> 00:12:25.000
+Which method are we using here? Come on. I&#x27;m going
+
+00:12:25.000 --> 00:12:27.200
+to give you a couple of seconds. Come on. Guess it.
+
+00:12:27.200 --> 00:12:29.000
+All right. There we go. We&#x27;re going to marksman,
+
+00:12:29.000 --> 00:12:31.647
+right? Cause we&#x27;ve got three angles, a specific format.
+
+00:12:31.647 --> 00:12:34.000
+You guys have all of the specific formats
+
+00:12:34.000 --> 00:12:37.167
+here, right? So it&#x27;s going to give you an idea of how you want to bring it to life.
+
+00:12:37.167 --> 00:12:38.000
+But I know a lot
+
+00:12:38.000 --> 00:12:46.000
+of you guys are very visual. Okay. And so what you can do is you can just very simply go into the
+
+00:12:46.000 --> 00:12:53.000
+winning doc here and let&#x27;s just see, like, would this template work for this brief that I have?
+
+00:12:54.000 --> 00:12:55.105
+Stop stressing. I mean, where&#x27;s the headlines?
+
+00:12:55.105 --> 00:12:57.000
+We need to go down to the messaging here. So we have
+
+00:12:57.000 --> 00:13:00.125
+variation three. We&#x27;re actually going to have a fourth variation.
+
+00:13:00.125 --> 00:13:02.000
+And again, this is static ads
+
+00:13:02.000 --> 00:13:03.421
+specifically. So we don&#x27;t need to worry about it.
+
+00:13:03.421 --> 00:13:05.000
+So we can just kind of delete the hold here.
+
+00:13:05.000 --> 00:13:08.900
+But let&#x27;s take a look at this. So we have our four variations.
+
+00:13:08.900 --> 00:13:11.000
+Let&#x27;s copy these from the document and
+
+00:13:11.000 --> 00:13:15.737
+let&#x27;s just put them into our brief. And so here again, we have our headlines.
+
+00:13:15.737 --> 00:13:17.000
+So variation one is
+
+00:13:17.000 --> 00:13:19.625
+stop needing discipline. Stop lowering cortisol.
+
+00:13:19.625 --> 00:13:23.562
+Next one here is eating 1200 calories is easy.
+
+00:13:23.562 --> 00:13:24.000
+We&#x27;re
+
+00:13:24.000 --> 00:13:30.000
+going to pop variation number three, which is like, this tells your stomach you&#x27;re full, even at 1200
+
+00:13:30.000 --> 00:13:35.000
+calories. And then the final one here is going to be trick your stomach into thinking it&#x27;s still
+
+00:13:35.000 --> 00:13:43.000
+full. Okay. And so now again, these are all kind of going towards the main kind of approach here of
+
+00:13:43.000 --> 00:13:48.000
+curbing cravings. But at the end of the day, we could just go and take a look at, okay, what, what are
+
+00:13:48.000 --> 00:13:49.524
+some specific templates that this can work for?
+
+00:13:49.524 --> 00:13:52.000
+And this is the part where I think a lot of you guys
+
+00:13:52.000 --> 00:13:56.000
+prefer to go visual first. And so I&#x27;m going to show you kind of how to go visual first with your
+
+00:13:56.000 --> 00:13:59.850
+sub avatars. I just wanted to like, do this method first.
+
+00:13:59.850 --> 00:14:03.000
+So it&#x27;s okay. We now basically focus on the
+
+00:14:03.000 --> 00:14:07.000
+execution. But you just really need to think about like, what needs to be shown here, like stop,
+
+00:14:08.000 --> 00:14:10.000
+stop needing discipline, start lowering cortisol.
+
+00:14:10.000 --> 00:14:13.000
+Eating 1200 calories is easy. This tells your stomach
+
+00:14:13.000 --> 00:14:17.412
+you&#x27;re full even at 1200 calories, and trick your stomach stomach into thinking it&#x27;s full.
+
+00:14:17.412 --> 00:14:18.000
+Now what
+
+00:14:18.000 --> 00:14:20.200
+you can do is again, take a look at this template.
+
+00:14:20.200 --> 00:14:22.000
+Well, this template looks pretty good. Let&#x27;s just go
+
+00:14:22.000 --> 00:14:23.833
+ahead and pull this up because it&#x27;s it&#x27;s pretty simple, right?
+
+00:14:23.833 --> 00:14:25.000
+For those of you that don&#x27;t know,
+
+00:14:26.000 --> 00:14:28.182
+you need to file, you need to make a copy of this.
+
+00:14:28.182 --> 00:14:30.000
+Once you have a copy, now you should have the
+
+00:14:30.000 --> 00:14:36.000
+ability to edit this however you want. Okay, now we could also even do something as simple as this,
+
+00:14:36.000 --> 00:14:39.000
+right? That just says like, boom, boom, boom, with like the main things that we want to call out.
+
+00:14:40.000 --> 00:14:43.200
+But let&#x27;s just go ahead and grab this one. Because I think this one&#x27;s the easiest.
+
+00:14:43.200 --> 00:14:44.000
+Okay. And so what
+
+00:14:44.000 --> 00:14:47.000
+we&#x27;re going to do here is we&#x27;re going to grab this and we&#x27;re gonna say stop needing discipline,
+
+00:14:47.000 --> 00:14:50.889
+start lowering cortisol. And let&#x27;s go into this specific, right?
+
+00:14:50.889 --> 00:14:54.000
+And now we can kind of adjust this
+
+00:14:54.000 --> 00:14:56.857
+the way that we want. But let&#x27;s think about the photo that we need here.
+
+00:14:56.857 --> 00:14:58.000
+They just had like a product
+
+00:14:58.000 --> 00:15:03.667
+photo there, right? Well, again, I&#x27;m no freaking I don&#x27;t have I obviously they have other images.
+
+00:15:03.667 --> 00:15:04.000
+But
+
+00:15:04.000 --> 00:15:07.818
+like, even if you just have a basic product image, like we can still find a way to make this look
+
+00:15:07.818 --> 00:15:08.000
+good.
+
+00:15:09.000 --> 00:15:14.895
+Like this image right here can look good. So I&#x27;m assuming that we have this image.
+
+00:15:14.895 --> 00:15:16.000
+If you don&#x27;t
+
+00:15:16.000 --> 00:15:18.000
+have this image, I mean, you can use this one.
+
+00:15:18.000 --> 00:15:20.000
+But I&#x27;m just going to go into this client&#x27;s Google
+
+00:15:20.000 --> 00:15:21.765
+Drive specifically to find this image because this fits perfect.
+
+00:15:21.765 --> 00:15:23.000
+It&#x27;s off to the side and boom,
+
+00:15:23.000 --> 00:15:28.000
+I can stack my text there. So somebody just want to show you guys is like sometimes you just got to
+
+00:15:28.000 --> 00:15:32.000
+figure things out on your own. And like, I mean, you&#x27;ve got things like chat GBT where I didn&#x27;t even
+
+00:15:32.000 --> 00:15:37.000
+know chat GBT could do this because I was just too lazy to like go and like try to edit over this.
+
+00:15:37.000 --> 00:15:39.864
+I just wanted to drag and drop. So I was like, yo, chat, can you pull the text off of this?
+
+00:15:39.864 --> 00:15:40.000
+He&#x27;s
+
+00:15:40.000 --> 00:15:42.526
+like, yeah, sure. No problem. Then it&#x27;s done.
+
+00:15:42.526 --> 00:15:45.368
+All right, cool. I&#x27;ve got a million tabs open.
+
+00:15:45.368 --> 00:15:46.000
+Let&#x27;s drop
+
+00:15:46.000 --> 00:15:48.200
+this in here. Right. We need to put this in here.
+
+00:15:48.200 --> 00:15:50.000
+This looks, uh, this looks rough, but that&#x27;s okay.
+
+00:15:50.000 --> 00:15:54.200
+So in case you guys weren&#x27;t aware of like how to do stuff here.
+
+00:15:54.200 --> 00:15:56.000
+Now there is a background remover.
+
+00:15:56.000 --> 00:15:59.200
+I have this cause I&#x27;m on camera pro. I think camera pro was $16 a month.
+
+00:15:59.200 --> 00:16:00.000
+Uh, so, you know,
+
+00:16:00.000 --> 00:16:04.524
+you could do that. Um, but let&#x27;s just go ahead and let&#x27;s just take a look at Zen&#x27;s colors.
+
+00:16:04.524 --> 00:16:05.000
+It kind
+
+00:16:05.000 --> 00:16:10.478
+of has like this blue color. So to try to keep things on brand, we can kind of just use that.
+
+00:16:10.478 --> 00:16:11.000
+You know
+
+00:16:11.000 --> 00:16:14.273
+what I mean? Um, so I&#x27;m going to go back. This kind of is like a lifestyle photo.
+
+00:16:14.273 --> 00:16:15.000
+I don&#x27;t know how
+
+00:16:16.000 --> 00:16:21.000
+this is going to look if I copy this color, but basically what you can do is there&#x27;s an
+
+00:16:21.000 --> 00:16:26.000
+extension called color picker, and you can basically just use that to like snipe a color from your
+
+00:16:26.000 --> 00:16:30.500
+website. Uh, and you can go over here and you can do, uh, let&#x27;s just pop this in.
+
+00:16:30.500 --> 00:16:31.000
+I don&#x27;t
+
+00:16:31.000 --> 00:16:33.200
+know if that&#x27;s going to do it. Yeah, there we go.
+
+00:16:33.200 --> 00:16:35.000
+Look at that. Uh, it looks a little, little
+
+00:16:35.000 --> 00:16:39.667
+tough down there. Not definitely not ideal. Uh, I don&#x27;t know what that is.
+
+00:16:39.667 --> 00:16:41.000
+I have to like
+
+00:16:41.000 --> 00:16:44.158
+clean that up a little bit and I probably will.
+
+00:16:44.158 --> 00:16:47.000
+Like, I just know my graphic designer is just
+
+00:16:47.000 --> 00:16:52.000
+absolutely cause he might be watching this, but I just know he is, he is just loving watching
+
+00:16:52.000 --> 00:16:56.444
+me having to edit in Canva. I&#x27;m, I&#x27;m literally fully back in the trenches, you guys.
+
+00:16:56.444 --> 00:16:57.000
+Um, so
+
+00:16:57.000 --> 00:17:02.000
+anyways, here, here we go. Now we&#x27;ve got this laid out and now I&#x27;m trying to click multiple
+
+00:17:02.000 --> 00:17:08.000
+of these, but I think the secondary color that we have here, I don&#x27;t know if we have
+
+00:17:08.000 --> 00:17:10.294
+one actually, I don&#x27;t know what I look like. This blue looks good.
+
+00:17:10.294 --> 00:17:11.000
+Let&#x27;s use this blue.
+
+00:17:12.000 --> 00:17:15.438
+How about that? Again, use the colors from your website guys.
+
+00:17:15.438 --> 00:17:17.000
+Be have, follow your brand
+
+00:17:17.000 --> 00:17:18.688
+guidelines. Although most of you probably don&#x27;t have them.
+
+00:17:18.688 --> 00:17:20.000
+Um, I&#x27;m going to pop this one
+
+00:17:20.000 --> 00:17:23.158
+in here, but a boom. How does that look? Okay.
+
+00:17:23.158 --> 00:17:26.000
+Okay. I&#x27;m getting there. Um, I need to also
+
+00:17:26.000 --> 00:17:31.000
+figure out like what happened with this. I might need to like clean this up a little bit.
+
+00:17:31.000 --> 00:17:35.444
+Cause that, that looks a little, you know, uh, yeah, it&#x27;s a, it&#x27;s a little ugly.
+
+00:17:35.444 --> 00:17:36.000
+All right,
+
+00:17:36.000 --> 00:17:39.000
+here, here&#x27;s what we&#x27;re going to do guys. We can just make this a white image instead.
+
+00:17:40.000 --> 00:17:45.000
+Uh huh. Look at that. Okay. Um, and now ideally we bring this over a little bit more.
+
+00:17:45.000 --> 00:17:50.000
+And so here, what we can do is we can actually cheat a little bit and we can just make this
+
+00:17:50.000 --> 00:17:53.250
+white. I think it&#x27;s white. I don&#x27;t really know what&#x27;s going on there.
+
+00:17:53.250 --> 00:17:54.000
+Should be good.
+
+00:17:55.000 --> 00:17:57.727
+We can pull this over a little bit more just so you can see it.
+
+00:17:57.727 --> 00:17:59.000
+And then we have the stop needing
+
+00:17:59.000 --> 00:18:01.778
+discipline, start lowering cortisol. All right, now we&#x27;ve got it.
+
+00:18:01.778 --> 00:18:04.000
+Okay. And so what I&#x27;m going to do
+
+00:18:04.000 --> 00:18:09.000
+here is I&#x27;m just going to copy this. Okay. I&#x27;m gonna take a screenshot of this and I&#x27;m going to go
+
+00:18:09.000 --> 00:18:10.737
+into Claude and this is where Claude was doing some stuff.
+
+00:18:10.737 --> 00:18:12.000
+And I don&#x27;t want to confuse you guys,
+
+00:18:12.000 --> 00:18:18.000
+but I&#x27;m just going to say, Hey Claude, I need three bullet points for this headline specifically,
+
+00:18:18.000 --> 00:18:23.000
+write them here. Similar to how this ad has it.
+
+00:18:23.000 --> 00:18:29.000
+I have attached the inspo ad so you can see how it
+
+00:18:29.000 --> 00:18:33.000
+works. And so what are we going to do guys? We&#x27;re going to go back to the winning ad and we are going
+
+00:18:33.000 --> 00:18:39.667
+to copy this so they know what&#x27;s up and then they can refer the ad again, working hard or working
+
+00:18:39.667 --> 00:18:40.000
+smart,
+
+00:18:41.000 --> 00:18:47.500
+not hard. Okay. My headline is stop eating discipline and start lowering cortisol.
+
+00:18:47.500 --> 00:18:48.000
+Okay.
+
+00:18:48.000 --> 00:18:54.000
+I want you guys to do one very important thing here while we wait for Claude is to make sure
+
+00:18:54.000 --> 00:19:00.000
+that you have your research. Okay. You need, need, need, need, need, need to have your research here.
+
+00:19:00.000 --> 00:19:03.714
+So based on the format style, they can have reduced stress eating triggers.
+
+00:19:03.714 --> 00:19:04.000
+Ooh,
+
+00:19:05.000 --> 00:19:10.000
+calms, move without drowsiness, lowers cortisol naturally and breaks the stress eating cycle.
+
+00:19:10.000 --> 00:19:15.000
+Okay. Very interesting. So the pattern that matches your inspo pull up our, our banger ad,
+
+00:19:15.000 --> 00:19:18.000
+I&#x27;ve got so many tabs open here, right? Reduces stress eating triggers.
+
+00:19:18.000 --> 00:19:19.000
+We might have to,
+
+00:19:19.000 --> 00:19:24.000
+might have to pull this over even a little bit more, maybe even have to like shrink it down a little
+
+00:19:24.000 --> 00:19:29.833
+bit. Um, yeah, it&#x27;s, it&#x27;s getting, it&#x27;s getting a little, a little ugly in here.
+
+00:19:29.833 --> 00:19:31.000
+This is where
+
+00:19:31.000 --> 00:19:33.889
+sometimes guys, you gotta, you gotta let the ugly ads do their thing.
+
+00:19:33.889 --> 00:19:35.000
+You know what I mean?
+
+00:19:35.000 --> 00:19:37.000
+Ugly ads are just, they&#x27;re just going to be ugly.
+
+00:19:37.000 --> 00:19:39.000
+Maybe you have to shrink this down just a little
+
+00:19:39.000 --> 00:19:42.611
+bit more. It&#x27;s also pretty, it&#x27;s a pretty chunky headline to be honest.
+
+00:19:42.611 --> 00:19:44.000
+Um, but there we go.
+
+00:19:44.000 --> 00:19:49.647
+That gives us a little bit more room. Uh, now we&#x27;ve got comms mood without drowsiness.
+
+00:19:49.647 --> 00:19:50.000
+Um,
+
+00:19:50.000 --> 00:19:52.000
+yeah, not sure if I&#x27;m the biggest fan of that.
+
+00:19:52.000 --> 00:19:54.000
+And the reason why I wanted to mention, it&#x27;s very
+
+00:19:54.000 --> 00:19:56.889
+important to have your research. Cause let&#x27;s take a look at this, right?
+
+00:19:56.889 --> 00:19:58.000
+This is obviously the headline.
+
+00:19:58.000 --> 00:20:00.000
+If we go back for the stress eating cycle, right?
+
+00:20:00.000 --> 00:20:02.000
+So someone who&#x27;s stressed. All right. I eat so much
+
+00:20:02.000 --> 00:20:04.632
+junk food. I feel sick and I feel regretful afterwards.
+
+00:20:04.632 --> 00:20:07.000
+I just have the urge to eat all day.
+
+00:20:07.000 --> 00:20:10.000
+It&#x27;s like an empty pit. Um, I have to eat apples instead.
+
+00:20:10.000 --> 00:20:12.000
+Uh, food is my comforter. It&#x27;s the only
+
+00:20:12.000 --> 00:20:15.947
+thing that calms me down. We can start adding some of the stuff in here.
+
+00:20:15.947 --> 00:20:17.000
+So reduce stress eating
+
+00:20:17.000 --> 00:20:19.105
+triggers. That&#x27;s a big call out right there. All right.
+
+00:20:19.105 --> 00:20:21.000
+Finally, Claude figured it out. So what I did
+
+00:20:21.000 --> 00:20:23.857
+here is I like, for some reason, it just kept giving me two bullet points.
+
+00:20:23.857 --> 00:20:25.000
+I didn&#x27;t want two bullet points.
+
+00:20:25.000 --> 00:20:27.273
+Oh, it&#x27;s cause I said, I need two bullet points.
+
+00:20:27.273 --> 00:20:30.000
+Whoops. I don&#x27;t have to say I need four. Uh, so I
+
+00:20:30.000 --> 00:20:31.737
+basically said, I was like, Claude, what are you doing, man?
+
+00:20:31.737 --> 00:20:33.000
+I was like, by the way, here&#x27;s again,
+
+00:20:33.000 --> 00:20:37.250
+all of that information. So this is where all of your guys&#x27; research comes in handy, right?
+
+00:20:37.250 --> 00:20:38.000
+So all my
+
+00:20:38.000 --> 00:20:40.286
+research that I had here, I just copied in. I was like, Claude, give me this.
+
+00:20:40.286 --> 00:20:41.000
+And he kept giving me
+
+00:20:41.000 --> 00:20:43.000
+two. I was like, bro, I need four. All right.
+
+00:20:43.000 --> 00:20:45.000
+So here we go. So improve stress response and sleep
+
+00:20:45.000 --> 00:20:49.783
+quality. Interesting. Right. And so now what we can do is we can go in here and you got to be careful
+
+00:20:49.783 --> 00:20:50.000
+with
+
+00:20:50.000 --> 00:20:53.375
+the claims. Like, let&#x27;s just say improves stress response.
+
+00:20:53.375 --> 00:20:56.000
+Um, let&#x27;s take a look at enhances
+
+00:20:56.000 --> 00:21:00.667
+emotional control, uh, without willpower and be careful with what you guys are claiming.
+
+00:21:00.667 --> 00:21:01.000
+Cause
+
+00:21:01.000 --> 00:21:05.000
+you&#x27;re claiming like it&#x27;s a wonder drug. Again, you&#x27;re going to run into belief issues, uh, provides
+
+00:21:05.000 --> 00:21:08.150
+natural calm. Let&#x27;s just do this provides natural calm.
+
+00:21:08.150 --> 00:21:12.000
+I kind of liked that one. And I think the other
+
+00:21:12.000 --> 00:21:15.529
+one here, what does he say? Is this enhances performance and recovery?
+
+00:21:15.529 --> 00:21:17.000
+Uh, let&#x27;s just see here.
+
+00:21:17.000 --> 00:21:19.824
+What Claude wrote enhances emotional control.
+
+00:21:19.824 --> 00:21:25.000
+Um, great. And what I would say is also, although it
+
+00:21:25.000 --> 00:21:30.000
+looks kind of uglier, I&#x27;m going to write this lowercase cause apparently it is easier to read.
+
+00:21:30.000 --> 00:21:34.421
+Um, so reduces stress eating triggers. Now I&#x27;m not going to lie.
+
+00:21:34.421 --> 00:21:37.000
+I&#x27;m, I&#x27;m really not the biggest fan.
+
+00:21:37.000 --> 00:21:39.857
+I just realized like the glass is kind of showing here anyways.
+
+00:21:39.857 --> 00:21:42.000
+So what I might actually do here is I
+
+00:21:42.000 --> 00:21:47.000
+might actually revert back to what I did originally and actually just update all of this to be the
+
+00:21:47.000 --> 00:21:51.091
+blue color. Cause I want this background to, to pop a little bit, you know what I mean?
+
+00:21:51.091 --> 00:21:52.000
+Um, and I think
+
+00:21:52.000 --> 00:21:54.222
+just the white background is like really boring.
+
+00:21:54.222 --> 00:21:57.000
+Um, and this to me, like, look at the difference
+
+00:21:57.000 --> 00:22:02.000
+between that guys. Like obviously this, this, it looks a little bit weird, but it looks that way
+
+00:22:02.000 --> 00:22:05.571
+kind of altogether. And if your ad is a little bit ugly, that&#x27;s, that&#x27;s okay.
+
+00:22:05.571 --> 00:22:07.000
+We can, it&#x27;s okay to have
+
+00:22:07.000 --> 00:22:12.000
+ugly ads. Now I&#x27;m probably going to have my graph designer remake these, but I just wanted to show you
+
+00:22:12.000 --> 00:22:17.000
+guys like how to make this up. Okay. And so I actually screwed up because I duplicated this like
+
+00:22:17.000 --> 00:22:22.000
+10 times when I didn&#x27;t need to. Um, what I&#x27;m going to do now is I&#x27;m duplicate this three more times.
+
+00:22:23.000 --> 00:22:24.800
+Okay. So now what&#x27;s our, what&#x27;s our next headline.
+
+00:22:24.800 --> 00:22:27.000
+And again, by the way, guys, like I know we have
+
+00:22:27.000 --> 00:22:29.842
+this brief here. This brief is really for you.
+
+00:22:29.842 --> 00:22:33.000
+If you have a graphic designer, like, and your graph
+
+00:22:33.000 --> 00:22:36.250
+designer is doing this and you&#x27;re not like me struggling to do this.
+
+00:22:36.250 --> 00:22:38.000
+Um, you could then go into this
+
+00:22:38.000 --> 00:22:40.842
+next one here, which is eat 1200 calories. Okay.
+
+00:22:40.842 --> 00:22:44.000
+And so let&#x27;s go into this one. Eating 1200 calories
+
+00:22:44.000 --> 00:22:48.000
+is easy. Um, and then we could just add a potential second line here.
+
+00:22:48.000 --> 00:22:50.000
+And this is where we, you know,
+
+00:22:50.000 --> 00:22:56.000
+start to get a little bit crazy. And then we can just go down and we can maybe not bold this, but we
+
+00:22:56.000 --> 00:22:57.800
+could just actually duplicate this. So let&#x27;s do this.
+
+00:22:57.800 --> 00:23:00.000
+One that I wrote is in my document, which is why,
+
+00:23:00.000 --> 00:23:02.750
+again, you, you write stuff down, um, with Zen wellness, right?
+
+00:23:02.750 --> 00:23:04.000
+People want to be like,
+
+00:23:04.000 --> 00:23:07.000
+what is Zen wellness with metaglow diglomera could work.
+
+00:23:07.000 --> 00:23:09.000
+I&#x27;m just going to say metaglow.
+
+00:23:10.000 --> 00:23:13.667
+And I believe we actually could look even really smart here.
+
+00:23:13.667 --> 00:23:16.000
+If we just copied this, uh, cause
+
+00:23:16.000 --> 00:23:20.762
+diglomera has like this little R in it. And so I might just try to like position myself as an
+
+00:23:20.762 --> 00:23:21.000
+authority
+
+00:23:21.000 --> 00:23:28.000
+here. And I&#x27;m going to use this little R. So with diglomera, and I can maybe add like a little dot,
+
+00:23:28.000 --> 00:23:32.000
+dot, dot. And then down here, I can say dot, dot, dot with diglomera.
+
+00:23:32.000 --> 00:23:34.000
+And so it&#x27;s like eating 1200 calories
+
+00:23:34.000 --> 00:23:36.118
+is easy with diglomera. It&#x27;s like, well, what&#x27;s diglomera?
+
+00:23:36.118 --> 00:23:38.000
+Well, we can now explain what this does.
+
+00:23:38.000 --> 00:23:45.652
+So let&#x27;s go ahead and do the same thing. All right, Claude, we now need to do the same thing for this
+
+00:23:45.652 --> 00:23:46.000
+new
+
+00:23:46.000 --> 00:23:49.750
+headline. Okay. And we can pop that in there and let&#x27;s go grab our research.
+
+00:23:49.750 --> 00:23:51.000
+This one here, sub avatar,
+
+00:23:52.000 --> 00:23:56.286
+junk food. Uh, and the more quotes that you guys have here, the better Claude&#x27;s going to be.
+
+00:23:56.286 --> 00:23:57.000
+The more context
+
+00:23:57.000 --> 00:23:59.800
+you give it about who your customer is, the better it&#x27;s going to be.
+
+00:23:59.800 --> 00:24:01.000
+Think about the difference of how
+
+00:24:01.000 --> 00:24:06.000
+Claude is writing with this context versus, Hey, Claude, write me this ad, uh, reduces hunger and
+
+00:24:06.000 --> 00:24:09.750
+cravings without torture. Ooh, love it. Banger, banger, banger, banger.
+
+00:24:09.750 --> 00:24:12.000
+Um, without torture is kind of
+
+00:24:12.000 --> 00:24:16.941
+intense. Um, reduces cravings, uh, without torture.
+
+00:24:16.941 --> 00:24:24.000
+Um, pretty, pretty intense there. Uh, let&#x27;s take a look
+
+00:24:24.000 --> 00:24:26.647
+what else Claude cooked up improves natural fullness signals.
+
+00:24:26.647 --> 00:24:29.000
+Love it. And again, we&#x27;re going to jot
+
+00:24:29.000 --> 00:24:32.273
+these ends down. I&#x27;m just going to paste them all in here that I can clean up later.
+
+00:24:32.273 --> 00:24:33.000
+So you guys don&#x27;t
+
+00:24:33.000 --> 00:24:36.000
+have to watch this, uh, enhances ability to say no to junk.
+
+00:24:36.000 --> 00:24:38.000
+I love that. Um, that&#x27;s a good one.
+
+00:24:38.000 --> 00:24:40.333
+And then provides lasting satisfaction all day.
+
+00:24:40.333 --> 00:24:45.000
+Um, not sure if I&#x27;m a fan of that one. Um, let&#x27;s take a
+
+00:24:45.000 --> 00:24:48.429
+peek here. What else we had from our doc, wherever it is.
+
+00:24:48.429 --> 00:24:51.000
+Uh, we&#x27;ve got, you know, benefits of green tea,
+
+00:24:51.000 --> 00:24:56.000
+improving appetite. I eat enough low calories beginning hunger, crazy like torture, eating 1200
+
+00:24:56.000 --> 00:25:00.706
+calories. I eat enough not to feel hungry. I&#x27;m just looking, uh, start tricking them instead.
+
+00:25:00.706 --> 00:25:01.000
+Uh,
+
+00:25:01.000 --> 00:25:05.053
+tells your stomach it&#x27;s full, tells your stomach to stay full.
+
+00:25:05.053 --> 00:25:08.000
+That could be a good one. Um, provides
+
+00:25:08.000 --> 00:25:15.000
+natural fullness. Now I&#x27;m going to say tells your stomach it&#x27;s full, reduces cravings without torture,
+
+00:25:16.000 --> 00:25:21.000
+improves natural, um, stomach signals. Yeah. And has the ability to say no to junk.
+
+00:25:21.000 --> 00:25:23.200
+And if you can&#x27;t think of a fourth one, that&#x27;s fine.
+
+00:25:23.200 --> 00:25:25.000
+Just delete it. Whatever. This is fine with me
+
+00:25:25.000 --> 00:25:31.095
+to say no to junk. Very, very simple. Now we could use some stats here, right?
+
+00:25:31.095 --> 00:25:33.000
+Like if you look at
+
+00:25:33.000 --> 00:25:36.111
+diagramma, um, it&#x27;s like 68% something to increase.
+
+00:25:36.111 --> 00:25:40.000
+I think, uh, there&#x27;s something in our product doc here.
+
+00:25:40.000 --> 00:25:43.000
+I should probably know that, but let&#x27;s go to our product doc.
+
+00:25:43.000 --> 00:25:45.000
+What does it say? Um, this collagen works
+
+00:25:45.000 --> 00:25:48.929
+through triple action, diagramma, increasing natural chip P1 production by 68%.
+
+00:25:48.929 --> 00:25:50.000
+Pretty sick claim.
+
+00:25:51.000 --> 00:25:53.526
+Registration is created without torture. So we could start with that, right?
+
+00:25:53.526 --> 00:25:55.000
+So I&#x27;m going to have to go
+
+00:25:55.000 --> 00:25:59.286
+back on my word here. I&#x27;m bringing back the fourth one after I just capitalize all of that.
+
+00:25:59.286 --> 00:26:00.000
+So I might
+
+00:26:00.000 --> 00:26:03.684
+bring this down. I&#x27;m going to pop this in here.
+
+00:26:03.684 --> 00:26:07.000
+Increases natural GPM1 production by 68%. That&#x27;s a bold
+
+00:26:07.000 --> 00:26:16.477
+last claim. It&#x27;s a fire claim. I just say by 68%, or I got, I probably have to say production, um, but
+
+00:26:16.477 --> 00:26:21.215
+improves natural fullness, um, enhances ability to say no to junk.
+
+00:26:21.215 --> 00:26:29.831
+Cause now we&#x27;re leading with a fact, right? And then I think the other one down here was like reduces
+
+00:26:29.831 --> 00:26:35.000
+cravings without the torture. Let&#x27;s just see what else we can do.
+
+00:26:36.000 --> 00:26:40.219
+Hence his ability to say no to junk. And then the final one down here is reduces cravings.
+
+00:26:40.219 --> 00:26:43.734
+We&#x27;ll say no to torture might have to slide this over just a bit more.
+
+00:26:43.734 --> 00:26:46.078
+I might, or maybe, I mean, this is all aligned.
+
+00:26:46.078 --> 00:26:50.062
+It looks pretty, but there we go. Eating 1200 calories is easy with aglomera, uh, increases natural
+
+00:26:50.062 --> 00:26:53.344
+GPM1 by 68%, improves natural fullness signals, reduces cravings without torture, enhances ability to
+
+00:26:53.344 --> 00:26:57.328
+say no to junk. Um, pretty interesting that. All right, let&#x27;s go to the next one here.
+
+00:26:57.328 --> 00:27:00.141
+We&#x27;re almost done here, guys. I think you guys get the point.
+
+00:27:00.141 --> 00:27:05.297
+So I, maybe I don&#x27;t even need to do the rest, but we would be doing this for the rest of them.
+
+00:27:05.297 --> 00:27:06.000
+So hopefully, you
+
+00:27:06.000 --> 00:27:10.667
+guys can see how I&#x27;ve done it. And in case you need the final step, what do we do here?
+
+00:27:10.667 --> 00:27:15.100
+Well, we go here and we go download and we need to make sure we download just this one.
+
+00:27:15.100 --> 00:27:17.433
+We don&#x27;t, don&#x27;t download old pages, just download page four.
+
+00:27:17.433 --> 00:27:20.000
+All right. Boom. We&#x27;ve got this. We&#x27;ve got our download here.
+
+00:27:20.000 --> 00:27:22.750
+And we made our first ad. We need to celebrate guys.
+
+00:27:22.750 --> 00:27:25.750
+Like this, this is a big moment. Let me pull this up.
+
+00:27:25.750 --> 00:27:29.500
+Come on now. Look how beautiful that is. Eating 1200 calories is easy with aglomera.
+
+00:27:29.500 --> 00:27:32.000
+Come on now. I&#x27;m we&#x27;re testing it. I don&#x27;t care.
+
+00:27:32.000 --> 00:27:37.500
+It&#x27;s an S batch. We&#x27;re doing it. Um, but I wanted to make this video just to like show you guys run.
+
+00:27:37.500 --> 00:27:42.750
+Like this took me about an hour and a half to make, but again, you guys have to understand, like, I
+
+00:27:42.750 --> 00:27:45.750
+don&#x27;t do graphic design. And a lot of you guys don&#x27;t either.
+
+00:27:45.750 --> 00:27:48.500
+And if it takes you time in the beginning, that&#x27;s okay.
+
+00:27:48.500 --> 00:27:50.000
+Like, is this ad hideous? Yes.
+
+00:27:50.000 --> 00:27:52.924
+It&#x27;s hideous. But guess what? The information in it is damn good.
+
+00:27:52.924 --> 00:27:55.605
+It&#x27;s good info. All right. And we&#x27;re going to test this.
+
+00:27:55.605 --> 00:28:00.723
+We&#x27;re going to see what happens. But I just want you guys to know that when you go through this level
+
+00:28:00.723 --> 00:28:05.353
+of depth and you can just have really good ads just with images right away to get a direction.
+
+00:28:05.353 --> 00:28:09.983
+So that is how you, we put everything together, shows you guys how to make the ad from scratch.
+
+00:28:09.983 --> 00:28:14.613
+Obviously a lot of ins and outs, troubleshooting with Claude, asking GBT to do all this kind of stuff,
+
+00:28:14.613 --> 00:28:19.000
+all that. But I don&#x27;t think there&#x27;s anybody here that can&#x27;t make the ad that I just made.
+
+00:28:19.000 --> 00:28:23.256
+You literally have zero excuse. Okay. If you don&#x27;t have a photo of the powder pouring into the cup,
+
+00:28:23.256 --> 00:28:25.048
+then just put the product image there. Right?
+
+00:28:25.048 --> 00:28:28.408
+Everything that I just did, literally anybody with a brain should be able to do.
+
+00:28:28.408 --> 00:28:30.648
+Okay. So hopefully that makes sense for the image ads.
+
+00:28:30.648 --> 00:28:32.664
+There&#x27;s going to be obviously another video coming around.
+
+00:28:32.664 --> 00:28:37.144
+Video ads. That&#x27;s a little bit more complex because for those of you that don&#x27;t have a video editor or
+
+00:28:37.144 --> 00:28:41.848
+don&#x27;t have a video editing skill set, we&#x27;re going to get into that of like what you can do to solve
+
+00:28:41.848 --> 00:28:44.312
+that problem. Because I&#x27;m not that guy. I don&#x27;t edit videos.
+
+00:28:44.312 --> 00:28:47.000
+I have in the past, but I just don&#x27;t do it anymore.
+
+00:28:47.000 --> 00:28:50.699
+And I&#x27;m not going to watch you guys or let you guys watch where you struggle to edit video ads.
+
+00:28:50.699 --> 00:28:54.212
+Cause we have video editors that do that. And originally I hired a video editor, even when I didn&#x27;t
+
+00:28:54.212 --> 00:28:56.801
+really have a lot of money. I was like, I need a video editor.
+
+00:28:56.801 --> 00:28:58.836
+Cause I don&#x27;t know what I&#x27;m doing. So I hired one.
+
+00:28:58.836 --> 00:29:01.610
+Um, even if you pay them per concept, whatever it is, we&#x27;ll get to that.
+
+00:29:01.610 --> 00:29:05.863
+Um, but I wanted to make this video just to show you how to create the image ads all the way to the
+
+00:29:05.863 --> 00:29:09.377
+end script writing, all that kind of stuff. And as you can see, again, the script writing wasn&#x27;t even
+
+00:29:09.377 --> 00:29:12.336
+that intense. We just took some inspo. We filled it in and boom, there we go.
+
+00:29:12.336 --> 00:29:14.000
+So that is how you can create image ads.

@@ -1,0 +1,184 @@
+How To Set Up Raw Content Campaign
+
+7.How To Set Up Raw Content Campaign - Evolve Start Here Evolve.docx
+
+00:00 --> 00:04
+
+Alright, so in the previous video, you learned how to create a 322 campaign.
+00:04 --> 00:08
+
+So for the next campaign type we'll be going through, it's going to be the raw content campaign.
+00:08 --> 00:12
+
+The raw content campaign, very very similar to the previous campaign I showed you,
+00:13 --> 00:16
+
+is pretty much identical as well, just with a few slight differences.
+00:16 --> 00:20
+
+So in which cases will we launch a raw content campaign and what is it actually used for?
+00:21 --> 00:26
+
+So if you've watched through the module on how we get UDC, doing product seeding through Instance,
+00:26 --> 00:30
+
+you should know that the whole goal of it is to get a bunch of raw content.
+00:30 --> 00:33
+
+We test that raw content as is, no edits, no captions,
+00:33 --> 00:37
+
+and the goal is to find a winning creator to hire SE Brand Ambassador.
+00:37 --> 00:42
+
+So in this raw content campaign, you can see most of it is just for us launched through Instance ads.
+00:43 --> 00:47
+
+We're going to force more spend towards them since we want to see if the creators will do well or not.
+00:48 --> 00:53
+
+And in this campaign, like last 14 days, the spend is quite similar and returns are both very well.
+00:53 --> 00:57
+
+So having this extra campaign helped me push additional budget over there.
+00:57 --> 01:04
+
+And of course, any content creators that do well here, I will hire them as a brand ambassador to create even more winning ads.
+01:04 --> 01:06
+
+So one is to push more volume.
+01:06 --> 01:10
+
+Two is to really just force plans towards creator ads.
+01:10 --> 01:17
+
+And third one as well, I don't want my raw ads really to be competing against my high standardized ads.
+01:17 --> 01:21
+
+So the main campaign, the 3-2-2-1, is for high intent ads.
+01:21 --> 01:24
+
+Raw content is ads that you don't really give much thought towards.
+01:24 --> 01:32
+
+When you do learnings for it, it's much easier when you keep your high intent ads together instead of keeping it all together.
+01:32 --> 01:35
+
+If not, it might be a bit harder to do learnings on them.
+01:36 --> 01:36
+
+There's some raw content.
+01:38 --> 01:41
+
+You're not the one who really made it yourself, right?
+01:42 --> 01:43
+
+It's the creators you give guidelines to.
+01:43 --> 01:44
+
+They just did their own thing.
+01:45 --> 01:49
+
+And a lot of cases, they create ads that you think might not work.
+01:49 --> 01:53
+
+It might be some wacky social media stuff, but it really works.
+01:53 --> 01:55
+
+It's hard for you to do learnings on those.
+01:55 --> 01:58
+
+And when you get more spend than your main ones, it's a bit confusing as well.
+01:59 --> 02:00
+
+That's one of the reasons.
+02:01 --> 02:05
+
+But the main one is just to give it more additional spend so you can get additional scale with it.
+02:05 --> 02:11
+
+Some people who rip ads as well, if you do so, I recommend just launching it inside the raw content campaign.
+02:11 --> 02:13
+
+So besides that, how do you actually set it up?
+02:15 --> 02:18
+
+So just like the 3-2-2 campaign, it's exactly the same.
+02:18 --> 02:22
+
+It's one CBO, multiple different creative test ad sets.
+02:23 --> 02:27
+
+Of course, we have a lot of ad sets inside, but that's also because we're spending a good amount.
+02:27 --> 02:30
+
+We're spending not a few hundred a day, but we're spending over a thousand.
+02:30 --> 02:38
+
+Besides that, same exact way, we determine winning ads by spend, doing well, great, this is your winning ad set.
+02:39 --> 02:43
+
+We don't really create champions ad sets for raw content campaign.
+02:43 --> 02:49
+
+If you remember, in the main campaign, we create the champions.
+02:50 --> 02:52
+
+In the raw content one, we don't.
+02:52 --> 02:53
+
+But you definitely can if you want.
+02:53 --> 02:58
+
+It doesn't really matter too much to have champions or not really, but you can create one here as well if you want.
+02:59 --> 03:08
+
+The difference is just sometimes instead of, you know, in the main campaign, we have one concept, it's one ad set, and three variations.
+03:09 --> 03:13
+
+If you have a lot of content for the raw content campaign, instead of creating one video and three different hooks,
+03:14 --> 03:20
+
+sometimes it is just one ad set and then three different videos.
+03:21 --> 03:23
+
+Sometimes we do that if we have too much content.
+03:23 --> 03:28
+
+If we have not enough content, we will usually just run it the same way.
+03:28 --> 03:33
+
+We will just have the raw content and then we cut it three ways.
+03:33 --> 03:35
+
+Cut it three ways meaning just three different start points.
+03:35 --> 03:37
+
+We don't add text to it.
+03:37 --> 03:39
+
+We don't add new music to it.
+03:39 --> 03:43
+
+We will just really take the creative and then start at three different points.
+03:43 --> 03:45
+
+So that's three different hooks this way.
+03:45 --> 03:47
+
+Besides that, it's pretty much exactly the same.
+03:47 --> 03:50
+
+You know, one campaign, three different ads inside there.
+03:50 --> 03:51
+
+But that's really it.
+03:53 --> 03:58
+
+Budget setup, UTM setup, ad set, targeting, exactly the same.
+03:58 --> 03:59
+
+So no much difference there.
+03:59 --> 03:59
+
+Okay.

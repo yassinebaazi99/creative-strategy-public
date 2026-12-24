@@ -1,0 +1,814 @@
+WEBVTT
+
+00:00:00.000 --> 00:00:04.320
+All right, people, I want to give you a welcome to the interpretation section from me as well.
+
+00:00:04.320 --> 00:00:10.880
+We&#x27;re going to dive straight into the very first pillar that you need for the interpretation,
+
+00:00:10.880 --> 00:00:17.120
+which is the bridge from recreating to building. This is the part of the module that&#x27;s going to
+
+00:00:17.120 --> 00:00:24.240
+show you how to start creating more and start replicating less. So the way that you&#x27;re going to do that
+
+00:00:24.240 --> 00:00:30.160
+is you&#x27;re going to break the pattern. And this video serves as that guideline on showing you the
+
+00:00:30.160 --> 00:00:35.760
+exact principles you need to think about in order to start breaking the pattern more and more with
+
+00:00:35.760 --> 00:00:43.760
+your design. Because in order to interpret a brand and make proper ads for them, you need visual
+
+00:00:43.760 --> 00:00:50.000
+context on all the ads as its duration. If you recall throughout the start of this module,
+
+00:00:50.000 --> 00:00:55.680
+we walked you through some of the most common static ad layouts. And throughout this entire
+
+00:00:55.680 --> 00:01:01.520
+module, you&#x27;ve seen quite a lot of different ads, but we never fully gave you the entire library of
+
+00:01:02.080 --> 00:01:07.440
+pretty much every single ad that you could come across. And it is truly the essential step in
+
+00:01:07.440 --> 00:01:13.840
+order to properly interpret a brand and develop the design language, the voice and everything
+
+00:01:13.840 --> 00:01:19.680
+else that that comes with the interpretation. So you have the foundation, you are now starting
+
+00:01:19.680 --> 00:01:27.040
+the build. However, there is a problem. And just like a lot of different problems that we cover,
+
+00:01:27.040 --> 00:01:31.280
+we were already covered quite a few problems. But there are too many problems that need to be
+
+00:01:31.280 --> 00:01:38.320
+fixed throughout this space, guys. And hopefully this program is going to help with that. And the
+
+00:01:38.320 --> 00:01:45.120
+problem specifically here is that ads look too much like ads. There was research done on web design
+
+00:01:45.120 --> 00:01:51.760
+and what happens to the human brain when it notices an ad on a website. And what happens is exactly
+
+00:01:51.760 --> 00:01:58.800
+this effect called banner blindness. Naturally, we are prone to avoid ads whenever we see them
+
+00:01:58.800 --> 00:02:03.920
+throughout a website page, similar principles apply to the social media feed as well, because
+
+00:02:04.560 --> 00:02:08.960
+naturally your default instinct when you come across an ad while scrolling, it will be to keep
+
+00:02:08.960 --> 00:02:14.720
+scrolling because you&#x27;re not in the mood to listen to ads right now. You just want to relax,
+
+00:02:15.200 --> 00:02:20.640
+doom scroll a bit, consume some brain rot, you&#x27;re not in the mood to listen to a two minute VSL
+
+00:02:20.640 --> 00:02:26.560
+that just takes away your entire social media feed. The point is that naturally we are prone
+
+00:02:26.560 --> 00:02:32.880
+to avoid ads whenever we come across them on the internet, on the social media feed. And then
+
+00:02:32.880 --> 00:02:38.080
+naturally the next problem that emerges from this from this when ads are so easily perceived,
+
+00:02:38.080 --> 00:02:44.240
+there&#x27;s no novelty, there&#x27;s no uniqueness. And so banner blindness is the byproduct of this
+
+00:02:44.240 --> 00:02:50.240
+problem where ads look too much like ads. What I mean by this though is that people in this space
+
+00:02:50.240 --> 00:02:55.840
+can strain themselves too much. They follow too many patterns and restraints even when designing,
+
+00:02:55.840 --> 00:03:00.800
+I&#x27;m going to call out myself on this as well. Even everything that we broke down so far,
+
+00:03:00.800 --> 00:03:06.320
+if you don&#x27;t leverage it the right way, you&#x27;ll just be overcrowded with all the different rules
+
+00:03:06.320 --> 00:03:11.040
+and principles that you&#x27;re applying. And when you&#x27;re not breaking any rules, you&#x27;re essentially
+
+00:03:11.840 --> 00:03:18.320
+building a very common, very common layout. And this is a trap that a lot of designers fall into
+
+00:03:18.320 --> 00:03:23.040
+because you strictly place it on yourself that the headline should be there for every single
+
+00:03:23.040 --> 00:03:28.000
+layout button goes there. We use the same colors this worked before, I&#x27;m using it again. This is
+
+00:03:28.000 --> 00:03:32.880
+the layout that I&#x27;m going to go for. And sooner or later, almost every single ad starts to look like
+
+00:03:32.880 --> 00:03:37.200
+that doesn&#x27;t help you with Andromeda. And most importantly, it doesn&#x27;t help you with finding
+
+00:03:37.200 --> 00:03:43.360
+a true winner in the ad account. Because remember, a winner is born when the pattern breaks, when you
+
+00:03:43.360 --> 00:03:48.480
+break the pattern. And if you&#x27;re constraining yourself too much, if you&#x27;re setting too many rules
+
+00:03:49.040 --> 00:03:55.920
+on yourself, your ads will just start to look like ads. And naturally, people are going to be
+
+00:03:55.920 --> 00:03:59.680
+turned away because there&#x27;s nothing new, there&#x27;s nothing unique to be seen here. You had another
+
+00:03:59.680 --> 00:04:06.320
+ad, let me scroll away. You had another ad, let me click away. So I specifically put it as the trap.
+
+00:04:06.320 --> 00:04:11.440
+This is the trap that a lot of designers fall into depending regardless of the space that they&#x27;re
+
+00:04:11.440 --> 00:04:16.240
+in, just set too many constraints that constrain some themselves. And you can think of this as the
+
+00:04:16.240 --> 00:04:22.240
+principle that I broke down a couple of videos ago where we were talking about how to stay visually
+
+00:04:22.240 --> 00:04:29.680
+diverse while maintaining brand consistency. And you simply have to split it up into two different
+
+00:04:29.680 --> 00:04:35.600
+columns where you&#x27;re staying consistent with all the different formats that you&#x27;re executing.
+
+00:04:35.600 --> 00:04:41.280
+But you&#x27;re always breaking a rule or two, so that you can keep innovating, keep creating something
+
+00:04:41.280 --> 00:04:47.040
+unique, always ask yourself, how can I execute this layout in a totally different never before
+
+00:04:47.040 --> 00:04:51.360
+scene way, you need to approach every single design from there. An example, let&#x27;s say you&#x27;re
+
+00:04:51.360 --> 00:04:56.960
+doing a before and after layout, it&#x27;s actually quite complicated to to execute the before and after
+
+00:04:57.520 --> 00:05:01.600
+a much different than just having a picture on the left and a picture on the right. However,
+
+00:05:01.600 --> 00:05:07.600
+when you just zoom out a bit more, you start to get ideas. Well, what if the before image is on the
+
+00:05:07.600 --> 00:05:14.080
+top, the after image is on the bottom, or what if the before image is a simple circle, the after
+
+00:05:14.080 --> 00:05:19.840
+image is takes up the entire frame of the shot. If you&#x27;re comparing products, you can simply set
+
+00:05:19.840 --> 00:05:24.720
+them side by side, same size, everything that&#x27;s one layout. Another layout is you can decrease the
+
+00:05:24.720 --> 00:05:30.720
+size of the competitor product, and you can increase the size of your own. You can place them, again,
+
+00:05:30.720 --> 00:05:35.360
+one on the top, other on the bottom, different layouts, different execution that all execute the
+
+00:05:35.360 --> 00:05:40.960
+same angle. But you cannot actually break a pattern that you can&#x27;t see. That is why you need to study
+
+00:05:40.960 --> 00:05:46.960
+real static ads every single day, be immersed into this fully so that you can consistently define new
+
+00:05:46.960 --> 00:05:52.640
+types, new layouts, and just visually and creatively expand your mind on what&#x27;s possible. What are the
+
+00:05:52.640 --> 00:05:57.840
+people doing? What are the most common layouts that you see and then thinking on how can I make
+
+00:05:57.840 --> 00:06:01.840
+this more unique? How can I make this unique to our brand that we&#x27;re building the ad for?
+
+00:06:02.480 --> 00:06:08.320
+And what this does for you, it trains the eye now. It sort of builds a database of all the
+
+00:06:08.320 --> 00:06:12.960
+different design possibilities that you can have in your mind when building ads, when putting
+
+00:06:12.960 --> 00:06:18.960
+together creatives. And then later, what comes out of that are scroll stoppers. In the most random
+
+00:06:19.520 --> 00:06:25.280
+events ever, in the most random settings ever, you will get ideas that you should probably note
+
+00:06:25.280 --> 00:06:29.920
+down because you&#x27;re going to forget them later. For example, when you&#x27;re under the shower. But
+
+00:06:29.920 --> 00:06:35.200
+when you get into that creative zone, when you&#x27;re actively designing, you will come up with a lot
+
+00:06:35.200 --> 00:06:40.560
+of different layouts. And especially another thing that is going to happen to you is when you&#x27;re
+
+00:06:40.560 --> 00:06:46.240
+in the trenches every day, when you&#x27;re designing ads every single day, you yourself as a designer
+
+00:06:46.240 --> 00:06:50.880
+will start to get bored from some of the layouts that you&#x27;re putting together. So naturally,
+
+00:06:50.880 --> 00:06:56.640
+your mind is going to start seeking how can we differentiate this? How can we make this unique?
+
+00:06:56.640 --> 00:07:01.120
+How can we make this better than it already is? But that does not happen if you just sit around
+
+00:07:01.120 --> 00:07:06.960
+and do nothing and just try to score a winner. You need to be in this game every single day. And
+
+00:07:06.960 --> 00:07:14.480
+again, pure pure emphasis on the word iteration, you need to show up every day and give it your best.
+
+00:07:15.040 --> 00:07:21.360
+But to get there, you need to build the visual foundation first. Now, this isn&#x27;t all random.
+
+00:07:21.360 --> 00:07:27.200
+You&#x27;re not supposed to come in every single day and just spin the wheel on which layout,
+
+00:07:27.200 --> 00:07:32.960
+which type are you going to execute? This should not be arbitrary. A good measure that will help you
+
+00:07:32.960 --> 00:07:38.000
+is the awareness stage. So I&#x27;m going to call back to Eugene Schwartz and Breakthrough Advertising,
+
+00:07:38.000 --> 00:07:43.840
+where you can leverage awareness stages as the factors to decide on which type which layout are
+
+00:07:43.840 --> 00:07:49.520
+you going to go for? A problem aware prospect needs more of that problem, education, they don&#x27;t
+
+00:07:49.520 --> 00:07:55.120
+need a discount. Whereas most aware audiences, most aware prospects, they need the offer and
+
+00:07:55.120 --> 00:08:00.560
+guarantee they&#x27;re ready to buy. They do not need another mechanism explainer. And this will help you
+
+00:08:00.560 --> 00:08:07.920
+figure out and also track your performance by the awareness stage, because then you now have more
+
+00:08:07.920 --> 00:08:13.600
+options and suddenly more ideas emerge because you&#x27;re thinking of putting together a creative
+
+00:08:13.600 --> 00:08:21.520
+awareness stages are a great way to help you keep track of what layout should you do when,
+
+00:08:21.520 --> 00:08:27.680
+I guess, if that makes sense. And this should be your answer to why this concept is built this way.
+
+00:08:27.680 --> 00:08:31.680
+It&#x27;s not random. It&#x27;s not something that you&#x27;re just going to wake up and be like, all right,
+
+00:08:31.680 --> 00:08:36.880
+let me do that today. This meets the buyer exactly where they already are. And then typically what
+
+00:08:36.880 --> 00:08:40.400
+happens when you&#x27;re showing up every day, you&#x27;re just shuffling through different awareness stages
+
+00:08:40.400 --> 00:08:46.480
+every day, you&#x27;re going back and forth from, from problem, where to most aware, etc. So when you
+
+00:08:46.480 --> 00:08:51.280
+understand this, stop just guessing layouts and then basically shooting in the dark with your
+
+00:08:51.280 --> 00:08:57.840
+layouts and your formats. And you start to have a bit more of a guideline, you stop guessing the
+
+00:08:57.840 --> 00:09:03.280
+layout, you start choosing them more accurately with every single layout that you do, you try and
+
+00:09:03.280 --> 00:09:08.960
+meet the buyer where they already are. All right. Next up is something that I don&#x27;t really see very
+
+00:09:08.960 --> 00:09:15.280
+often in e-commerce general and in design here. And those are the three phases of creative expansion
+
+00:09:15.280 --> 00:09:21.600
+that we internally define. And you&#x27;ve got imitate, you&#x27;ve got twist, and you&#x27;ve got invent. To break
+
+00:09:21.600 --> 00:09:27.520
+down every single one here, we&#x27;re going to start with imitate. What phases of creative expansion do
+
+00:09:27.520 --> 00:09:32.640
+is they allow you to put all these formats and types and layouts that you&#x27;re encountering on
+
+00:09:32.640 --> 00:09:40.320
+the daily interaction so that you can expand creatively more because remember, it&#x27;s not sufficient
+
+00:09:40.320 --> 00:09:44.160
+to just watch all these different formats, you need to record them, you need to understand why
+
+00:09:44.160 --> 00:09:49.440
+they work, you need to execute them so that you can then create a totally new one never before
+
+00:09:49.440 --> 00:09:56.000
+seeing layout. It does not come out of thin air. It comes from the entire process. We&#x27;ve dissected
+
+00:09:56.000 --> 00:10:01.200
+it into three different phases of how you can creatively expand your mind, your creativity,
+
+00:10:01.200 --> 00:10:07.520
+in order to try and build something new. The first phase being the imitation, you can imitate ads,
+
+00:10:07.520 --> 00:10:13.520
+you can execute a proven layout cleanly. And this is where your risk is the lowest because you already
+
+00:10:13.520 --> 00:10:18.320
+understand, you already know that it&#x27;s a proven layout, it works. All you need to do is convert it
+
+00:10:18.320 --> 00:10:24.080
+to your brand to your angle and try and stay consistent with the branding. And this is a great
+
+00:10:24.080 --> 00:10:29.200
+starting point because in the beginning, you&#x27;re someone who doesn&#x27;t really grasp all the different
+
+00:10:29.200 --> 00:10:33.520
+types and concepts that are out there. And most of the time is when you&#x27;re going to go into the
+
+00:10:33.520 --> 00:10:38.240
+file, especially in the beginning, very frequently, it&#x27;s just going to be a blank page for you. You&#x27;re
+
+00:10:38.240 --> 00:10:45.360
+not going to be entirely sure which layout should you go for. So initially, you remove that thinking
+
+00:10:45.360 --> 00:10:50.960
+by just simply imitating a couple of formats. And then trust me, when you start imitating more and
+
+00:10:50.960 --> 00:10:58.320
+more frequently, you will slowly start to get new ideas and then take action on them, execute them
+
+00:10:58.320 --> 00:11:04.960
+and see how they do. The second phase that you naturally evolve after lots of imitation will be
+
+00:11:04.960 --> 00:11:11.280
+the twisting phase. And here, you can think of it as what I just said a second ago, you start to get
+
+00:11:11.280 --> 00:11:16.240
+some ideas. You&#x27;re now someone who is executing imitations on the daily, you&#x27;re imitating different
+
+00:11:16.240 --> 00:11:21.840
+concepts. And then slowly, you start getting your own ideas based on those imitations. Maybe you
+
+00:11:22.560 --> 00:11:28.560
+do a similar layout in a completely different niche. Maybe you add a CTA button alongside it.
+
+00:11:29.120 --> 00:11:34.960
+You start to add your own unique swing to a proven layout, which just gives you more upside because
+
+00:11:34.960 --> 00:11:39.360
+then you&#x27;re slowly moving towards innovation. Now it&#x27;s a brand new creative. It&#x27;s not something
+
+00:11:39.360 --> 00:11:45.760
+that you just almost copy and paste it. And then the final phase, the third phase is the invent phase.
+
+00:11:45.760 --> 00:11:50.320
+This is where you build concepts from scratch. You&#x27;ve got the highest reward here because it is a
+
+00:11:50.320 --> 00:11:55.200
+layout that hasn&#x27;t been copied from somewhere and it&#x27;s not been twisted. It&#x27;s completely unique,
+
+00:11:55.200 --> 00:12:00.720
+completely new. It is highest risk because you&#x27;re not entirely sure if it&#x27;s even going to work or
+
+00:12:00.720 --> 00:12:07.280
+not because the layout is never seen before. But if you truly believe that it is worth a test,
+
+00:12:07.280 --> 00:12:12.720
+then you can reap the rewards once it actually hits. And this is just how we would break it down
+
+00:12:12.720 --> 00:12:18.720
+of the different phases on how you expand creatively over time through iterations, through showing up
+
+00:12:18.720 --> 00:12:24.720
+every single day and putting out ads. You imitate on proven layouts first, then you add your own
+
+00:12:24.720 --> 00:12:32.560
+twist. You start to get ideas and you slowly branch off from just pure imitation into this mix of
+
+00:12:32.560 --> 00:12:39.120
+copying and pasting and then customizing those copies to your own unique style, to your own unique
+
+00:12:39.120 --> 00:12:44.160
+ideas. And then finally, the most advanced stage is the invention stage. This is where you
+
+00:12:44.880 --> 00:12:50.000
+build a complete concept that&#x27;s never before seen from scratch. Again, highest risk, highest reward,
+
+00:12:50.000 --> 00:12:54.000
+and this is where the biggest breakthroughs come from because they break the pattern.
+
+00:12:55.200 --> 00:13:01.120
+They are layouts, visuals, creatives, colors that have never been put together. There&#x27;s something
+
+00:13:01.120 --> 00:13:06.560
+that you don&#x27;t expect from a creative at all. And when it hits, it just stops you in your tracks.
+
+00:13:06.560 --> 00:13:12.480
+A good example of this was the invention of the native ad because again, I like to take the native
+
+00:13:12.480 --> 00:13:17.520
+ad as an example very frequently because it&#x27;s completely different from everything that we saw
+
+00:13:17.520 --> 00:13:23.280
+so far, especially in modern advertising online. You&#x27;ve got all these bright vivid colors, lots of
+
+00:13:23.280 --> 00:13:30.080
+text, lots of visuals, just very, very, very dynamic. And then suddenly, you just got this
+
+00:13:30.080 --> 00:13:35.680
+native image appear out of nowhere. And then you&#x27;re like, what is this? Like, I did not expect this.
+
+00:13:35.680 --> 00:13:40.960
+I thought I was going to get punchy headlines with bright colors and callouts and something
+
+00:13:40.960 --> 00:13:46.560
+that is going to stop my overstimulated brain. However, I did not expect this. What is this? And
+
+00:13:46.560 --> 00:13:53.920
+there is a clear example of how the native ad broke the pattern. And remember that the guy that
+
+00:13:53.920 --> 00:13:59.680
+put it together first was not sitting on the couch looking at the wall and was just like,
+
+00:13:59.680 --> 00:14:05.360
+let me try an native ad. It came from a person who is in the trenches every day trying out new
+
+00:14:05.360 --> 00:14:11.200
+concepts. And from that, new ideas emerged. That is the core principle of creative expansion.
+
+00:14:11.200 --> 00:14:16.320
+And then there&#x27;s a mechanism that emerges from creative expansion that you can leverage,
+
+00:14:16.320 --> 00:14:22.160
+and it&#x27;s called innovation. You could have predicted it, but essentially, the ads job is to stop the
+
+00:14:22.160 --> 00:14:26.960
+scroll and then earn the click. And the best way that you&#x27;re going to achieve this effect is by
+
+00:14:26.960 --> 00:14:32.400
+showing the brain something that it did not expect, something that is going to break the pattern.
+
+00:14:32.400 --> 00:14:38.960
+In our specific case with social media, it is a creative that&#x27;s going to stand out from all the
+
+00:14:38.960 --> 00:14:44.000
+other slob that they&#x27;re consuming every single day. And it&#x27;s not an easy job, but it is possible.
+
+00:14:44.000 --> 00:14:49.840
+And when you treat it as a mechanism, you start to define certain aspects. And that&#x27;s definitely
+
+00:14:49.840 --> 00:14:54.960
+not an easy job. But when you start to study it a bit more, it begins to make sense. And I&#x27;m
+
+00:14:54.960 --> 00:15:00.240
+going to call back here to the Von Restorf effect and the effective disruption model by Hubener.
+
+00:15:00.240 --> 00:15:06.000
+This is research that like genuine scientists did on these topics. Now, I won&#x27;t go too deep into
+
+00:15:06.000 --> 00:15:11.360
+the research. You can feel free to seek out that information on your own and just do a deep dive.
+
+00:15:11.360 --> 00:15:16.240
+But it&#x27;s incredible to see all the findings that they did. One thing that I&#x27;m going to quote right
+
+00:15:16.240 --> 00:15:21.840
+now is the Von Restorf effect, which is also known as the isolation effect pretty much predicts that
+
+00:15:21.840 --> 00:15:26.480
+when multiple similar objects are present, the one that differs from the rest is most likely
+
+00:15:26.480 --> 00:15:33.360
+to be remembered. Hence the visual that we have right here. It just proves our point on the best
+
+00:15:33.360 --> 00:15:41.040
+mechanism, the golden method to stand out and to create a winning ad isn&#x27;t some diabolical framework
+
+00:15:41.040 --> 00:15:46.320
+or some some generational wealth generating method that you see online. All these people
+
+00:15:46.320 --> 00:15:51.760
+pose their systems and break the how to find it winning ad. It is truly as simple as that. You
+
+00:15:51.760 --> 00:15:57.520
+need to break the pattern. You need to stand out the most and you should leverage it as a mechanism.
+
+00:15:58.800 --> 00:16:04.800
+But the only way to get there is you need to go through this phase. You need to imitate in order
+
+00:16:04.800 --> 00:16:11.360
+to be able to twist and then twist in order to be able to invent. That is the cycle. And only then
+
+00:16:11.360 --> 00:16:17.920
+do you get to true innovation. Only then you are able to create something that differs from the
+
+00:16:17.920 --> 00:16:23.920
+rest, which is most likely to be remembered as the Von Restorf effect claims. And so moving on,
+
+00:16:23.920 --> 00:16:29.440
+this is now a direct call out to you because ideas come from action and not from a blank canvas.
+
+00:16:29.440 --> 00:16:34.080
+You need to show up every day and you just need to keep trying. I feel like I already talked about
+
+00:16:34.080 --> 00:16:39.360
+this a lot, but again, I&#x27;m just going to make my point of emphasis here. You cannot complete
+
+00:16:39.360 --> 00:16:46.720
+these stages. You cannot go from zero into invention overnight without actually putting in the work.
+
+00:16:46.720 --> 00:16:52.800
+And you cannot get to true innovation from just a blank canvas. You need to try new things. You
+
+00:16:52.800 --> 00:16:58.000
+need to imitate and then listen to your ideas, execute them, take action on everything that you&#x27;re
+
+00:16:58.000 --> 00:17:03.120
+doing. Take action every day, show up every day, get down to the trenches, try new things,
+
+00:17:03.120 --> 00:17:08.480
+find new ideas and then execute them. Make the learnings they try again. It really is. I&#x27;m just
+
+00:17:08.480 --> 00:17:13.040
+constantly repeating it throughout this entire module. It really is that simple. You show up
+
+00:17:13.040 --> 00:17:19.600
+every day. You take everything as input, feedback, learnings, failures, success, whatever it is.
+
+00:17:19.600 --> 00:17:24.000
+And you show up the next day, try again, build, expand, build on your progress,
+
+00:17:24.560 --> 00:17:32.320
+expand creatively and you will reach innovation. No questions asked. And what&#x27;s even cooler is that
+
+00:17:32.320 --> 00:17:38.320
+from this, you get a compounding engine. No single concept will guarantee you that it will become
+
+00:17:38.320 --> 00:17:40.674
+a winner. So you have to play the volume game.
+
+00:17:40.674 --> 00:17:43.680
+You have to put in the reps every day because breakthroughs
+
+00:17:43.680 --> 00:17:49.360
+will come from reps and reading the data, not just one perfect idea. I think you already get a sense
+
+00:17:50.160 --> 00:17:55.360
+about this. This is not a one and done thing. You&#x27;re not supposed to put out a single concept and
+
+00:17:55.360 --> 00:18:00.640
+then pray it works. But you have to put in volume, you have to put in reps and then read the data as
+
+00:18:00.640 --> 00:18:08.000
+input for your next ones, as I said in the past. And it compounds. You may not see it on the daily.
+
+00:18:08.000 --> 00:18:14.240
+You may not notice it right now, but in a couple of months, believe me, if you implement everything
+
+00:18:14.240 --> 00:18:19.680
+that we&#x27;re saying here, you will score winners, you will have success. No doubt about it. We can
+
+00:18:19.680 --> 00:18:24.800
+guarantee you because every single member on our team has done this, they put in the reps, they put
+
+00:18:24.800 --> 00:18:29.840
+in the volume and still to this day, we all put in the volume, we all put in the reps, we really
+
+00:18:29.840 --> 00:18:35.600
+will listen to the data and then we try again, we imitate, we then twist and then we innovate.
+
+00:18:35.600 --> 00:18:41.680
+And from there comes true innovation. From there, we expand creatively. So we are living proof that
+
+00:18:41.680 --> 00:18:48.000
+this is truly possible. And so your mindset here should be to always hunt the swing. You always
+
+00:18:48.000 --> 00:18:54.000
+want to be hunting the swing, even on a proving concept. Add your touch. Do not spam 15 random ads
+
+00:18:54.000 --> 00:19:00.400
+because someone else cashed a bounty. Do not spam imitations of ads that you saw on TikTok that
+
+00:19:00.400 --> 00:19:06.160
+worked fine. I don&#x27;t have an issue with you extracting the ad that you saw work for other people,
+
+00:19:06.160 --> 00:19:10.240
+doing the learning on it and then adding your own twist, trying to twist it,
+
+00:19:10.240 --> 00:19:15.840
+imitating it for practice, then trying to twist it and then eventually innovating something new.
+
+00:19:15.840 --> 00:19:22.160
+But don&#x27;t just don&#x27;t don&#x27;t be lazy. Don&#x27;t copy someone&#x27;s entire work. Chances are it&#x27;s not going
+
+00:19:22.160 --> 00:19:26.000
+to work for you. You have to keep trying new things because that is the only way that you&#x27;re
+
+00:19:26.000 --> 00:19:32.400
+going to actually come across a winner, discover true breakthroughs and have success as a designer.
+
+00:19:32.400 --> 00:19:39.360
+And don&#x27;t get me wrong. I don&#x27;t have an issue with you going in and trying to imitate the complete
+
+00:19:39.360 --> 00:19:44.080
+layout of an ad that you saw online work. As long as there&#x27;s real substance behind it, as long as
+
+00:19:44.080 --> 00:19:49.520
+you&#x27;re actively making the learning on why it works, putting together a hypothesis on why do you
+
+00:19:49.520 --> 00:19:54.960
+think it worked and how should it work for a brand that you&#x27;re working with or whatever the
+
+00:19:54.960 --> 00:20:01.040
+case may be? You just need to always think about how can you stand out? How can you create something?
+
+00:20:01.040 --> 00:20:05.920
+How can you add your own touch, your own thing? A lot of successful people will even tell you that
+
+00:20:05.920 --> 00:20:12.640
+that is the formula to true success is you find proven frameworks, proven things that already work
+
+00:20:12.640 --> 00:20:17.920
+and then you add your own touch to it, your own unique feel. And you create something unique,
+
+00:20:17.920 --> 00:20:23.200
+something innovative. So yeah, that is the mindset that you should have now. This would have been a
+
+00:20:23.200 --> 00:20:28.240
+lot of information if we actually didn&#x27;t provide you with something tangible, something that you
+
+00:20:28.240 --> 00:20:33.760
+could leverage. And what we prepare here for you as the official deliverable for this video is
+
+00:20:33.760 --> 00:20:39.680
+the template library, which lives inside your static ad canvas, the file where you execute your
+
+00:20:39.680 --> 00:20:44.720
+action items. So I&#x27;m just going to switch to Figma and show you exactly where you can find it.
+
+00:20:44.720 --> 00:20:49.520
+Right. So we&#x27;re going to Figma right here. And I really briefly covered this in one of the previous
+
+00:20:49.520 --> 00:20:54.720
+videos when I was walking you through this entire file. And by now you should all have this file on
+
+00:20:54.720 --> 00:21:00.640
+your computer. If not, all you need to do is come in here in the community tab and then just search for
+
+00:21:01.280 --> 00:21:07.200
+my static ads canvas and simply open it in Figma. I won&#x27;t do that because I already have it right
+
+00:21:07.200 --> 00:21:12.560
+here. But no stress about it. If you don&#x27;t have it, I&#x27;ll also have a link within this video as well
+
+00:21:12.560 --> 00:21:17.200
+so that you can directly access it. We&#x27;ll navigate here to the template library because I already
+
+00:21:17.200 --> 00:21:24.400
+walked you through the entirety of this file right here. And what the template library is is pretty
+
+00:21:24.400 --> 00:21:31.760
+much a resource of static ads templates, as much templates as we could possibly collect and then
+
+00:21:31.760 --> 00:21:37.840
+organize them within different niches. This might slightly be formatted different for you because
+
+00:21:37.840 --> 00:21:43.440
+we&#x27;re constantly making sure that this is updated and that this is actually up to date with the
+
+00:21:43.440 --> 00:21:52.320
+latest layouts and ads that people use. But this is a very huge resource for you as a designer. I
+
+00:21:52.320 --> 00:21:56.800
+briefly covered it in the previous video. But this is where this section is now going to come into
+
+00:21:56.800 --> 00:22:02.800
+use because you&#x27;re someone who is equipped with the skills with the technical skills to put together
+
+00:22:02.800 --> 00:22:08.880
+and add, you know how to execute and add in design now, you know how they work. And this is just another
+
+00:22:08.880 --> 00:22:14.080
+layer that&#x27;s gonna truly transform your output because you&#x27;re not only are you gonna able to move
+
+00:22:14.080 --> 00:22:19.120
+much more efficiently, you will able to achieve the exact thing that I was talking to you about so
+
+00:22:19.120 --> 00:22:24.640
+far. And that is you&#x27;re gonna start training the eye on some of these creatives experiment
+
+00:22:24.640 --> 00:22:30.000
+with different layouts, you&#x27;ve got examples as well on every single piece of template. And these
+
+00:22:30.000 --> 00:22:35.360
+are like fully editable, you can go ahead, grab these and then paste them into another file, work
+
+00:22:35.360 --> 00:22:41.280
+on them, and just consume all the different layouts and types that exist out there. Because again,
+
+00:22:41.280 --> 00:22:45.760
+the best way to actually learn to actually make it stick is by doing browsing around and looking
+
+00:22:45.760 --> 00:22:51.200
+on throughout these ad platforms and social media will have a good effect on you. You&#x27;ll start to
+
+00:22:51.200 --> 00:22:56.880
+get a glimpse on how these ads are structured and how they work. But nothing can compare when you
+
+00:22:56.880 --> 00:23:02.640
+actually take certain layouts and then fully dissect them, put together your own ads. Nothing
+
+00:23:02.640 --> 00:23:08.880
+will make it stick more. Trust me guys, this is coming from someone who is designing around two to
+
+00:23:08.880 --> 00:23:14.400
+three batches per day. So every single day I&#x27;m looking at different layouts, executing them,
+
+00:23:14.400 --> 00:23:19.520
+mixing and matching and trying new stuff. And there truly isn&#x27;t a better way to
+
+00:23:20.640 --> 00:23:25.600
+understand how these ads are put together structurally. You&#x27;re essentially someone who
+
+00:23:25.600 --> 00:23:32.480
+understands how these ads are put together on a deeply structural level. I&#x27;m talking layer by
+
+00:23:32.480 --> 00:23:36.400
+layer right here. And so really, really cool resource that I would definitely urge you to check
+
+00:23:36.400 --> 00:23:42.560
+out and use over time you&#x27;ll see yourself start leverage it less and less. And then I don&#x27;t want
+
+00:23:42.560 --> 00:23:47.280
+to discourage you. But that&#x27;s just something that comes naturally. If you&#x27;re someone who&#x27;s showing
+
+00:23:47.280 --> 00:23:52.560
+up every day and extracting every single layer here, dissecting them all and trying to put together
+
+00:23:52.560 --> 00:23:57.760
+new stuff, you&#x27;re eventually start putting together new stuff from scratch. However, your
+
+00:23:57.760 --> 00:24:03.280
+creativity is feeling dry when you&#x27;re just not sure what type of layout to execute a great
+
+00:24:03.280 --> 00:24:09.360
+direction to look into is this template library right here, which is why we decided to include it
+
+00:24:09.360 --> 00:24:14.880
+into this file as well. Because when you&#x27;re trying new things, you just have it all in one place. And
+
+00:24:14.880 --> 00:24:19.600
+that is one of the biggest goals that we have here for you is to make sure to provide you with
+
+00:24:20.160 --> 00:24:25.520
+all the resources that you need in order to become a great designer through this one file. So yeah,
+
+00:24:25.520 --> 00:24:30.960
+that&#x27;s pretty much everything that I wanted to cover here in Figma and show you how this library
+
+00:24:30.960 --> 00:24:35.600
+works and why you should definitely use it. It&#x27;s all categorized different niches that we could
+
+00:24:35.600 --> 00:24:41.440
+put together. And yeah, just really, really have for rest resource for you to expand creatively,
+
+00:24:42.160 --> 00:24:47.680
+grasp all the different layouts and structures that exist out there, all the different types of ads.
+
+00:24:47.680 --> 00:24:54.160
+And then most importantly, dissect them and execute different variations, new unique concepts in
+
+00:24:54.160 --> 00:25:00.000
+order to build a deep structural understanding. So yeah, back to the presentation now. Yeah, guys,
+
+00:25:00.000 --> 00:25:07.120
+that&#x27;s pretty much everything that I have prepared here for you for this video. I truly hope that I
+
+00:25:07.120 --> 00:25:13.040
+got the point across on how crucial it is that you start training your eye on all the different
+
+00:25:13.040 --> 00:25:19.280
+layouts and formats that exist out there and how much it is important that you start to think
+
+00:25:19.280 --> 00:25:26.720
+about your development in this creative expansion way, setting a goal for yourself to reach innovation
+
+00:25:26.720 --> 00:25:31.600
+as the only true way to stand out. So yeah, that&#x27;s it. If you have any questions, as always,
+
+00:25:31.600 --> 00:25:36.400
+leave them in the community reach out and we&#x27;ll be happy to help. If you want to seek out
+
+00:25:36.400 --> 00:25:40.720
+some of the research material that we covered in this video, you can feel free to do that as well.
+
+00:25:40.720 --> 00:25:45.200
+I could potentially even leave some links if you need them. That&#x27;s it. See you in the next one.

@@ -1,0 +1,664 @@
+How To Source B-Roll For Videos ecomtalent
+
+15.How To Source B-Roll For Videos ecomtalent - 👣 Evolve · Evolve.docx
+
+00:00 --> 00:06
+
+Okay. In this video, I'll talk about the video editing tech stack that we use at the agency
+00:06 --> 00:14
+
+to pump out tons of video ads every week, every month for our clients. This is what I used. This
+00:14 --> 00:21
+
+is what the team at the agency uses every day. So as you can see, the list isn't that big. And
+00:21 --> 00:28
+
+first I want to debunk a common myth that's out there that you need a lot of tools. You need like
+00:28 --> 00:35
+
+the best plugins you need, you need like the best secret websites, whatever, to like make good
+00:35 --> 00:43
+
+videos. And that just isn't the case. You just have to put in the reps, you have to do a lot of ads,
+00:43 --> 00:48
+
+and you'll gradually get better over time, you'll have a better feeling of what content to use, where
+00:48 --> 00:54
+
+to get that content, because you'll start seeing patterns that repeat over and over. And you'll just
+00:54 --> 01:02
+
+get better at, you know, kind of recognizing what to use and where. And as you can see, this list,
+01:02 --> 01:09
+
+like I said, isn't that big. You don't need a lot of tools to make good video ads. You just need like
+01:09 --> 01:16
+
+this, these few essentials that I'll cover right now and you're basically good. So first thing on the list
+01:16 --> 01:24
+
+is the editing software. Now, I personally use Final Cut Pro. I don't know why I use it. It was the first
+01:24 --> 01:30
+
+one I found when I got into video editing, because I had a Mac and I was like, what's the best editing
+01:30 --> 01:36
+
+software to use on a Mac? And like the first one that came was Final Cut Pro. It looked simple, it looked
+01:36 --> 01:42
+
+like easy to use. I'm like, fuck it. I'll just use Final Cut Pro. And then I, I just used that for like,
+01:43 --> 01:49
+
+until now, basically, I still use Final Cut Pro to this day. It has everything you need. It doesn't have
+01:50 --> 01:57
+
+crazy specifications, doesn't have crazy abilities like After Effects, for example. But if I made it with
+01:57 --> 02:03
+
+something as simple as Final Cut Pro, I'm definitely sure you can do that as well. Or like even use CapCut.
+02:03 --> 02:11
+
+CapCut is like similar to Final Cut Pro. But in terms of like flexibility and in terms of abilities of
+02:11 --> 02:18
+
+other software, I would definitely recommend Premiere Pro or After Effects. But yeah, if you're just a
+02:18 --> 02:27
+
+beginner, Final Cut Pro or CapCut are perfectly fine. But if you plan to, you know, do this for long term,
+02:27 --> 02:33
+
+and if you want to invest more time upfront, and learn some a bit more complicated, they're not
+02:33 --> 02:38
+
+complicated, but they have more abilities and more features, and therefore they require a bit more
+02:38 --> 02:44
+
+time to learn and master them. I'm talking specifically about, about Premiere Pro and After Effects.
+02:45 --> 02:50
+
+So if you want to do that, and, you know, learn a bit more technicalities of video editing,
+02:50 --> 02:56
+
+you definitely can do that. And there are certain benefits that you have when you, you know,
+02:56 --> 03:04
+
+you know, when you know how to use and master these editing softwares that, you know, have greater abilities. And I know,
+03:04 --> 03:14
+
+Premiere Pro is like, getting updated constantly, they add AI features in there, stuff like that. So these two, Premiere Pro and
+03:14 --> 03:22
+
+After Effects are definitely the ones I would recommend you to learn if you're just starting out. But you can do this stuff in any editing software out there, basically.
+03:22 --> 03:50
+
+So we have the editing software, the next one is plugins. And basically, what plugins are, are just tools for specific, made for specific editing softwares. So for example, effects, transitions, I don't know what else, animations, like pre-built plugins, for example, zoom in, zoom out, so we don't have to do it manually with keyframes, stuff like that.
+03:50 --> 03:57
+
+stuff like that. Basically stuff that makes your life easier when you're editing and it makes you
+03:57 --> 04:05
+
+faster essentially. And there's a lot of ways how to get plugins. I won't cover this now,
+04:06 --> 04:10
+
+but obviously inside of the community we'll definitely have a place where we share plugins
+04:10 --> 04:18
+
+for all the different softwares that'll basically make you faster when you're editing video ads.
+04:19 --> 04:23
+
+I'm not an expert on plugins for Premiere Pro and After Effects because I've never used that,
+04:24 --> 04:30
+
+but I do have some pretty good resources for Final Cut Pro that I can share with you guys if you
+04:30 --> 04:38
+
+decide to use Final Cut Pro to edit your ads basically. So basically plugins, softwares or
+04:38 --> 04:45
+
+add-ons for your editing software that make your editing easier and faster. And you can find
+04:45 --> 04:51
+
+plugins on the internet. Like there's a bunch of free resources out there and I'll show you another
+04:51 --> 04:57
+
+way how you can find plugins for any editing software in a bit. So that's the editing software. Just like
+04:57 --> 05:04
+
+you need a software and then you need some plugins that will make you faster while editing. That's kind
+05:04 --> 05:12
+
+of the technicalities of video editing tech stack that I use. And then you have the footage. And this is where we
+05:12 --> 05:21
+
+basically get clips to kind of enhance our videos. So obviously if you're doing an ad, you probably have
+05:21 --> 05:39
+
+some footage of the product of the creators to work with. So you have some footage from the brand. But then you, like a lot of the times you still need some footage to basically enhance your videos. Like to add some B-roll in there, you know, to support some things the script is talking about and stuff like that. And these are all the websites that we use to get footage for our ads basically. So first one is TikTok.
+05:39 --> 06:09
+
+Basically, I don't know. Let's say you're doing an ad for a coffee brand and you need some coffee B-roll. And then what you would do, let me just pause real quick. So then what you would do is you go on TikTok, you type in coffee. And then what you would do is you go on TikTok, you type in coffee. And then what you would do is you go on TikTok. You type in coffee. And then what you would do is you go on TikTok. You type in coffee. And then what you would do is you go on TikTok. You type in coffee.
+06:09 --> 06:30
+
+And you get a lot of videos that are viral. So you see this one has 1.8 million views. Like stuff like this, right? You can basically find B-roll that's authentic, that's, you know, made by creators and that's already out there on social media. And we just like to use, you know, B-roll from social media in our ads.
+06:30 --> 06:57
+
+We didn't get in much trouble, you know, ripping content off of social media yet. Like, just be careful when you're grabbing footage from content creators, for example. They can, you know, ask or like, they can even sue you probably. But in most cases, what happens is they just like see the ad. They see themselves in an ad. They're like, what the fuck? I never made anything for this brand.
+06:57 --> 07:07
+
+And they just ask the brand to, you know, take the ad down, basically. So that's the worst thing that can happen. But like stuff like this, where it's just like B-roll and you don't show creators' faces.
+07:08 --> 07:15
+
+We definitely do that. And you can definitely do that when you're editing ads, basically.
+07:16 --> 07:36
+
+And one way how you can download actually footage from TikTok is using this website. So this is the best website I found online. And this downloads, this downloads videos in the highest quality without the watermark. So let's say I want to download this video. I open it. I hit here, copy link.
+07:37 --> 07:52
+
+And then I go to this website. And then I go to this website. Paste download and download without watermark HD. And then it should start download anytime soon. Yeah. As you can see, it's downloading.
+07:54 --> 07:57
+
+And then you have this video. I only drink coffee on TikTok.
+07:57 --> 08:06
+
+I have it downloaded. The quality is good. And it's good to go. But yeah, basically, that's how we use TikTok to find footage.
+08:07 --> 08:36
+
+And when you're looking for footage on TikTok, we usually look for clips that don't have any captions on them. Because then you can, so stuff like this, right? You can see there's no captions on it. There's nothing. And you can easily use that as a B-roll for your ads. Right? So yeah, you can use it in a lot of ways. So for example, if you're, if you have a script and the script is mentioning.
+08:36 --> 09:04
+
+So for example, we're working, working with a humidifier band, the example ad I showed you in a sound effects part and music. So like just type in humidifier. And you'll get a bunch of different clips, a bunch of different B-roll from like, you know, humidifiers. And then you can use that if you're maybe, you know, if you're talking about bad humidifiers, if you're talking about plastic humidifiers, you can see like there's a bunch of like plastic humidifiers here that we can, you know, use.
+09:05 --> 09:28
+
+So for example, I'm pretty sure we use this, this video in our ad, right? So you can do stuff like that. And basically, whenever you kind of are not sure how to, you know, visually, visually show something in your script, just go on TikTok, like type, whatever the script is talking about. And you should be able to get some footage to use.
+09:28 --> 09:33
+
+um and download it with the website that i that i showed you that's um this this website right here
+09:33 --> 09:37
+
+this will be in the in the description of this video so you can access these tools yourself
+09:38 --> 09:45
+
+next one is called um u r l e bird i don't know what that stands for but basically what it is
+09:46 --> 09:54
+
+you can search tick tock by um by hashtags so we can search coffee for example
+09:55 --> 10:02
+
+and as you can see you'll get a bunch of uh a bunch of different clips um and it'll show you
+10:02 --> 10:07
+
+when they're posted it'll show you how much views they have how much um likes to have and how much
+10:07 --> 10:16
+
+comments they have and i'm pretty sure you can unfortunately can't see the comments yeah so you
+10:16 --> 10:22
+
+can't see the comments uh which sucks but uh what you can do is download the video straight from here
+10:23 --> 10:32
+
+it's just download uh without watermark cool it's downloaded simple easy fast all right so this is
+10:32 --> 10:41
+
+the video um so that's how you can use this website to find um videos by hashtags and you then you can
+10:41 --> 10:48
+
+also search by users so if you know an account that like i don't know has videos that you can use um you
+10:48 --> 10:56
+
+can search by users as well so pretty useful site um we actually found this recently um and it's been uh
+10:56 --> 11:03
+
+useful and then i won't explain this uh all of this again but you can do the exact same thing on
+11:03 --> 11:09
+
+instagram so you go on instagram and you search for a hashtag you search for a keyword i don't know coffee
+11:09 --> 11:18
+
+humidifier whatever um and you find clips there and you download them using this website called egram.world
+11:18 --> 11:24
+
+and um you can download like videos here you can download photos here you can you can even download
+11:24 --> 11:31
+
+stories here and reels basically so whatever you find on instagram just copy the link paste it here and
+11:31 --> 11:37
+
+it'll automatically detect if it's a video if it's a photo and you'll be able to download it here and this
+11:37 --> 11:45
+
+is the um the most um efficient tool i found for downloading instagram stuff uh the same thing with
+11:45 --> 11:52
+
+youtube um this is the website that that we use to download youtube videos um i think you can most of
+11:52 --> 11:58
+
+the times you can download them in 1080p so uh pretty useful tool as well so basically doing the same thing
+11:58 --> 12:05
+
+whenever you're working on i don't know we we worked on a on a shilajit brand um if you don't know what
+12:05 --> 12:12
+
+shilajit is let me type it out because it's shilajit i know it's a bit weird word so shilajit um it's a black
+12:12 --> 12:21
+
+substance um it basically um helps you i don't know improve your health overall basically and we
+12:21 --> 12:26
+
+actually found some like documentaries on youtube about shilajit and how how people harvest it and
+12:26 --> 12:32
+
+stuff like that and we just use that in our ads and we never got into any trouble uh for it basically
+12:32 --> 12:40
+
+so um you can also um scrape videos from youtube um for your specific niche whatever you're working on
+12:40 --> 12:47
+
+search for footage there and download them using this website and these are basically all the tools that
+12:47 --> 12:52
+
+that you can use to scrape the internet and i would say whenever you're working on an ad and you're
+12:52 --> 12:58
+
+you're kind of stuck you don't know what to do you know you don't know what clips to use um basically
+12:58 --> 13:04
+
+you need to kind of this is basically a separate skill like scraping the internet like going on tick
+13:04 --> 13:11
+
+tock instagram youtube um whatever and searching for clips uh so you need to kind of develop a skill
+13:12 --> 13:18
+
+of doing that and you do that by basically just editing more videos like you know um editing more
+13:18 --> 13:23
+
+scripts and then you have this problem and then you try to solve it and that's how you gain experience
+13:23 --> 13:29
+
+and then next time you're editing oh i found this pretty good footage um the last time let me let me try
+13:29 --> 13:33
+
+to do that again and then basically that's how you get experience and that's how you get better at
+13:33 --> 13:41
+
+at finding clips on on social media but um yeah definitely definitely um this has helped us like
+13:41 --> 13:49
+
+these methods tick tock instagram youtube has helped us a lot um you know to kind of make our ads better
+13:49 --> 13:58
+
+by using footage from from social media then the next one is envato elements and what this is is basically a
+13:58 --> 14:06
+
+stock footage library a huge stock footage library um and not just stock footage so they also have video
+14:06 --> 14:13
+
+templates which is very interesting so if you hit on uh and this is paid by the way envato is paid
+14:13 --> 14:20
+
+um so if you hit on video templates you can actually sort by applications so we see after effects premiere
+14:20 --> 14:28
+
+pro apple motion final cut pro davinci resolve um they don't have cap cut um and basically let's say
+14:28 --> 14:35
+
+we filter by final cut pro and you can see a lot of a lot of like resources here like effects lots
+14:36 --> 14:45
+
+um animations transitions camera zoom ins um like a lot of useful plugins basically that you can use and
+14:45 --> 14:51
+
+that that can make your like editing faster and easier and more efficient and um just like a lot of cool
+14:51 --> 15:00
+
+stuff that has helped me a lot um in editing so you can also kind of filter by um you know what it is so i
+15:00 --> 15:05
+
+don't know let's say you need titles right uh so you need some kind of cool captions animated captions
+15:05 --> 15:11
+
+like you don't have to like you know if you need stuff like this like you just download a plugin drag
+15:11 --> 15:17
+
+and drop super easy you just change the text the number whatever um and you're good to go uh basically
+15:17 --> 15:26
+
+so a lot of useful stuff here um for like um you know plugins and installing plugins for um basically any
+15:26 --> 15:33
+
+any editing software that you use and i know i have downloaded a bunch of stuff from here and it has
+15:33 --> 15:40
+
+basically helped me um a lot and it made my editing faster yeah you also have stuff like this so you
+15:40 --> 15:47
+
+have like logo reveals and then you just change the image and it like does the animation for your logo
+15:47 --> 15:54
+
+which is kind of sick um but yeah a bunch of a bunch of useful um video templates for editing software
+15:54 --> 16:02
+
+then you have stock video and stock video basically it is stock video stock footage so i don't know
+16:03 --> 16:06
+
+again let's let's search for some videos of coffee
+16:08 --> 16:15
+
+and boom you know i get a lot of different bureau for coffee you can download it usually they're in very
+16:15 --> 16:23
+
+very very uh very very high quality um like usually 4k um i think they even added yeah vertical this is they
+16:23 --> 16:30
+
+added this recently so you can um also filter by horizontal and vertical which is which is quite cool
+16:31 --> 16:41
+
+um so yeah that's stock footage then you also have music um which is quite nice um you can filter by um
+16:43 --> 16:49
+
+themes whatever genre you have sound effects you have graphic templates even which is quite cool you have
+16:49 --> 16:57
+
+graphics 3d presentations photos fonts um add-ons for like photoshop and stuff and then they even have
+16:57 --> 17:04
+
+like even more stuff but yeah basically envato just a huge huge huge library of creative tools that
+17:04 --> 17:13
+
+enhance your editing process and make your life um just a bit easier so um like if i if i had to
+17:13 --> 17:20
+
+recommend to like invest in one resource that'll um help you you know make better ads um i would
+17:20 --> 17:27
+
+recommend envato because it helped me um a lot and i uh basically found a lot of useful stuff
+17:28 --> 17:33
+
+when i was starting on in the early stages so um envato elements for like finding stock footage
+17:34 --> 17:40
+
+then you have pixels uh which is basically envato but free version so for photos and videos so we search for coffee again
+17:42 --> 17:47
+
+and this is free like this is where you get free stock footage and then i think you can also filter by
+17:48 --> 17:57
+
+um yeah you also have vertical um right so this is where you can get um stock footage for free
+17:58 --> 18:03
+
+basically similar thing as envato but they don't have like plugins they don't have templates they don't
+18:03 --> 18:08
+
+have anything like that they just have stock footage and it's free so pretty useful uh website
+18:09 --> 18:16
+
+and then we have our list and our list is actually uh what's this we're gonna process your last payment
+18:16 --> 18:26
+
+no that that's uh that's a bit embarrassing um so on our list you can actually uh so they also added
+18:26 --> 18:35
+
+footage recently and we've noticed that uh we found a lot of cool footage on our list actually and our list is
+18:36 --> 18:42
+
+primarily for music and sound effects but they also have like pretty good stock footage and we just
+18:42 --> 18:49
+
+realized this uh recently and it's been it's been very good i don't know if they have oh they have a
+18:49 --> 19:00
+
+vertical as well which is quite cool um but yeah another another cool uh way to find to find stock footage
+19:00 --> 19:06
+
+basically um and they have they actually have um pretty pretty high quality videos not gonna lie they
+19:06 --> 19:12
+
+have they have pretty good footage so i will definitely recommend our list for stock footage as well
+19:13 --> 19:21
+
+um so that's it those are kind of all the ways how we how we find footage to use in in your videos when
+19:21 --> 19:27
+
+editing ads so obviously primarily you should use um as much footage from your brand
+19:28 --> 19:33
+
+um that you're working on that you're making the ad for as possible but sometimes when you're you know
+19:33 --> 19:37
+
+when you're not talking about your product when you're talking about some other solutions when
+19:37 --> 19:44
+
+you're talking about something else you kind of need to find creative ways how to show that um in your
+19:44 --> 19:52
+
+ad and this is how we do it so first scraping social media and then we use these resources for finding um
+19:54 --> 20:02
+
+stock footage to support um to support um our ads basically um then we get to music and sound effects
+20:03 --> 20:10
+
+and for this um i can i kind of covered this and music and sound effects video but we get music and
+20:10 --> 20:17
+
+sound effects from tick tock instagram youtube so let me let me show you an example so i don't know
+20:17 --> 20:24
+
+let's say you're doing an ad for a jewelry brand right you type in jewelry you just open videos and you
+20:26 --> 20:32
+
+kind of listen what what kind of sounds what kind of music is you know trending in that niche so here you
+20:32 --> 20:44
+
+usually have um song and then you can um i'm not sure if you can download like music directly from tick tock
+20:44 --> 20:52
+
+um but what what i usually do is i just try to find out what song this is um i don't know why this is
+20:54 --> 21:03
+
+um so like obviously this is access by dkj danny johnson and then i go on youtube and i search for
+21:03 --> 21:10
+
+um i'll just do it right now cool so what i do is um it's not access i don't know i think i spell it
+21:10 --> 21:21
+
+access it's aces so i just search aces by dkj tick tock version and just like go here um copy the
+21:21 --> 21:30
+
+copy the link go to youtube mate the uh the tool i showed you earlier go to audio and download audio
+21:30 --> 21:36
+
+and you're good basically that that's how i do it um that's the most efficient way i found to um
+21:36 --> 21:42
+
+download music and if you like if you don't know if if like this is uh sometimes it can say like
+21:42 --> 21:51
+
+original sound and you don't know like what the what the music is um i just use uh shazam on my phone
+21:52 --> 22:02
+
+so basically um shazam is an app that you play the sound you hit shazam um and you then the app tells
+22:02 --> 22:08
+
+you what song that is and then you basically do the same thing and for example for using popular music
+22:09 --> 22:14
+
+um i don't know if you're trying to use something that's you know from a popular creator like i don't
+22:14 --> 22:25
+
+know the weekend i usually don't uh like to download um i usually don't like to download like original
+22:25 --> 22:32
+
+versions of the songs because they they can get um flagged easier i usually try to look for like you
+22:32 --> 22:40
+
+know tick tock version slowed version um uh reverb whatever um a bit edited versions um so like they're
+22:40 --> 22:49
+
+not um as easily flagged by facebook's um algorithm so that's that's the kind of hack i've been using
+22:49 --> 22:55
+
+and it's been it's been working well so far so yeah that's how you use um tick tock instagram and youtube
+22:55 --> 23:03
+
+to basically find music and um sound effects for your ads like specifically music and then for um stock
+23:03 --> 23:11
+
+music and for stock sound effects we actually use our list and if you go to music you'll get like a
+23:11 --> 23:18
+
+bunch of different uh different like genres even instruments mood with your video theme um and then
+23:18 --> 23:27
+
+you just like you know just preview the music and you find you find um you find a song that's you know
+23:27 --> 23:39
+
+that fits your that fits your um ad um and you just basically download it and um use it very simple um i
+23:39 --> 23:46
+
+might i might actually share with you guys below this video a some kind of a pack of like top top music
+23:46 --> 23:54
+
+top like stock music that we use for ads um so we have that as well um but yeah that's pretty much
+23:54 --> 24:02
+
+it's super simple and then for for sound effects there's also a sound effects um section and again
+24:02 --> 24:06
+
+you just need to search what you need like if you need a whoosh you search for whoosh right
+24:07 --> 24:13
+
+and like it's it's super simple super easy um and that's basically where we get all of our
+24:13 --> 24:22
+
+music and sound effects and then for inspiration um i i talked a bit about inspiration in one of the
+24:22 --> 24:30
+
+videos and fundamentals module i think but to get inspiration for ads um i use tick tock and
+24:30 --> 24:37
+
+instagram so if you're scrolling social media and i bet you are um i would encourage you to basically
+24:37 --> 24:45
+
+whenever you see a good video whenever you see a good um i don't know a good hook a good um video ad
+24:45 --> 24:51
+
+just save it like just copy the link or save it in your instagram saved folders so you can get back to
+24:51 --> 24:58
+
+it um later on um and i can actually show you what we do as a team so as a team we actually have ad
+24:58 --> 25:04
+
+inspo channel and we'll definitely have something like this as well in the inside of the community so
+25:04 --> 25:12
+
+whenever anyone finds a good ad um on instagram on atria wherever you find it just like send it here and
+25:12 --> 25:20
+
+kind of explain what you like about this uh about this ad so for example um i found this good ad it
+25:20 --> 25:25
+
+was it was pretty pretty interesting so i just sent it here into inspo channel and we kind of use this
+25:25 --> 25:33
+
+daily to just like you know bounce around ideas and like um send good ads in this channel so you know
+25:33 --> 25:39
+
+team members can have more inspiration when they're making ads uh we'll definitely have a channel like
+25:39 --> 25:50
+
+that inside of the community so that's that's um ecom talent inspo channel should add that in there
+25:50 --> 25:56
+
+um but yeah just like when scrolling through tiktok or instagram like i said just save it for yourself
+25:56 --> 26:00
+
+um so you can reference it back when you're you know maybe you have a creative block you don't know what to
+26:00 --> 26:08
+
+do then you go back um inside of that folder that you have and you basically have some good ideas that you
+26:08 --> 26:14
+
+can use there to um reference and to kind of replicate or me or um take inspiration from basically
+26:15 --> 26:22
+
+um another platform we use is atria um i have to open this here
+26:25 --> 26:35
+
+um oops basically i already i think i already covered atria but essentially just scrolling here and
+26:35 --> 26:43
+
+looking for inspiration um and you also can save ads in your board so if you like this ad you can you
+26:43 --> 26:50
+
+can save it and then um you know just make make a board for yourself i don't know good hooks
+26:50 --> 26:57
+
+or whatever good edits and like you know just reference it back as inspiration when you're when
+26:57 --> 27:04
+
+you're editing ads but yeah um atria basically has a like a lot of a lot of um useful like filters here
+27:04 --> 27:11
+
+as well so you can even search by specific niche or industry so if you're working on i don't know beauty
+27:11 --> 27:17
+
+and personal care um product you sir you filter by beauty and personal care and boom there you have like
+27:17 --> 27:24
+
+a lot of ads in beauty niche right that you can take inspiration from so that's definitely a good
+27:24 --> 27:31
+
+resource to find inspiration and then one other way is actually meta ads library and here you can search
+27:31 --> 27:43
+
+for any any brand that um that you can that you can think of for example i don't know um i can't think of
+27:43 --> 27:52
+
+like any any popular brand but for example ag1 um i don't know i can't find them maybe they're called
+27:52 --> 28:01
+
+athletic greens yeah so ag1 by athletic greens and so if you find a brand that you really like um here's
+28:01 --> 28:07
+
+where you can search for them and you can basically see all of the ads that they run inside of their
+28:07 --> 28:17
+
+they're at a library. And basically this is what Atria does. But Atria doesn't have all the ads
+28:17 --> 28:23
+
+that they run. So if you find a good brand, search for them on meta ad library. And you can see like
+28:23 --> 28:31
+
+all the ads that they recently ran. And then you also have some filters, active types. And then you
+28:31 --> 28:39
+
+can like choose when were they active and stuff like that. You can also filter by images and videos,
+28:39 --> 28:46
+
+which is quite cool. So yeah, definitely meta ad library is a good resource to also find inspiration
+28:46 --> 28:55
+
+for your ads. And this pretty much covers it. I know this video was a bit longer. I didn't intend
+28:55 --> 29:01
+
+it to be like almost 30 minutes. So I do apologize for that. But yeah, this is pretty much it.
+29:01 --> 29:08
+
+It's not that complicated. Like I said, you just need to start editing ads, start working on ads.
+29:08 --> 29:14
+
+And you know, just start putting in the reps because that's how you get better. And there's
+29:14 --> 29:22
+
+no secret tool. There's no secret resource that'll help you, you know, make more winning ads and make
+29:22 --> 29:30
+
+more better ads. You just need to put in the reps. And I do want to mention this list right here is
+29:30 --> 29:40
+
+the basics. So here you have everything you need to basically start making ads and start making winning ads.
+29:40 --> 30:10
+
+And you probably noticed there's no like AI tools here, no complicated, you know, AI softwares. And that's because I wanted to make this part like focusing only on the basics and only on like fundamentals of like tech stack that we use. And I'll cover AI tools that we use to make ads in a different module. So don't worry, I'll spill the sauce for AI in one of the next videos. But yeah, these are the fundamentals.
+30:10 --> 30:20
+
+These are the basics that we use. And this is everything you need to start making video ads today. So yeah, that's pretty much it. Thanks for watching. And I'll see you in the next one.

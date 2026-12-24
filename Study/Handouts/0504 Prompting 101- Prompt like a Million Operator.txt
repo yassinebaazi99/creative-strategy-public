@@ -1,0 +1,3 @@
+Prompting 101- Prompt like a Million Operator
+
+Everything comes down to prompting. Why magic words and templates don't work, why the right amount of context beats more context, a bad prompt next to a good one, and the feedback loop that actually makes you better.

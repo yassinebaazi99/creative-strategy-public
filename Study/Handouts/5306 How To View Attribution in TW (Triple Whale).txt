@@ -1,0 +1,10 @@
+How To View Attribution in TW (Triple Whale)
+
+For Triple Whale users - This is purely how to use TW when making channel specific media buying decisions not for overall brand.
+Set your attribution window to 14 days
+Total Impact (TI) = Look at which overall channel is incremental to business (Caveat to this for Google ads mentioned in video)
+Triple Attribution (TA) = Click through ROAS
+Triple Attribution + Views (TA+V) = Click through + View through ROAS
+First Click (FC) = Customer clicked on this ad/campaign first
+Last Click (LC) = Customer converted through this ad/campaign regardless where they initially saw you guys
+TA combines FC and LC attribution

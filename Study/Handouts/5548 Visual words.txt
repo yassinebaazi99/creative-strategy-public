@@ -1,0 +1,18 @@
+Visual words
+
+AI Prompt:
+Read the following copy. Can you highlight every word or sentence that contains
+a) Abstract verbs
+b) Abstract nouns
+c) Abstract adjectives
+d) Abstract adverbs
+e) Cliches
+^ Credit Harry Dry
+Your goal is to go from ABSTRACT to CONCRETE
+Sheet of paper → and just keep writing until you go from ABSTRACT to concrete
+For example, say you're writing about habits. Don't talk about
+"productive routines."
+That's abstract.
+Write about
+"waking up at 6 am to write" instead.
+It's concrete/visual.

@@ -1,0 +1,490 @@
+How To Do Iterations Variations Live Example
+
+10.How To Do Iterations Variations Live Example - Evolve Start Here.docx
+
+00:00 --> 00:29
+
+Yo, what's going on guys? So first things first here, I want to walk through and kind of give you guys a visual example of exactly how we're implementing our new strategy of congruent ads and how we've actually been processing learnings on things by being able to take bigger swings and then progress on those to ultimately find winning ads that can allow us to scale to over $10,000 per day.
+00:29 --> 00:58
+
+And spend at around 2.4 and honestly, we've been seeing better performance and I'm not gonna lie to you like this. What I'm about to walk you guys through is something that you need to understand has to be kept here, but more importantly is hopefully going to help you guys understand our thought process behind things and also help you go through and follow this process for your own ads so you can understand how to actually do this for your brand. Okay, so the first thing that I start off with is that we came up with a concept of,
+00:59 --> 01:03
+
+called superlative statics okay which basically just means like we're making claims again i've
+01:03 --> 01:09
+
+talked about this before but anyway the long story short is is that we had a few different ideas
+01:09 --> 01:14
+
+for this angle specifically because this product is pretty incredible has some pretty bold claims
+01:14 --> 01:22
+
+but again you guys if you're not product innovators you can be avatar innovators okay and so this is
+01:22 --> 01:28
+
+where for example if you wanted to do an avatar test you could apply this in the same way right
+01:28 --> 01:35
+
+so the point is is here's an example of the first batch of statics that we made which you'll notice
+01:35 --> 01:39
+
+here is that the images just like in the video if you've if you've already watched that the images
+01:39 --> 01:45
+
+and the actual visuals or the videos themselves with images and the text actually are aligned okay so we
+01:45 --> 01:51
+
+have the world's cleanest humidifier here we then have the first doctor design humidifier and you can
+01:51 --> 01:57
+
+see we did two variations of that and then we have the uh the world's easiest to clean humidifier we
+01:57 --> 02:02
+
+have the world's most hygienic humidifier and then here we have another visual that's the world's first
+02:02 --> 02:10
+
+stainless steel humidifier okay basically what we were going for here is two ads around the clean
+02:10 --> 02:15
+
+angle we had two ads here around the doctor angle and then one around the stainless steel and we're
+02:15 --> 02:21
+
+like let's just throw this in here right and now this is where you guys have to understand that it
+02:21 --> 02:27
+
+might take you multiple batches of ads to actually find a winning ad not just from what we did because
+02:27 --> 02:32
+
+we did three batches here which i'm gonna walk you through but two you you might honestly have only
+02:32 --> 02:39
+
+done just this doctor and maybe you did one more variation of this and that was it right or here you
+02:39 --> 02:45
+
+did one batch just focused on clean and that was it but because this is a little bit of a bigger angle and
+02:45 --> 02:53
+
+this is not me telling you to go and create you know six ads like we did here we just happen to have as
+02:53 --> 03:00
+
+a team six ideas okay and this is where like following the 322 method is important but also understand that
+03:00 --> 03:06
+
+if you have a fourth idea or in this case we had kind of three extra ideas this ended up basically being
+03:06 --> 03:12
+
+two different dcts where we grouped the clean ones together because that from our research was an angle
+03:12 --> 03:18
+
+that did well and then we grouped this doctor designed and this uh stainless steel angle together and the
+03:18 --> 03:23
+
+long short of it is is like we were taking a bit of a bigger swing on this superlative statics angle
+03:23 --> 03:29
+
+or concept that we had now what was interesting is that we saw if i go into the ad account that this
+03:29 --> 03:36
+
+ended up becoming one of our actual top spenders inside of the ad account okay but more importantly
+03:36 --> 03:42
+
+what was interesting about this is that it was the one that we didn't even think would get any spent
+03:42 --> 03:47
+
+okay and so you can see here this was the stainless steel one that actually got the most amount of
+03:47 --> 03:51
+
+spend and what was interesting is this was the one that we literally like didn't even think was
+03:51 --> 03:55
+
+going to work we're like now this is where most people would be like all right well whatever like
+03:55 --> 03:58
+
+stainless steel is dumb let me go and focus on these other things but at the end of the day
+03:59 --> 04:04
+
+we understand the data is like okay well the spend is going towards this concept specifically i'm trying
+04:04 --> 04:09
+
+not to show too much shit inside of here but as you can see it was getting about a 1.9x return on ad
+04:09 --> 04:14
+
+spend okay and so those of you that might just can this idea and be like oh it's not profitable whatever
+04:14 --> 04:20
+
+that's where you can make the mistake of not going deeper because we looked at this ad and we said
+04:20 --> 04:25
+
+could we make this ad better and the answer was yes and so that's what we did in our next batch of
+04:25 --> 04:30
+
+statics okay so now in this next batch of statics rather than showing these claims that don't really
+04:30 --> 04:37
+
+do anything what we decided to do is we decided to turn this into like something that is more like
+04:37 --> 04:42
+
+driven like okay why does stainless steel matter well stainless steel matters because your family deserves
+04:42 --> 04:48
+
+better than moldy mist and stainless steel matters because you hate constant cleaning you notice here
+04:48 --> 04:55
+
+that we actually divvied up the parts as well to show that it's like a very very simple uh easy to put
+04:55 --> 05:01
+
+together in few part model right so i said hate so this one says hate constant cleaning you'll love this
+05:01 --> 05:08
+
+and the third one on here just says 99.99 percent sterilizable for healthier hydration okay so three
+05:08 --> 05:14
+
+different images here as well as three different headlines again we're just testing multiple variants here and
+05:14 --> 05:19
+
+this is where some people are like well we don't care okay we're just testing multiple things and taking
+05:19 --> 05:24
+
+bigger swings based on what we feel is going to be the most congruent and sure enough we then launched
+05:24 --> 05:31
+
+that 137 and look at this now we have another top spender this is over a two-day period this over here i
+05:31 --> 05:36
+
+think was around a four-day period and so just to give you context like in the ad account we were spending
+05:36 --> 05:41
+
+about this is actually just this concept we're spending about i mean and they've had stock issues in and
+05:41 --> 05:48
+
+i'm spending about 5k per day here okay then we launched this ad and you can see by basically the
+05:48 --> 05:54
+
+six or seven we were spending now about 6k and you can see that this was a new top spender and it was
+05:54 --> 06:00
+
+absolutely crushing so just that one iteration helped us absolutely crush it now the third and final
+06:00 --> 06:06
+
+iteration and which you'll probably see is that it was actually already live we had just launched at the
+06:06 --> 06:13
+
+same time because as we saw that this was working well we didn't just go and make an iteration and stop
+06:13 --> 06:19
+
+there we went and did more research and what did we do well we used a tool like reddit and we looked up
+06:19 --> 06:27
+
+stainless steel humidifier okay very simple to do right and this is a lot of you guys don't understand
+06:27 --> 06:33
+
+about like the research process never stops because a lot of you would just see this and be like oh this
+06:33 --> 06:38
+
+image works let me just go and do that like you have to go and dig deeper of why this is actually working
+06:38 --> 06:44
+
+okay and so then we did the humidifiers that are easy to clean and what we noticed is that a lot of
+06:44 --> 06:50
+
+people just didn't even realize and this is not the exact thread that's um let me see if i can find the
+06:50 --> 06:56
+
+exact thread hold on all right so i actually did find the um thread and what i realized is that a lot of
+06:56 --> 07:04
+
+people just didn't realize that there actually is something other than plastic because as you can see
+07:04 --> 07:09
+
+here heating and plastic will release microplastics and smell terrible this is the reason i hate
+07:09 --> 07:14
+
+drinking tea from water boiled and plastic kettles blah blah there's no high-end full metal steam
+07:14 --> 07:20
+
+humidifier on the market this is posted a year ago right and these people are literally talking about how it's like
+07:20 --> 07:25
+
+there's no stainless steel on the market now this is not a mega threat or anything like that but this is
+07:25 --> 07:30
+
+you know our air quality whoever the heck is on this 15k members there you go and they're they just don't
+07:30 --> 07:36
+
+even realize that there's actually like stainless steel humidifiers on the market most people don't even
+07:36 --> 07:42
+
+consider getting humidifier because of the harmful plastics and so we're like okay well that is very interesting
+07:42 --> 07:48
+
+information let's go ahead and make an actual video and so that's exactly what we did now i'm gonna show
+07:48 --> 07:53
+
+you guys the hooks from each one and maybe you can play a little game of like you guess it specifically
+07:53 --> 07:59
+
+all right so here we go pov you just decided you just discovered stainless steel humidifiers exist here
+07:59 --> 08:05
+
+we go if you have a humidifier at home let me show you something that actually blew my mind you know so
+08:05 --> 08:11
+
+that was unboxing let me obviously the product now if we go to the next hook here let's play this one
+08:11 --> 08:17
+
+if you have a humidifier at home let me show you something that actually blew my mind you know when
+08:17 --> 08:23
+
+you're there's the second hook and here's the third hook if you have a humidifier at home let me show
+08:23 --> 08:28
+
+you something that actually blew my mind you know when you so if you were to guess which one was the
+08:28 --> 08:33
+
+winner what would you guess you can go back if you want three two one okay i'm spoiling it uh the
+08:33 --> 08:40
+
+winner is this one here okay and so this is the actual winner that ended up working and i want to show
+08:40 --> 08:45
+
+you guys something else because it's important to call out so this ad specifically is actually a video
+08:45 --> 08:53
+
+but this has been one of our top performing ads from a ugc creator that we got for probably almost
+08:53 --> 08:59
+
+close to a year okay and this is a parenting must have easy to clean humidifier and what you'll notice
+08:59 --> 09:05
+
+is that's very very similar similar to what we have here and so not only does our creative team that is
+09:05 --> 09:11
+
+working on the ads understand what we're focusing on here but we also understand some of the other
+09:11 --> 09:17
+
+smaller things that might be making other videos work and so for example we noticed that this specifically
+09:17 --> 09:22
+
+had been working so we decided to implement it onto this video and i'm gonna go ahead and play this ad
+09:22 --> 09:28
+
+so you guys can watch it but i want you guys to just just watch it and then i'll explain it after if you
+09:28 --> 09:34
+
+have a humidifier at home let me show you something that actually blew my mind you know when your
+09:34 --> 09:39
+
+humidifier starts getting all gross and you can't really clean it properly well someone finally made one
+09:39 --> 09:46
+
+out of stainless steel like actual stainless steel at first i was like okay but why though then i realized
+09:46 --> 09:51
+
+you can literally sterilize the whole thing like fully clean it see how it just comes apart no weird
+09:51 --> 09:56
+
+corners or spots you can't reach the craziest part is this was invented by a doctor who got tired of
+09:56 --> 10:03
+
+throwing away moldy humidifiers and look this is after using it for a month still completely clean no
+10:03 --> 10:08
+
+more filters to buy either and this is perfect for my baby girl's nursery i honestly wish someone told me
+10:08 --> 10:17
+
+about this sooner so that's where i want you guys to understand like this feels like a very natural and
+10:17 --> 10:23
+
+organic video now obviously there are some ad elements to it but that voiceover is completely ai i'm hoping
+10:23 --> 10:26
+
+you guys can hear it otherwise i would really suck and it's just awkward sounds you probably heard me
+10:26 --> 10:33
+
+breathing but anyways that was completely ai generated that entire voiceover and what i want you guys to
+10:33 --> 10:39
+
+follow is like this continues to like hook you in and makes you want to keep watching right you know and
+10:39 --> 10:45
+
+this person just like sounds kind of skeptical right it's like you know that pro and they just sound
+10:45 --> 10:49
+
+relatable you know that problem and like you're trying to clean humidifiers it just doesn't work
+10:50 --> 10:56
+
+and well someone decided to make one out of stainless steel it's like what brand or what person would
+10:56 --> 11:00
+
+actually say like well someone decided to make one with stainless steel like they didn't say like
+11:00 --> 11:05
+
+we have the best thing like this humidifier is the best because it's made from stainless steel like the
+11:05 --> 11:10
+
+way that this is framed it's just so chill right someone decided to make one out of stainless steel
+11:10 --> 11:15
+
+right like actual stainless steel and what's funny about this is that we're making this girl kind of
+11:15 --> 11:19
+
+sound like a little bit like ditzy in a way like you know like actual stainless steel it's like well
+11:19 --> 11:24
+
+yeah you said it was stainless steel but it's just it's more relatable okay and she says like at first i
+11:24 --> 11:31
+
+was like okay but why though and then i realized you can sterilize the full thing now did we fully dive
+11:31 --> 11:37
+
+into this thread here about like did you guys know like another iteration that we're actually discussing
+11:37 --> 11:42
+
+tomorrow is like another video where it's like did you guys know that there's also humidifier like
+11:42 --> 11:48
+
+there's humidifiers that aren't plastic like this person decided maybe one of stainless steel and i decided to
+11:48 --> 11:53
+
+try it you know it's a it's a little bit expensive but oh my gosh like i literally never have to worry about
+11:53 --> 11:57
+
+cleaning it like it's it's you know and so we're working on more variations of this that are more
+11:57 --> 12:01
+
+aligned and so that's the thing even though this is a winning ad we still have ideas on to make it
+12:01 --> 12:05
+
+better and that's for a lot of you who continuously ask me like how many iterations should i make on a
+12:05 --> 12:10
+
+video or how many variations should i make it's like if you still have ideas of how to make the video
+12:10 --> 12:18
+
+better and again keep in mind you have to if what you think is making the video better if you go and
+12:18 --> 12:23
+
+test it and it does not make it better you need to reset your lens and be like okay well what i just
+12:23 --> 12:28
+
+thought about this video making it better clearly did not make it better so where did i go wrong and
+12:28 --> 12:33
+
+you need to check yourself on that but the point is is like we still now think that we can make this
+12:33 --> 12:38
+
+video even better and so that was the process that we went through as you can see 138 was down here
+12:38 --> 12:42
+
+for everybody who's like well how long does it take for dcts to go off well the first day i think it
+12:42 --> 12:47
+
+was launched on on the sixth or something like that so i think on the or it looks like it was the
+12:47 --> 12:53
+
+seventh was the first day it got spent so the first day it got let's just go ahead and filter by
+12:53 --> 13:00
+
+selection so you guys can keep an eye on it but first day it got 64 dollars in spend on the eighth
+13:00 --> 13:05
+
+it got a hundred dollars in spend and this is no minimum budget for you guys right it got three
+13:05 --> 13:11
+
+purchases and then on the ninth boom five thousand dollars in spend okay and to show you guys where
+13:11 --> 13:17
+
+we're at now you can see on the ninth specifically again 2.4 overall return on that spend but we spent
+13:17 --> 13:24
+
+almost 10k on the ninth on that sunday and if you take a look at just yesterday now we have another
+13:24 --> 13:30
+
+5.7k day 2.9k or almost 3k spent on this a little bit slower performance but now we're at 10.2k total
+13:30 --> 13:37
+
+and today we're probably about to spend like 10.7 or 10.8 or something like that okay and so the point
+13:37 --> 13:43
+
+is is like that is how you guys can go about creating iterations and creating variations and
+13:43 --> 13:48
+
+actually looking at your ads and not just being like oh this image works let me use this image with
+13:48 --> 13:55
+
+another headline actually understand and be curious of why it works okay well stainless steel but how can i
+13:55 --> 13:59
+
+learn more about that right and that was me typing but the point of it is is like you guys need to go and
+13:59 --> 14:04
+
+research when things start to get spend like that because as you saw we took an ad that got spend
+14:04 --> 14:10
+
+right right back here and and didn't really do too well to an ad and to be honest like it did okay like
+14:10 --> 14:17
+
+it wasn't like tanking the account but like it did get spend we learned from it we created a variation
+14:17 --> 14:23
+
+that then ended up doing better right so this one here ended up doing better and then the final variation
+14:23 --> 14:28
+
+was the one that absolutely took off okay and this is our completely done by us this is not a ugc video
+14:28 --> 14:32
+
+this is our team piecing ugc videos together and doing ai voiceovers but i wanted to share this with
+14:32 --> 14:38
+
+you guys because i think this should hopefully cover a lot of questions around like how our new process is
+14:38 --> 14:45
+
+of taking bigger swings initially and then how we learn from this test to then iterate further and take
+14:45 --> 14:49
+
+you know more medium swings like not nothing crazy here but again we're still not just testing
+14:49 --> 14:54
+
+three different headlines we kept the we kept the headline all the way across because what we thought would
+14:54 --> 14:59
+
+make it better was this part down here in the imagery so that's all we changed right and then from there
+14:59 --> 15:05
+
+then we got into the video and you'll notice we didn't just use the same like the world's first
+15:05 --> 15:10
+
+stainless steel humidifier we decided to actually make something feel more organic now we're also working
+15:10 --> 15:15
+
+on another variation that has a video that says the world's first stainless steel humidifier to see how
+15:15 --> 15:21
+
+that does specifically okay but i want you guys to understand that this is like a creative process and action and
+15:21 --> 15:26
+
+through each one of these steps we're not just being like oh this image works we're actually
+15:26 --> 15:32
+
+understanding like okay stainless steel is a real thing that people are interested in let's go and read
+15:32 --> 15:37
+
+more about it taking that information and then moving quickly to create these iterations and these
+15:37 --> 15:41
+
+variations as well okay so hopefully this is helpful for you guys of how we took an account from i don't
+15:41 --> 15:47
+
+know what it was spending it was spending like four four point five k a day we've doubled the ad spend over the
+15:47 --> 15:52
+
+last basically two weeks and so that is our that is the process that we went through if you guys have
+15:52 --> 15:56
+
+any more questions on this please let me know i'm probably going to pop this inside the school module
+15:56 --> 16:00
+
+as well because i know you guys have been asking for more more of this stuff but hopefully this is
+16:00 --> 16:03
+
+helpful to you guys and hopefully this helps you guys make more winning ads

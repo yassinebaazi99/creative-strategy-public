@@ -1,0 +1,604 @@
+WEBVTT
+
+00:00:00.000 --> 00:00:06.873
+All right, so in this video, we&#x27;ll be talking about why we use frameworks rather than scripts and why
+
+00:00:06.873 --> 00:00:08.320
+this new framework is
+
+00:00:08.880 --> 00:00:13.600
+Honestly, the best one that we&#x27;ve made and why it&#x27;s helping us actually make ads
+
+00:00:14.240 --> 00:00:20.064
+That can scale and that can spend you know tens of thousands of dollars for you per month and ideally
+
+00:00:20.064 --> 00:00:21.520
+up you scale your business
+
+00:00:21.520 --> 00:00:24.770
+And hopefully spend six figures plus per month for you.
+
+00:00:24.770 --> 00:00:26.720
+Okay, so what is a framework?
+
+00:00:26.720 --> 00:00:31.385
+Okay, now I want you to understand the difference between a framework and a script is that we are
+
+00:00:31.385 --> 00:00:33.840
+leaving this open to the interpretation of the content creator
+
+00:00:33.920 --> 00:00:39.951
+Okay, we are giving them some guidance, but we are not telling them exactly what to do because we want
+
+00:00:39.951 --> 00:00:41.760
+the content creator to be authentic
+
+00:00:42.000 --> 00:00:48.320
+Right the example that I use is if I was to tell you right now for example to make a video
+
+00:00:48.960 --> 00:00:53.840
+Selling me. I don&#x27;t know these sunglasses. Okay, here&#x27;s the sunglasses
+
+00:00:54.320 --> 00:00:58.000
+now your brain for selling these sunglasses might
+
+00:00:59.360 --> 00:01:01.600
+Talk about something different than my brain, right?
+
+00:01:01.680 --> 00:01:07.280
+So for example, if you saw these sunglasses and they&#x27;re actually the Ray bands and you
+
+00:01:07.920 --> 00:01:13.680
+Maybe liked the style or maybe you liked the fact that they could actually take photos and videos
+
+00:01:14.240 --> 00:01:18.778
+Or maybe you like the fact that I don&#x27;t know they&#x27;re the brand is Ray band.
+
+00:01:18.778 --> 00:01:20.480
+Okay, and so it&#x27;s a flex
+
+00:01:20.880 --> 00:01:23.892
+Right, even though I don&#x27;t want to take Ray bands to flex anymore.
+
+00:01:23.892 --> 00:01:27.600
+The point is is that I&#x27;m able to tell you those three things and say hey
+
+00:01:28.080 --> 00:01:31.920
+Some people like that, you know, you can flex the logo they flex the brand
+
+00:01:32.240 --> 00:01:36.880
+Some people like how they look some people like that they can take photos and videos
+
+00:01:37.040 --> 00:01:41.120
+Right from there you&#x27;re going to choose the one that resonates most with you
+
+00:01:41.440 --> 00:01:46.345
+And when you try the product you might be like, you know what my favorite functionality is the fact
+
+00:01:46.345 --> 00:01:47.120
+that they&#x27;re actually
+
+00:01:47.600 --> 00:01:50.230
+Comfortable. Oh, wow. That&#x27;s not something that I mentioned.
+
+00:01:50.230 --> 00:01:54.320
+Well, maybe that&#x27;s something that people care about or as you&#x27;ll get into here
+
+00:01:54.400 --> 00:01:56.640
+Maybe that&#x27;s something that they don&#x27;t care about what the point is
+
+00:01:56.640 --> 00:01:58.640
+Is that I&#x27;m going to give you some ideas?
+
+00:01:58.800 --> 00:02:03.165
+But you&#x27;re going to make the video based on what you like best and when you make a video based on what
+
+00:02:03.165 --> 00:02:03.760
+you like best
+
+00:02:03.840 --> 00:02:04.880
+It&#x27;s going to be authentic
+
+00:02:04.880 --> 00:02:08.480
+And so say for example, if I told you right now to think of a video
+
+00:02:08.880 --> 00:02:13.600
+About how those sunglasses are comfortable, you have an idea for that video in your head, right?
+
+00:02:13.840 --> 00:02:18.240
+Maybe you&#x27;re doing something different than what I&#x27;m thinking and most likely you are
+
+00:02:18.400 --> 00:02:21.440
+Because right now if I&#x27;m thinking of ways to show how comfortable the sunglasses are
+
+00:02:21.680 --> 00:02:26.118
+I&#x27;m thinking of maybe I&#x27;d put like pillows on my eyes or something like that because that&#x27;s what it
+
+00:02:26.118 --> 00:02:27.520
+feels like it&#x27;s so comfortable, right?
+
+00:02:28.480 --> 00:02:33.016
+Point is the idea that you&#x27;re going to come up with is not always the idea that the creation to come
+
+00:02:33.016 --> 00:02:34.960
+up with and you want the creators to do
+
+00:02:34.960 --> 00:02:37.307
+What they&#x27;re supposed to do, which is create.
+
+00:02:37.307 --> 00:02:39.360
+All right, so with that other way
+
+00:02:40.080 --> 00:02:43.252
+Now we&#x27;re going to go ahead and we&#x27;re going to talk about how this is structured.
+
+00:02:43.252 --> 00:02:44.640
+There is one, two, three, four, five
+
+00:02:45.200 --> 00:02:49.680
+Should be six here, but there&#x27;s six ways or six total here
+
+00:02:50.320 --> 00:02:53.760
+Numbers, I believe there&#x27;s six unless I&#x27;ve missed something one, two, three, four
+
+00:02:53.840 --> 00:02:56.480
+That&#x27;s uh, that&#x27;s awkward isn&#x27;t one, two, three, four, five
+
+00:02:56.880 --> 00:03:01.280
+I think it&#x27;s because I actually deleted just like a section just before this so let me adjust this
+
+00:03:01.920 --> 00:03:04.492
+And we&#x27;re back. Yes. I made it simpler for you guys.
+
+00:03:04.492 --> 00:03:08.000
+Okay. So the point is is first off. You&#x27;re going to start with your mission
+
+00:03:08.080 --> 00:03:10.160
+Okay, why should somebody care about this, right?
+
+00:03:10.160 --> 00:03:13.443
+We&#x27;re likely going to be giving this to product sitting creators or creators are not going to be paid
+
+00:03:13.443 --> 00:03:14.480
+a lot of money if anything
+
+00:03:14.560 --> 00:03:17.962
+It&#x27;s like a hundred bucks if you&#x27;re going to do a paid campaign and that&#x27;s something that we&#x27;ll talk
+
+00:03:17.962 --> 00:03:18.320
+about later
+
+00:03:18.400 --> 00:03:23.167
+But we&#x27;re using this for product sitting if you want to use it for paid you can and if we are doing
+
+00:03:23.167 --> 00:03:23.600
+paid campaigns
+
+00:03:23.680 --> 00:03:26.011
+We still use this anyway, so it doesn&#x27;t matter.
+
+00:03:26.011 --> 00:03:29.120
+But your mission why this video matters plus a huge earning opportunity
+
+00:03:29.280 --> 00:03:31.280
+Okay. Well, if I&#x27;m a creator now, I&#x27;m interested
+
+00:03:31.360 --> 00:03:34.560
+Okay, about the brand again keep this simple
+
+00:03:34.720 --> 00:03:38.320
+Do not go in and write five paragraphs about your brand
+
+00:03:38.800 --> 00:03:41.403
+Nobody cares. Okay, creators don&#x27;t care. Nobody cares.
+
+00:03:41.403 --> 00:03:43.680
+Right. You got to keep it simple
+
+00:03:43.840 --> 00:03:46.800
+Right. We&#x27;re going to get into some things about your brand down here
+
+00:03:47.120 --> 00:03:49.600
+But for right now do some dantes. There we go
+
+00:03:50.000 --> 00:03:54.960
+Um, I need I just want to explain in two to three maybe four lines max, right?
+
+00:03:55.520 --> 00:03:58.320
+You&#x27;re going to show how this brand&#x27;s name which is stokes
+
+00:03:58.640 --> 00:04:03.821
+Shatterproof leak proof cup is a game changer for busy modern women who demand durability style and
+
+00:04:03.821 --> 00:04:05.040
+performance in every sip
+
+00:04:05.280 --> 00:04:07.920
+Okay, very very simple. All right. Now. I know what the product does cool
+
+00:04:08.480 --> 00:04:10.080
+What&#x27;s in it for you?
+
+00:04:10.080 --> 00:04:12.400
+Right? Well, who do people care the most about themselves?
+
+00:04:12.800 --> 00:04:15.280
+Well, you can become a brand content creator
+
+00:04:15.600 --> 00:04:21.514
+If you&#x27;re a first video becomes a winning ad you get the chance to join us on a 500 monthly retainer
+
+00:04:21.514 --> 00:04:22.640
+for regular content creation
+
+00:04:23.200 --> 00:04:27.376
+Earn affiliate commissions when your content drives sales and get a percentage of the ad spin on your
+
+00:04:27.376 --> 00:04:27.840
+winning ads
+
+00:04:28.080 --> 00:04:31.840
+This is your shot to create an ad that earns up to 10 k per month bring your a game
+
+00:04:31.840 --> 00:04:32.640
+Right
+
+00:04:32.640 --> 00:04:36.480
+Changes however you want the point is is we&#x27;re giving them a reason to actually try
+
+00:04:36.560 --> 00:04:41.840
+Okay, we want to give them a reason to actually put effort into this video even though it is free
+
+00:04:42.640 --> 00:04:46.240
+Now from there the next point here is very very important do&#x27;s and don&#x27;ts right?
+
+00:04:46.640 --> 00:04:52.400
+This is basically the same for every single brand and then you&#x27;re just going to tweak it slightly
+
+00:04:52.800 --> 00:04:58.000
+On these areas, right? So be authentic. Obviously we want everyone to do that show real life scenarios
+
+00:04:58.080 --> 00:05:02.840
+This is where we want to go in and show real life scenarios of where people use it film and natural
+
+00:05:02.840 --> 00:05:03.520
+well-lit settings, right?
+
+00:05:03.840 --> 00:05:06.800
+Keep it fun relatable and unscripted. Here&#x27;s what you don&#x27;t want to do
+
+00:05:07.120 --> 00:05:12.160
+Overscript your videos are used over the polish language be natural film in a non relevant setting
+
+00:05:12.400 --> 00:05:15.520
+Focus solely on the product without showcasing your real daily challenges, right?
+
+00:05:15.520 --> 00:05:20.053
+We want them to actually showcase the product not just do a stupid basic testimonial that sometimes
+
+00:05:20.053 --> 00:05:21.920
+they work by most of the time
+
+00:05:21.920 --> 00:05:24.328
+They don&#x27;t okay video specs stays the same for every brand.
+
+00:05:24.328 --> 00:05:26.080
+That&#x27;s the thing that actually stays the same
+
+00:05:26.400 --> 00:05:29.040
+Vibe you can change slightly if you want hooks and ideas.
+
+00:05:29.040 --> 00:05:31.920
+This is where you now get your chance to be a marketer
+
+00:05:32.080 --> 00:05:35.920
+Okay, what you&#x27;re going to do here is you&#x27;re going to think of all the different angles
+
+00:05:36.080 --> 00:05:41.413
+You&#x27;re going to think of all the different types of stuff that you want to share and you&#x27;re going to
+
+00:05:41.413 --> 00:05:42.480
+bring those into examples
+
+00:05:42.560 --> 00:05:45.520
+Okay, so concept number one lost it on the roof
+
+00:05:46.160 --> 00:05:50.160
+Here&#x27;s the example of a hook that we would give it&#x27;s literally just the hook
+
+00:05:50.400 --> 00:05:54.624
+And we&#x27;re going to say I literally left my cup on the roof and only noticed halfway through my drive
+
+00:05:54.624 --> 00:05:55.680
+and it was still perfect
+
+00:05:55.920 --> 00:05:59.360
+Right. So there&#x27;s just a random hook that we wrote, right?
+
+00:05:59.520 --> 00:06:03.430
+And we I mean, I&#x27;m not the biggest fan of this but you get the point you write the hook and then from
+
+00:06:03.430 --> 00:06:03.600
+here
+
+00:06:03.600 --> 00:06:07.520
+You&#x27;re just basically explaining it right show the hat tick moment of being crazy busy
+
+00:06:07.680 --> 00:06:11.520
+You putting your stove cup on the roof of your call car while stuffing in your things
+
+00:06:11.920 --> 00:06:15.200
+Um, and you don&#x27;t really realize until it flies off the roof when you drive off
+
+00:06:15.440 --> 00:06:19.640
+Then reveal that your stove cup is still unscathed and still kept your coffee hot.
+
+00:06:19.640 --> 00:06:20.480
+Okay, so again
+
+00:06:20.560 --> 00:06:23.102
+We&#x27;re not scripting. We&#x27;re not telling them exactly what to do.
+
+00:06:23.102 --> 00:06:24.720
+We&#x27;re giving them the idea of it
+
+00:06:24.800 --> 00:06:27.296
+Right like hey, here&#x27;s our idea. Now you go and run with it.
+
+00:06:27.296 --> 00:06:29.600
+Go ahead and create this wherever you want and to be honest
+
+00:06:29.840 --> 00:06:33.440
+I&#x27;m not really the biggest fan of that. I would love to just leave the hook there as is
+
+00:06:33.600 --> 00:06:38.080
+So you can simplify this even more but our team does want to try to provide a little bit more context
+
+00:06:38.080 --> 00:06:40.480
+So this is the happy medium middle ground that I have
+
+00:06:40.800 --> 00:06:43.724
+But the point is is that this is one concept right now.
+
+00:06:43.724 --> 00:06:46.160
+We have the next one drop it like it&#x27;s hot
+
+00:06:46.400 --> 00:06:51.098
+Now we have concept number three on the go and still hot concept number five the slow sipper concept
+
+00:06:51.098 --> 00:06:51.840
+number six are
+
+00:06:52.720 --> 00:06:56.880
+Surely struggling with the letter in here. Aren&#x27;t we uh concept number seven concept number eight?
+
+00:06:56.880 --> 00:06:59.088
+You can see all the different concepts here, right?
+
+00:06:59.088 --> 00:07:00.560
+I would say nine is the
+
+00:07:01.520 --> 00:07:04.480
+Absolute max that you should have okay
+
+00:07:04.480 --> 00:07:08.240
+So if you take a look at this one like on the go and still hot and slow sipper
+
+00:07:08.480 --> 00:07:13.600
+You know like these two are kind of the same idea around you know keeping the coffee hot
+
+00:07:13.760 --> 00:07:16.880
+But the point is is that we&#x27;re giving them ideas and we&#x27;re giving them
+
+00:07:17.120 --> 00:07:20.000
+You know an opportunity to go and talk about whatever they want to talk about okay
+
+00:07:20.320 --> 00:07:23.600
+I would say at most you should have here is nine total concepts
+
+00:07:23.840 --> 00:07:29.120
+If you have more than nine total concepts, you have too many okay, and i&#x27;m not sure one two three
+
+00:07:29.920 --> 00:07:32.744
+Oh, it&#x27;s because I missed one. There we go four.
+
+00:07:32.744 --> 00:07:34.720
+I I&#x27;m just getting dominated here guys
+
+00:07:34.720 --> 00:07:37.080
+I&#x27;m sorry you&#x27;re having to watch me uh recount this.
+
+00:07:37.080 --> 00:07:39.440
+This is uh top tier top tier content right here
+
+00:07:39.840 --> 00:07:44.080
+Um, but the point is is I want you guys to understand to not have too many of these okay
+
+00:07:44.720 --> 00:07:46.981
+The file section down here is from your b-rolls, right?
+
+00:07:46.981 --> 00:07:49.920
+This is where you&#x27;re gonna go and you&#x27;re gonna make these little gifs
+
+00:07:50.080 --> 00:07:53.120
+Okay, making these gifs are are very easy to do
+
+00:07:53.200 --> 00:07:57.200
+It&#x27;s gonna be another video down below that shows you how to actually make those gifs from our
+
+00:07:57.600 --> 00:07:59.084
+Content manager or usually managers. She&#x27;s amazing.
+
+00:07:59.084 --> 00:08:01.840
+She&#x27;s gonna show you how you show you guys how to do this
+
+00:08:02.080 --> 00:08:06.184
+But then you&#x27;re just gonna add those little gifs down there to give people and ideas of doing b-roll,
+
+00:08:06.184 --> 00:08:06.400
+right?
+
+00:08:06.400 --> 00:08:09.520
+You&#x27;re not telling them film these and do this exactly
+
+00:08:09.520 --> 00:08:12.720
+It&#x27;s just saying like hey if you aren&#x27;t sure of like what to film specifically
+
+00:08:12.720 --> 00:08:16.400
+Here are some ideas of like what you can film okay, and then from here
+
+00:08:16.400 --> 00:08:18.960
+We have learned more about our brand and this is where you put your product page
+
+00:08:18.960 --> 00:08:22.000
+This is where you put your URLs your instagram page if you have one
+
+00:08:22.720 --> 00:08:26.960
+Hopefully you do and you have some content on there and then from there that is all they need okay
+
+00:08:26.960 --> 00:08:30.860
+It&#x27;s very very simple. It&#x27;s very very easy for the creator to sift through okay.
+
+00:08:30.860 --> 00:08:32.160
+Here&#x27;s why I should care
+
+00:08:32.160 --> 00:08:35.220
+Okay, well now I&#x27;m gonna see you do some don&#x27;ts video specs hooks and ideas.
+
+00:08:35.220 --> 00:08:36.240
+Ooh, I like this idea
+
+00:08:36.240 --> 00:08:40.403
+I&#x27;m gonna go ahead and do this okay boom now you have it all right and this is exactly what we&#x27;re
+
+00:08:40.403 --> 00:08:40.800
+doing again
+
+00:08:41.040 --> 00:08:44.720
+When we hire a creator this is after we hire them inside of incense
+
+00:08:45.040 --> 00:08:49.017
+We send them this framework and the reason why we send them frameworks rather than scripts is because
+
+00:08:49.017 --> 00:08:49.680
+it just works
+
+00:08:49.680 --> 00:08:51.920
+So much better on getting authentic content now
+
+00:08:51.920 --> 00:08:55.920
+What you&#x27;ll notice is is that this is a female creator framework
+
+00:08:56.080 --> 00:09:00.000
+Okay, and now what we usually do is we will do two campaigns
+
+00:09:00.080 --> 00:09:00.640
+Okay
+
+00:09:00.640 --> 00:09:05.200
+We will do one campaign for men and then one campaign for women
+
+00:09:05.440 --> 00:09:09.440
+Or we&#x27;ll just do an open one depending on how many candidates that we get
+
+00:09:09.680 --> 00:09:12.160
+This is an example of a client that didn&#x27;t get a lot of candidates
+
+00:09:12.240 --> 00:09:15.597
+Okay, it&#x27;s a very very niche product. So if you don&#x27;t have that again, there&#x27;s gonna be content that
+
+00:09:15.597 --> 00:09:16.480
+talks about what to do
+
+00:09:16.560 --> 00:09:19.280
+But the point is is even if you don&#x27;t have
+
+00:09:20.320 --> 00:09:26.560
+A lot of males applying you could work with females and have them make content for your male
+
+00:09:27.120 --> 00:09:28.640
+Uh avatar, right?
+
+00:09:28.640 --> 00:09:32.800
+And so one of our highest biggest spending brands right now does exactly that
+
+00:09:32.960 --> 00:09:36.400
+We sell a product for men, but we have women who talk about it and say hey
+
+00:09:36.400 --> 00:09:38.240
+Here&#x27;s why you need this as a man, right?
+
+00:09:38.240 --> 00:09:41.120
+Or why I wish my man had this etc etc, okay
+
+00:09:41.360 --> 00:09:46.080
+And so in here you&#x27;re gonna do your brand name and then you&#x27;re gonna do more or less the gender
+
+00:09:46.720 --> 00:09:50.800
+And then you&#x27;re gonna do ugc creator framework and you could also just say ugc framework
+
+00:09:50.800 --> 00:09:54.296
+It&#x27;s very very simple. There you go. I don&#x27;t know why we&#x27;re saying creator twice there, but there it
+
+00:09:54.296 --> 00:09:54.480
+is
+
+00:09:54.720 --> 00:09:58.000
+Okay, so this would be the male framework or the female framework
+
+00:09:58.000 --> 00:10:04.188
+This one here specifically is for the female framework because we&#x27;re wanting to focus on females for
+
+00:10:04.188 --> 00:10:05.280
+this one specifically
+
+00:10:05.360 --> 00:10:07.840
+But if you want to do a different one then you can do a different one for males
+
+00:10:07.840 --> 00:10:11.920
+And I know I talk talk a lot about avatars and I talk about how you know
+
+00:10:11.920 --> 00:10:14.560
+You&#x27;re dumb if male 35 plus is your avatar
+
+00:10:14.720 --> 00:10:18.935
+The reason why we split this up between male and female is simply just for the ideas because now
+
+00:10:18.935 --> 00:10:19.600
+inside of here
+
+00:10:19.760 --> 00:10:23.600
+If we&#x27;re making you know for example a male framework here
+
+00:10:23.920 --> 00:10:27.894
+Then what I would likely do is I would change this from like maybe lost it on the roof to lost it on
+
+00:10:27.894 --> 00:10:28.240
+my truck
+
+00:10:28.640 --> 00:10:32.640
+Right or you know, I always forget about my coffee when I&#x27;m working construction
+
+00:10:32.800 --> 00:10:36.960
+Right or I I always you know, I have to commute so far to the job site
+
+00:10:37.120 --> 00:10:38.320
+You know, you can see what I&#x27;m saying, right?
+
+00:10:38.320 --> 00:10:41.600
+So now we&#x27;re going to change some of these ideas to guys specifically
+
+00:10:41.680 --> 00:10:43.280
+Okay, and so long story short
+
+00:10:43.280 --> 00:10:46.640
+That&#x27;s why we split it up between male and female when we&#x27;re doing the product scene campaigns
+
+00:10:46.720 --> 00:10:48.160
+But I hope you guys enjoyed this framework
+
+00:10:48.160 --> 00:10:52.191
+It&#x27;s been long overdue and I&#x27;m very very excited to get this into your hands and I hope this
+
+00:10:52.191 --> 00:10:53.040
+absolutely crushes for you

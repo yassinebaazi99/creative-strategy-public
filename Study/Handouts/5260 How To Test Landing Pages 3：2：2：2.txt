@@ -1,0 +1,11 @@
+How To Test Landing Pages 3：2：2：2
+
+3:2:2:2 Method for testing LPs on NEW ad creatives
+3 - Creatives
+2 - Copies
+2 - Headlines
+2 - Landing Pages
+PAGE # with BEST ads for testing NEW LPs on existing ad creatives (Do this for existing winners you want to test LPs with)
+Duplicate top 3-5 ads
+Change URL to new LP
+Launch in main campaign

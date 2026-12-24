@@ -1,0 +1,1681 @@
+WEBVTT
+
+00:00:00.000 --> 00:00:02.920
+All right, so now we&#x27;re in our third layer, which is B-roll.
+
+00:00:02.920 --> 00:00:06.200
+And this is going to be like a very fundamental layer
+
+00:00:06.200 --> 00:00:07.880
+when it comes to editing.
+
+00:00:07.880 --> 00:00:11.920
+The reason for that is this is what visually communicates,
+
+00:00:11.920 --> 00:00:14.400
+like what&#x27;s being said in the entire ad.
+
+00:00:14.400 --> 00:00:17.800
+And on top of that, this also helps us keep things interesting
+
+00:00:17.800 --> 00:00:19.800
+in the ad by, you know, changing visuals.
+
+00:00:19.800 --> 00:00:23.720
+Like, just imagine you just see a talking head, like me talking,
+
+00:00:23.720 --> 00:00:26.120
+like in every reel that you scroll.
+
+00:00:26.120 --> 00:00:28.680
+Eventually, you&#x27;re going to get bored unless, like, the content
+
+00:00:28.680 --> 00:00:32.160
+is, like, so good that you have to, like, stay and listen.
+
+00:00:32.160 --> 00:00:34.520
+But if you have to consider one of the principles
+
+00:00:34.520 --> 00:00:37.840
+in Slippery Slope, where you have to make the person&#x27;s brain
+
+00:00:37.840 --> 00:00:40.240
+work as little as possible.
+
+00:00:40.240 --> 00:00:44.920
+So we&#x27;re showing a B-roll and doing the visualization for them.
+
+00:00:44.920 --> 00:00:48.160
+So it&#x27;s going to be a whole lot easier to keep them throughout the ad.
+
+00:00:48.160 --> 00:00:50.480
+All right, so before we get started with B-rolls,
+
+00:00:50.480 --> 00:00:53.120
+there&#x27;s one important thing that we need to set up.
+
+00:00:53.120 --> 00:00:55.680
+And that is going to be the save zones.
+
+00:00:55.680 --> 00:00:59.120
+So if you go into your template folder that we gave,
+
+00:00:59.120 --> 00:01:03.120
+inside Assets, an image, you&#x27;ll find the save zone folder.
+
+00:01:03.120 --> 00:01:06.400
+So what you could do is you could just drag and import it
+
+00:01:06.400 --> 00:01:07.520
+into Premiere Pro.
+
+00:01:07.520 --> 00:01:11.400
+And I&#x27;m going to put it inside the images folder.
+
+00:01:11.400 --> 00:01:14.160
+And then over here, we have, like, three types of save zones,
+
+00:01:14.160 --> 00:01:17.400
+like one with the three-by-three line.
+
+00:01:17.400 --> 00:01:19.920
+And then the second one is with center lines,
+
+00:01:19.920 --> 00:01:22.720
+which means we have one line going right at the middle,
+
+00:01:22.720 --> 00:01:25.840
+both horizontally and vertically.
+
+00:01:25.840 --> 00:01:28.520
+And then finally, we have the good old save zone.
+
+00:01:28.520 --> 00:01:30.440
+So why do we use save zones?
+
+00:01:30.440 --> 00:01:34.760
+So save zones are an important part when it comes to making an ad.
+
+00:01:34.760 --> 00:01:37.960
+And this is something that a lot of rookie editors get wrong.
+
+00:01:37.960 --> 00:01:40.320
+And it&#x27;s something that&#x27;s very, very easy to fix.
+
+00:01:40.320 --> 00:01:44.080
+And as editors, it&#x27;s our job to make sure that all of the main elements
+
+00:01:44.080 --> 00:01:46.160
+are well within the save zones.
+
+00:01:46.160 --> 00:01:49.720
+And the reason for that is we don&#x27;t want any social media UI
+
+00:01:49.720 --> 00:01:52.840
+to, like, crop the main elements of our ad.
+
+00:01:52.840 --> 00:01:56.000
+And then the other reason is, like, when you, like, place your ad
+
+00:01:56.000 --> 00:02:01.040
+in, like, meta, sometimes in Facebook, it crops to, like, four-by-five.
+
+00:02:01.040 --> 00:02:05.040
+And that way, if you have, like, your text somewhere over here,
+
+00:02:05.040 --> 00:02:07.920
+it&#x27;s kind of, like, lost, and it can get cropped.
+
+00:02:07.920 --> 00:02:10.840
+And if that happens, you&#x27;ll be losing, like, a lot of audience.
+
+00:02:10.840 --> 00:02:13.200
+They might not understand a context-turn stuff.
+
+00:02:13.200 --> 00:02:16.800
+So make sure to keep most of your elements well within the save zone.
+
+00:02:16.800 --> 00:02:21.760
+And what I mean well within is, like, the horn put anything at the very edge.
+
+00:02:21.760 --> 00:02:26.720
+Like, make sure to keep some padding, some breathing room within the edges,
+
+00:02:26.720 --> 00:02:30.920
+just so that, you know, if things change around, you still are safe.
+
+00:02:30.920 --> 00:02:35.560
+So the save zone that I like to use the most is the one with tree by tree.
+
+00:02:35.560 --> 00:02:38.320
+And also, when I, like, place it in the timeline,
+
+00:02:38.320 --> 00:02:42.680
+I like to put it on the very top of the visual layer.
+
+00:02:42.680 --> 00:02:44.520
+So in this case, it&#x27;s written.
+
+00:02:44.520 --> 00:02:47.080
+It can be different for yours, but if you&#x27;re following the template,
+
+00:02:47.080 --> 00:02:49.080
+I think it should be at V10.
+
+00:02:49.080 --> 00:02:56.000
+So once I have it, I just, you know, make sure to drag it quite long and then lock it.
+
+00:02:56.000 --> 00:02:57.720
+Boom.
+
+00:02:57.720 --> 00:03:03.120
+This way, we have our save zones and then the grid lines over here.
+
+00:03:03.120 --> 00:03:07.640
+So over here, when we just came through, we can see that most of the main elements,
+
+00:03:07.640 --> 00:03:10.840
+in this case, like the UGC creators face,
+
+00:03:10.840 --> 00:03:14.840
+and everything is like waiting to save zone.
+
+00:03:14.840 --> 00:03:18.520
+Yep, even here, like all of this is like framed very well.
+
+00:03:18.520 --> 00:03:21.840
+And there&#x27;s like no problem with that.
+
+00:03:21.840 --> 00:03:23.480
+So I&#x27;m like, cool with it.
+
+00:03:23.480 --> 00:03:28.240
+And then we can like move on to the next step where we are going to use the B-rolls in our ad.
+
+00:03:28.240 --> 00:03:30.560
+So yeah, now that we have set up our save zones,
+
+00:03:30.560 --> 00:03:35.240
+we are going to move on to the next step where we&#x27;re going to place our B-rolls in the timeline.
+
+00:03:35.240 --> 00:03:39.080
+So like I said earlier, I have already imported whatever is there
+
+00:03:39.080 --> 00:03:41.560
+inside the footages folder.
+
+00:03:41.560 --> 00:03:45.800
+And over here, we have B-roll 1, 2, 3, and this clip.
+
+00:03:45.800 --> 00:03:51.480
+So it&#x27;s going to be like a pain in the ass if you have to like go through each and every clip this way,
+
+00:03:51.480 --> 00:03:56.680
+like opening each folder and then, you know, checking what it is.
+
+00:03:56.680 --> 00:03:57.360
+That stuff.
+
+00:03:57.360 --> 00:03:59.200
+That&#x27;s just going to make your life harder.
+
+00:03:59.200 --> 00:04:05.560
+So what I do is like I have this thing called pancake, like an extra sequence.
+
+00:04:05.560 --> 00:04:10.600
+So if I open that sequence up over here, you can see that it&#x27;s empty.
+
+00:04:10.600 --> 00:04:17.320
+So what I do here is I just place my B-rolls and everything inside of this.
+
+00:04:17.320 --> 00:04:23.560
+So over here, we can take our B-roll folder and then place it in layer 3.
+
+00:04:23.560 --> 00:04:29.720
+The reason I use layer 3 is just how I leave layer 1 for the talking head.
+
+00:04:29.720 --> 00:04:31.560
+I mean, this is more of a personal preference.
+
+00:04:31.560 --> 00:04:33.520
+There&#x27;s like no big reason for it.
+
+00:04:33.520 --> 00:04:36.040
+It&#x27;s not going to make our break your ad.
+
+00:04:36.040 --> 00:04:38.920
+So yeah, I just keep that in mind.
+
+00:04:38.920 --> 00:04:45.120
+So I place it over there and then I take the next folder and place it right next to it.
+
+00:04:45.120 --> 00:04:47.600
+And then we have B-roll number 3.
+
+00:04:47.600 --> 00:04:50.360
+And then finally, there&#x27;s just one clip.
+
+00:04:50.360 --> 00:04:52.600
+I&#x27;ll just drag it and drop it here.
+
+00:04:52.600 --> 00:04:55.920
+So why did I go through all of this hassle to have it here?
+
+00:04:55.920 --> 00:05:01.720
+It&#x27;s because right now I can just scroll through the timeline and then see the B-rolls myself.
+
+00:05:01.720 --> 00:05:07.640
+Instead of like opening each folder and checking out what&#x27;s inside.
+
+00:05:07.640 --> 00:05:12.640
+So this way it&#x27;s like pretty fast and I prefer working this way.
+
+00:05:12.640 --> 00:05:15.600
+So yeah, over here we have our B-rolls.
+
+00:05:15.600 --> 00:05:21.080
+Before you like get into, you know, applying the B-rolls inside our timeline,
+
+00:05:21.080 --> 00:05:24.880
+I would highly recommend you to take your time to study the B-rolls.
+
+00:05:24.880 --> 00:05:29.720
+So yeah, try to get an idea of like what type of clips are there and what can be used.
+
+00:05:29.720 --> 00:05:33.880
+So if you like started that, it&#x27;s going to be a whole lot easier for you to like recall
+
+00:05:33.880 --> 00:05:36.800
+what&#x27;s there and what you can apply.
+
+00:05:36.800 --> 00:05:41.520
+So if I just came through this one, you can see over here we have like, you know,
+
+00:05:41.520 --> 00:05:45.040
+I put it on the harness, like clipping it.
+
+00:05:45.040 --> 00:05:52.800
+Then it&#x27;s a walking clip, another walking clip and we have like multiple angles over here.
+
+00:05:52.800 --> 00:05:53.800
+Boom.
+
+00:05:53.800 --> 00:05:58.200
+And then we have a pulling clip which kind of can be used to highlight the problem,
+
+00:05:58.200 --> 00:06:00.240
+which is great.
+
+00:06:00.240 --> 00:06:07.160
+So yeah, I see that these are like the problem clips and this one&#x27;s cool.
+
+00:06:07.160 --> 00:06:11.440
+So yeah, if you go in blindly to like fill in the B-rolls, so you waste a lot of time
+
+00:06:11.440 --> 00:06:13.720
+trying to figure out like what goes in where.
+
+00:06:13.720 --> 00:06:17.760
+So if you just started the B-roll, it&#x27;s definitely going to help.
+
+00:06:17.760 --> 00:06:22.280
+Yep, on the next one, we have like more B-rolls of like, you know, problems.
+
+00:06:22.280 --> 00:06:29.280
+And this one is pretty clear on like how the caller is causing harm.
+
+00:06:29.280 --> 00:06:36.560
+Yep, it&#x27;s just me scanning.
+
+00:06:36.560 --> 00:06:45.000
+So yeah.
+
+00:06:45.000 --> 00:06:50.400
+So yeah, the next one we have more and this is like from a pretty different scene, I think
+
+00:06:50.400 --> 00:06:52.880
+different time of the day.
+
+00:06:52.880 --> 00:06:58.160
+Yeah, this is a really nice clip to show that we have a name patch.
+
+00:06:58.160 --> 00:07:03.920
+So what we can do is if I like really like a clip, I would just move it one layer up.
+
+00:07:03.920 --> 00:07:10.520
+So this way when I&#x27;m like scanning, I know that, okay, this is something that I can use.
+
+00:07:10.520 --> 00:07:17.640
+So yeah, this is something that I do and more problem clips.
+
+00:07:17.640 --> 00:07:19.200
+That&#x27;s always welcome.
+
+00:07:19.200 --> 00:07:23.080
+And then when we have like, you know, you just eclipse like this, and if you find that there
+
+00:07:23.080 --> 00:07:28.320
+are like some really good B-rolls that you can use, you could always use the scene edit
+
+00:07:28.320 --> 00:07:34.520
+detection and to do that again, just right click on it and then click on scene edit detection
+
+00:07:34.520 --> 00:07:37.960
+and then click on analyze.
+
+00:07:37.960 --> 00:07:42.000
+This way you&#x27;re just going to analyze the clip and once it&#x27;s done, you&#x27;ll have like a
+
+00:07:42.000 --> 00:07:44.280
+bunch of cuts.
+
+00:07:44.280 --> 00:07:48.600
+Yep, too many cuts.
+
+00:07:48.600 --> 00:07:49.600
+So let&#x27;s just see.
+
+00:07:49.600 --> 00:07:52.040
+Yep, we have B-roll here.
+
+00:07:52.040 --> 00:07:55.640
+I&#x27;ll just raise it.
+
+00:07:55.640 --> 00:07:58.400
+Another B-roll here, which we can use.
+
+00:07:58.400 --> 00:08:06.280
+Just bring that up.
+
+00:08:06.280 --> 00:08:12.760
+Another one and continue to do for the rest of the time here.
+
+00:08:12.760 --> 00:08:16.440
+Let&#x27;s go front clip clip.
+
+00:08:16.440 --> 00:08:19.680
+Okay.
+
+00:08:19.680 --> 00:08:21.680
+Okay.
+
+00:08:21.680 --> 00:08:30.160
+This is a money shock to be honest.
+
+00:08:30.160 --> 00:08:32.160
+Yeah.
+
+00:08:32.160 --> 00:08:36.760
+So yeah, this is fire.
+
+00:08:36.760 --> 00:08:39.280
+We have like all of the B-rolls on top.
+
+00:08:39.280 --> 00:08:45.200
+So I feel like we have a clear understanding on like what&#x27;s there and what you can do is
+
+00:08:45.200 --> 00:08:48.640
+we could just go ahead and start putting them in.
+
+00:08:48.640 --> 00:08:52.640
+So in order to place our B-rolls, we need to understand what&#x27;s being said.
+
+00:08:52.640 --> 00:09:00.160
+So let&#x27;s give it a play.
+
+00:09:00.160 --> 00:09:02.960
+So yeah, the first clip has two sentences.
+
+00:09:02.960 --> 00:09:08.320
+One is if you want your dog to actually stop pulling and then the other one is you need
+
+00:09:08.320 --> 00:09:11.080
+to get his honest with a front clip.
+
+00:09:11.080 --> 00:09:14.880
+Since there are two things that&#x27;s being communicated, I&#x27;m going to like split this
+
+00:09:14.880 --> 00:09:16.640
+clip into two.
+
+00:09:16.640 --> 00:09:21.480
+So how I&#x27;m going to do that is I&#x27;m going to find the start of the next sentence and I&#x27;m
+
+00:09:21.480 --> 00:09:23.400
+just going to cut it up.
+
+00:09:23.400 --> 00:09:30.040
+Let me just get a play and I&#x27;ll just solo it so I hear the voice over only.
+
+00:09:30.040 --> 00:09:38.560
+Yeah, should be somewhere over here and I&#x27;ll place a cut.
+
+00:09:38.560 --> 00:09:40.440
+You want your dog to actually stop pulling.
+
+00:09:40.440 --> 00:09:44.560
+You need to harness with a front clip.
+
+00:09:44.560 --> 00:09:46.720
+Let&#x27;s continue to do that for the rest of the clips.
+
+00:09:46.720 --> 00:09:50.960
+Let&#x27;s just start to find the sentences and try to find places where we need to like you
+
+00:09:50.960 --> 00:09:51.960
+know fail.
+
+00:09:51.960 --> 00:09:55.600
+So I&#x27;m going to play the next clip and let&#x27;s give it a listen.
+
+00:09:55.600 --> 00:10:01.080
+A front clip harness actually redirects or pull back towards you.
+
+00:10:01.080 --> 00:10:04.120
+So instead of fighting your dog&#x27;s natural instinct to pull, you&#x27;ll actually be walking
+
+00:10:04.120 --> 00:10:05.120
+together.
+
+00:10:05.120 --> 00:10:06.520
+Okay, that&#x27;s fine.
+
+00:10:06.520 --> 00:10:10.080
+A front clip harness actually redirects or pull back towards you.
+
+00:10:10.080 --> 00:10:21.120
+So instead of sitting on the front clip, you&#x27;re going to see and then cut and then I think
+
+00:10:21.120 --> 00:10:23.440
+there are two more sentences inside this.
+
+00:10:23.440 --> 00:10:32.000
+So instead of fighting your dog&#x27;s natural instinct to pull, you&#x27;ll actually be walking
+
+00:10:32.000 --> 00:10:35.000
+together.
+
+00:10:35.000 --> 00:10:37.840
+Plus this set from dog friendly co comes with literally everything you need.
+
+00:10:37.840 --> 00:10:49.040
+It comes with the no pull harness, a bungee leash to absorb any sudden tugs and just look
+
+00:10:49.040 --> 00:10:50.840
+at these customizable name packs.
+
+00:10:50.840 --> 00:10:53.520
+Okay, we have a clip for our name patch.
+
+00:10:53.520 --> 00:10:59.040
+I noticed a difference on our first walk, which is why I got one for Oakley and I noticed
+
+00:10:59.040 --> 00:11:05.800
+a difference on our first walk, which is why I got one for Oakley and for Onyx.
+
+00:11:05.800 --> 00:11:09.720
+There&#x27;s no more choking.
+
+00:11:09.720 --> 00:11:12.520
+This is for Oakley and for Onyx.
+
+00:11:12.520 --> 00:11:16.160
+There&#x27;s no more choking.
+
+00:11:16.160 --> 00:11:18.760
+There&#x27;s no more dragging.
+
+00:11:18.760 --> 00:11:23.480
+So since I got wrong over here, what I&#x27;m going to do is I&#x27;m going to press N and get the
+
+00:11:23.480 --> 00:11:29.720
+ripple edit tool and then move it over here.
+
+00:11:29.720 --> 00:11:32.840
+Onyx, there&#x27;s no and for Onyx, there&#x27;s no more choking.
+
+00:11:32.840 --> 00:11:36.000
+There&#x27;s no more dragging and honestly our walks are choking.
+
+00:11:36.000 --> 00:11:39.000
+There&#x27;s no more choking.
+
+00:11:39.000 --> 00:11:43.880
+There&#x27;s no more dragging and honestly.
+
+00:11:43.880 --> 00:11:53.800
+Yeah, so there&#x27;ll be a lot of replays throughout this process.
+
+00:11:53.800 --> 00:11:54.800
+So bear with me.
+
+00:11:54.800 --> 00:11:56.480
+And honestly, our walks are just easy.
+
+00:11:56.480 --> 00:11:58.080
+Trust me, grab the dog friendly co bundle.
+
+00:11:58.080 --> 00:11:59.880
+You&#x27;ll thank me later.
+
+00:11:59.880 --> 00:12:04.960
+So we got pretty much all of the sentences split and what you&#x27;re going to do is we&#x27;re
+
+00:12:04.960 --> 00:12:07.520
+just going to start filling it up.
+
+00:12:07.520 --> 00:12:12.880
+So the first one, if I can recall it right, it&#x27;s if you actually want your dog to stop
+
+00:12:12.880 --> 00:12:13.880
+pulling something like that.
+
+00:12:13.880 --> 00:12:16.400
+If you want your dog to actually stop pulling.
+
+00:12:16.400 --> 00:12:22.800
+Yeah, so that&#x27;s going to pan kick and let&#x27;s see what we wrote that we can use.
+
+00:12:22.800 --> 00:12:29.400
+By the way, the reason why this one is named pan kick is because there&#x27;s a type of editing
+
+00:12:29.400 --> 00:12:32.000
+called, you know, pancake editing.
+
+00:12:32.000 --> 00:12:35.080
+So what it means is you have it like this.
+
+00:12:35.080 --> 00:12:39.720
+You have like two timelines stacked on top of each other.
+
+00:12:39.720 --> 00:12:41.800
+Let me just make it big.
+
+00:12:41.800 --> 00:12:48.120
+Yeah, so you have like two timelines stacked on top of each other.
+
+00:12:48.120 --> 00:12:50.760
+We just crawl through one.
+
+00:12:50.760 --> 00:12:55.920
+Let&#x27;s say I want to use a pulling clip.
+
+00:12:55.920 --> 00:12:59.840
+This one is a pretty dynamic clip and I like the framing of it.
+
+00:12:59.840 --> 00:13:04.320
+So I&#x27;m just going to drag it and drop it.
+
+00:13:04.320 --> 00:13:06.600
+Yep.
+
+00:13:06.600 --> 00:13:10.920
+So that&#x27;s basically why we call it pancakes because they&#x27;re like stacked on top of each
+
+00:13:10.920 --> 00:13:15.320
+other and you can just, you know, drag and drop into the next timeline.
+
+00:13:15.320 --> 00:13:19.200
+But if you don&#x27;t have like, you know, real estate in your screen, you can just have it
+
+00:13:19.200 --> 00:13:26.920
+like this and what you can do is we can use this shortcut, which is F, but I click on
+
+00:13:26.920 --> 00:13:33.320
+that, wherever the playhead is, it loads that clip up inside the source monitor.
+
+00:13:33.320 --> 00:13:37.480
+So this way I would just load it up into source monitor and then go back into the real sequence
+
+00:13:37.480 --> 00:13:42.000
+that I&#x27;m using and then just drag and drop.
+
+00:13:42.000 --> 00:13:52.200
+So it&#x27;s that simple and then over here, we can see that the clip ends a little bit early.
+
+00:13:52.200 --> 00:13:56.200
+So to fill in this gap, what we could do is we can do two things.
+
+00:13:56.200 --> 00:14:01.720
+One, we could use the red stretch tool, which has the shortcut R and then you can just,
+
+00:14:01.720 --> 00:14:04.280
+you know, extend it a bit.
+
+00:14:04.280 --> 00:14:10.560
+But this way you can see the clip is being slowed down a little bit.
+
+00:14:10.560 --> 00:14:16.960
+So you can use that because this is inside 90% also it&#x27;s possible.
+
+00:14:16.960 --> 00:14:19.720
+But let&#x27;s say you have to like fill a big chunk.
+
+00:14:19.720 --> 00:14:23.360
+That is when you would use the generative extend.
+
+00:14:23.360 --> 00:14:26.520
+So we could just drag over here.
+
+00:14:26.520 --> 00:14:32.000
+But since the red stretch tool has been used, we cannot use the generative extend.
+
+00:14:32.000 --> 00:14:37.120
+So close that up and stick to rate stretch tool here.
+
+00:14:37.120 --> 00:14:39.160
+And then on the second clip, we have this.
+
+00:14:39.160 --> 00:14:43.720
+You need a harness with a front clip.
+
+00:14:43.720 --> 00:14:47.520
+You need a harness with a front clip.
+
+00:14:47.520 --> 00:14:53.000
+So if I recall correctly, I think I saw her grab a harness.
+
+00:14:53.000 --> 00:14:56.960
+I don&#x27;t remember where.
+
+00:14:56.960 --> 00:15:02.560
+So this is where like your shortcut would come in handy, which is control alt T.
+
+00:15:02.560 --> 00:15:08.120
+So this way I can like, you know, skim through each clip, like at least the start of it.
+
+00:15:08.120 --> 00:15:10.640
+Yeah, this is what I&#x27;m talking about.
+
+00:15:10.640 --> 00:15:15.880
+So I click on F, I take it and drop it inside here.
+
+00:15:15.880 --> 00:15:19.040
+So in this case, like the clip is too long, right?
+
+00:15:19.040 --> 00:15:24.040
+So what I can do is I&#x27;ll undo that so I can scroll through the source monitor and set
+
+00:15:24.040 --> 00:15:26.640
+my in and out points.
+
+00:15:26.640 --> 00:15:31.280
+So I just wanted to grab this over the other harness and place it over here.
+
+00:15:31.280 --> 00:15:36.120
+So I just move it around and place it on layer two.
+
+00:15:36.120 --> 00:15:37.920
+So right now it should be something like this.
+
+00:15:37.920 --> 00:15:41.200
+If you want your dog to actually stop pulling, you need a harness with a front clip.
+
+00:15:41.200 --> 00:15:43.800
+A Franklin partners actually redirects or pull.
+
+00:15:43.800 --> 00:15:47.040
+So over here, we&#x27;re just talking about the front clip harness.
+
+00:15:47.040 --> 00:15:49.400
+So let&#x27;s see what we can do.
+
+00:15:49.400 --> 00:15:53.040
+Then we have a clip over here, which had like a front clip.
+
+00:15:53.040 --> 00:15:54.960
+Yeah, there we go.
+
+00:15:54.960 --> 00:15:59.680
+So I&#x27;m just going to take that and then a Franklin partners actually read a Franklin
+
+00:15:59.680 --> 00:16:06.400
+partners actually redirects or pull a Franklin partners actually read.
+
+00:16:06.400 --> 00:16:09.840
+I think I can cut it over here as well.
+
+00:16:09.840 --> 00:16:13.960
+So over here, we see them attaching the front clip.
+
+00:16:13.960 --> 00:16:16.320
+Just move it a bit.
+
+00:16:16.320 --> 00:16:18.320
+Nice.
+
+00:16:18.320 --> 00:16:22.960
+Hey, Franklin partners.
+
+00:16:24.800 --> 00:16:27.720
+Actually redirects or pull back towards you.
+
+00:16:27.720 --> 00:16:31.720
+Read that extra pull back towards you.
+
+00:16:31.720 --> 00:16:34.480
+So I remember seeing it play that over here.
+
+00:16:34.480 --> 00:16:39.400
+We actually get this one.
+
+00:16:39.400 --> 00:16:48.040
+So over here, we are saying that the front clip harness, this one, it redirects the pull.
+
+00:16:48.040 --> 00:16:52.120
+So I think I can just use this one to visualize it.
+
+00:16:52.120 --> 00:16:54.000
+So let&#x27;s see.
+
+00:16:54.000 --> 00:16:57.280
+Actually, redirects or pull back.
+
+00:16:57.280 --> 00:16:59.360
+Actually redirects or pull back towards you.
+
+00:16:59.360 --> 00:17:05.520
+So instead of fighting your dog&#x27;s natural instinct to pull, or pull back towards you.
+
+00:17:05.520 --> 00:17:06.520
+So instead of.
+
+00:17:06.520 --> 00:17:10.040
+Yeah, I think we can do it over here.
+
+00:17:10.040 --> 00:17:11.960
+So I think this gap can stay.
+
+00:17:11.960 --> 00:17:19.840
+The reason for that is it&#x27;s a cut that I made and it&#x27;s not like a jump like this.
+
+00:17:19.840 --> 00:17:22.920
+So yeah, I don&#x27;t mind having that here.
+
+00:17:22.920 --> 00:17:25.280
+And let&#x27;s see how we can feel the rest of it.
+
+00:17:25.280 --> 00:17:39.000
+Use some set of fighting your dogs natural instinct to pull dogs natural instinct to pull.
+
+00:17:39.000 --> 00:17:44.800
+So maybe I think we can use some of the pulling clips to show that it&#x27;s like a natural instinct.
+
+00:17:44.800 --> 00:17:51.120
+Use some set of fighting your dogs natural instinct to pull.
+
+00:17:51.120 --> 00:17:56.400
+This long of clip is kind of boring, so let me just take the action part of it, which is
+
+00:17:56.400 --> 00:17:58.400
+this one.
+
+00:17:58.400 --> 00:18:05.560
+And whatever you are like cutting, we roles a quick tip that I can give you is like, do
+
+00:18:05.560 --> 00:18:13.120
+your best to cut during an action, because right now if I cut it somewhere over here,
+
+00:18:13.120 --> 00:18:15.800
+like nothing much is happening.
+
+00:18:15.800 --> 00:18:20.720
+So the people are like already in a calm state.
+
+00:18:20.720 --> 00:18:26.920
+So when I make a cut over here, like when the action is happening, like that can, you
+
+00:18:26.920 --> 00:18:31.200
+know, make sure that we carry the momentum of the ad.
+
+00:18:31.200 --> 00:18:35.200
+So let&#x27;s see if you can find more pulling clips because this is a pain point.
+
+00:18:35.200 --> 00:18:40.320
+We can just use it to highlight it.
+
+00:18:40.320 --> 00:18:44.000
+So we can just use it to keep the momentum.
+
+00:18:44.000 --> 00:18:45.240
+So let&#x27;s see how we go.
+
+00:18:45.240 --> 00:18:47.680
+So instead of fighting your dogs natural.
+
+00:18:47.680 --> 00:18:53.120
+So instead of fighting your dogs natural to use, so instead of fighting your dogs.
+
+00:18:53.120 --> 00:18:56.040
+Yeah, you see the cut is made here.
+
+00:18:56.040 --> 00:19:01.200
+Let&#x27;s try the same when the dog is like when a calm state.
+
+00:19:01.200 --> 00:19:04.960
+Yeah, somewhere like this.
+
+00:19:04.960 --> 00:19:07.800
+So instead of fighting your dogs natural instinct to pull.
+
+00:19:07.800 --> 00:19:09.960
+So instead of fighting your dogs natural.
+
+00:19:09.960 --> 00:19:13.800
+You see, like it gets a little boring within this part.
+
+00:19:13.800 --> 00:19:17.640
+So when I just cut it on the action, I think it&#x27;s this one.
+
+00:19:17.640 --> 00:19:21.880
+You see like the weight of the message is like being carried.
+
+00:19:21.880 --> 00:19:26.720
+So instead of fighting your dogs, you so instead of fighting your dogs natural.
+
+00:19:26.720 --> 00:19:32.480
+Yeah, even this I feel like we can cut and just use another clip.
+
+00:19:32.480 --> 00:19:34.680
+So we again, like carry the momentum.
+
+00:19:34.680 --> 00:19:36.400
+So let&#x27;s see if you can find another pulling clip.
+
+00:19:36.400 --> 00:19:43.920
+I remember seeing like a bunch of them on like the first batch.
+
+00:19:43.920 --> 00:19:47.400
+Yeah.
+
+00:19:47.400 --> 00:19:51.080
+So let me just see an action over here.
+
+00:19:51.080 --> 00:19:53.080
+Yeah.
+
+00:19:53.080 --> 00:19:55.240
+And use it over here.
+
+00:19:55.240 --> 00:19:57.320
+So let&#x27;s give this section a play.
+
+00:19:57.320 --> 00:20:01.120
+So instead of fighting your dogs natural instinct to pull, you actually do.
+
+00:20:01.120 --> 00:20:04.760
+So instead of fighting your dogs natural instinct to pull.
+
+00:20:04.760 --> 00:20:05.880
+Nice.
+
+00:20:05.880 --> 00:20:07.160
+So I&#x27;m happy with that.
+
+00:20:07.160 --> 00:20:09.240
+Let&#x27;s see what happens next.
+
+00:20:09.240 --> 00:20:10.960
+You actually be walking together.
+
+00:20:10.960 --> 00:20:11.960
+Plus the.
+
+00:20:11.960 --> 00:20:15.800
+Okay, a contrast.
+
+00:20:15.800 --> 00:20:17.600
+So you&#x27;re walking together.
+
+00:20:17.600 --> 00:20:26.000
+So that&#x27;s my clip of them walking together.
+
+00:20:26.000 --> 00:20:27.840
+So I&#x27;ll say my taught process here.
+
+00:20:27.840 --> 00:20:37.120
+So over here we have like two clips and which one do you think I&#x27;ll pick with this or this?
+
+00:20:37.120 --> 00:20:38.960
+I mean, there&#x27;s no wrong answer.
+
+00:20:38.960 --> 00:20:40.520
+Of course.
+
+00:20:40.520 --> 00:20:47.440
+The one I prefer to use is a clip like this and the reason for that is over here.
+
+00:20:47.440 --> 00:20:52.240
+If you take a look, we have like a lot of things happening around and the subject is
+
+00:20:52.240 --> 00:20:57.320
+not, you know, it&#x27;s kind of she&#x27;s kind of like blending with a background, but in a clip
+
+00:20:57.320 --> 00:21:04.200
+like this, it&#x27;s very clear that the person is like walking the dog pretty freely, which
+
+00:21:04.200 --> 00:21:05.560
+is a good sign.
+
+00:21:05.560 --> 00:21:11.840
+So how much use this may be off walking towards us.
+
+00:21:11.840 --> 00:21:14.400
+These are in point.
+
+00:21:14.400 --> 00:21:21.320
+You&#x27;ll actually be walking.
+
+00:21:21.320 --> 00:21:23.600
+See this is why we need safe zones.
+
+00:21:23.600 --> 00:21:26.240
+So over here she&#x27;s like too close to a safe zone.
+
+00:21:26.240 --> 00:21:31.040
+It can pass, but still I would not like recommend to have it over here.
+
+00:21:31.040 --> 00:21:36.880
+So let me cut that bit up and press on why and then slip it to see if she, you know,
+
+00:21:36.880 --> 00:21:40.120
+comes closer to the screen.
+
+00:21:40.120 --> 00:21:47.040
+Yeah, the walk happens, but still it&#x27;s kind of like away from like the center.
+
+00:21:47.040 --> 00:21:54.520
+So I&#x27;ll ditch this clip and one to find another calm walking clip.
+
+00:21:54.520 --> 00:21:58.280
+So yeah, let&#x27;s see.
+
+00:21:58.280 --> 00:22:00.240
+This is fire.
+
+00:22:00.240 --> 00:22:04.640
+I&#x27;m just going to use this and place it over here.
+
+00:22:04.640 --> 00:22:06.360
+Oh, you&#x27;ll actually be walking together.
+
+00:22:06.360 --> 00:22:07.360
+Plus this.
+
+00:22:07.360 --> 00:22:10.360
+Yeah, fire.
+
+00:22:10.360 --> 00:22:12.480
+So let&#x27;s listen to the next clip.
+
+00:22:12.480 --> 00:22:13.720
+Plus this set from dog friendly.
+
+00:22:13.720 --> 00:22:16.480
+Plus this set from dog friendly co comes with literally everything you need.
+
+00:22:16.480 --> 00:22:22.200
+It comes with the no-play harness a bungee leash to absorb any sudden tugs.
+
+00:22:22.200 --> 00:22:26.080
+So here we are introducing the product and then we&#x27;re like kind of like stating what&#x27;s
+
+00:22:26.080 --> 00:22:27.580
+inside it.
+
+00:22:27.580 --> 00:22:32.720
+So yeah, I think we can go with any clip that kind of like has the harness inside, but I
+
+00:22:32.720 --> 00:22:36.400
+remember there was a clip with like a dog harness.
+
+00:22:36.400 --> 00:22:41.280
+I mean, like, oh, yeah, this one basically like everything in the peach.
+
+00:22:41.280 --> 00:22:45.440
+So I think I&#x27;m going to use this to introduce our product.
+
+00:22:45.440 --> 00:22:46.440
+Let&#x27;s see.
+
+00:22:46.440 --> 00:22:50.640
+I&#x27;m going to take it on this remote of it.
+
+00:22:50.640 --> 00:22:52.080
+Yep.
+
+00:22:52.080 --> 00:22:55.880
+Now let&#x27;s see how it feels.
+
+00:22:55.880 --> 00:22:58.640
+Watch this set from dog friendly co comes with literally everything you need.
+
+00:22:58.640 --> 00:23:06.640
+It comes with the no-play harness a bungee leash to absorb any sudden tugs comes with
+
+00:23:06.640 --> 00:23:10.920
+the no-play harness a bungee.
+
+00:23:10.920 --> 00:23:15.520
+So yeah, so here we are going into the specifics where we&#x27;re talking about the no-play harness,
+
+00:23:15.520 --> 00:23:21.240
+the bungee leash and and just look at this and just look at this.
+
+00:23:21.240 --> 00:23:22.240
+The name patch.
+
+00:23:22.240 --> 00:23:28.240
+So you could just have like individual clips of them to like visualize.
+
+00:23:28.240 --> 00:23:36.080
+I think this is a much better one to show the bungee leash.
+
+00:23:36.080 --> 00:23:46.400
+A bungee leash to absorb any sudden tugs and comes with the no-play harness.
+
+00:23:46.400 --> 00:23:52.080
+Yeah, we&#x27;ll showcase the harness over here.
+
+00:23:52.080 --> 00:23:58.240
+We have another angle.
+
+00:23:58.240 --> 00:24:00.720
+So I think we can split that up.
+
+00:24:00.720 --> 00:24:05.760
+Like if you remember in slippery slope, we need to have like net new information.
+
+00:24:05.760 --> 00:24:08.840
+So let&#x27;s cut it on the action.
+
+00:24:08.840 --> 00:24:11.240
+It&#x27;s like, you know, fully stretched.
+
+00:24:11.240 --> 00:24:12.920
+Let&#x27;s do that.
+
+00:24:12.920 --> 00:24:18.160
+Let&#x27;s cut that up and let&#x27;s bring this in.
+
+00:24:18.160 --> 00:24:24.200
+We&#x27;re going to be doing things up and then we can use the frame slip tool to kind of like
+
+00:24:24.200 --> 00:24:28.560
+hide on the extended point and then have it end.
+
+00:24:28.560 --> 00:24:30.040
+Yeah, let&#x27;s see.
+
+00:24:30.040 --> 00:24:32.440
+A bungee leash to absorb any sudden tugs.
+
+00:24:32.440 --> 00:24:35.440
+No, not what I wanted.
+
+00:24:35.440 --> 00:24:41.520
+A bungee leash to absorb any sudden tugs.
+
+00:24:41.520 --> 00:24:42.520
+Yep.
+
+00:24:42.520 --> 00:24:47.800
+So this passes and let&#x27;s see how we can like introduce the dog harness.
+
+00:24:47.800 --> 00:24:55.160
+Okay, clip off like putting on the harness if we have one.
+
+00:24:55.160 --> 00:24:57.720
+I think this is a cool clip.
+
+00:24:57.720 --> 00:25:05.080
+Yeah, I&#x27;m going to use that.
+
+00:25:05.080 --> 00:25:06.200
+Comes with the no-play harness.
+
+00:25:06.200 --> 00:25:17.520
+A bungee leash to absorb any sudden tugs and just look at these customizable name packs.
+
+00:25:17.520 --> 00:25:22.880
+Yep, so this is where like moving them to the next layer comes in handy.
+
+00:25:22.880 --> 00:25:35.600
+So I literally know like where this clip is.
+
+00:25:35.600 --> 00:25:37.960
+And just look at these customizable name patches.
+
+00:25:37.960 --> 00:25:38.960
+I noticed.
+
+00:25:38.960 --> 00:25:39.960
+All right.
+
+00:25:39.960 --> 00:25:42.280
+So yeah, we are pretty much done with more than half of it.
+
+00:25:42.280 --> 00:25:44.240
+So let me just give the rest of them a play.
+
+00:25:44.240 --> 00:25:50.360
+I noticed a difference on our first walk, which is why I got one for Oakley and for on it.
+
+00:25:50.360 --> 00:25:51.360
+Cool.
+
+00:25:51.360 --> 00:25:57.240
+So I think just a walking clip that we can use.
+
+00:25:57.240 --> 00:26:07.600
+I noticed a difference on our first walk, which is why I got one for Oakley and for on
+
+00:26:07.600 --> 00:26:08.600
+it.
+
+00:26:08.600 --> 00:26:10.960
+Let&#x27;s check this out.
+
+00:26:10.960 --> 00:26:14.040
+Which is why I got one for Oakley and for on it.
+
+00:26:14.040 --> 00:26:17.200
+So I noticed a difference on our first walk, which is why I got one for Oakley and for
+
+00:26:17.200 --> 00:26:19.080
+on it.
+
+00:26:19.080 --> 00:26:23.160
+So since we don&#x27;t have a clip for this one, what choice would you make?
+
+00:26:23.160 --> 00:26:27.560
+Would you go ahead and find a B-roll or do something else?
+
+00:26:27.560 --> 00:26:32.440
+So since this is a talking head video, it&#x27;s okay to have some talking heads here and there.
+
+00:26:32.440 --> 00:26:36.120
+You don&#x27;t have to like feel like everything over here.
+
+00:26:36.120 --> 00:26:42.520
+So this is like a very good case where we can like have the talking head because right
+
+00:26:42.520 --> 00:26:47.400
+now with the B-roll that we have, if you just add any of this clip, what&#x27;s going to happen
+
+00:26:47.400 --> 00:26:49.840
+is it&#x27;s going to create confusion.
+
+00:26:49.840 --> 00:26:53.600
+It&#x27;s going to make people think that, okay, we are what&#x27;s, who&#x27;s Oakley?
+
+00:26:53.600 --> 00:26:55.100
+Like what&#x27;s Oakley?
+
+00:26:55.100 --> 00:26:56.400
+That&#x27;s what people would think.
+
+00:26:56.400 --> 00:27:01.040
+So in this case, I choose not to have a B-roll here.
+
+00:27:01.040 --> 00:27:05.800
+So yeah, the next clips are like pretty straightforward, but I feel like this one is pretty interesting
+
+00:27:05.800 --> 00:27:08.280
+because it says there&#x27;s no more choking.
+
+00:27:08.280 --> 00:27:10.840
+There&#x27;s no more dragging and honestly our walks are just easy.
+
+00:27:10.840 --> 00:27:15.600
+So yeah, that&#x27;s pretty straightforward and I really like this bit of the ad.
+
+00:27:15.600 --> 00:27:21.640
+The reason is this is like a golden opportunity for us to visualize transformation.
+
+00:27:21.640 --> 00:27:26.440
+So here we are saying that there&#x27;s no more choking, there&#x27;s no more dragging, I guess.
+
+00:27:26.440 --> 00:27:30.640
+So over here, what I&#x27;m going to do is I&#x27;m going to put a split screen.
+
+00:27:30.640 --> 00:27:36.440
+So in this case, for me to have a split screen, it would be ideal for me to use the centerline
+
+00:27:36.440 --> 00:27:37.840
+save zone.
+
+00:27:37.840 --> 00:27:42.680
+So what I&#x27;m going to do is I&#x27;m going to bring it right below the main one that I have here,
+
+00:27:42.680 --> 00:27:47.520
+drag it all the way as usual and then lock it.
+
+00:27:47.520 --> 00:27:51.520
+And what I&#x27;m going to do for the grid, I mean the tree by tree grid save zone, I&#x27;m just
+
+00:27:51.520 --> 00:27:59.360
+going to disable it with the icon here and then boom, we have these saves zones with
+
+00:27:59.360 --> 00:28:01.640
+the centerlines over here.
+
+00:28:01.640 --> 00:28:05.280
+So let&#x27;s see how we can approach making a split screen.
+
+00:28:05.280 --> 00:28:11.680
+So if I go into the pancake, let&#x27;s just find a clip where they&#x27;re like walking happily.
+
+00:28:11.680 --> 00:28:16.080
+Maybe this is something that I can use for the contrast.
+
+00:28:16.080 --> 00:28:19.600
+So let me just put it here.
+
+00:28:19.600 --> 00:28:25.640
+And then what I&#x27;m going to do is I&#x27;m going to find more clips.
+
+00:28:25.640 --> 00:28:27.160
+This is a good one.
+
+00:28:27.160 --> 00:28:28.160
+There&#x27;s no more choking.
+
+00:28:28.160 --> 00:28:30.960
+There&#x27;s no more dragging.
+
+00:28:30.960 --> 00:28:31.960
+Yep.
+
+00:28:31.960 --> 00:28:34.520
+So when she says no more choking, I&#x27;m going to have this.
+
+00:28:34.520 --> 00:28:35.520
+There&#x27;s no more choking.
+
+00:28:36.520 --> 00:28:37.520
+There&#x27;s no more.
+
+00:28:47.520 --> 00:28:48.000
+There&#x27;s no more choking.
+
+00:28:48.000 --> 00:28:54.480
+slide is so that an action is happening. There&#x27;s no more choking. There&#x27;s no more dragging.
+
+00:28:55.680 --> 00:29:00.080
+There&#x27;s no more choking. There&#x27;s no more dragging. So yeah, I went ahead and found two clips and how
+
+00:29:00.080 --> 00:29:06.800
+we&#x27;re going to approach this is we&#x27;re going to like have one layer for the good side and the other
+
+00:29:06.800 --> 00:29:15.440
+layer is for the problem side. So the good side, let me just label it into mango maybe and the bad
+
+00:29:15.440 --> 00:29:23.120
+side is violet. So now that we&#x27;re here, what you&#x27;re going to do is we are just going to make sure
+
+00:29:23.120 --> 00:29:28.400
+to have the good side on top. So what I&#x27;m going to do is I&#x27;m going to click on this clip and then
+
+00:29:28.400 --> 00:29:33.920
+I&#x27;m going to go into the effects control tab. So a shortcut for that is on the right, you have
+
+00:29:33.920 --> 00:29:39.200
+this thing called fx. So when you click on that, you&#x27;re automatically going to the effects control
+
+00:29:39.200 --> 00:29:45.280
+tab. So inside the effects control tab, what I&#x27;m going to do is I&#x27;m going to move it up so that
+
+00:29:45.600 --> 00:29:51.440
+it&#x27;s like above this line over here. So right now I want to make sure that everything like from
+
+00:29:51.440 --> 00:29:56.800
+start to end there above. So yeah, I moved it a little further to make sure that the dog is like
+
+00:29:56.800 --> 00:30:03.680
+slightly above the midline. I don&#x27;t want him, you know, like cutting into it. So since this is our
+
+00:30:03.680 --> 00:30:09.760
+subject, I care about this walking part only. So yeah, this looks good. So what I&#x27;m going to do
+
+00:30:09.760 --> 00:30:12.292
+is I&#x27;m going to do the same for the next one.
+
+00:30:12.292 --> 00:30:15.760
+So I&#x27;m going to click on fx. And then I&#x27;m going to move it up.
+
+00:30:20.080 --> 00:30:22.960
+Maybe I could just, you know, slip it
+
+00:30:23.000 --> 00:30:30.100
+up so that you know the dog is like visual throughout. Yep, I think I need to move it
+
+00:30:30.100 --> 00:30:40.700
+a lot further. So this way we have our subject within this episode again and then what we&#x27;re
+
+00:30:40.700 --> 00:30:46.240
+gonna do is we&#x27;re gonna crop the top layer. So if you go to crop bottom what we&#x27;re gonna
+
+00:30:46.240 --> 00:30:52.660
+do is we&#x27;re just gonna drag and if you want to be like more precise with these sliders
+
+00:30:52.660 --> 00:30:58.900
+what you got to do is you got to press control. I think it&#x27;s command in Mac. So when you do
+
+00:30:58.900 --> 00:31:04.900
+that you can see it&#x27;s somewhere over here. I&#x27;m just using my scroll wheel to zoom in.
+
+00:31:04.900 --> 00:31:13.100
+Yeah, that&#x27;s pretty spot on if I have to say. So that&#x27;s there. It&#x27;s correctly placed in
+
+00:31:13.100 --> 00:31:21.780
+the center. Sorry if I sounded too loud. Yeah, so anyhow, the next one over here is this
+
+00:31:21.780 --> 00:31:35.140
+one let&#x27;s do the exact same. Yep, I think I have to decrease that a bit. Yeah, so that&#x27;s
+
+00:31:35.140 --> 00:31:40.900
+done as well and what you&#x27;re gonna do now is we&#x27;re gonna move the bottom layer down
+
+00:31:40.900 --> 00:31:47.980
+so that what we want to highlight is visible. So right now we have the color highlighted
+
+00:31:47.980 --> 00:31:55.460
+and it&#x27;s within the same zone. So yeah, that&#x27;s over there and I&#x27;m gonna do the same thing
+
+00:31:55.460 --> 00:31:58.000
+for this one. I&#x27;m just gonna move this down to show that
+
+00:31:58.000 --> 00:32:01.260
+that you know, the dog is pulling on the clip.
+
+00:32:05.360 --> 00:32:07.440
+Yep, so this looks good.
+
+00:32:07.440 --> 00:32:10.200
+And then finally, the line says.
+
+00:32:10.200 --> 00:32:11.600
+- And honestly, our walk to just easy.
+
+00:32:11.600 --> 00:32:13.000
+Trust me.
+
+00:32:13.000 --> 00:32:15.680
+- Honestly, our walk&#x27;s just easy.
+
+00:32:15.680 --> 00:32:18.300
+So maybe I can show like an ideal outcome here.
+
+00:32:18.300 --> 00:32:20.600
+Maybe of them walking or,
+
+00:32:22.240 --> 00:32:24.760
+I don&#x27;t know having a good time maybe.
+
+00:32:24.760 --> 00:32:26.240
+Let&#x27;s see.
+
+00:32:26.240 --> 00:32:27.160
+Yeah, this one.
+
+00:32:29.000 --> 00:32:35.000
+, let&#x27;s go.
+
+00:32:35.000 --> 00:32:38.340
+So yeah, right now we have like done everything.
+
+00:32:38.340 --> 00:32:41.560
+And if you wanna like go back to like how it used to be,
+
+00:32:41.560 --> 00:32:45.080
+you could click on this thing here and press on fit.
+
+00:32:45.080 --> 00:32:46.920
+But from the shortcuts that I gave,
+
+00:32:46.920 --> 00:32:50.480
+you had to press Ctrl, Shift, X.
+
+00:32:50.480 --> 00:32:52.880
+When you click on that, this happens.
+
+00:32:52.880 --> 00:32:57.160
+So we are done with setting the B role for the entire whole.
+
+00:32:57.160 --> 00:32:59.040
+And then we see that, you know,
+
+00:32:59.040 --> 00:33:01.140
+hook two is left alone.
+
+00:33:01.140 --> 00:33:03.560
+So to understand like what hook two is gonna be,
+
+00:33:03.560 --> 00:33:06.080
+let&#x27;s just have another peek at the brief.
+
+00:33:06.080 --> 00:33:08.600
+Stop buying these no pool dog harnesses.
+
+00:33:09.620 --> 00:33:11.600
+Okay, so over here,
+
+00:33:11.600 --> 00:33:13.680
+I think we have to just highlight the pain point
+
+00:33:13.680 --> 00:33:16.680
+of like no pool in action.
+
+00:33:16.680 --> 00:33:20.040
+So maybe I can just show something
+
+00:33:20.040 --> 00:33:21.960
+that&#x27;s related to this.
+
+00:33:22.880 --> 00:33:23.780
+Let&#x27;s see.
+
+00:33:27.400 --> 00:33:30.680
+So yeah, I think this is like as clear as it gets.
+
+00:33:30.680 --> 00:33:33.000
+So let me just use.
+
+00:33:33.000 --> 00:33:40.580
+this as the B-roll here. So that is it. The B-rolls are done and let&#x27;s give a
+
+00:33:40.580 --> 00:33:45.240
+play on the hold so that we understand how the ad is. If you want your dog to
+
+00:33:45.240 --> 00:33:48.320
+actually stop pulling, you need a harness with a front clip. A front clip
+
+00:33:48.320 --> 00:33:51.240
+harness actually redirects your pull back towards you, so instead of fighting
+
+00:33:51.240 --> 00:33:54.320
+your dog&#x27;s natural instinct to pull, you&#x27;ll actually be walking together. Plus
+
+00:33:54.320 --> 00:33:57.000
+this step from dog friendly co comes with literally everything you need. It
+
+00:33:57.000 --> 00:34:00.600
+comes with the no-pull harness, a bungee leash to absorb any sudden tugs and just
+
+00:34:00.600 --> 00:34:03.920
+look at these customizable name patches. I noticed a difference on our first walk,
+
+00:34:03.920 --> 00:34:07.220
+which is why I got one for Oakley and for Onyx. There&#x27;s no more choking, there&#x27;s
+
+00:34:07.220 --> 00:34:10.600
+no more dragging and honestly our walks are just easy. Trust me, grab this dog
+
+00:34:10.600 --> 00:34:15.420
+from the co-bundle. You&#x27;ll thank me later. And before we move on, I&#x27;m gonna give you
+
+00:34:15.420 --> 00:34:20.520
+like some of the common mistakes that most beginner editors make and how to
+
+00:34:20.520 --> 00:34:27.000
+like avoid that. So in order to do that, I&#x27;ll just copy this and make a duplicate.
+
+00:34:27.000 --> 00:34:34.840
+So mistake number one is something like this. It&#x27;s like one of the most basic
+
+00:34:34.840 --> 00:34:40.400
+ones where when they like you know scale things, they&#x27;re like these black edges.
+
+00:34:40.400 --> 00:34:44.880
+They&#x27;re kind of like you know, miss a little bit of points and stuff or maybe
+
+00:34:44.880 --> 00:34:49.080
+they might move the clip a little bit. They don&#x27;t realize that there&#x27;s like a
+
+00:34:49.080 --> 00:34:56.120
+very thin line on the side which kind of like you know breaks the immersion. So
+
+00:34:56.120 --> 00:35:00.680
+these are like you know some basic mistakes. What you could do is like you
+
+00:35:00.680 --> 00:35:07.120
+could just go ahead and set it back up and if you are not sure, you can always
+
+00:35:07.120 --> 00:35:08.000
+click on the...
+
+00:35:08.000 --> 00:35:10.200
+reset button on the right.
+
+00:35:10.200 --> 00:35:14.120
+So when you do that, it goes back to default position
+
+00:35:14.120 --> 00:35:15.880
+and then you&#x27;ll be like good to go.
+
+00:35:15.880 --> 00:35:19.040
+So over here, what happens is sometimes
+
+00:35:19.040 --> 00:35:20.800
+like when they&#x27;re like placing clips,
+
+00:35:20.800 --> 00:35:23.920
+there might be some frames that, you know,
+
+00:35:23.920 --> 00:35:25.400
+slipped to the side.
+
+00:35:26.560 --> 00:35:28.960
+So over here when you&#x27;re like playing,
+
+00:35:28.960 --> 00:35:30.560
+it&#x27;ll be something like this.
+
+00:35:33.120 --> 00:35:34.760
+You see, like a frame that, you know,
+
+00:35:34.760 --> 00:35:38.000
+flashes that something&#x27;s wrong.
+
+00:35:38.000 --> 00:35:41.160
+So this is also a easy fix.
+
+00:35:41.160 --> 00:35:43.480
+You just make sure to zoom in and see like
+
+00:35:43.480 --> 00:35:46.080
+what the fuck is going on in your timeline.
+
+00:35:46.080 --> 00:35:49.200
+So have a look at that and see what you can do
+
+00:35:49.200 --> 00:35:50.640
+to like avoid that.
+
+00:35:50.640 --> 00:35:53.280
+Another way that can happen is even though
+
+00:35:53.280 --> 00:35:56.840
+like the card is like, you know, placed correctly here,
+
+00:35:56.840 --> 00:36:00.160
+the slip can happen like within the clip.
+
+00:36:00.160 --> 00:36:01.560
+So if I just move it around,
+
+00:36:01.560 --> 00:36:03.320
+will just notice when I play.
+
+00:36:03.320 --> 00:36:05.040
+They&#x27;re leading the way left rights,
+
+00:36:05.040 --> 00:36:07.000
+it&#x27;s sniffing stuff left rights,
+
+00:36:07.000 --> 00:36:08.640
+it&#x27;s left rights, it&#x27;s.
+
+00:36:09.680 --> 00:36:12.880
+So you see that slip happens as well.
+
+00:36:12.880 --> 00:36:14.840
+And again, it&#x27;s an easy one to fix.
+
+00:36:14.840 --> 00:36:16.360
+What you&#x27;re going to do is you&#x27;re going to make sure
+
+00:36:16.360 --> 00:36:19.360
+to slide it so that the clip starts
+
+00:36:19.360 --> 00:36:22.400
+and ends in the right way.
+
+00:36:22.400 --> 00:36:23.960
+So these are like rookie mistakes.
+
+00:36:23.960 --> 00:36:25.720
+And I would like highly encourage you to,
+
+00:36:25.720 --> 00:36:27.280
+you know, keep an eye out for them.
+
+00:36:27.280 --> 00:36:30.000
+And that pretty much sums up like what happens
+
+00:36:30.000 --> 00:36:31.680
+inside of B roles.
+
+00:36:31.680 --> 00:36:34.000
+As you can see, this is like an iterative process
+
+00:36:34.000 --> 00:36:36.640
+where you&#x27;re like thinking through each decision
+
+00:36:36.640 --> 00:36:37.640
+that you&#x27;re going to make.
+
+00:36:37.640 --> 00:36:40.640
+Like that&#x27;s pretty much like what happens in B roles.
+
+00:36:40.640 --> 00:36:43.000
+You&#x27;re like making decisions on how to visualize.
+
+00:36:43.000 --> 00:36:47.880
+things better and of course it&#x27;s not going to be the easiest thing it&#x27;s going to be like hard at first
+
+00:36:47.880 --> 00:36:54.440
+like you&#x27;re gonna suck so that&#x27;s okay so make sure to like you know put in the rips as time goes by
+
+00:36:54.440 --> 00:36:59.400
+you&#x27;re eventually going to get better so as always if you have any questions you could come back to
+
+00:36:59.400 --> 00:37:04.520
+this video just go through it again if you have further questions you can always drop it inside
+
+00:37:04.520 --> 00:37:11.400
+the chat and you can like get answers from other students and the coaches so with that said i&#x27;ll
+
+00:37:11.400 --> 00:37:13.080
+I&#x27;ll see you in the next video.

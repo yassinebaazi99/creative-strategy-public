@@ -1,0 +1,75 @@
+Why you need to write in the environment
+
+"Copy is like food. How it looks matters."
+- Harry Dry
+Where to write:
+You shouldn’t write in Google Docs
+You shouldn't write in Notion/ClickUp
+--> it’s not the environment
+Milanote/Figma with defined cards for how each scene should look - especially for hooks
+Images can use CreativeOS specifically (writing with Images in mind first)
+Images should be optimized ONCE they come back from the graphic designer
+One further example to explain the importance of writing in the environment:
+Imagine writing this in just a standard Google Doc brief without the clarity of how you want it to look...
+
+Image 1 · Text recognition
+YOU
+At some point you may come back to read this line or maybe not.
+WILL READ
+THIS FIRST
+And then you will read this line next.
+You will go back to read this body copy if you want to know [link removed] takes the most effort You'll probably
+to read because it has a lot of text in a small font in a light weight with tight line spacing.
+Many people will skip paragraphs like this unless if they aren't engaged right away. This
+read this before
+is why it's important to draw attention to your message using visual hierarchy.
+the paragraph.
+
+Resources Mentioned:
+Winning Ads Templates
+Sign Up For CreativeOS
+Milanote Video Template
+Milanote Static Template
+Step By Step Instructions For Milanote
+
+Image 2 · Text recognition
+Allow others to create a copy of your template (but not edit the
+original)
+5. They can click the link to view the template
+6. They can click Save to Home in the top left to copy the template for editing (as
+seen below)
+Home
+t. Save to Home
+WIP: Documentation
+Note
+Link
+v=
+To-do
+Line
+
+Image 3 · Text recognition
+Clicking on this button will save a shortcut to the board into the Unsorted Notes section
+on their home board (as below).
+Unsorted
+Close
+WIP: Documentation
+O cards
+Now, they can right-click on this tile and select Duplicate the board it links to. This will
+create a new, standalone version of the board, which will look just like the shortcut
+(minus the arrow in the lower-left corner).
+(2)
+503
+Unsorted
+Close
+WIP: Documentation
+Cut
+Copy
+Duplicate this shortcut
+Duplicate the board it links to
+Delete
+Rename
+Create a shortcut to this board
+Delete
+Return
+
+External links have been removed from this handout.

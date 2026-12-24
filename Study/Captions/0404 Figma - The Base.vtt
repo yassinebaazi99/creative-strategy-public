@@ -1,0 +1,1738 @@
+WEBVTT
+
+00:00:00.000 --> 00:00:03.854
+Welcome to the first section of the module the very first chapter
+
+00:00:03.854 --> 00:00:07.300
+that we have here for you in order to build anything great
+
+00:00:07.300 --> 00:00:10.588
+You need to have the right set of tools to do so and you need to
+
+00:00:10.588 --> 00:00:14.280
+understand how each and every single one works in order to leverage them
+
+00:00:14.440 --> 00:00:18.000
+to the extent of building ads that can spend
+
+00:00:18.520 --> 00:00:22.640
+Thousands hundreds of thousands of millions of dollars and bring much more revenue
+
+00:00:22.640 --> 00:00:26.509
+So that is why the very first layer of this module is going
+
+00:00:26.509 --> 00:00:30.120
+to equip you with the right set of tools in order to do
+
+00:00:30.120 --> 00:00:32.740
+Just that in order to create ads that can scale
+
+00:00:32.880 --> 00:00:36.680
+But most importantly in order to learn how to design and how to
+
+00:00:36.680 --> 00:00:40.420
+leverage all of these tools and technologies to your advantage
+
+00:00:40.420 --> 00:00:45.000
+We&#x27;ve decided to structure the module in this way so that the actual tools are
+
+00:00:45.440 --> 00:00:48.681
+Foundational layer simply because we&#x27;ve noticed a big problem within
+
+00:00:48.681 --> 00:00:51.640
+the community and every day everybody that&#x27;s already been here
+
+00:00:51.640 --> 00:00:55.320
+has been execution especially when it comes to static ads and
+
+00:00:55.960 --> 00:00:59.812
+We wanted to step a bit back and zoom out and find a way to
+
+00:00:59.812 --> 00:01:03.600
+provide you guys with proper structure of what it means to
+
+00:01:03.640 --> 00:01:07.560
+execute a design what it means to execute an ad and how to actually do it
+
+00:01:07.560 --> 00:01:10.544
+What are the best tools to do so and what are the best
+
+00:01:10.544 --> 00:01:13.800
+workflows to combine all these tools and execute these ads?
+
+00:01:13.800 --> 00:01:19.240
+We&#x27;re essentially gonna walk you through the exact tools and workflows that we at the agency here use
+
+00:01:19.240 --> 00:01:24.460
+So we obviously believe that these tools are the best for what you need here
+
+00:01:24.460 --> 00:01:29.740
+And those are start input in plain and simple terms those are static ads how to design static ads
+
+00:01:29.880 --> 00:01:32.760
+We&#x27;re not too attached obviously we&#x27;re always involving and
+
+00:01:33.640 --> 00:01:37.251
+progressing but the tools that we have here have been around
+
+00:01:37.251 --> 00:01:41.040
+for some time now and it&#x27;s pretty safe to say that they are the
+
+00:01:41.040 --> 00:01:44.843
+Best for this sort of task. Okay to switch to the screen here
+
+00:01:44.843 --> 00:01:48.400
+once again the first tool that we&#x27;re actually gonna cover
+
+00:01:48.880 --> 00:01:50.140
+is
+
+00:01:50.140 --> 00:01:52.240
+Figma if you haven&#x27;t heard about it
+
+00:01:52.240 --> 00:01:56.477
+It is essentially an all-around design tool that you can
+
+00:01:56.477 --> 00:02:00.640
+truly do a lot with for those of you that are not aware
+
+00:02:00.920 --> 00:02:05.040
+Figma is a cloud-based tool that is primarily used for
+
+00:02:05.760 --> 00:02:08.400
+UI and UX for designing interfaces
+
+00:02:08.400 --> 00:02:11.640
+but it&#x27;s wide spectrum of features and
+
+00:02:12.280 --> 00:02:17.160
+Capabilities allow it to be much more than that and there are tons of different use cases that
+
+00:02:17.720 --> 00:02:21.089
+Figma is and and even when you think about e-commerce and
+
+00:02:21.089 --> 00:02:24.400
+static ads a lot of people were not actually acknowledge
+
+00:02:24.600 --> 00:02:28.340
+Figma as the tool to do this they will see it as just this software
+
+00:02:28.340 --> 00:02:32.080
+tool that is gonna enable you to build beautiful software to create
+
+00:02:32.360 --> 00:02:34.040
+interfaces and screens
+
+00:02:34.040 --> 00:02:36.440
+when in reality you can leverage it for
+
+00:02:37.080 --> 00:02:39.720
+Exactly what we need and not only can you leverage it?
+
+00:02:39.720 --> 00:02:42.605
+It&#x27;s actually the best tool to do this and in this video
+
+00:02:42.605 --> 00:02:45.440
+you will get a baseline walkthrough of this entire tool
+
+00:02:45.440 --> 00:02:48.689
+What are its use cases how it works and how you should
+
+00:02:48.689 --> 00:02:51.820
+use it and just kind of like get a sense of the base
+
+00:02:52.080 --> 00:02:55.028
+Features in order to understand and I even encourage you
+
+00:02:55.028 --> 00:02:58.080
+to go ahead and put this video to the side and then follow
+
+00:02:58.320 --> 00:03:00.950
+My actions in order to consume this content the best
+
+00:03:00.950 --> 00:03:03.680
+in order to actually start taking action straight away
+
+00:03:03.680 --> 00:03:07.920
+So it&#x27;s not only you just sitting back and watching and me actually doing the work
+
+00:03:07.920 --> 00:03:09.920
+the first thing that you&#x27;re gonna do is go ahead and
+
+00:03:10.480 --> 00:03:13.761
+Look up [link removed] on Google whatever it is that you&#x27;re
+
+00:03:13.761 --> 00:03:17.280
+using like your browser and you&#x27;re gonna land on this page
+
+00:03:17.280 --> 00:03:19.720
+This is their website and as you can see here
+
+00:03:19.720 --> 00:03:23.699
+They title it as the intelligent canvas for infinite creativity and they&#x27;re
+
+00:03:23.699 --> 00:03:27.520
+also like starting to recognize that this is not just a prototyping tool
+
+00:03:27.520 --> 00:03:30.240
+This is not just a tool that&#x27;s gonna help you create
+
+00:03:31.160 --> 00:03:33.360
+software it&#x27;s much more than that and there are
+
+00:03:33.800 --> 00:03:37.520
+thousands of different use cases that people use it for for on the daily and
+
+00:03:38.560 --> 00:03:41.992
+If you just browse around here a bit more you&#x27;ll kind of get
+
+00:03:41.992 --> 00:03:45.480
+the sense of what Figma stands for and how they actually work
+
+00:03:45.920 --> 00:03:50.000
+What are there like main main use cases here as you can see here?
+
+00:03:50.000 --> 00:03:53.760
+They even have it on the website that it&#x27;s mainly UI UX design wire framing
+
+00:03:54.200 --> 00:03:57.480
+Diarrharing pro diving a bunch of software related stuff
+
+00:03:58.400 --> 00:04:02.920
+And they&#x27;ve got quite a lot of products who which we&#x27;re all obviously gonna go through and
+
+00:04:03.360 --> 00:04:06.080
+Walk you through everything just so that you fully understand
+
+00:04:06.080 --> 00:04:10.577
+But if you truly want to learn more I would suggest that you go ahead
+
+00:04:10.577 --> 00:04:14.560
+and give this page a bit of a read maybe browse through these
+
+00:04:16.680 --> 00:04:20.400
+Pages here and just kind of see what&#x27;s it about?
+
+00:04:21.200 --> 00:04:23.321
+So the very first thing that you&#x27;re gonna do is you&#x27;re
+
+00:04:23.321 --> 00:04:25.480
+gonna click this button right here get started for free
+
+00:04:25.480 --> 00:04:30.192
+And you&#x27;re gonna create your account. Let me go ahead and type it in.
+
+00:04:30.192 --> 00:04:33.760
+This is my email right here the [private detail omitted] right there
+
+00:04:34.560 --> 00:04:38.640
+And you&#x27;re gonna get a confirmation. I&#x27;m just gonna authenticate real quick
+
+00:04:38.640 --> 00:04:42.840
+Right. So once you verify your email you click the link that you get in your email
+
+00:04:42.840 --> 00:04:46.600
+You&#x27;re gonna land on this screen right here and this is just their onboarding screen
+
+00:04:46.640 --> 00:04:48.480
+They&#x27;re gonna ask you for your name.
+
+00:04:48.480 --> 00:04:51.960
+I&#x27;m just gonna say George right here. You can subscribe to Figma tips
+
+00:04:51.960 --> 00:04:54.960
+I&#x27;m not gonna do that because I already have it on my other account
+
+00:04:54.960 --> 00:04:59.900
+I think and then they&#x27;re gonna just ask you what your role here you can select whatever it can be
+
+00:05:00.080 --> 00:05:04.320
+Generic you just go with design. Have you used a Figma before? We&#x27;re just gonna say no
+
+00:05:04.320 --> 00:05:08.720
+We&#x27;re assuming that you are a complete beginner here and then you&#x27;re gonna land on the plan page
+
+00:05:09.120 --> 00:05:13.061
+Now I want to talk about this real quick because if you&#x27;re someone who&#x27;s
+
+00:05:13.061 --> 00:05:16.840
+gonna fully pursue design and really invest your time and effort into
+
+00:05:16.840 --> 00:05:22.120
+designing static ads and truly pursuing the role of a static ad designer and most importantly designer
+
+00:05:22.120 --> 00:05:28.040
+I would definitely recommend the professional plan right here because you will see in a minute
+
+00:05:28.240 --> 00:05:31.360
+There are a ton more features that you get and most
+
+00:05:31.360 --> 00:05:34.720
+importantly you get you get all the generative AI tools
+
+00:05:34.720 --> 00:05:38.585
+Think of chagep team images nano banana and a bunch of these other
+
+00:05:38.585 --> 00:05:42.220
+AI enabled workflows and tools will be available to you on the
+
+00:05:42.220 --> 00:05:45.400
+Pay plan and it&#x27;s all gonna be inside of Figma now
+
+00:05:45.400 --> 00:05:48.189
+That is extremely important in terms of like your time and your
+
+00:05:48.189 --> 00:05:50.760
+effort and if you truly want to be more serious about this
+
+00:05:50.760 --> 00:05:53.718
+I would definitely recommend that you consider this plan
+
+00:05:53.718 --> 00:05:56.520
+however for everyone else if you&#x27;re just starting out
+
+00:05:56.520 --> 00:06:00.520
+This is the perfect point you will get three files to try out the tool
+
+00:06:00.520 --> 00:06:04.560
+You will get basically the entire access to the tool all the features are available to you
+
+00:06:04.560 --> 00:06:07.869
+Just like on the pay plan except maybe you will be limited when it
+
+00:06:07.869 --> 00:06:11.080
+comes to AI and some additional stuff that you don&#x27;t have really
+
+00:06:11.080 --> 00:06:15.800
+Have to worry as a beginner about so we&#x27;re just gonna select the starter plan right here
+
+00:06:15.800 --> 00:06:18.760
+And it&#x27;s gonna ask you what you want to create first and as you can see
+
+00:06:18.760 --> 00:06:24.600
+These are like the baseline use cases that Figma has you&#x27;ve got you can build apps or you can design apps
+
+00:06:24.600 --> 00:06:28.943
+You can design websites you can have graphic design animation presentations
+
+00:06:28.943 --> 00:06:32.600
+and whiteboards like those are I would say their main use cases
+
+00:06:32.600 --> 00:06:36.051
+And we&#x27;re just gonna select here graphic because static
+
+00:06:36.051 --> 00:06:39.440
+ads don&#x27;t necessarily fit into any of these categories
+
+00:06:39.440 --> 00:06:42.883
+So we&#x27;re just gonna select the graphic as I said and then it&#x27;s
+
+00:06:42.883 --> 00:06:46.600
+gonna ask you if it&#x27;s gonna ask you if you want to draw on a canvas
+
+00:06:46.600 --> 00:06:52.400
+Create icons logos and illustrations in Figma draw or if you want to use templates
+
+00:06:52.400 --> 00:06:55.986
+This is a new thing that they added just recently you can actually use templates
+
+00:06:55.986 --> 00:06:59.040
+and I&#x27;m pretty sure that you&#x27;ve got static ad templates here as well
+
+00:06:59.040 --> 00:07:01.680
+But for the sake of the story, we&#x27;re just gonna go with the
+
+00:07:02.240 --> 00:07:07.480
+Baseline with the basics and that is a simple draw on a canvas feature
+
+00:07:07.480 --> 00:07:14.920
+And we finished the onboarding screen and now what you get loaded into is the Figma interface
+
+00:07:14.920 --> 00:07:18.200
+It might look different for you depending on your browser theme. It might be dark
+
+00:07:18.200 --> 00:07:21.640
+I&#x27;m always getting cooked that I&#x27;m using the light team everywhere. I just prefer it
+
+00:07:21.640 --> 00:07:23.560
+I don&#x27;t know. I&#x27;m just a psychopath like that
+
+00:07:23.560 --> 00:07:27.880
+But yeah, you&#x27;re gonna get a bit of a walk-through maybe here as you can see there
+
+00:07:27.880 --> 00:07:32.240
+They have this new thing here, which is fine ages again another AI feature
+
+00:07:32.240 --> 00:07:33.600
+Which I&#x27;m not sure if you&#x27;re gonna have it
+
+00:07:33.600 --> 00:07:37.289
+But again, this is more for designing screens for apps and software.
+
+00:07:37.289 --> 00:07:39.320
+So you don&#x27;t need to worry about that
+
+00:07:39.320 --> 00:07:40.560
+We&#x27;re just gonna
+
+00:07:40.560 --> 00:07:46.240
+Exit from here and now what you get on this screen might be a bit confusing
+
+00:07:46.240 --> 00:07:50.517
+So we&#x27;re gonna now go step by step and break down exactly everything
+
+00:07:50.517 --> 00:07:54.360
+that you have on the interface here the interface consists of
+
+00:07:55.280 --> 00:07:59.440
+Two side panels you&#x27;ve got the left panel here and the right panel here
+
+00:07:59.440 --> 00:08:03.040
+And then you also have this central menu down at the bottom
+
+00:08:03.040 --> 00:08:08.720
+And this is how the interface looks like when you are in a design file because right now
+
+00:08:08.720 --> 00:08:14.800
+We are in a design file and to just demonstrate that if you just create like a simple rectangle right now
+
+00:08:15.080 --> 00:08:18.560
+You can see that this is very freehand like very free
+
+00:08:19.600 --> 00:08:21.600
+free form type of layout
+
+00:08:22.240 --> 00:08:24.806
+But before we do that I just want to break down exactly
+
+00:08:24.806 --> 00:08:27.280
+everything that you&#x27;re seeing on the screen right now
+
+00:08:27.280 --> 00:08:32.880
+And on the left hand side right here is like your main panel your main menu
+
+00:08:32.880 --> 00:08:35.990
+You&#x27;ve got the home menu right here with a bunch of different
+
+00:08:35.990 --> 00:08:39.200
+tools that I&#x27;m not gonna cover right now these because they are
+
+00:08:39.400 --> 00:08:41.400
+extremely related to
+
+00:08:41.920 --> 00:08:46.680
+Designing software and UI and interfaces so that does not concern us right now
+
+00:08:46.680 --> 00:08:51.720
+But what does is you can see you&#x27;re selected on the file and then the menu here
+
+00:08:51.720 --> 00:08:54.416
+Which is kind of like guess you could kind of think of it as
+
+00:08:54.416 --> 00:08:57.200
+like a drop now because as you can see when you select it here
+
+00:08:57.280 --> 00:09:01.320
+These changes these they change so this is your
+
+00:09:02.040 --> 00:09:08.080
+File panel right here. This is where the name is and you can change the name of
+
+00:09:09.040 --> 00:09:14.960
+Your file and then you can also choose what you want to do with it. You can export it you can
+
+00:09:16.480 --> 00:09:20.080
+Customize it with your color profiles again. Not really important right now
+
+00:09:20.080 --> 00:09:22.760
+all you need to know is this is like where the file is and
+
+00:09:23.480 --> 00:09:25.480
+What we have here are pages?
+
+00:09:26.680 --> 00:09:33.120
+Now how do these work when you&#x27;re in a Figma file you essentially have pages you can think of Google Docs
+
+00:09:33.120 --> 00:09:36.160
+if you&#x27;ve ever used before like Google Docs is pretty similar because
+
+00:09:36.520 --> 00:09:39.770
+You can have like and let&#x27;s say this page is now red.
+
+00:09:39.770 --> 00:09:43.080
+I just changed like the background color of the entire
+
+00:09:44.000 --> 00:09:49.600
+Page here to red now if we create if we create a new pages you can see here on the plus
+
+00:09:50.160 --> 00:09:52.947
+Now we&#x27;ve got two pages and this can be a completely
+
+00:09:52.947 --> 00:09:55.840
+different page and this is like almost having multiple
+
+00:09:56.320 --> 00:10:01.320
+Subfiles within one file just to kind of separate your stuff if you&#x27;ve got multiple clients for example
+
+00:10:01.320 --> 00:10:03.320
+This will be like my client
+
+00:10:03.560 --> 00:10:05.800
+number two and this would be my
+
+00:10:06.520 --> 00:10:10.720
+client number one account right for some reason, but yeah, you get them and
+
+00:10:12.440 --> 00:10:15.600
+This is how that would look like I&#x27;m gonna delete this and and
+
+00:10:16.520 --> 00:10:20.680
+On the beginner plan on the starter plan you only have three pages per file
+
+00:10:20.920 --> 00:10:26.080
+So keep note of that if you want to have more you&#x27;re gonna have to subscribe to the paid plan next up
+
+00:10:26.800 --> 00:10:30.456
+Underneath right here are the layers if you&#x27;ve ever used
+
+00:10:30.456 --> 00:10:34.560
+Photoshop before or too similar to that potentially been canvas
+
+00:10:34.560 --> 00:10:39.520
+You understand how layers work in these types of tools. You&#x27;ve got I&#x27;m getting
+
+00:10:39.520 --> 00:10:43.400
+I&#x27;m just gonna put together a couple of rectangles right here and
+
+00:10:44.560 --> 00:10:46.840
+Now we can see them right here. They are
+
+00:10:48.120 --> 00:10:52.380
+Essentially structured in a layer system here on your interface
+
+00:10:52.380 --> 00:10:56.440
+so that I&#x27;m going to change the color of this one real quick
+
+00:10:58.440 --> 00:11:00.440
+and
+
+00:11:01.000 --> 00:11:03.080
+Now if we zoom into here
+
+00:11:05.000 --> 00:11:07.000
+We can see that the red one is
+
+00:11:07.520 --> 00:11:13.360
+Beneath the gray one and what this means is it&#x27;s just gonna go underneath it here as you can see
+
+00:11:13.360 --> 00:11:17.120
+But if we were to drag it to the top here
+
+00:11:17.640 --> 00:11:20.240
+Then it&#x27;s overlaying the gray one
+
+00:11:20.520 --> 00:11:23.880
+This is the essential thing that you need to understand
+
+00:11:23.880 --> 00:11:27.120
+is how layering truly works is that a file like this?
+
+00:11:28.280 --> 00:11:33.120
+And this is pretty much how it works like you can build different stuff with it
+
+00:11:33.120 --> 00:11:36.800
+Like if we I don&#x27;t know select a an eclipse right now right here
+
+00:11:37.640 --> 00:11:43.760
+And select the color to be I don&#x27;t know like this you can also manipulate layers from here
+
+00:11:43.760 --> 00:11:46.520
+You can bring it to front you can send it to all the way the back and
+
+00:11:47.160 --> 00:11:49.443
+It&#x27;s just gonna make your process a lot easier,
+
+00:11:49.443 --> 00:11:52.440
+but you can play around and create different designs like this
+
+00:11:53.040 --> 00:11:57.160
+Where you are essentially manipulating the layers and how they work?
+
+00:11:58.280 --> 00:12:01.338
+And this is where you will be able to see them and this is
+
+00:12:01.338 --> 00:12:04.240
+extremely crucial when you&#x27;re actually putting together
+
+00:12:04.960 --> 00:12:09.440
+Different variations of ads designing them and then also putting them together in batches
+
+00:12:09.880 --> 00:12:15.320
+They this is where you will be able to manipulate all that layering and this is the essential
+
+00:12:15.640 --> 00:12:21.040
+part of the layering system that Figma files actually use yeah, that&#x27;s pretty much the
+
+00:12:21.920 --> 00:12:25.520
+Breakdown of this panel everything that you need to know right now. Just deleted the
+
+00:12:26.080 --> 00:12:31.640
+elements that we had we&#x27;re not going to switch to the menu right here, which is the central menu and
+
+00:12:31.960 --> 00:12:37.560
+This is where you&#x27;re gonna be able to manipulate manipulate your tools and what you use for
+
+00:12:38.200 --> 00:12:41.291
+Designing the actual file. You see you&#x27;ve got the move
+
+00:12:41.291 --> 00:12:44.720
+cursor right here, which just makes you again for references
+
+00:12:44.720 --> 00:12:45.480
+gonna
+
+00:12:45.480 --> 00:12:50.840
+Do this right here? You can see like you can move around you can select with it
+
+00:12:50.840 --> 00:12:56.560
+But you can&#x27;t truly move around unless you select the hand tool and when you select the hand tool
+
+00:12:56.760 --> 00:12:59.247
+You can move around the file and this is really helpful
+
+00:12:59.247 --> 00:13:01.600
+when you&#x27;ve got tons of different elements in a file
+
+00:13:01.600 --> 00:13:05.800
+And it just gets crowded you can zoom in and out as you wish
+
+00:13:06.920 --> 00:13:11.440
+And then the scale one to be quite honest with you
+
+00:13:11.440 --> 00:13:18.040
+We don&#x27;t really use this at all like this is again something that is much more related to
+
+00:13:18.840 --> 00:13:23.640
+Software and designing tools over there, but another thing that&#x27;s gonna be really helpful for you is
+
+00:13:24.840 --> 00:13:29.960
+You can zoom in with these shortcuts or all you need to hold down is command key on your
+
+00:13:31.920 --> 00:13:38.120
+Your keyboard and you can simply scroll up and down and you will zoom in and out of throughout the file
+
+00:13:38.520 --> 00:13:41.311
+This is extremely helpful when you&#x27;re also again moving
+
+00:13:41.311 --> 00:13:44.400
+around a bunch of the rest of you can just scroll up and down
+
+00:13:45.040 --> 00:13:47.040
+here while having the
+
+00:13:47.640 --> 00:13:51.119
+The move cursor selected and this will help because normally you&#x27;re
+
+00:13:51.119 --> 00:13:54.240
+not gonna navigate through a file by selecting the hand tool
+
+00:13:54.240 --> 00:13:57.166
+and going back and then and then just like going back to
+
+00:13:57.166 --> 00:14:00.040
+this and then selecting like your you can leverage your
+
+00:14:00.480 --> 00:14:03.520
+Scroll button on the mouse or if you&#x27;re on a trackpad
+
+00:14:03.520 --> 00:14:09.080
+It&#x27;s even easier because then you can just do that with your fingers and another helpful tip
+
+00:14:09.080 --> 00:14:12.610
+Here is if you hold on the space bar it naturally triggers the hand
+
+00:14:12.610 --> 00:14:16.400
+so you can move it and you don&#x27;t need to navigate back and forth with it
+
+00:14:16.880 --> 00:14:18.520
+within the
+
+00:14:18.520 --> 00:14:21.480
+The menu there now if we go here
+
+00:14:22.320 --> 00:14:25.400
+You have drawing tools basically
+
+00:14:26.520 --> 00:14:31.640
+These don&#x27;t necessarily get used that much in a design file because you&#x27;ve got the elements right here
+
+00:14:31.640 --> 00:14:38.760
+But they are also helpful if you want to I don&#x27;t point something out if you want to put together some
+
+00:14:39.200 --> 00:14:42.160
+vectors for example because this is a tool that&#x27;s gonna
+
+00:14:42.880 --> 00:14:48.320
+be able to create you like different vectors as you can see and then you can like
+
+00:14:48.920 --> 00:14:51.920
+Fill or or do whatever again
+
+00:14:52.680 --> 00:14:56.600
+Not that useful in terms of designing statics, but can be really helpful
+
+00:14:57.360 --> 00:15:00.570
+Sometimes for if you&#x27;re doing like some shading stuff and we&#x27;ll
+
+00:15:00.570 --> 00:15:03.480
+get to that at a setting if you want to like put together
+
+00:15:04.000 --> 00:15:06.000
+shaders on on
+
+00:15:06.880 --> 00:15:12.240
+Certain elements and whatnot, but yeah like this is the these are the tools that you can
+
+00:15:12.880 --> 00:15:14.880
+draw freehand on
+
+00:15:15.080 --> 00:15:18.880
+Okay, and the most important section here are these elements
+
+00:15:18.880 --> 00:15:21.617
+This is where you&#x27;re gonna pick and choose between different
+
+00:15:21.617 --> 00:15:24.040
+elements of that a Figma design file has to offer and
+
+00:15:24.560 --> 00:15:26.200
+They are like
+
+00:15:26.200 --> 00:15:29.880
+Essential to design especially when putting together static ads. So
+
+00:15:30.360 --> 00:15:36.000
+the very first menu that you have here consists of frames sections and slices
+
+00:15:36.360 --> 00:15:40.200
+You can think of these layer as layers as parent layers
+
+00:15:40.400 --> 00:15:46.120
+Because what they do is group certain elements in different ways in different
+
+00:15:47.000 --> 00:15:53.800
+Almost formats like because here frame is the most common one and frames actually get used by
+
+00:15:54.440 --> 00:16:00.520
+UI and UX designers and we also use them for static ads and you will see how but what a frame is is
+
+00:16:01.040 --> 00:16:02.520
+basically a
+
+00:16:02.520 --> 00:16:05.990
+Way for you to group elements because like as you can see
+
+00:16:05.990 --> 00:16:09.280
+it&#x27;s almost like a container that you can put stuff in
+
+00:16:09.280 --> 00:16:10.680
+Like you can put different elements in you
+
+00:16:10.680 --> 00:16:14.080
+So if we grab this eclipse right here and drag it into the frame
+
+00:16:14.200 --> 00:16:16.320
+You can see what happens in the layers right here
+
+00:16:16.320 --> 00:16:21.640
+The frame becomes the parent layer and then it consists of that eclipse
+
+00:16:21.640 --> 00:16:27.200
+So now if we move around the frame right here, it&#x27;s gonna move around note that
+
+00:16:27.600 --> 00:16:29.520
+It&#x27;s also gonna
+
+00:16:29.520 --> 00:16:32.840
+Reposition solve the depending on like the size of the frame that you&#x27;re doing
+
+00:16:32.840 --> 00:16:37.800
+Yeah, it basically pretty much groups your design elements together
+
+00:16:38.360 --> 00:16:43.880
+So that you can carry them around copy paste them so that you can group stuff together
+
+00:16:43.960 --> 00:16:47.330
+That is like the main purpose and you&#x27;ll see later that is how
+
+00:16:47.330 --> 00:16:50.540
+we&#x27;re gonna design static ads like this is gonna be the top
+
+00:16:50.840 --> 00:16:52.840
+Container that you&#x27;re gonna use
+
+00:16:52.920 --> 00:16:57.000
+Now another one here that we use a bit less is sections
+
+00:16:57.000 --> 00:17:02.080
+And I&#x27;m just gonna give a brief breakdown because we don&#x27;t really use these but sections are essentially
+
+00:17:02.440 --> 00:17:05.600
+What you&#x27;re gonna use to group larger parts of the files
+
+00:17:05.600 --> 00:17:09.520
+So you can think of them as parent layers to the frames
+
+00:17:10.480 --> 00:17:14.880
+Slicing is another one and this is more familiar for email marketers
+
+00:17:15.880 --> 00:17:17.880
+the way we use these is
+
+00:17:19.360 --> 00:17:22.671
+Actually not that frequently again, this is more so of an UI
+
+00:17:22.671 --> 00:17:26.200
+software tool that people can use but you can think of slices as
+
+00:17:27.640 --> 00:17:33.120
+Literally that you can slice up an element and if you&#x27;ve got like a rectangle you can
+
+00:17:34.000 --> 00:17:39.080
+This is almost like typically used for screen shotting within the file like you can
+
+00:17:39.880 --> 00:17:43.480
+Have this selection and when when you want to export it here
+
+00:17:44.960 --> 00:17:51.000
+You will see that it&#x27;s visible exactly like that. It pretty much sliced this part of the element
+
+00:17:51.640 --> 00:17:59.320
+Again, not exactly relevant to our use case right here. So yeah, that&#x27;s like the three main
+
+00:17:59.800 --> 00:18:05.640
+Elements of this first menu next up. We&#x27;ve got more like we&#x27;ve got different types of elements
+
+00:18:05.640 --> 00:18:11.880
+And now these are much more related to the designs and these ones we also use relatively frequently
+
+00:18:12.080 --> 00:18:14.440
+You&#x27;ve got your typical rectangles
+
+00:18:14.440 --> 00:18:19.080
+You&#x27;ve got lines arrows eclipses polygons stars and then images and videos
+
+00:18:19.080 --> 00:18:23.280
+I&#x27;m not gonna go through every single one, but you just see saw me what you can do like you can
+
+00:18:23.960 --> 00:18:29.000
+Click on the file and it&#x27;s gonna create a baseline a hundred by a hundred element depending like
+
+00:18:29.720 --> 00:18:36.640
+what it is if it&#x27;s a circle if it&#x27;s an arrow and whatnot you can also go ahead and
+
+00:18:37.400 --> 00:18:42.560
+Choose that resolution as you actually create them by just dragging it onto the file here
+
+00:18:42.560 --> 00:18:48.160
+you click and then you expand and then you can pretty much set set it yourself and
+
+00:18:49.080 --> 00:18:53.120
+These will be helpful once you start designing ads if you want to do like
+
+00:18:54.080 --> 00:18:59.640
+Certain designs like this you can put them together what not like you will see this will make a lot
+
+00:18:59.640 --> 00:19:02.660
+More sense when we actually get to the second video of this way
+
+00:19:02.660 --> 00:19:05.680
+when walked through which is like specific for static as design
+
+00:19:05.680 --> 00:19:09.200
+But right now I&#x27;m giving you a very detailed breakdown of how to use the tool
+
+00:19:10.120 --> 00:19:12.640
+Like the essential step to master
+
+00:19:13.360 --> 00:19:14.640
+design
+
+00:19:14.640 --> 00:19:19.500
+So yeah, that those are like the elements. So another frequent one that we use right here is this
+
+00:19:20.120 --> 00:19:23.040
+import image where you can basically select and
+
+00:19:24.400 --> 00:19:28.012
+Place an image right into the file and then edit it
+
+00:19:28.012 --> 00:19:32.040
+further next up here are the textual elements. You&#x27;ve got
+
+00:19:32.680 --> 00:19:34.680
+regular text and
+
+00:19:35.040 --> 00:19:38.480
+Then you also have text on a path which is a newer
+
+00:19:39.200 --> 00:19:43.720
+Thing that they developed but you can see how that works. It can basically fold
+
+00:19:44.480 --> 00:19:48.504
+following this pattern comments or another useful feature when you&#x27;re
+
+00:19:48.504 --> 00:19:52.240
+actually collaborating with someone on on like an actual team is
+
+00:19:53.360 --> 00:19:59.200
+You can share access to this file and you can drop in comments and say this rectangle
+
+00:19:59.920 --> 00:20:04.760
+Sucks and then so like what once someone comes in to this file
+
+00:20:04.760 --> 00:20:07.240
+They can see the calm they can see the comment that this is extremely useful
+
+00:20:07.720 --> 00:20:10.913
+When someone&#x27;s passing feedback to you or you&#x27;re passing feedback
+
+00:20:10.913 --> 00:20:13.960
+to somebody or you just like collaborating on a certain design
+
+00:20:14.080 --> 00:20:18.320
+You can drop in comments like this you can reply and then you can resolve them as well
+
+00:20:19.000 --> 00:20:23.920
+Similar functionality as pretty much every single common feature out there that exists
+
+00:20:25.320 --> 00:20:31.320
+Here is your tools and plugins panel like if you select here
+
+00:20:31.320 --> 00:20:34.880
+You can see we already have like some settings in order to
+
+00:20:35.800 --> 00:20:39.480
+Customize your file further. You&#x27;ve got your assets which have
+
+00:20:40.160 --> 00:20:43.520
+You&#x27;ve got your assets which are more related for software designs
+
+00:20:43.520 --> 00:20:48.440
+We&#x27;re not gonna get into this but here you can have plugins and widgets and this is an extremely
+
+00:20:49.400 --> 00:20:55.800
+Helpful feature by Figma as well as you can go ahead and browse the Figma community
+
+00:20:56.200 --> 00:21:00.590
+Panel which I&#x27;ll break down in a second and from there get like different
+
+00:21:00.590 --> 00:21:04.920
+for example here icons free icons as you can see you can save it to your
+
+00:21:06.520 --> 00:21:11.160
+Account right here and then you can trigger and how plug-in works is it&#x27;s an additional
+
+00:21:12.120 --> 00:21:15.324
+Tool almost within the file that will let you leverage
+
+00:21:15.324 --> 00:21:18.760
+stuff that has been built by either Figma or the community
+
+00:21:18.760 --> 00:21:23.280
+That&#x27;s the that&#x27;s the cool part that actual people that use the tools can also build these plugins
+
+00:21:23.280 --> 00:21:29.120
+And you will also use a plugin for some of these action items that we have here for you
+
+00:21:29.480 --> 00:21:32.720
+coming really soon in a couple of videos, but
+
+00:21:33.840 --> 00:21:38.071
+Yeah, essentially that&#x27;s all you need to know right now is you can have
+
+00:21:38.071 --> 00:21:42.360
+plugins and widgets and that will essentially help you design better and
+
+00:21:43.840 --> 00:21:46.160
+Create better output when it comes to design
+
+00:21:47.000 --> 00:21:52.800
+All right, and finally here on this last panel of the menu you can navigate through
+
+00:21:53.560 --> 00:21:55.160
+different
+
+00:21:55.160 --> 00:22:02.240
+Different UI layouts for the developments as you can see dev mode is here only for professionals again
+
+00:22:03.520 --> 00:22:06.820
+It&#x27;s this is much more like these are modes
+
+00:22:06.840 --> 00:22:10.930
+Yeah, so like right here in this panel you&#x27;ve got modes for the file
+
+00:22:10.930 --> 00:22:14.960
+if you want to draw this is your typical design file if you want to
+
+00:22:16.560 --> 00:22:22.040
+design with UI kits as I have as I&#x27;ve mentioned here these like assets for
+
+00:22:22.680 --> 00:22:25.760
+Again designing UI so it doesn&#x27;t really matter what you&#x27;re gonna
+
+00:22:26.400 --> 00:22:30.720
+Focus on is this mode right here. It&#x27;s design mode draw mode how they like to call it
+
+00:22:30.720 --> 00:22:34.212
+And this is where we are gonna live in like you don&#x27;t need to
+
+00:22:34.212 --> 00:22:37.760
+be concerned with all that and finally on the right hand panel
+
+00:22:37.760 --> 00:22:41.520
+here is your customization of the elements of
+
+00:22:42.960 --> 00:22:45.650
+From specific things that you select so right now when I deselect
+
+00:22:45.650 --> 00:22:48.340
+everything when I don&#x27;t have anything you&#x27;re customizing the file
+
+00:22:48.480 --> 00:22:52.240
+You can change the color of the background as you see me do there
+
+00:22:53.440 --> 00:22:59.320
+You&#x27;ve got styles that you can customize as well when it comes to text you can create new text style
+
+00:22:59.320 --> 00:23:02.000
+So that when you select this text element by default
+
+00:23:02.240 --> 00:23:05.680
+You can choose like what font is gonna get displayed and whatnot
+
+00:23:06.400 --> 00:23:12.520
+And exporting you can export the entire file in PNG format JPEG SVGs and PDFs
+
+00:23:13.480 --> 00:23:17.040
+Normally, you&#x27;re not gonna ever like truly export entire files
+
+00:23:19.360 --> 00:23:23.120
+But this is where all that functionality comes in you can see your
+
+00:23:24.240 --> 00:23:29.280
+avatar here again multiplayer tools as well you can spotlight yourself get everybody to
+
+00:23:29.840 --> 00:23:33.500
+Join your file and then follow you you can have multiple people within one file
+
+00:23:33.500 --> 00:23:36.840
+and then follow their cursors and whatnot you can even talk here I think
+
+00:23:37.480 --> 00:23:39.320
+Yeah
+
+00:23:39.320 --> 00:23:43.760
+You can share the file right here. This is also very crucial when you want to like
+
+00:23:44.160 --> 00:23:50.280
+present someone a certain design or whatever you can share it by copying the link right here and
+
+00:23:50.520 --> 00:23:54.840
+Choose edit access if you want them to be able to edit the file
+
+00:23:54.840 --> 00:23:55.280
+That is again
+
+00:23:55.280 --> 00:24:00.040
+I think a paid feature but they can obviously view the file and leave comments. So that is like extremely
+
+00:24:01.120 --> 00:24:02.880
+cool when you&#x27;re
+
+00:24:02.880 --> 00:24:08.360
+Working with a client and you want to actually get their feedback before you export before you
+
+00:24:09.080 --> 00:24:11.960
+Submit for review you can just share that the the
+
+00:24:12.560 --> 00:24:17.219
+Link of the file and they can open it up and then leave comments directly.
+
+00:24:17.219 --> 00:24:20.760
+So yeah now what happens when we select certain elements
+
+00:24:20.760 --> 00:24:22.760
+You get a lot more customization here
+
+00:24:24.280 --> 00:24:28.600
+This first part right here like alignment position and rotation
+
+00:24:28.600 --> 00:24:34.160
+You you can use you can leverage but also you can do a free hand like for example rotation
+
+00:24:34.160 --> 00:24:37.272
+You can just come in here and then you can rotate and they
+
+00:24:37.272 --> 00:24:40.120
+all like change you&#x27;re not gonna sit here and dump in
+
+00:24:40.520 --> 00:24:43.351
+coordinates where you want to move the file like you&#x27;re gonna
+
+00:24:43.351 --> 00:24:46.000
+just drag it around but you can do that as well if you&#x27;re
+
+00:24:46.560 --> 00:24:48.560
+If you want to geek out that much
+
+00:24:49.200 --> 00:24:52.000
+But yeah, you&#x27;re not typically gonna like really
+
+00:24:52.640 --> 00:24:54.640
+Do a bunch of stuff right here?
+
+00:24:55.480 --> 00:24:58.475
+You can do a lot of stuff right here with width and height
+
+00:24:58.475 --> 00:25:01.520
+like this is where you determine the size again. It is also
+
+00:25:02.840 --> 00:25:07.800
+Sometimes I like to be like precise and then do like specific layouts so that I don&#x27;t
+
+00:25:08.520 --> 00:25:11.880
+Accidentally drag out and for that this is a very useful thing because you can
+
+00:25:12.320 --> 00:25:14.320
+Make sure that you&#x27;re very precise
+
+00:25:14.720 --> 00:25:18.520
+Because if you&#x27;re just stretching and dragging a lot of the times it&#x27;s
+
+00:25:18.520 --> 00:25:22.160
+actually really harder to just stretch out like this and be precise
+
+00:25:23.360 --> 00:25:25.360
+Especially if you got a hand like mine
+
+00:25:25.480 --> 00:25:28.840
+For appearance as it the actual section says you have
+
+00:25:28.840 --> 00:25:32.200
+the opacity of the element you have the corner radius
+
+00:25:32.200 --> 00:25:34.200
+Which you can basically have
+
+00:25:34.600 --> 00:25:36.600
+corners like so
+
+00:25:37.840 --> 00:25:40.586
+You&#x27;ve got the blend mode you can have the pass through
+
+00:25:40.586 --> 00:25:43.480
+you&#x27;ve got normal these we don&#x27;t necessarily use that much
+
+00:25:43.480 --> 00:25:46.280
+We just keep that at like normal or pass through whatever it was
+
+00:25:47.080 --> 00:25:49.080
+Now this is the part where we
+
+00:25:49.640 --> 00:25:55.040
+Leverage a lot where we use a lot and it&#x27;s the fill like how are you filling the element right now?
+
+00:25:55.040 --> 00:25:59.320
+It&#x27;s a solid color and when you click on it you can customize right now
+
+00:25:59.320 --> 00:26:03.320
+You&#x27;ve got a solid color if we change that to a gradient you get
+
+00:26:03.840 --> 00:26:09.360
+the ability to customize and create gradients if we switch here to
+
+00:26:11.360 --> 00:26:16.520
+To a pattern we can select sources and like develop certain patterns
+
+00:26:17.120 --> 00:26:22.320
+Again, typically we don&#x27;t use them. We use the solid color of the gradients then we can also do images
+
+00:26:22.320 --> 00:26:24.720
+We can upload the images or we can even make an image with AI
+
+00:26:26.480 --> 00:26:29.400
+Videos you can also do although it&#x27;s gonna be a
+
+00:26:31.600 --> 00:26:35.600
+Singular frame it&#x27;s not gonna quite load the video there and it&#x27;s also a pay feature
+
+00:26:36.320 --> 00:26:40.060
+Doesn&#x27;t concern you but I&#x27;m just giving you a walkthrough. You&#x27;ve got also these
+
+00:26:41.360 --> 00:26:46.160
+Figma shader fills as well if you want to leverage those those could be cool to try out
+
+00:26:46.160 --> 00:26:48.760
+But typically we use solid fills
+
+00:26:49.320 --> 00:26:53.040
+Gradient fills and image fills like these are the most common types of fill
+
+00:26:53.480 --> 00:26:56.601
+Fills when it comes to elements and this is extremely cool
+
+00:26:56.601 --> 00:27:00.040
+because you can basically do that with every single element here
+
+00:27:00.040 --> 00:27:06.320
+If you create a frame you can also do the same customization here and that is gonna come in handy later
+
+00:27:08.120 --> 00:27:12.600
+All right, what else is there? Okay, finally the this menu right here
+
+00:27:12.600 --> 00:27:15.755
+You&#x27;ve got the stroke where you can customize and add in
+
+00:27:15.755 --> 00:27:18.800
+a stroke like this you can play around with the weight
+
+00:27:19.520 --> 00:27:22.600
+You can play around with the positioning here the with the width profile
+
+00:27:23.160 --> 00:27:27.140
+You can even select if you want just like the tops top
+
+00:27:28.520 --> 00:27:31.264
+Stroke if you would just want the bottom if you just want
+
+00:27:31.264 --> 00:27:33.960
+the left and right or you can even customize it yourself
+
+00:27:34.680 --> 00:27:40.560
+And choose you can have different endpoints as you can see just customize that right here
+
+00:27:40.560 --> 00:27:44.640
+You&#x27;ve got the positioning of the stroke as well if you want it to be outside
+
+00:27:44.640 --> 00:27:47.520
+So outside of the frame as you can see if you want it to be
+
+00:27:48.080 --> 00:27:50.989
+Center so it&#x27;s centered on the frame and if you wanted to be
+
+00:27:50.989 --> 00:27:54.280
+strictly inside of the frame as well you can do that too for effects
+
+00:27:54.600 --> 00:28:00.280
+We&#x27;ve got the most common ones is drop shadow. That&#x27;s like for sure. You can see how that works
+
+00:28:00.280 --> 00:28:03.916
+You got you can create shadows like that. You&#x27;ve got inner shadows
+
+00:28:03.916 --> 00:28:07.280
+as well, which just do the same thing, but inside the element
+
+00:28:07.800 --> 00:28:13.460
+You have layer blur which is gonna blur the entire element from the top so that when you&#x27;re looking at it
+
+00:28:13.460 --> 00:28:17.646
+It&#x27;s completely blur you got the background blur how this
+
+00:28:17.646 --> 00:28:22.120
+works is when you set opacity lower on the color and then you
+
+00:28:22.320 --> 00:28:25.600
+Can basically blur everything that&#x27;s underneath the
+
+00:28:26.240 --> 00:28:31.240
+Frame here so underneath this layer as you can see here on this side if we were to
+
+00:28:31.720 --> 00:28:37.080
+Overlay it. I don&#x27;t know where that text is, but here we&#x27;ve got this arrow right here
+
+00:28:37.080 --> 00:28:42.280
+All right there they are so now we cannot see them because we&#x27;ve got the blur going on and
+
+00:28:42.840 --> 00:28:46.520
+The blur can be also like customized for its volume
+
+00:28:46.840 --> 00:28:50.600
+We also have some additional ones which I&#x27;m not gonna break down that much
+
+00:28:50.600 --> 00:28:55.760
+But you&#x27;ve got noise which is actually that grain that you want to add to certain elements and designs
+
+00:28:55.920 --> 00:28:57.920
+You&#x27;ve got texture that just
+
+00:28:58.360 --> 00:29:00.360
+completely texturizes this
+
+00:29:00.960 --> 00:29:04.420
+These types of elements and then you&#x27;ve got glass which is
+
+00:29:04.420 --> 00:29:07.880
+like the apple UI thing that it&#x27;s currently really popular
+
+00:29:08.040 --> 00:29:12.040
+You can also play around with that and customize it depending on like
+
+00:29:12.600 --> 00:29:13.720
+how
+
+00:29:13.720 --> 00:29:16.867
+Strong your color is and whatnot so like you can just play
+
+00:29:16.867 --> 00:29:20.120
+around with these but they all these these effects typically
+
+00:29:20.520 --> 00:29:25.240
+Depend a lot on like these elements right here layout guide is another one that can be helpful
+
+00:29:25.240 --> 00:29:27.861
+We don&#x27;t necessarily use it so I&#x27;m just gonna give you a quick
+
+00:29:27.861 --> 00:29:30.440
+break that breakdown where you can choose between green grids
+
+00:29:30.920 --> 00:29:36.080
+Columns and rows again a UI first tool, but grids can be helpful
+
+00:29:36.480 --> 00:29:39.868
+You can select the size so that you can properly like position
+
+00:29:39.868 --> 00:29:42.880
+everything but most of the times you&#x27;re just gonna have
+
+00:29:43.120 --> 00:29:45.600
+Fig must built-in guidance. You don&#x27;t really need this
+
+00:29:46.120 --> 00:29:51.160
+Because if we were to actually paste it with this text you can see how these red lines appear
+
+00:29:51.240 --> 00:29:55.332
+So you know when to center what and how to actually do
+
+00:29:55.332 --> 00:29:59.200
+it that is pretty much I think the entirety of this
+
+00:30:00.720 --> 00:30:05.520
+Panel the most important thing that I left for the end right here is exporting files
+
+00:30:06.240 --> 00:30:10.640
+This is like one of the most important things that you need to grasp on this
+
+00:30:10.880 --> 00:30:14.360
+the grasp on this side of the panel on this panel is
+
+00:30:15.560 --> 00:30:18.080
+Exporting how that works is again
+
+00:30:18.080 --> 00:30:21.204
+I shown you you can export the entire file when they select
+
+00:30:21.204 --> 00:30:24.120
+everything if we want to export this frame specifically
+
+00:30:25.040 --> 00:30:27.040
+you go down here and
+
+00:30:27.960 --> 00:30:33.000
+You can choose like the quality increase that you want if you wanted for
+
+00:30:34.120 --> 00:30:38.160
+If you want the quality to be 2x what it is right now
+
+00:30:38.160 --> 00:30:41.702
+What that means is you&#x27;ve got these pixels right here. It&#x27;s two hundred
+
+00:30:41.702 --> 00:30:45.440
+and ninety pixels and width and five hundred and three two pixels in height
+
+00:30:46.440 --> 00:30:52.240
+What 2x means here is that your image like your file is gonna get exported in 2x
+
+00:30:52.720 --> 00:30:58.320
+In other words, it&#x27;s gonna be two two ninety times two. So that is gonna be like
+
+00:30:59.320 --> 00:31:00.920
+580
+
+00:31:00.920 --> 00:31:05.240
+180 and then 532 times 2 is gonna be a thousand and
+
+00:31:07.320 --> 00:31:11.200
+1,064 so the file that you&#x27;re gonna get in export
+
+00:31:11.200 --> 00:31:18.760
+So like if we select the format here to be a PNG the resolution of that PNG will be 290 times 2
+
+00:31:19.760 --> 00:31:23.080
+which is 580 and 532 is
+
+00:31:25.560 --> 00:31:29.281
+1064 like so so you see what happens is we essentially
+
+00:31:29.281 --> 00:31:32.800
+increase the resolution so that the quality doesn&#x27;t
+
+00:31:33.320 --> 00:31:35.520
+Get worse and this is really helpful
+
+00:31:35.520 --> 00:31:41.000
+You don&#x27;t want to export it in like 10x or whatnot because that&#x27;s just gonna be way too big of a file
+
+00:31:41.000 --> 00:31:46.920
+And if you&#x27;re already designing in these big resolutions like so like if you&#x27;re designing for example
+
+00:31:46.920 --> 00:31:50.873
+We&#x27;re gonna design statics and 1440 times 2560 like this is the
+
+00:31:50.873 --> 00:31:54.640
+resolution of the static add and we&#x27;re gonna show you how to
+
+00:31:55.160 --> 00:31:57.280
+We&#x27;re gonna give you a deeper breakdown on that
+
+00:31:57.280 --> 00:32:01.000
+But this is just give you a an example here
+
+00:32:01.080 --> 00:32:05.200
+We typically export in 1x simply because of the file size
+
+00:32:05.200 --> 00:32:07.360
+You don&#x27;t want to have too big of a file size as well
+
+00:32:07.360 --> 00:32:10.912
+But you still want to maintain quality so if you&#x27;re designing smaller
+
+00:32:10.912 --> 00:32:14.160
+files and you want to export them typically you can like choose
+
+00:32:15.080 --> 00:32:17.720
+Pushing in 1.5x or whatnot to export
+
+00:32:17.720 --> 00:32:23.280
+But typically somewhere between 1 to 2x should be enough no matter like the file size that you&#x27;re doing
+
+00:32:23.280 --> 00:32:25.640
+you can again select different formats and
+
+00:32:27.160 --> 00:32:31.184
+You can even have a preview of how your file is gonna look like right now.
+
+00:32:31.184 --> 00:32:33.760
+We can see that it&#x27;s gonna be a bit transparent
+
+00:32:33.760 --> 00:32:38.920
+so we&#x27;re gonna select the frame and make sure that the
+
+00:32:40.520 --> 00:32:43.473
+Opacity of the color here is a hundred percent so that
+
+00:32:43.473 --> 00:32:46.640
+when we preview again, you can see that it&#x27;s a solid color
+
+00:32:47.840 --> 00:32:48.680
+And
+
+00:32:48.680 --> 00:32:51.301
+Yeah, you can export pretty much anything on the file
+
+00:32:51.301 --> 00:32:54.020
+all you need to do is select it and they go though here
+
+00:32:54.120 --> 00:32:56.560
+export choose your export settings and
+
+00:32:57.120 --> 00:33:03.160
+export for this example, I&#x27;m just gonna export this frame right here 1.5x in PNG format and
+
+00:33:04.220 --> 00:33:10.520
+What happens is if you&#x27;re on the browser you are gonna receive this PNG if we just open it
+
+00:33:10.520 --> 00:33:16.560
+There it is right here. So this is how it&#x27;s gonna look like it exports the entire selection properly
+
+00:33:17.320 --> 00:33:22.720
+You can also as I said export pretty much anything and to get back to like slicing
+
+00:33:23.120 --> 00:33:25.920
+You&#x27;re not really gonna use it. But if you export that,
+
+00:33:25.920 --> 00:33:29.320
+that&#x27;s how it&#x27;s gonna look like. Yeah, that is pretty much like the
+
+00:33:30.200 --> 00:33:32.200
+very base of
+
+00:33:32.320 --> 00:33:37.280
+Every single feature and that is pretty much every single feature that you&#x27;re gonna use
+
+00:33:38.040 --> 00:33:40.600
+Consistently every single day no matter what you&#x27;re designing
+
+00:33:41.080 --> 00:33:45.640
+especially for designing static ads and hope I hope that this gave you like a
+
+00:33:46.000 --> 00:33:50.120
+Brief introduction that you were able to follow along and create this stuff
+
+00:33:50.120 --> 00:33:54.480
+So I hope that you now can understand how to use Figma
+
+00:33:54.480 --> 00:33:58.000
+However, I will encourage you to go ahead and seek this information yourself
+
+00:33:58.000 --> 00:34:01.720
+If you have any questions feel free to like pop it into the community
+
+00:34:01.720 --> 00:34:06.320
+If you&#x27;ve got anything that you want to learn more about and how this tool actually works
+
+00:34:06.320 --> 00:34:10.280
+I&#x27;ll leave a link towards the official Figma walkthrough of the entire tool
+
+00:34:10.280 --> 00:34:12.120
+They do a much better job than me
+
+00:34:12.120 --> 00:34:15.563
+However, they are oriented towards like per prototyping and designing
+
+00:34:15.563 --> 00:34:18.760
+but the first couple of videos should be enough for you to grasp
+
+00:34:19.160 --> 00:34:24.120
+Exactly how this tool works. It is the best possible tool that you can have for designing
+
+00:34:24.400 --> 00:34:27.921
+Especially when it comes to static ads. I&#x27;ve seen a lot of people use
+
+00:34:27.921 --> 00:34:31.240
+Canva and different alternatives in my opinion and our experience
+
+00:34:31.240 --> 00:34:34.632
+It just doesn&#x27;t give you the freedom of designing exactly
+
+00:34:34.632 --> 00:34:38.200
+like Figma does and the final thing that I left off is right
+
+00:34:38.200 --> 00:34:43.160
+Now you&#x27;re in a file you&#x27;re in a Figma file and if we click here on the logo
+
+00:34:43.160 --> 00:34:48.160
+You can go back to the files and you&#x27;ve got your typical interface right here as every tool does
+
+00:34:48.160 --> 00:34:50.640
+But if you go back to the files you are now
+
+00:34:51.160 --> 00:34:56.280
+Loading the home screen essentially and this is where all your files will be available as you can see
+
+00:34:56.280 --> 00:34:59.040
+We&#x27;ve got the file that we just put together. You&#x27;ve got shared files
+
+00:34:59.040 --> 00:35:02.120
+This is if someone shares files with you as well as shared folders
+
+00:35:02.120 --> 00:35:05.167
+You&#x27;ve got drafts typically everything is gonna be here
+
+00:35:05.167 --> 00:35:08.160
+in your drafts because the way that this tool operates
+
+00:35:08.200 --> 00:35:13.040
+Is you&#x27;ve got teams basically and you can think of drafts as like unpublished versions of files
+
+00:35:13.040 --> 00:35:16.400
+So that only you personally on your account can view these files
+
+00:35:16.400 --> 00:35:19.400
+And if you want someone else to view those files
+
+00:35:19.600 --> 00:35:22.040
+You need to share access to them share links
+
+00:35:22.040 --> 00:35:27.800
+But if they are public if they are published on your team then people online can access your file as well
+
+00:35:27.800 --> 00:35:32.680
+Not something you should care about right now. You&#x27;re typically gonna edit everything in in drafts
+
+00:35:32.680 --> 00:35:35.520
+But yeah, you&#x27;ve got folders resources trash
+
+00:35:36.280 --> 00:35:38.280
+Very very simply you can browse through this
+
+00:35:39.040 --> 00:35:44.720
+Another important element of Figma and why it makes it makes it like the best in the game
+
+00:35:44.720 --> 00:35:46.720
+There&#x27;s the community tab right here
+
+00:35:46.720 --> 00:35:48.920
+I&#x27;ll give you a brief description a couple minutes ago
+
+00:35:48.920 --> 00:35:52.785
+But the way it works is you have a community of people
+
+00:35:52.785 --> 00:35:56.440
+of everybody that uses Figma including Figma itself
+
+00:35:56.520 --> 00:35:59.838
+That built different assets different tools different resources
+
+00:35:59.838 --> 00:36:03.000
+for you to leverage and as you can see here on the home page
+
+00:36:03.000 --> 00:36:05.504
+You have to leverage this as well like this is extremely
+
+00:36:05.504 --> 00:36:07.920
+helpful and you can extract a bunch of different stuff
+
+00:36:08.120 --> 00:36:11.296
+Primarily this will be oriented towards like website design as you can see
+
+00:36:11.296 --> 00:36:14.600
+you&#x27;ve got website templates where you can browse through different templates
+
+00:36:14.600 --> 00:36:19.320
+And when you open them up you have like a page and you can use the template
+
+00:36:19.320 --> 00:36:24.260
+And what&#x27;s gonna happen here is Figma is gonna copy a working file onto your team your
+
+00:36:24.600 --> 00:36:26.000
+Drafts as you can see here
+
+00:36:26.000 --> 00:36:30.600
+And then you will have these templates that you can customize and use you can see these
+
+00:36:30.960 --> 00:36:33.965
+Layouts and the UI is a bit different than what I show
+
+00:36:33.965 --> 00:36:37.080
+you here because this is again mostly for UI development
+
+00:36:37.080 --> 00:36:38.600
+And whatnots we&#x27;re gonna get back here
+
+00:36:38.600 --> 00:36:43.200
+But there&#x27;s tons of stuff that you can actually use and those are different design
+
+00:36:43.760 --> 00:36:48.520
+Resources different plugins as you can select here on the plugins if you go to plugins
+
+00:36:48.520 --> 00:36:50.440
+There&#x27;s a bunch of stuff that you will find helpful
+
+00:36:50.440 --> 00:36:53.882
+If you want to pixelate your images if you want to remove
+
+00:36:53.882 --> 00:36:57.680
+backgrounds if you want to do just whatever you&#x27;re trying to do
+
+00:36:57.720 --> 00:37:01.880
+There&#x27;s potentially a plugin for it and that&#x27;s what&#x27;s extremely cool about it
+
+00:37:01.880 --> 00:37:04.000
+You can go ahead and browse through this
+
+00:37:04.000 --> 00:37:07.710
+I would definitely recommend you download a certain a random icons plugin because
+
+00:37:07.710 --> 00:37:11.240
+that&#x27;s just gonna make your life a whole lot easier when you&#x27;re designing ads
+
+00:37:11.240 --> 00:37:16.600
+Another one would be some different shaders. I think it&#x27;s called beautiful beautiful shadows
+
+00:37:16.600 --> 00:37:19.869
+Yeah, this is also a cool one that&#x27;s gonna let you create
+
+00:37:19.869 --> 00:37:22.800
+these ultra realistic shadows onto certain elements
+
+00:37:22.800 --> 00:37:24.960
+That can also be helpful just to name a few
+
+00:37:24.960 --> 00:37:27.840
+But you can truly browse around and most importantly all you need to
+
+00:37:27.840 --> 00:37:30.720
+do is like go ahead and when you actually get started with designing
+
+00:37:30.720 --> 00:37:35.060
+You&#x27;re gonna have use cases for example gonna need some new morphism
+
+00:37:35.060 --> 00:37:39.280
+Maybe somewhere if you want these elements like this and then you&#x27;re gonna find a plugin for it
+
+00:37:39.280 --> 00:37:42.920
+And then you&#x27;re gonna use it. That&#x27;s like the best way to discover these plugins
+
+00:37:42.920 --> 00:37:49.000
+And so yeah to get back to the Figma tool in itself here. It is like the ultimate design tool
+
+00:37:49.000 --> 00:37:53.400
+It is everything that you need in this one tool now desktop version versus an app
+
+00:37:53.400 --> 00:37:57.840
+I&#x27;ll definitely recommend you that you go ahead and download the actual desktop app
+
+00:37:57.840 --> 00:38:01.880
+We all use it internally. It&#x27;s just gonna give you much faster loading speeds
+
+00:38:01.880 --> 00:38:04.960
+You&#x27;re just gonna have a much more optimized experience with the tool
+
+00:38:04.960 --> 00:38:07.520
+So I would definitely recommend that you download the app right here
+
+00:38:07.520 --> 00:38:13.360
+You can go ahead and click here and just get the desktop app and it&#x27;s gonna trigger the download
+
+00:38:13.800 --> 00:38:16.200
+I already have it installed on my computer
+
+00:38:16.200 --> 00:38:19.971
+So nothing&#x27;s probably not this probably gonna happen and what you&#x27;re
+
+00:38:19.971 --> 00:38:23.360
+gonna get inside the app is pretty much the exact same layout
+
+00:38:23.400 --> 00:38:26.400
+Yeah, that&#x27;s pretty much my walkthrough of bigma and
+
+00:38:26.960 --> 00:38:31.160
+Hopefully I covered everything that you need to understand as a beginner again
+
+00:38:31.160 --> 00:38:35.880
+I definitely encourage you to go ahead and check out the course officially made by Figma
+
+00:38:35.880 --> 00:38:41.720
+I just gave you more of a static ads tailor explanations in terms of what are you gonna use?
+
+00:38:41.720 --> 00:38:44.120
+What are you not gonna use like a crash course and okay?
+
+00:38:44.120 --> 00:38:48.960
+That&#x27;s the first part of this walkthrough of the tools chapter
+
+00:38:48.960 --> 00:38:51.000
+You now know your way around the tool
+
+00:38:51.000 --> 00:38:56.040
+of course if you&#x27;ve got any questions or whatever feel free to reach out within the community or
+
+00:38:56.760 --> 00:38:59.555
+Even better try and seek out information on your own because
+
+00:38:59.555 --> 00:39:02.120
+they&#x27;re just gonna make you understand much much better
+
+00:39:02.120 --> 00:39:05.920
+We&#x27;re now gonna dive into a static ad specific workflow than Figma

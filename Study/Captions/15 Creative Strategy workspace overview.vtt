@@ -1,0 +1,2872 @@
+WEBVTT
+
+00:00:00.000 --> 00:00:02.000
+Can you guys hear me?
+
+00:00:05.820 --> 00:00:10.100
+There we go, let&#x27;s go. It was a skill issue, bro
+
+00:00:10.100 --> 00:00:13.240
+We can&#x27;t have a call without the mic issue. You know how it is
+
+00:00:13.840 --> 00:00:19.640
+And the call is being recorded supposedly it is being recorded but uh, we&#x27;ll see we&#x27;ll see
+
+00:00:22.040 --> 00:00:26.680
+Guys, please please I&#x27;m trying my best. Okay. I&#x27;m trying my best here
+
+00:00:28.000 --> 00:00:31.880
+We actually like we actually do need to lock the fuck in
+
+00:00:32.260 --> 00:00:38.060
+Because I might need to jump on like exactly in 55 minutes because I have a call after this. So uh
+
+00:00:39.000 --> 00:00:40.480
+Let&#x27;s lock in
+
+00:00:40.480 --> 00:00:43.033
+We&#x27;re gonna be covering the creative strategy workspace
+
+00:00:43.033 --> 00:00:45.860
+and after the call like right after the call as soon as I can
+
+00:00:45.860 --> 00:00:50.420
+I&#x27;m gonna be releasing two videos. So the first video is going to be
+
+00:00:51.240 --> 00:00:54.860
+Like how we use AI for creative strategy. So it&#x27;s gonna give you an overview
+
+00:00:55.000 --> 00:00:57.776
+I&#x27;m gonna walk you through the slides now just like to give you a
+
+00:00:57.776 --> 00:01:00.720
+quick overview and the second video is going to be how to set up your
+
+00:01:02.340 --> 00:01:07.920
+Creative strategy workspace inside visual studio code and how to use Claude Code to do creative strategy
+
+00:01:07.920 --> 00:01:09.920
+I just finished recording that one
+
+00:01:09.920 --> 00:01:14.640
+Before this so I&#x27;m just gonna need to I&#x27;m just gonna need to cut it up real quick
+
+00:01:14.880 --> 00:01:18.316
+um, and then you&#x27;re gonna you guys are gonna get those two videos
+
+00:01:18.316 --> 00:01:21.700
+and then you&#x27;re also gonna get on the actual zip folder with the
+
+00:01:21.760 --> 00:01:24.528
+Creative strategy workspace so that you can cook and
+
+00:01:24.528 --> 00:01:27.400
+then if everything goes right by the end of this video
+
+00:01:27.400 --> 00:01:32.980
+You guys are gonna see how I&#x27;m gonna create static ads using the creative strategy workspace for keeps
+
+00:01:33.320 --> 00:01:39.120
+um, so george and I george and I chef something up today. Um, we were having an epiphany
+
+00:01:40.660 --> 00:01:42.660
+So hopefully if everything goes, um
+
+00:01:43.000 --> 00:01:46.400
+Goes well, it should be sick and by the way the like the static ads
+
+00:01:46.400 --> 00:01:49.900
+are not gonna be generated in like nano banana and bullshit like that
+
+00:01:49.900 --> 00:01:52.040
+Which is extremely low quality and slop
+
+00:01:52.660 --> 00:01:57.540
+Uh, they&#x27;re gonna be created in figma. So yeah, and that&#x27;s gonna be done by
+
+00:01:58.420 --> 00:02:00.000
+Yeah, yeah, bro
+
+00:02:00.000 --> 00:02:02.000
+I wanted to say like bro like
+
+00:02:03.460 --> 00:02:07.860
+95% of credit, uh like to that, you know to
+
+00:02:08.420 --> 00:02:12.420
+Create a strategy workspace being able to design static ads in figma goes to george
+
+00:02:12.660 --> 00:02:18.260
+So this was his work over the last couple of months really he&#x27;s been trying to crack
+
+00:02:18.740 --> 00:02:24.420
+How to you know generate static ads inside figma and he finally cracked it because he&#x27;s a maniac
+
+00:02:24.900 --> 00:02:29.220
+Um, and I just plugged it into my workspace today. Um, so yeah, that&#x27;s gonna be
+
+00:02:30.100 --> 00:02:34.740
+Um, that&#x27;s gonna be sick, but let&#x27;s jump straight into it. This call is being recorded
+
+00:02:35.700 --> 00:02:37.700
+Hopefully I think so
+
+00:02:37.860 --> 00:02:40.900
+I also thought my mic is working, but apparently that was not true
+
+00:02:42.500 --> 00:02:45.060
+Um, let me share my screen
+
+00:02:46.260 --> 00:02:48.180
+Can you guys see my screen, please?
+
+00:02:48.740 --> 00:02:55.300
+You can see my screen, okay, so
+
+00:02:55.940 --> 00:02:58.998
+Um, I already recorded this video earlier today. I think it&#x27;s like a
+
+00:02:58.998 --> 00:03:02.100
+30 minute video, uh, but i&#x27;m just gonna walk you guys like through it
+
+00:03:02.100 --> 00:03:04.500
+Super quickly now so that you have context on it
+
+00:03:04.900 --> 00:03:08.740
+Um, and it basically goes through how we currently use ai4 creative strategy
+
+00:03:09.140 --> 00:03:13.299
+Um, if you did not watch the video and the guys we have a big problem.
+
+00:03:13.299 --> 00:03:16.580
+Nobody no nobody&#x27;s watching the new fucking modules. Um
+
+00:03:17.140 --> 00:03:18.180
+It&#x27;s a problem
+
+00:03:18.180 --> 00:03:20.100
+You&#x27;re gonna see why that&#x27;s a problem in a bit
+
+00:03:20.500 --> 00:03:25.460
+Uh, but like guys you guys don&#x27;t understand that when you do get the creative strategy workspace
+
+00:03:25.940 --> 00:03:28.580
+If you jump into using it, um
+
+00:03:29.460 --> 00:03:32.512
+And if you just like, you know, like jump into using creative strategy
+
+00:03:32.512 --> 00:03:35.220
+workspace without watching the modules, you will not even know
+
+00:03:36.100 --> 00:03:40.660
+The capabilities that the workspace has and you will not even know what&#x27;s possible
+
+00:03:40.660 --> 00:03:43.637
+You will not even know what&#x27;s inside it because the
+
+00:03:43.637 --> 00:03:46.900
+entire workspace is built based on the documentation. Um
+
+00:03:48.500 --> 00:03:51.700
+Based on documentation from the new modules, okay?
+
+00:03:51.860 --> 00:03:55.300
+So essentially this is like like when you get to creative strategy workspace
+
+00:03:55.300 --> 00:03:57.921
+That is the equivalent of you getting like all the transcripts from
+
+00:03:57.921 --> 00:04:00.580
+all the modules because it was like reverse engineered based on that
+
+00:04:00.580 --> 00:04:02.578
+Okay, you&#x27;re you&#x27;re gonna see in a bit, uh,
+
+00:04:02.578 --> 00:04:05.620
+but like if you didn&#x27;t watch this video go watch this video, okay?
+
+00:04:05.700 --> 00:04:08.130
+It is extremely important. Go watch this video if you
+
+00:04:08.130 --> 00:04:10.740
+didn&#x27;t watch it right after this call go watch that video
+
+00:04:10.740 --> 00:04:13.250
+I don&#x27;t want you to do anything else. Go watch that video.
+
+00:04:13.250 --> 00:04:16.100
+Okay, especially if you&#x27;re going to be using the the workspace, um
+
+00:04:17.300 --> 00:04:21.940
+Bro, it&#x27;s not it&#x27;s not 146 hours of videos. It&#x27;s like 46 hours of videos
+
+00:04:22.420 --> 00:04:24.420
+If you lock in
+
+00:04:25.300 --> 00:04:29.060
+Wait, let me do the math. It&#x27;s like 40 hours of videos if you lock in for one hour a day
+
+00:04:29.060 --> 00:04:32.260
+That&#x27;s gonna be 40 days for you to watch it if you watch two hours a day
+
+00:04:32.580 --> 00:04:37.300
+That&#x27;s gonna be 20 days if you lock lock in for uh, four hours a day, bro
+
+00:04:37.380 --> 00:04:39.620
+You can you can watch everything in 10 days, bro. It&#x27;s not that deep
+
+00:04:39.940 --> 00:04:42.964
+Okay, like it&#x27;s literally not that deep like you I know a bunch
+
+00:04:42.964 --> 00:04:45.940
+of you guys here probably binge watch the tv series before bro
+
+00:04:45.940 --> 00:04:47.860
+Just like binge watch the course. Is it that hard?
+
+00:04:48.340 --> 00:04:49.460
+um
+
+00:04:49.460 --> 00:04:51.460
+so yeah
+
+00:04:51.700 --> 00:04:53.300
+watch the modules
+
+00:04:53.300 --> 00:04:54.340
+the
+
+00:04:54.340 --> 00:04:57.871
+Second thing that I have here is if this was ever you which
+
+00:04:57.871 --> 00:05:01.460
+I know it this was some of you guys because this is probably
+
+00:05:02.100 --> 00:05:06.660
+um, you know, like i&#x27;ve seen this happen in the chats like someone just like, you know, yo guys
+
+00:05:07.220 --> 00:05:09.860
+Is your claude shit? Yo guys chat gpt?
+
+00:05:10.180 --> 00:05:13.542
+I think chat gpt is better than Claude at writing scripts right now.
+
+00:05:13.542 --> 00:05:15.540
+Um, I think i&#x27;m gonna switch to chat gpt
+
+00:05:16.020 --> 00:05:17.220
+um
+
+00:05:17.220 --> 00:05:23.060
+If you know like you were ever like pissed at ai because it&#x27;s shit if you ever hit your usage limits, uh
+
+00:05:23.380 --> 00:05:24.340
+You know too fast
+
+00:05:24.340 --> 00:05:30.900
+Um, I hate to say it, but it is a mad skill issue. Okay. It is a mad skill issue
+
+00:05:31.300 --> 00:05:32.100
+um
+
+00:05:32.100 --> 00:05:38.420
+So and that skill issue is basically like divided into two different skill issues
+
+00:05:38.420 --> 00:05:43.060
+One of them is how you talk and how you communicate to ai and the second one is how you use it
+
+00:05:43.380 --> 00:05:48.420
+And obviously in this video, uh, we&#x27;re gonna cover like how to use, um, ai for creative strategy
+
+00:05:48.900 --> 00:05:52.740
+Um, so here&#x27;s how we use it across the years. Just a quick overview 2024
+
+00:05:53.300 --> 00:05:58.740
+Doing everything manually like ai couldn&#x27;t go on the internet and find things for you imagine that bro
+
+00:05:59.860 --> 00:06:05.940
+Like you you couldn&#x27;t ask ai to go find something for you that didn&#x27;t exist. It was just chat interface
+
+00:06:06.420 --> 00:06:08.020
+Which is mad. It&#x27;s crazy
+
+00:06:08.020 --> 00:06:10.340
+Then 2025 we started using projects
+
+00:06:10.980 --> 00:06:15.860
+Essentially, so we dumped all of the information, uh, like about the marketing. Um
+
+00:06:16.820 --> 00:06:20.059
+You know, like uh marketing knowledge so like break advertising,
+
+00:06:20.059 --> 00:06:22.500
+um copywriting, uh resources and stuff like that
+
+00:06:22.980 --> 00:06:24.980
+um, you can basically
+
+00:06:24.980 --> 00:06:25.700
+um
+
+00:06:25.700 --> 00:06:28.560
+Add all of that inside a project then you can add information about the
+
+00:06:28.560 --> 00:06:31.300
+brand inside a project and then you basically pair that with prompts
+
+00:06:31.540 --> 00:06:33.858
+And this is all stored inside the project essentially.
+
+00:06:33.858 --> 00:06:36.260
+So that&#x27;s what we&#x27;re doing in 2025. It was working great
+
+00:06:36.500 --> 00:06:40.180
+But then what started happening is we started hitting like usage limits too fast
+
+00:06:40.180 --> 00:06:43.487
+Um, it was getting dumb and the reason why I was getting dumb
+
+00:06:43.487 --> 00:06:46.740
+is because anytime when you open a new chat inside a project
+
+00:06:47.540 --> 00:06:52.578
+It basically dumps all of that to ai and then ai gets overwhelmed because um,
+
+00:06:52.578 --> 00:06:56.260
+like it just like it can&#x27;t use its intelligence properly
+
+00:06:56.260 --> 00:06:59.008
+Because it gets diluted with a bunch of information at once
+
+00:06:59.008 --> 00:07:01.940
+and it doesn&#x27;t know what to use and what to not use essentially
+
+00:07:02.340 --> 00:07:09.540
+Um, so that&#x27;s why you know when you start using Claude inside Claude Code, um, it becomes smarter
+
+00:07:10.180 --> 00:07:13.940
+Um, and it wants to do more things and it also doesn&#x27;t use that much usage. Okay
+
+00:07:14.420 --> 00:07:19.300
+Um, and to understand how Claude Code works, you need to understand also how your brain works
+
+00:07:19.380 --> 00:07:22.244
+Um, I love to kind of make references to the brain because
+
+00:07:22.244 --> 00:07:25.060
+like we kind of you know, obviously do like creative work
+
+00:07:25.540 --> 00:07:26.660
+um
+
+00:07:26.660 --> 00:07:31.860
+But basically think of you know, um, like you are now sitting at a computer, right?
+
+00:07:31.860 --> 00:07:33.860
+You&#x27;re not thinking about how to drive a car
+
+00:07:34.020 --> 00:07:36.260
+Like you&#x27;re not you&#x27;re not thinking about that, right?
+
+00:07:36.500 --> 00:07:40.180
+You only think about how to drive a car when you actually sit and you need to drive a car
+
+00:07:40.580 --> 00:07:42.500
+Um, so that&#x27;s how your brain works
+
+00:07:42.500 --> 00:07:45.460
+It basically has a bunch of information stored inside it
+
+00:07:45.700 --> 00:07:49.620
+But it doesn&#x27;t use all of that information all the time, right?
+
+00:07:49.780 --> 00:07:52.100
+Because it doesn&#x27;t have to but it has it accessible
+
+00:07:52.500 --> 00:07:57.140
+So your ai and your workspace needs to function in the exact same way
+
+00:07:57.860 --> 00:08:00.180
+Um, and you&#x27;re gonna see how we do that obviously later in the video
+
+00:08:00.180 --> 00:08:04.180
+But basically when you give your ai to do a specific task like write a hook
+
+00:08:04.420 --> 00:08:08.420
+It needs to load only specific information that it&#x27;s that is needed for writing good hooks
+
+00:08:08.820 --> 00:08:11.540
+So, you know, it loads something from from brick to advertising
+
+00:08:11.860 --> 00:08:14.100
+It loads the hook guide from copywriting principles
+
+00:08:14.340 --> 00:08:16.824
+It loads information about the brand and then you know,
+
+00:08:16.824 --> 00:08:19.220
+that&#x27;s what it&#x27;s using essentially. Um, so that&#x27;s how
+
+00:08:20.260 --> 00:08:22.500
+That&#x27;s how it&#x27;s efficient bro. George. Are you really?
+
+00:08:23.140 --> 00:08:25.860
+Are you really like trolling me right now? Can you guys see the screen?
+
+00:08:32.180 --> 00:08:35.140
+Can bro, George i&#x27;m gonna kick you from the call
+
+00:08:35.860 --> 00:08:37.860
+Not even joking
+
+00:08:42.420 --> 00:08:43.300
+Okay
+
+00:08:43.300 --> 00:08:44.260
+Uh to continue
+
+00:08:45.060 --> 00:08:45.860
+And essentially
+
+00:08:46.500 --> 00:08:49.300
+what also happens in the browser if you&#x27;re using Claude in the browser
+
+00:08:49.300 --> 00:08:51.780
+um, you have to repeat yourself again and again and again
+
+00:08:51.780 --> 00:08:54.900
+So you start every chat with okay in the previous chat we&#x27;re doing this this and that
+
+00:08:54.900 --> 00:08:57.860
+But in in the workspace when you&#x27;re using Claude Code
+
+00:08:58.580 --> 00:09:01.780
+Memory is automatically saved within the workspace essentially
+
+00:09:03.220 --> 00:09:05.940
+So in 2024 we&#x27;re doing a bunch of things by hand
+
+00:09:06.500 --> 00:09:10.032
+2025 we&#x27;re using projects and now in 2026 today and
+
+00:09:10.032 --> 00:09:13.700
+next year we&#x27;re going to be using ai within a harness
+
+00:09:14.260 --> 00:09:18.500
+Um, so I know harness might be like this big scary word and like a lot of people throw it around
+
+00:09:18.500 --> 00:09:21.987
+But what a harness really is is basically imagine you&#x27;re
+
+00:09:21.987 --> 00:09:25.780
+using Claude in the browser and this is Claude in the browser
+
+00:09:25.780 --> 00:09:28.020
+So it&#x27;s basically this brain but closed in a jar
+
+00:09:28.180 --> 00:09:30.824
+Okay, but and it can only talk and it can only like
+
+00:09:30.824 --> 00:09:33.620
+give you information and kind of tell you to do things
+
+00:09:34.180 --> 00:09:39.140
+But when you use that exact same brain inside a harness like Claude Code
+
+00:09:39.620 --> 00:09:40.420
+um
+
+00:09:40.420 --> 00:09:42.735
+This is the model so this is the brain and then you
+
+00:09:42.735 --> 00:09:45.140
+just attach a harness to it and then it can do things
+
+00:09:45.380 --> 00:09:47.842
+Okay, so this is probably I would say the easiest,
+
+00:09:47.842 --> 00:09:50.980
+you know visual representation to explain a harness and like how
+
+00:09:51.220 --> 00:09:53.620
+It kind of works paired with uh intelligence
+
+00:09:53.860 --> 00:09:58.088
+So you just have intelligence then you pair it with harness and then you know,
+
+00:09:58.088 --> 00:10:01.460
+you can do things for you. Okay, that&#x27;s the craziest thing. Um
+
+00:10:02.260 --> 00:10:05.461
+And then you also like then add skills on top of that
+
+00:10:05.461 --> 00:10:08.900
+so that you know, you have a skill for writing video copy
+
+00:10:08.900 --> 00:10:11.209
+So like writing copy for video ads and then ai knows
+
+00:10:11.209 --> 00:10:13.780
+exactly all the steps that it needs to that it needs to do
+
+00:10:13.780 --> 00:10:17.380
+So you just call that skill and then it goes and does it. Okay, so that&#x27;s how skill works
+
+00:10:18.020 --> 00:10:19.060
+um
+
+00:10:19.060 --> 00:10:20.100
+and
+
+00:10:20.100 --> 00:10:22.337
+Yeah, here I have like an explanation of the map of
+
+00:10:22.337 --> 00:10:24.660
+like how the workspace is set up and how it works. So
+
+00:10:25.460 --> 00:10:27.460
+Like the workspace can be um
+
+00:10:28.020 --> 00:10:33.060
+Like compared to the map in the real life. So the same way how let&#x27;s say you need to get to the mall
+
+00:10:33.220 --> 00:10:36.020
+You&#x27;re gonna look at the map you&#x27;re gonna say okay mall is here
+
+00:10:36.420 --> 00:10:39.246
+And then you&#x27;re gonna get to the mall and then mall is
+
+00:10:39.246 --> 00:10:42.020
+also gonna have a local guide. Okay, um, so, you know
+
+00:10:42.020 --> 00:10:46.500
+On floor one, there&#x27;s these shops on floor two. There&#x27;s these shops and four three. There&#x27;s these shops
+
+00:10:46.820 --> 00:10:49.140
+So that&#x27;s how kind of maps work in the real life
+
+00:10:49.460 --> 00:10:51.460
+And this is exactly how you&#x27;re
+
+00:10:51.460 --> 00:10:53.940
+Um, like how the workspace is set up as well
+
+00:10:54.740 --> 00:10:56.740
+Um, like the ai has
+
+00:10:57.300 --> 00:11:02.820
+a file that&#x27;s called Claude.md and this is like the kind of the first and the most important
+
+00:11:03.300 --> 00:11:04.900
+file inside the workspace
+
+00:11:04.900 --> 00:11:08.896
+That contains the map for the entire workspace and essentially
+
+00:11:08.896 --> 00:11:11.940
+when you know, like you tell ai to do something
+
+00:11:12.180 --> 00:11:15.216
+It first checks, you know, where is the where is the relevant
+
+00:11:15.216 --> 00:11:17.860
+information that could that I could use for this task
+
+00:11:18.260 --> 00:11:21.397
+Essentially, um, and then it knows for so for example,
+
+00:11:21.397 --> 00:11:24.820
+if you ask it to do something for brand a insider workspace
+
+00:11:25.220 --> 00:11:27.860
+Um, it&#x27;s gonna look at the map. Okay brand a is here
+
+00:11:28.020 --> 00:11:32.100
+Then it&#x27;s gonna go to brand a and then it&#x27;s gonna see a local guide for that brand day as well
+
+00:11:32.100 --> 00:11:36.740
+So it&#x27;s gonna see its avatars. It&#x27;s gonna see its voice of customer. It&#x27;s gonna see its learnings
+
+00:11:36.740 --> 00:11:40.089
+It&#x27;s gonna see basically like all the information that you have for that
+
+00:11:40.089 --> 00:11:43.300
+brand a and it&#x27;s only going to use that for that task essentially, so
+
+00:11:43.780 --> 00:11:47.380
+um, that&#x27;s you know, how the workspace is set up and that&#x27;s how it works
+
+00:11:48.260 --> 00:11:52.287
+um, and obviously, you know, some of you might be thinking well now,
+
+00:11:52.287 --> 00:11:55.380
+um, you know, I might need to like organize all this
+
+00:11:55.380 --> 00:11:57.860
+This is gonna be hectic. It&#x27;s gonna be hard. It&#x27;s gonna be complicated
+
+00:11:58.180 --> 00:12:01.060
+And the beautiful thing is you don&#x27;t because ai does that for you
+
+00:12:01.300 --> 00:12:03.060
+um, like because you know, that&#x27;s how
+
+00:12:03.860 --> 00:12:06.660
+That&#x27;s how you know, we set up this workspace essentially
+
+00:12:06.900 --> 00:12:11.540
+So it just you know organizes itself so you can just like drop whatever you can just like drop
+
+00:12:11.780 --> 00:12:15.620
+Hey, I have a I have a call transcript from a learnings call that I had this week
+
+00:12:15.940 --> 00:12:18.260
+Um, you just paste it in and then it&#x27;s gonna store it
+
+00:12:18.260 --> 00:12:20.820
+It&#x27;s gonna summarize it then it&#x27;s gonna store it exactly where it needs to
+
+00:12:21.300 --> 00:12:24.740
+So that maybe in a week, you know, you just pull up. Um
+
+00:12:25.540 --> 00:12:29.860
+Like you just ask it. Hey, can you you know, give me that transcript that I sent you a week ago?
+
+00:12:30.020 --> 00:12:32.020
+It&#x27;s gonna pull it immediately because it&#x27;s gonna know
+
+00:12:32.020 --> 00:12:34.020
+where it is and it&#x27;s gonna know how to look for it. Um
+
+00:12:34.980 --> 00:12:38.020
+Essentially, so that&#x27;s how that works. Um
+
+00:12:39.540 --> 00:12:45.540
+Yeah, co-work co-work is gay like just just don&#x27;t use co-work co-work is it&#x27;s basically just like a
+
+00:12:46.260 --> 00:12:51.780
+I don&#x27;t know like Claude Code with ui and you&#x27;re paying like you&#x27;re you&#x27;re paying a bunch of usage
+
+00:12:52.260 --> 00:12:55.305
+um for nothing literally just because it looks nice.
+
+00:12:55.305 --> 00:12:58.580
+Um, so yeah, just like just just go to Claude Code trust
+
+00:12:58.980 --> 00:13:01.940
+Um, to be honest, um, yeah, co-work is
+
+00:13:02.980 --> 00:13:05.424
+Don&#x27;t don&#x27;t use co-work, uh, please because yeah,
+
+00:13:05.424 --> 00:13:08.260
+it just like uses a lot of usage for no reason whatsoever
+
+00:13:08.900 --> 00:13:12.580
+Um, so I just like transition to to code if you&#x27;re using co-work. Um
+
+00:13:13.700 --> 00:13:14.820
+So
+
+00:13:14.820 --> 00:13:15.780
+That
+
+00:13:15.780 --> 00:13:19.460
+Is that and then the beautiful thing is that all of the files
+
+00:13:20.740 --> 00:13:25.780
+That like Claude Code rights are actually stored on your computer like locally
+
+00:13:26.260 --> 00:13:30.980
+And why this is and then you&#x27;re going to be using Claude Code inside visual studio code
+
+00:13:30.980 --> 00:13:32.900
+Which is a free coding app that you can use?
+
+00:13:33.380 --> 00:13:38.420
+Um, and what this does is a very very beautiful thing and this is what i&#x27;m excited about
+
+00:13:38.900 --> 00:13:42.180
+Is you by doing this and by using ai this way?
+
+00:13:42.660 --> 00:13:46.644
+You own all the like documentation like all the markdown files all the
+
+00:13:46.644 --> 00:13:50.740
+documents all the context you actually own that locally on your computer
+
+00:13:51.380 --> 00:13:53.620
+And you just rent the intelligence
+
+00:13:54.340 --> 00:13:58.612
+Okay, so for example if you know, um, you can use cursor as well.
+
+00:13:58.612 --> 00:14:01.460
+Yeah, that&#x27;s fine. So like any any like, um
+
+00:14:02.420 --> 00:14:06.001
+You know any ide or like, you know any any coding platform you can use
+
+00:14:06.001 --> 00:14:09.380
+that that&#x27;s fine as long as it has like these type of capabilities
+
+00:14:09.780 --> 00:14:11.140
+um, but essentially
+
+00:14:12.180 --> 00:14:15.940
+You basically own all the information and you rent the um
+
+00:14:16.260 --> 00:14:19.940
+Intelligence why is this important because like at the moment Claude?
+
+00:14:20.260 --> 00:14:24.180
+Uh Claude opus 5.5 is the one that I use because it&#x27;s the smartest and it&#x27;s the best
+
+00:14:24.500 --> 00:14:26.900
+But let&#x27;s say, you know chat gpt comes up with like
+
+00:14:27.780 --> 00:14:29.780
+insane
+
+00:14:30.980 --> 00:14:33.871
+Like insane capabilities, I can just switch that to that
+
+00:14:33.871 --> 00:14:36.660
+intelligence tomorrow and like I keep all of this here
+
+00:14:37.060 --> 00:14:41.860
+Right. I just use the better. I just then use the better intelligence. Um, you know like to do this
+
+00:14:42.580 --> 00:14:46.260
+And the like the thing that is the most exciting um for me
+
+00:14:46.980 --> 00:14:49.060
+Is essentially using local model
+
+00:14:49.860 --> 00:14:54.420
+Which is um, I think that&#x27;s coming soon and you will basically be able to host ai
+
+00:14:54.660 --> 00:14:56.660
+Locally on your on your like machine
+
+00:14:57.140 --> 00:15:00.580
+Um, whether that is you know, like a mac studio or mac mini or some shit like that
+
+00:15:00.980 --> 00:15:03.140
+Um, and you&#x27;ll be able to run ai locally
+
+00:15:03.540 --> 00:15:07.300
+Uh without paying a subscription and you know, then you can just like, you know
+
+00:15:07.780 --> 00:15:10.283
+Have all of this locally essentially, um, that&#x27;s what
+
+00:15:10.283 --> 00:15:12.740
+i&#x27;m excited about and I think that&#x27;s coming soon. Um
+
+00:15:13.620 --> 00:15:17.620
+So this prepares you for the future. Um, and then here you just kind of have like, uh
+
+00:15:18.260 --> 00:15:19.060
+um
+
+00:15:19.060 --> 00:15:22.580
+Overview of how it looks like but now, um i&#x27;m gonna walk you through
+
+00:15:23.380 --> 00:15:28.340
+Um, like the workspace how it looks like what are all the documents inside? Um, how do they work?
+
+00:15:28.980 --> 00:15:32.100
+Um, like how they&#x27;re how are they written and stuff like that?
+
+00:15:32.340 --> 00:15:34.634
+But before that, uh, we do have you know, like, um,
+
+00:15:34.634 --> 00:15:37.060
+I want to see if if like all this is clear to you guys
+
+00:15:37.060 --> 00:15:40.420
+And if you have any questions, um, before we before we continue
+
+00:15:46.020 --> 00:15:48.020
+Clear as night, bruh
+
+00:15:52.660 --> 00:16:00.180
+I can&#x27;t see your screen. I think that might be
+
+00:16:01.220 --> 00:16:03.220
+skill issue
+
+00:16:04.900 --> 00:16:06.900
+Bro, it&#x27;s a mad skill issue
+
+00:16:12.420 --> 00:16:14.900
+What time new module will come for creative strategies?
+
+00:16:14.900 --> 00:16:16.980
+Bro, I literally said at the start of the call
+
+00:16:16.980 --> 00:16:19.780
+I&#x27;m gonna be releasing two new modules right after this call
+
+00:16:20.580 --> 00:16:23.940
+Um, and you&#x27;re gonna get access to the creative strategy workspace that you&#x27;re seeing now
+
+00:16:24.660 --> 00:16:25.060
+um
+
+00:16:28.100 --> 00:16:30.580
+Will you have videos on the mod just showing you the different tasks?
+
+00:16:30.580 --> 00:16:33.620
+Yes, I will show you how to set up this workspace for yourself
+
+00:16:33.940 --> 00:16:37.460
+So i&#x27;ll just like walk you through the onboarding process how to onboard the first brand
+
+00:16:37.860 --> 00:16:41.140
+Um, and how to use the growth guide that you get with the workspace and stuff like that
+
+00:16:41.700 --> 00:16:45.033
+Um, do you think we should watch the whole cs course before doing it?
+
+00:16:45.033 --> 00:16:47.700
+I do recommend, uh, to be honest, especially mia to you
+
+00:16:48.180 --> 00:16:50.757
+Um, because I know you watched the previous one and like
+
+00:16:50.757 --> 00:16:53.380
+this new one is gonna be like some additional information
+
+00:16:53.780 --> 00:16:56.422
+Uh, and it&#x27;s also gonna be a good good refresh as well because
+
+00:16:56.422 --> 00:16:58.980
+you know, sometimes we need to be reminded more than thought
+
+00:16:59.460 --> 00:17:00.980
+um
+
+00:17:00.980 --> 00:17:02.420
+But yeah
+
+00:17:02.420 --> 00:17:04.828
+Is this the exact same one as the early one you released?
+
+00:17:04.828 --> 00:17:06.820
+No, it&#x27;s not brother. It&#x27;s uh, it&#x27;s much better
+
+00:17:09.460 --> 00:17:14.820
+Do you connect Claude Code with figma bro? You just wait just give me like 20 more minutes
+
+00:17:16.340 --> 00:17:20.500
+Any advantages of using vs code instead of just Claude Code? Um, yeah, I just told you bro
+
+00:17:20.980 --> 00:17:25.060
+Like if you&#x27;re using it inside vs code, you can switch intelligence whenever you want
+
+00:17:25.460 --> 00:17:28.340
+If you&#x27;re using it inside Claude Code, you&#x27;re limited to just Claude
+
+00:17:28.820 --> 00:17:32.900
+Uh, like but now since we&#x27;re using it inside vs code, we&#x27;re using Claude Code
+
+00:17:33.220 --> 00:17:36.580
+But if you know like some other random ai comes up tomorrow
+
+00:17:36.740 --> 00:17:40.420
+We can just switch it in vs code and use that instead of Claude Code essentially
+
+00:17:44.580 --> 00:17:46.820
+Can we run the workspace on m1 mac air
+
+00:17:47.620 --> 00:17:50.420
+You can run the workspace on m1 mac air for sure
+
+00:17:51.540 --> 00:17:55.620
+When are you going to upload the new vids inside the cs module bro?
+
+00:17:55.860 --> 00:17:59.460
+I feel like I I literally like I told it like 15 seconds ago
+
+00:18:00.180 --> 00:18:03.860
+It&#x27;s gonna be right after this call you guys are gonna get access to two videos
+
+00:18:04.820 --> 00:18:06.820
+Holy
+
+00:18:08.500 --> 00:18:10.500
+Um, all right, all right
+
+00:18:12.820 --> 00:18:16.261
+Time to time to continue. Um, so this is the creative
+
+00:18:16.261 --> 00:18:20.020
+strategy workspace and now i&#x27;m gonna walk you through some
+
+00:18:21.220 --> 00:18:27.380
+Like some documentation that is inside and kind of try to like explain to you how it is built
+
+00:18:27.940 --> 00:18:28.260
+um
+
+00:18:29.380 --> 00:18:33.300
+So the first thing so this is the Claude md and this is like I said, you know
+
+00:18:33.300 --> 00:18:38.180
+Like the map and the most important document um within the within the entire workspace
+
+00:18:38.500 --> 00:18:41.460
+And it explains so the map, you know, like what is inside
+
+00:18:41.940 --> 00:18:45.380
+It explains what are all the skills that you have available inside the workspace
+
+00:18:45.700 --> 00:18:50.580
+It explains how brands folders are set up and basically for every brand
+
+00:18:51.300 --> 00:18:54.020
+Um, like from for every brand
+
+00:18:54.660 --> 00:19:00.020
+We have context md. So like a local guide for that for that ai. So basically what we had
+
+00:19:00.260 --> 00:19:03.380
+Fuck I closed it. Oh, no, I didn&#x27;t so basically this is um
+
+00:19:04.900 --> 00:19:08.500
+Like the local glide right for every brand. So that&#x27;s the context md for that
+
+00:19:08.980 --> 00:19:12.660
+Um, then we have market research md and this is basically created
+
+00:19:13.140 --> 00:19:16.660
+As a step when you&#x27;re onboarding around so the way the workspace works is
+
+00:19:17.140 --> 00:19:20.321
+You basically first they start then it walks you through the onboarding.
+
+00:19:20.321 --> 00:19:22.020
+So it gives some information about you
+
+00:19:22.420 --> 00:19:26.420
+Then the next thing that you need to do is you need to basically
+
+00:19:27.140 --> 00:19:30.329
+Onboard a brand and that brand onboarding process is first you
+
+00:19:30.329 --> 00:19:33.620
+dump all the information that you currently have about the brand
+
+00:19:33.860 --> 00:19:35.860
+So any
+
+00:19:35.860 --> 00:19:40.660
+Like any um, like current market research documents any um, I don&#x27;t know
+
+00:19:41.220 --> 00:19:45.220
+Um, like reviews any like content of the of the brand as well
+
+00:19:45.220 --> 00:19:46.500
+That is going to be very very useful
+
+00:19:46.500 --> 00:19:49.060
+So just like, you know, just give it everything that you have for the brand
+
+00:19:49.220 --> 00:19:53.220
+If you don&#x27;t have anything you can just like give it a link to the website and that&#x27;s going to be fine
+
+00:19:53.300 --> 00:19:55.300
+The rest is just going to be done by uh by Claude
+
+00:19:55.700 --> 00:19:58.740
+Then the second step is Claude is going to build a brand kit
+
+00:19:59.380 --> 00:20:02.334
+Based on the research that it resources that it provide and it&#x27;s
+
+00:20:02.334 --> 00:20:05.060
+going to analyze the website to extract the colors the logo
+
+00:20:05.060 --> 00:20:07.524
+The typography and everything so that kind of creates the
+
+00:20:07.524 --> 00:20:09.860
+style for that brand and this is going to be useful to
+
+00:20:10.420 --> 00:20:13.220
+Uh, this is going to be useful for when um, you know, you&#x27;re making
+
+00:20:13.860 --> 00:20:16.020
+Static ads so it creates like a brand kit
+
+00:20:16.820 --> 00:20:22.900
+And then the third step is it basically goes on and does a very very comprehensive market research
+
+00:20:23.620 --> 00:20:29.460
+um, and this is basically what slash market research uh skill is inside and it generates like a
+
+00:20:30.100 --> 00:20:33.780
+pretty pretty detailed market research document and I can actually um
+
+00:20:34.500 --> 00:20:37.013
+I&#x27;ll actually show you guys a bit later the market research document
+
+00:20:37.013 --> 00:20:39.380
+that I created for keeps one of the brands in the bounty program
+
+00:20:39.860 --> 00:20:40.900
+um
+
+00:20:40.900 --> 00:20:42.740
+And you&#x27;re gonna see how that works then
+
+00:20:43.300 --> 00:20:46.100
+when you do the market research document the next step is to
+
+00:20:46.580 --> 00:20:51.540
+um, like generate, um, or like come up with avatars for this brand. So
+
+00:20:52.900 --> 00:20:54.660
+Once you generate market research
+
+00:20:54.660 --> 00:20:57.940
+AI is actually going to ask you and force you to like study that research
+
+00:20:58.340 --> 00:21:01.081
+And you are going to have to come up with avatars and then it&#x27;s going to
+
+00:21:01.081 --> 00:21:03.860
+check if that, you know, like aligns with the data and information inside
+
+00:21:04.340 --> 00:21:06.340
+and then um
+
+00:21:06.900 --> 00:21:08.900
+And then essentially, um
+
+00:21:09.540 --> 00:21:14.100
+Sorry, chat chat chat is throwing me off. Um, it can also like recommend you avatars
+
+00:21:14.660 --> 00:21:15.860
+but
+
+00:21:15.860 --> 00:21:19.082
+I would highly suggest you to like study the market research documents.
+
+00:21:19.082 --> 00:21:21.140
+Um, you can even you know, like put it inside
+
+00:21:21.700 --> 00:21:25.940
+Not like gemini notebook and stuff like that to kind of really digest it and then come up with avatars
+
+00:21:26.180 --> 00:21:28.789
+But you basically define the avatars you define the
+
+00:21:28.789 --> 00:21:31.700
+desires that you know that exists for this brand and then
+
+00:21:32.180 --> 00:21:34.843
+Um, it&#x27;s going to create the the growth guide for you and you&#x27;re
+
+00:21:34.843 --> 00:21:37.220
+going to see how how the growth guide looks like in a bit
+
+00:21:37.620 --> 00:21:40.192
+Um, and then like what you can do is you can use skills
+
+00:21:40.192 --> 00:21:42.580
+to you know, write copy for the ideas that you have
+
+00:21:42.980 --> 00:21:45.460
+You can watch videos you have research pulse
+
+00:21:45.460 --> 00:21:48.900
+So this is a skill that is running automatically at the start of every week
+
+00:21:49.300 --> 00:21:51.460
+It runs additional research for the brand
+
+00:21:52.420 --> 00:21:53.220
+and
+
+00:21:53.220 --> 00:21:54.340
+Essentially
+
+00:21:54.340 --> 00:21:57.412
+It looks for are there any new things popping off in this niche
+
+00:21:57.412 --> 00:22:00.340
+any new trends or anything that will help you just like make
+
+00:22:00.900 --> 00:22:04.820
+relevant ads essentially and then it surfaces those to you and like gives you a report
+
+00:22:05.460 --> 00:22:09.060
+Just so you can stay on top of everything and this is also like saved in
+
+00:22:09.700 --> 00:22:15.540
+This is also saved like in here. So you have a folder for every brand just for research and
+
+00:22:16.020 --> 00:22:18.260
+Like all the research is being stored. So you have
+
+00:22:18.740 --> 00:22:21.940
+um, you know voice of customers like as it&#x27;s going through the research
+
+00:22:22.260 --> 00:22:26.980
+It is basically, you know, like looking at how do customers talk about problems?
+
+00:22:27.140 --> 00:22:29.827
+Um, how do customers talk about desires and it basically
+
+00:22:29.827 --> 00:22:32.420
+analyzes all that and it builds a voice of customer.md
+
+00:22:32.980 --> 00:22:37.060
+Um to kind of you know, like to kind of so that you can use it when writing ads and stuff like that
+
+00:22:37.620 --> 00:22:41.860
+Um, it also like saves all the raw research. So any raw reviews ad comments
+
+00:22:42.340 --> 00:22:45.620
+Um, reddit social surveys it basically saves all of that
+
+00:22:46.020 --> 00:22:47.060
+um
+
+00:22:47.060 --> 00:22:48.980
+And that&#x27;s very very useful um later on
+
+00:22:49.300 --> 00:22:52.420
+Um, and then from there, uh, what you can also do is you can do learnings
+
+00:22:52.420 --> 00:22:56.500
+So it has slash learnings and then it can help you do learnings on ads
+
+00:22:56.900 --> 00:23:00.500
+Uh, so, you know, you just share the ad that you have you share the data that you have for the ad
+
+00:23:00.500 --> 00:23:01.700
+Then it&#x27;s going to ask you questions
+
+00:23:01.700 --> 00:23:03.060
+It&#x27;s going to help you brainstorm
+
+00:23:03.060 --> 00:23:07.060
+Uh, based on the learnings playbook that is inside, um, the workspace
+
+00:23:07.700 --> 00:23:09.380
+Um, the call is being recorded
+
+00:23:10.340 --> 00:23:10.660
+Um
+
+00:23:11.460 --> 00:23:13.780
+So that is you know, like kind of claw.md
+
+00:23:14.100 --> 00:23:15.540
+Then we have the manifesto
+
+00:23:16.100 --> 00:23:19.380
+And this is a document that I that I wrote basically with like
+
+00:23:20.020 --> 00:23:24.260
+Some of the most important concepts and principles, um, that you know
+
+00:23:25.620 --> 00:23:31.060
+Um, that you should be, um, I guess aware of when doing when using ai to do creative strategy
+
+00:23:31.540 --> 00:23:34.420
+So, you know, first explanation of what creative strategy is
+
+00:23:35.060 --> 00:23:37.940
+Second the oath like we&#x27;re not we&#x27;re not scamming people
+
+00:23:37.940 --> 00:23:41.860
+If you can&#x27;t sell something honestly, don&#x27;t sell it, uh, we we need to you know
+
+00:23:41.860 --> 00:23:45.700
+So only products that give real value and solve real problems to the person buying
+
+00:23:45.700 --> 00:23:49.700
+We need to use only facts and true claims. So never promise something that product cannot keep
+
+00:23:50.180 --> 00:23:54.820
+Um and stuff like that. So just like, you know to make sure that we are compliant very important
+
+00:23:55.860 --> 00:23:56.820
+Um
+
+00:23:56.820 --> 00:23:59.700
+And then how we work here. So again, these are just like some of the most
+
+00:24:00.340 --> 00:24:04.100
+Important principles that I learned as a marketer throughout the last six years. So
+
+00:24:04.660 --> 00:24:08.980
+Preparation beats talent. So the most prepared most knowledgeable marketer makes the most money
+
+00:24:08.980 --> 00:24:11.060
+Not the most creative one not the most talented one
+
+00:24:11.460 --> 00:24:16.420
+Um, so, you know, like just principle like that you do the thinking ai does the grunt work
+
+00:24:16.420 --> 00:24:18.100
+So the workspace will never
+
+00:24:18.740 --> 00:24:22.420
+Uh, try to replace your thinking it&#x27;ll it&#x27;ll always force you to
+
+00:24:23.060 --> 00:24:24.580
+essentially
+
+00:24:24.580 --> 00:24:27.819
+Like it always force you to essentially, um, like think provide,
+
+00:24:27.819 --> 00:24:30.260
+you know, like reasons why you want to do things
+
+00:24:30.500 --> 00:24:32.740
+When you want to do an ad it&#x27;s gonna like follow up with you
+
+00:24:32.740 --> 00:24:35.540
+And it&#x27;s gonna ask you questions like why do you want to do it? How do you want to do it?
+
+00:24:35.540 --> 00:24:36.740
+What do you want to do?
+
+00:24:36.740 --> 00:24:40.020
+Um, so that you actually think, uh, you know like behind every ad that you do
+
+00:24:40.420 --> 00:24:44.580
+Um taste is your edge low volume high intent copies assembled not written
+
+00:24:45.060 --> 00:24:50.100
+Um, then you know close the loop on your ads and earn your tools how to be creative. Um
+
+00:24:51.060 --> 00:24:52.420
+Uh, what else? Um
+
+00:24:53.300 --> 00:24:58.740
+Hunt claims the customer&#x27;s truth beats beats your assumptions. Um, know exactly who you&#x27;re building for
+
+00:24:59.380 --> 00:25:02.940
+Um, you channel desire you don&#x27;t create it basically like the most important
+
+00:25:02.940 --> 00:25:06.500
+principles when it comes to making ads essentially are inside this manifesto
+
+00:25:06.660 --> 00:25:08.420
+Okay, um, then
+
+00:25:09.460 --> 00:25:14.180
+The the saucy part comes when we go to this resources folder and this is where
+
+00:25:15.460 --> 00:25:18.660
+Where we have a bunch of shit. I don&#x27;t know where where to even start from
+
+00:25:18.980 --> 00:25:22.740
+I guess we can go marketing fundamentals and this is essentially, um
+
+00:25:23.700 --> 00:25:24.740
+Again
+
+00:25:24.740 --> 00:25:29.620
+All the principles from the updated new modules. So basically all the 140
+
+00:25:30.100 --> 00:25:33.744
+Um new modules that were recorded were transcribed analyzed
+
+00:25:33.744 --> 00:25:36.660
+and that is what we built this resources folder
+
+00:25:36.660 --> 00:25:39.780
+Uh based on so, you know, for example, this one explains
+
+00:25:40.340 --> 00:25:42.100
+Um scroll psychology. So
+
+00:25:42.820 --> 00:25:45.755
+It explains why people scroll how do they scroll how do
+
+00:25:45.755 --> 00:25:48.900
+they make decisions so that ai understands when making ads?
+
+00:25:49.380 --> 00:25:52.070
+Um, how to actually make ads and you know, like what like
+
+00:25:52.070 --> 00:25:54.900
+what to use like how to how to do things and stuff like that
+
+00:25:55.220 --> 00:25:58.340
+Um, then here it also has uh research methods
+
+00:25:58.660 --> 00:26:02.100
+So, you know, like what are some like different research method methods that you can do?
+
+00:26:02.500 --> 00:26:04.340
+Um, here it explains that
+
+00:26:04.740 --> 00:26:07.052
+Um, every product is a physical product and a functional product,
+
+00:26:07.052 --> 00:26:09.540
+you know, you&#x27;re not selling a product you&#x27;re selling a transformation
+
+00:26:09.780 --> 00:26:13.300
+So, you know, like all of these things then operator mindset
+
+00:26:13.300 --> 00:26:16.079
+So this one is on how to lock in so, you know, if you need tips about
+
+00:26:16.079 --> 00:26:18.660
+productivity, you can also ask it and it&#x27;s going to reference it
+
+00:26:19.140 --> 00:26:20.260
+um
+
+00:26:20.260 --> 00:26:25.540
+Like marketing muscle, um, also the concept for that buyer psychology, um
+
+00:26:26.100 --> 00:26:27.460
+All that, okay
+
+00:26:27.460 --> 00:26:33.300
+Then if we go into copywriting, so here it has a bunch of guides on how to write copy
+
+00:26:33.860 --> 00:26:38.900
+So headlines, you know, like what are all the main principles that we use for writing headlines?
+
+00:26:39.380 --> 00:26:42.820
+Um, for like for static ads, so there&#x27;s that
+
+00:26:43.540 --> 00:26:44.900
+Then there&#x27;s hooks
+
+00:26:44.900 --> 00:26:47.140
+So again, you know, how to write hooks
+
+00:26:47.380 --> 00:26:51.860
+So the two jobs of a hook impossible to scroll past impossible to meet who it&#x27;s for
+
+00:26:52.500 --> 00:26:53.620
+um
+
+00:26:53.620 --> 00:26:56.660
+A bunch of guides on you know, how to do good hooks
+
+00:26:56.980 --> 00:26:58.980
+Then also the same thing for retention
+
+00:26:59.060 --> 00:27:00.820
+So, you know, how to make sure that
+
+00:27:01.380 --> 00:27:02.660
+um, you know
+
+00:27:02.660 --> 00:27:04.580
+Your ads actually retain people and make them watch
+
+00:27:05.060 --> 00:27:06.980
+Then here we have uh script principles
+
+00:27:06.980 --> 00:27:08.340
+So how we actually write copy?
+
+00:27:08.820 --> 00:27:09.220
+Um
+
+00:27:09.220 --> 00:27:10.900
+This is spoken voice
+
+00:27:10.900 --> 00:27:13.540
+So making sure that we actually write for the mouth not the page
+
+00:27:14.020 --> 00:27:14.340
+Um
+
+00:27:15.220 --> 00:27:15.780
+We have that
+
+00:27:16.340 --> 00:27:17.780
+Then we have text on screen ads
+
+00:27:17.780 --> 00:27:19.940
+So how do we write those ads if we want to do those?
+
+00:27:20.420 --> 00:27:20.900
+Um
+
+00:27:20.900 --> 00:27:22.980
+Here we have how to do unaware ads
+
+00:27:23.540 --> 00:27:25.620
+Uh, like the principle that we use to like
+
+00:27:25.620 --> 00:27:27.540
+Create unaware ads for multiple brands
+
+00:27:28.100 --> 00:27:29.860
+And then here is writing for avatar
+
+00:27:29.860 --> 00:27:33.140
+And these are like, you know, some of the most important like again fundamentals
+
+00:27:33.140 --> 00:27:35.460
+For writing copy essentially, um
+
+00:27:36.420 --> 00:27:37.620
+Then what else?
+
+00:27:37.620 --> 00:27:38.740
+Video ads
+
+00:27:38.740 --> 00:27:39.620
+Correct
+
+00:27:39.620 --> 00:27:41.220
+Okay, um, so
+
+00:27:43.860 --> 00:27:44.740
+Like I&#x27;m
+
+00:27:45.300 --> 00:27:47.940
+I&#x27;m very confident that we are like maybe
+
+00:27:48.580 --> 00:27:50.740
+A couple of months away from ai
+
+00:27:50.740 --> 00:27:51.620
+Absolutely like
+
+00:27:52.180 --> 00:27:53.380
+Editing ads
+
+00:27:53.380 --> 00:27:57.300
+Okay, i&#x27;m i&#x27;m confident that that&#x27;s gonna happen like a genetic editing
+
+00:27:57.300 --> 00:27:58.340
+and
+
+00:27:58.900 --> 00:28:00.340
+You guys having this resource
+
+00:28:01.060 --> 00:28:02.340
+This is gonna be
+
+00:28:02.340 --> 00:28:06.340
+The biggest fucking edge that you can have in that era because
+
+00:28:06.340 --> 00:28:08.180
+What everyone else is gonna be doing?
+
+00:28:08.180 --> 00:28:09.380
+Everyone is gonna be
+
+00:28:09.380 --> 00:28:11.860
+Hey claude, here&#x27;s this content edit this ad
+
+00:28:12.820 --> 00:28:15.300
+And that&#x27;s it and it&#x27;s gonna go and it&#x27;s gonna do an okay job
+
+00:28:15.860 --> 00:28:16.020
+But
+
+00:28:17.300 --> 00:28:18.420
+Take a look at this now
+
+00:28:18.420 --> 00:28:18.580
+So
+
+00:28:19.300 --> 00:28:23.380
+We here have a bunch of documents on how to make video ads
+
+00:28:23.380 --> 00:28:24.180
+So first of all
+
+00:28:24.980 --> 00:28:26.260
+What are all the ad types?
+
+00:28:26.260 --> 00:28:27.940
+So like when do we use organic ads?
+
+00:28:27.940 --> 00:28:29.460
+When do we when do we use non-organic?
+
+00:28:29.460 --> 00:28:31.300
+That when when do we use non-organic ads?
+
+00:28:32.980 --> 00:28:36.500
+The feeling that you know, like like how do we basically
+
+00:28:36.500 --> 00:28:40.820
+Choose a type of ad based on the feeling that we need with a bunch of examples, okay
+
+00:28:40.820 --> 00:28:43.380
+Here we have the emotion map the emotion map video
+
+00:28:43.380 --> 00:28:45.940
+If you guys didn&#x27;t watch this one and I know a lot of you didn&#x27;t
+
+00:28:45.940 --> 00:28:49.780
+Because there&#x27;s like 140 people in the call and like maybe 40 people watch the video
+
+00:28:51.300 --> 00:28:55.140
+Saucy video in the video ad section where mafaris talks about emotions and how
+
+00:28:55.780 --> 00:28:58.136
+When you&#x27;re making video ads you need to basically have
+
+00:28:58.136 --> 00:29:00.660
+emotion as the top thing that you&#x27;re thinking about, right?
+
+00:29:01.540 --> 00:29:03.540
+Like valence and intensity test like how do we
+
+00:29:04.020 --> 00:29:08.340
+You know, make sure that our ads evoke emotions, you know, like throughout the entire ad
+
+00:29:08.980 --> 00:29:10.340
+Then we have hook teardowns
+
+00:29:11.540 --> 00:29:15.620
+Then we have whatever show don&#x27;t tell again very important principle, right broken down
+
+00:29:16.100 --> 00:29:16.420
+um
+
+00:29:17.460 --> 00:29:20.020
+Here it is. Yeah, uh, we have sound and music
+
+00:29:20.180 --> 00:29:23.300
+So how to you know, like how like how to edit sauce how to
+
+00:29:23.940 --> 00:29:28.420
+How to edit sound how to edit music, like what music to use in what part of the video
+
+00:29:28.900 --> 00:29:33.780
+Um, we have visual direction, you know, like what visuals to use in what part of the script
+
+00:29:34.100 --> 00:29:36.340
+How to visualize desire how to visualize problems
+
+00:29:36.820 --> 00:29:37.380
+um
+
+00:29:37.380 --> 00:29:38.260
+and like
+
+00:29:38.260 --> 00:29:39.460
+If you
+
+00:29:39.460 --> 00:29:42.270
+Now with all of this context you tell ai to go and edit
+
+00:29:42.270 --> 00:29:44.980
+an ad and it&#x27;s actually going to use all this context
+
+00:29:45.300 --> 00:29:48.364
+The ad is going to be fucking sauce, okay, and it&#x27;s going to be
+
+00:29:48.364 --> 00:29:51.380
+a banger because it has the context and it has the information
+
+00:29:51.780 --> 00:29:54.660
+And like you guys are going to get you guys are going to get all this, okay?
+
+00:29:55.460 --> 00:29:57.460
+And this is going to be your edge
+
+00:29:58.340 --> 00:30:01.860
+So cracked then we have the exact same thing for static ads
+
+00:30:02.260 --> 00:30:05.300
+Um, and this one is even like this one is even more cracked
+
+00:30:05.380 --> 00:30:08.660
+This one is in more crack to be honest, um, just because
+
+00:30:08.660 --> 00:30:11.940
+like we actually are at the stage where cloth can design
+
+00:30:12.580 --> 00:30:15.380
+Static ads for you fully, okay, um, so
+
+00:30:16.180 --> 00:30:19.084
+Again here we have what a static ad does, you know,
+
+00:30:19.084 --> 00:30:22.100
+why statics matter in a video first feed, uh, we have
+
+00:30:22.820 --> 00:30:27.540
+Um, you know the final role like how how do we use statics for top top of funnel?
+
+00:30:27.540 --> 00:30:30.100
+How do we use statics for middle funnel? How do we use statics for bottom of funnel?
+
+00:30:30.580 --> 00:30:32.340
+Um, what are some types of statics?
+
+00:30:32.340 --> 00:30:39.780
+Um, then we have uh here oops one frame psychology, you know, how the brain reads a static mid-scroll
+
+00:30:40.260 --> 00:30:43.646
+Um again, just so ai can understand all these principles and like
+
+00:30:43.646 --> 00:30:46.980
+these are all pulled from the new modules that george and valter
+
+00:30:47.300 --> 00:30:49.940
+Recorded so make sure you go watch them, okay
+
+00:30:50.420 --> 00:30:51.220
+um
+
+00:30:51.220 --> 00:30:52.340
+and like
+
+00:30:52.340 --> 00:30:57.380
+If you guys are like what the fuck is this guy on about and you don&#x27;t like you don&#x27;t recognize any of
+
+00:30:57.380 --> 00:31:00.340
+This thing that i&#x27;m just showing you guys that is because you didn&#x27;t watch modules
+
+00:31:00.740 --> 00:31:02.100
+I&#x27;m sure
+
+00:31:02.100 --> 00:31:05.940
+Like the people who watch the modules are like, oh, I remember this. This is so crazy
+
+00:31:05.940 --> 00:31:08.660
+Like this makes so much sense and that&#x27;s what I was saying
+
+00:31:09.620 --> 00:31:12.020
+Like that&#x27;s what I was saying, um to you guys
+
+00:31:12.660 --> 00:31:16.420
+Um at the start of the video if you didn&#x27;t watch the modules you will not even know
+
+00:31:16.980 --> 00:31:18.660
+The capabilities
+
+00:31:18.660 --> 00:31:23.700
+Um, like the capabilities of the workspace you will not know what the workspace can do
+
+00:31:23.780 --> 00:31:25.851
+You will not know the documentation that is inside the
+
+00:31:25.851 --> 00:31:28.260
+workspace because you don&#x27;t have the knowledge inside your head
+
+00:31:28.660 --> 00:31:31.540
+Okay, you will not even know what to tell the ai to do
+
+00:31:31.860 --> 00:31:35.020
+Um, so please please like please just take the time and
+
+00:31:35.020 --> 00:31:38.180
+watch the new modules even if you watch the old modules
+
+00:31:38.660 --> 00:31:40.660
+right, um
+
+00:31:40.900 --> 00:31:45.460
+Then like what else do we have brand and pretty brand interpretation anatomy of a static ad?
+
+00:31:45.860 --> 00:31:47.860
+um, but then this is
+
+00:31:48.500 --> 00:31:50.180
+This is the the craziest thing
+
+00:31:50.740 --> 00:31:53.700
+So we have a bunch of documentation on
+
+00:31:54.260 --> 00:31:59.620
+How our designers and like how we basically design like 1580 static ads
+
+00:32:00.820 --> 00:32:04.980
+Um inside one figma file and we and we reversed engineered that into a
+
+00:32:04.980 --> 00:32:09.140
+bunch of rules and a bunch of guidelines for ai to design inside figma
+
+00:32:09.780 --> 00:32:10.420
+um
+
+00:32:10.420 --> 00:32:12.260
+And that is how
+
+00:32:12.260 --> 00:32:15.460
+So so this is basically what george was cooking up and I just plugged it in here
+
+00:32:15.780 --> 00:32:17.300
+Okay, um, so
+
+00:32:18.580 --> 00:32:19.700
+You know
+
+00:32:19.700 --> 00:32:20.580
+crazy
+
+00:32:20.580 --> 00:32:22.180
+crazy shit, okay
+
+00:32:22.180 --> 00:32:26.420
+I&#x27;m gonna show you how this um, how this functions, um live essentially
+
+00:32:26.900 --> 00:32:30.180
+Um, but that&#x27;s static ads then, you know, what else do we have we even have career?
+
+00:32:30.340 --> 00:32:33.401
+So like, you know, a bunch of you guys were asking questions about pricing,
+
+00:32:33.401 --> 00:32:36.260
+you know, like how to like communicate with clients and shit like that
+
+00:32:36.740 --> 00:32:37.540
+um
+
+00:32:37.540 --> 00:32:38.660
+We have that as well
+
+00:32:38.660 --> 00:32:41.140
+So this is like new modules that were recorded by lavro
+
+00:32:41.620 --> 00:32:42.660
+Um, essentially
+
+00:32:43.540 --> 00:32:45.220
+So you have all of that as well
+
+00:32:45.780 --> 00:32:48.180
+Um, what else do we have obviously breaks advertising
+
+00:32:48.180 --> 00:32:50.580
+summaries, um, and you know documentation about that?
+
+00:32:50.660 --> 00:32:52.100
+So we have a summary here
+
+00:32:52.500 --> 00:32:56.340
+Um with like all the most important things from breaks advertising so that ai can use them
+
+00:32:56.900 --> 00:32:58.420
+Um, so yeah
+
+00:32:58.900 --> 00:33:01.620
+That&#x27;s that like a bunch of resources and a bunch of stuff
+
+00:33:02.100 --> 00:33:05.129
+Um, and then we also have a bunch of skills. So for example,
+
+00:33:05.129 --> 00:33:07.860
+um, you know, let me just show you the static ad skill
+
+00:33:08.420 --> 00:33:09.540
+Um
+
+00:33:09.540 --> 00:33:10.580
+It&#x27;s cracked
+
+00:33:10.580 --> 00:33:12.180
+It is very very cracked
+
+00:33:12.180 --> 00:33:17.540
+Um, and basically, um, i&#x27;m gonna show you right after this how it works, but uh
+
+00:33:18.180 --> 00:33:21.165
+Um, yeah, this is like the I guess the the high level
+
+00:33:21.165 --> 00:33:24.260
+overview of of the workspace and everything that it has
+
+00:33:24.900 --> 00:33:28.980
+Um, and again, I would just recommend all of you guys if you didn&#x27;t already
+
+00:33:30.580 --> 00:33:31.700
+Please like
+
+00:33:32.340 --> 00:33:35.860
+Take the time, um, and try to watch the new modules
+
+00:33:36.260 --> 00:33:40.980
+Um, even if you already watched the old ones, um, you&#x27;re gonna get value. I promise you
+
+00:33:41.540 --> 00:33:42.660
+Because they are
+
+00:33:44.020 --> 00:33:49.220
+Updated with new information. Um, they&#x27;re very useful and this is going to be your edge
+
+00:33:50.020 --> 00:33:53.198
+When using this workspace because you&#x27;re gonna know what&#x27;s inside you&#x27;re
+
+00:33:53.198 --> 00:33:56.420
+gonna know the documentation and everything is gonna be familiar with you
+
+00:33:56.740 --> 00:33:58.900
+This is gonna feel like an extension of your brain
+
+00:33:59.140 --> 00:33:59.780
+Okay
+
+00:33:59.780 --> 00:34:01.380
+When you but like if you don&#x27;t
+
+00:34:01.940 --> 00:34:05.060
+Um, yeah, you you can&#x27;t really use this without the modules like
+
+00:34:05.860 --> 00:34:07.940
+Facts, I think george probably said it the best
+
+00:34:08.420 --> 00:34:09.860
+Um, and this is not just me
+
+00:34:10.580 --> 00:34:14.900
+Trying to force you to watch modules because of like I don&#x27;t know just just because we recorded them
+
+00:34:15.300 --> 00:34:17.940
+This is me trying to prepare you for the ai era
+
+00:34:18.260 --> 00:34:19.700
+Okay, because it is gonna come
+
+00:34:20.260 --> 00:34:22.660
+And you need to have an edge and the edge is going to be
+
+00:34:23.220 --> 00:34:26.180
+Um, the knowledge that you have here. Okay, um
+
+00:34:27.140 --> 00:34:30.820
+Where is the workspace the workspace will be released? Um, right after this call
+
+00:34:31.140 --> 00:34:34.272
+So like 30 to 60 minutes after this call i&#x27;m gonna release
+
+00:34:34.272 --> 00:34:36.980
+it i&#x27;m gonna make the announcement, um in the chat
+
+00:34:42.260 --> 00:34:45.071
+Why don&#x27;t why don&#x27;t you just send it to the people who
+
+00:34:45.071 --> 00:34:47.780
+watch the whole course because because some like, um
+
+00:34:49.220 --> 00:34:50.420
+Some people are gonna
+
+00:34:51.060 --> 00:34:53.562
+Be more experienced they&#x27;re gonna join and they&#x27;re just gonna gonna
+
+00:34:53.562 --> 00:34:56.100
+want to go straight to this essentially. So I don&#x27;t want to gatekeep
+
+00:34:56.900 --> 00:34:58.900
+um
+
+00:35:00.420 --> 00:35:03.047
+Carlo the old workspace github link you gave is updated to
+
+00:35:03.047 --> 00:35:05.540
+this I know but now it&#x27;s private so you can&#x27;t access it
+
+00:35:05.780 --> 00:35:10.420
+Maybe if you had it before, um, it was updated for you, but it&#x27;s private now. So
+
+00:35:15.700 --> 00:35:17.700
+Okay, bro now it&#x27;s private
+
+00:35:19.460 --> 00:35:22.687
+Um, where&#x27;s the link so the link is going to be in the creative
+
+00:35:22.687 --> 00:35:25.460
+strategy section i&#x27;m gonna give it after the call guys
+
+00:35:27.540 --> 00:35:30.340
+Is the basic subscription of Claude enough for the creative strategy?
+
+00:35:30.340 --> 00:35:32.340
+Workspace in terms of usage?
+
+00:35:33.940 --> 00:35:36.858
+I think you might need at least like what what is it like?
+
+00:35:36.858 --> 00:35:40.420
+I think the basic one is 20 bucks and then the the up from that is like
+
+00:35:41.300 --> 00:35:43.300
+90 like depends on what you&#x27;re doing
+
+00:35:43.300 --> 00:35:47.860
+But like the basic one should be enough because that is one of the main benefits of
+
+00:35:48.500 --> 00:35:50.740
+Um Claude Code workspace you basically have
+
+00:35:51.220 --> 00:35:57.540
+Um, a lot more usage and you know usage and tokens a lot more efficiently, okay?
+
+00:36:04.980 --> 00:36:06.980
+Um, okay
+
+00:36:07.860 --> 00:36:11.036
+So I think that&#x27;s that&#x27;s enough overview of the workspace.
+
+00:36:11.036 --> 00:36:13.620
+So now I can actually um stop sharing my screen
+
+00:36:24.020 --> 00:36:26.820
+Any any questions on any of this so far guys
+
+00:36:28.500 --> 00:36:30.500
+Before I move on
+
+00:36:52.020 --> 00:36:54.020
+Um, let&#x27;s see
+
+00:36:54.020 --> 00:36:56.020
+Figma time yes figma time
+
+00:36:56.020 --> 00:37:00.420
+Will editors be replaced then if al will be good at making videos?
+
+00:37:00.420 --> 00:37:02.660
+Um, so this is
+
+00:37:02.660 --> 00:37:04.180
+This is the thing
+
+00:37:04.180 --> 00:37:06.020
+I
+
+00:37:06.020 --> 00:37:09.860
+I personally think what&#x27;s going to happen is creative strategists who don&#x27;t have
+
+00:37:10.420 --> 00:37:13.497
+Um, like the the knowledge of execution and they don&#x27;t know
+
+00:37:13.497 --> 00:37:16.420
+how to make ads they will kind of be cooked to be honest
+
+00:37:16.820 --> 00:37:17.700
+Because they will be
+
+00:37:18.340 --> 00:37:19.300
+They&#x27;ll just be
+
+00:37:20.100 --> 00:37:23.648
+Outrun by the editors who learn creative strategy because
+
+00:37:23.648 --> 00:37:27.380
+they will know both creative strategy and the execution part
+
+00:37:27.700 --> 00:37:31.620
+And they&#x27;ll be able to manage these agents that execute the ads a lot more efficiently
+
+00:37:32.180 --> 00:37:34.820
+Right and they will be able to just like make better ads and more ads
+
+00:37:35.220 --> 00:37:41.060
+Um than them because I believe and like this just shows who has the question bro. Who has that question?
+
+00:37:41.460 --> 00:37:43.460
+Wait, where is this?
+
+00:37:44.180 --> 00:37:45.460
+Where is this?
+
+00:37:45.460 --> 00:37:48.340
+Ernie johnson you most definitely did not watch
+
+00:37:49.300 --> 00:37:51.220
+the um
+
+00:37:51.220 --> 00:37:54.980
+How to stay ahead of ai video you didn&#x27;t watch it bro. I know for a fact
+
+00:37:57.700 --> 00:37:59.700
+Bro just go watch that
+
+00:38:12.100 --> 00:38:16.100
+Yeah, i&#x27;m sorry bro. I had to call you out just watch the modules everything&#x27;s there
+
+00:38:18.900 --> 00:38:21.862
+How to transition from the old space to the new workspace while keeping
+
+00:38:21.862 --> 00:38:24.660
+the current progress? Um, literally just download the new workspace
+
+00:38:25.140 --> 00:38:27.896
+Um, give it to Claude and say that this is the new one and
+
+00:38:27.896 --> 00:38:30.980
+transfer everything over to this new one basically simple as that
+
+00:38:37.940 --> 00:38:40.180
+Okay, let&#x27;s uh, let&#x27;s go
+
+00:38:48.900 --> 00:38:50.900
+Let me show you guys this
+
+00:39:09.860 --> 00:39:12.180
+Okay, do you guys see my screen?
+
+00:39:17.780 --> 00:39:19.300
+um, so essentially
+
+00:39:20.100 --> 00:39:24.900
+Inside the workspace i&#x27;m not going to show it now because I have to switch between um, like the
+
+00:39:25.620 --> 00:39:28.533
+I have to switch between vs code and browser and I can&#x27;t do
+
+00:39:28.533 --> 00:39:31.300
+that because i&#x27;m sharing uh sharing just like one screen
+
+00:39:31.860 --> 00:39:32.820
+um
+
+00:39:32.820 --> 00:39:35.680
+But essentially inside the workspace you&#x27;re gonna have a growth guide
+
+00:39:35.680 --> 00:39:38.580
+and actually show that in the second video that will be released today
+
+00:39:38.580 --> 00:39:41.700
+So how to set up your Claude Code workspace
+
+00:39:42.820 --> 00:39:45.460
+There I will show you how to set up the growth guide. Okay
+
+00:39:46.020 --> 00:39:50.340
+Um, but basically inside the workspace I have onboarded the brand keeps
+
+00:39:51.300 --> 00:39:53.300
+So here you can see I have keeps
+
+00:39:53.620 --> 00:39:55.620
+Um, I have let me show you by the way
+
+00:39:56.260 --> 00:39:57.300
+how
+
+00:39:57.300 --> 00:39:58.020
+cracked
+
+00:39:58.020 --> 00:40:00.020
+um, the research is that
+
+00:40:00.180 --> 00:40:01.620
+um
+
+00:40:01.620 --> 00:40:03.620
+That clouded oh, fuck
+
+00:40:04.820 --> 00:40:11.620
+Um, so this is the research document that was generated by Claude by this by this workspace for keeps
+
+00:40:12.100 --> 00:40:14.100
+Um, so you can see
+
+00:40:14.100 --> 00:40:15.300
+It basically
+
+00:40:15.300 --> 00:40:19.220
+Links a bunch of like reddit threads a bunch of videos as well
+
+00:40:19.220 --> 00:40:22.650
+So it analyzes social media. Um, like you know, like tick
+
+00:40:22.650 --> 00:40:26.020
+tock like instagram. Um, to you know, like get ideas for
+
+00:40:26.420 --> 00:40:30.100
+um, like for everything basically for avatars for
+
+00:40:30.660 --> 00:40:32.660
+Desires for you know, like
+
+00:40:33.060 --> 00:40:37.780
+Whatever problems, uh, and it links all of them and it&#x27;s very very comprehensive
+
+00:40:37.940 --> 00:40:42.580
+It is very very detailed. I think this was probably this was like around 140 pages in google docs
+
+00:40:43.140 --> 00:40:46.100
+Um, so cracked. Okay, very very cracked
+
+00:40:46.580 --> 00:40:49.940
+Um, so it has that it also has avatars
+
+00:40:49.940 --> 00:40:52.900
+So I built these it also has desires. I built these as well
+
+00:40:53.380 --> 00:40:54.660
+Um
+
+00:40:54.660 --> 00:40:57.700
+Here what I was saying is here it stores raw research as well
+
+00:40:58.020 --> 00:41:02.260
+Uh, so as it&#x27;s doing the market research document it stores raw research
+
+00:41:02.260 --> 00:41:05.580
+So if you go to add comments, it&#x27;s so it sorts them by competitors and
+
+00:41:05.580 --> 00:41:08.900
+our comments because obviously the way you analyze those are different
+
+00:41:09.540 --> 00:41:15.300
+So if you go to competitors whole here, it found like a bunch of comments for um
+
+00:41:16.100 --> 00:41:20.020
+Sorry guys that this is a bit messy. Uh, my screen is just not wide
+
+00:41:20.420 --> 00:41:24.180
+But like here it found like a bunch of comments, you know, like under him&#x27;s ads for example
+
+00:41:24.660 --> 00:41:25.940
+um
+
+00:41:26.180 --> 00:41:32.580
+Then you know ours we have some some comments here as well. Um, so that&#x27;s how that works
+
+00:41:33.300 --> 00:41:34.500
+um
+
+00:41:34.500 --> 00:41:36.180
+Then reddit forums
+
+00:41:36.180 --> 00:41:40.740
+Again, just like a bunch of information about reddit like that that it found on reddit
+
+00:41:41.060 --> 00:41:42.660
+Um reviews
+
+00:41:42.660 --> 00:41:45.140
+So again, if you go to ours for example
+
+00:41:46.100 --> 00:41:48.100
+A ton of reviews, right?
+
+00:41:48.100 --> 00:41:53.460
+Um, and then obviously from these it extracts stuff like um, let me go
+
+00:41:55.060 --> 00:41:57.060
+Um, where is it?
+
+00:41:57.060 --> 00:41:58.260
+So no
+
+00:41:59.540 --> 00:42:01.540
+No
+
+00:42:02.980 --> 00:42:04.980
+Um
+
+00:42:06.500 --> 00:42:09.700
+I&#x27;m not sure why doesn&#x27;t have the voice of customers, but
+
+00:42:10.900 --> 00:42:14.740
+That&#x27;s not the greatest thing probably got lost when I was um transferring it
+
+00:42:15.700 --> 00:42:19.780
+Um, oh, yeah, here it is voice of customer. So basically based on all that research
+
+00:42:20.340 --> 00:42:24.180
+Um that it found it then creates, uh, like a voice of customer document
+
+00:42:24.900 --> 00:42:33.140
+So here, you know pain phrases so like it it quotes exactly how the customers talk about pain, right?
+
+00:42:33.940 --> 00:42:36.660
+Then outcome phrases, how do customers talk about outcomes?
+
+00:42:37.140 --> 00:42:41.220
+Um, then dream state lines, um, and by the way, these are not just like from reddit
+
+00:42:41.220 --> 00:42:43.773
+These are also from videos because like when he&#x27;s doing research.
+
+00:42:43.773 --> 00:42:45.940
+It&#x27;s also watching videos on tick tock and on instagram
+
+00:42:46.420 --> 00:42:48.980
+Um, so dream state lines. How do they talk about that?
+
+00:42:49.380 --> 00:42:54.180
+Um, objections? How do they talk about objections? Then you can use all this in your ads, okay?
+
+00:42:54.740 --> 00:42:56.100
+um
+
+00:42:56.100 --> 00:43:01.140
+And it uses all this information when writing copy, uh metaphors and vivid images, um
+
+00:43:02.020 --> 00:43:02.820
+trigger moments
+
+00:43:03.540 --> 00:43:04.500
+um
+
+00:43:04.500 --> 00:43:05.700
+Then surprising the light
+
+00:43:06.740 --> 00:43:08.580
+What else niche jargon?
+
+00:43:08.580 --> 00:43:10.020
+Um anti-language
+
+00:43:11.380 --> 00:43:15.940
+Yeah, so basically creates a voice of customer document that is very very useful when obviously, um
+
+00:43:16.740 --> 00:43:18.340
+Making guys so
+
+00:43:18.340 --> 00:43:19.860
+I unboarded keeps
+
+00:43:19.860 --> 00:43:20.740
+um
+
+00:43:20.740 --> 00:43:22.340
+Then what I did is I
+
+00:43:22.980 --> 00:43:23.780
+Like I said, I
+
+00:43:24.500 --> 00:43:27.860
+Created the avatars I created desires and then I created the growth guide
+
+00:43:28.260 --> 00:43:32.500
+And then you need to add ideas to the growth guide and the growth guide is built into this workspace
+
+00:43:32.900 --> 00:43:36.020
+And if you want to see how to use the growth guide, um, you know
+
+00:43:36.020 --> 00:43:39.231
+Just like go watch, uh, the video that will be released
+
+00:43:39.231 --> 00:43:42.500
+after this, um, call the video is going to be called, um
+
+00:43:44.020 --> 00:43:46.834
+How to set up your Claude Code workspace and then inside there
+
+00:43:46.834 --> 00:43:49.380
+I show the the growth guide and how to use it and how to
+
+00:43:49.700 --> 00:43:51.700
+You know onward brands to the growth guide and how to
+
+00:43:52.180 --> 00:43:54.180
+Um add ideas there and stuff like that
+
+00:43:54.820 --> 00:43:59.860
+And basically I had an idea there for a static ad and I just ran a scale here called slash static ad
+
+00:44:00.420 --> 00:44:03.241
+Um, and then it&#x27;s gonna ask me, you know, like before I load anything
+
+00:44:03.241 --> 00:44:05.700
+which concept is this is this batch for and then I just said
+
+00:44:05.700 --> 00:44:08.122
+I just added a new one to the growth guide called four
+
+00:44:08.122 --> 00:44:10.500
+things that make it go bald it&#x27;s in the concept stage
+
+00:44:10.980 --> 00:44:13.060
+Cool, you look that up perfect
+
+00:44:13.780 --> 00:44:16.580
+And then it said here&#x27;s what&#x27;s loaded. So this is what I currently had
+
+00:44:16.580 --> 00:44:18.100
+Then he asked me some follow-up questions
+
+00:44:18.100 --> 00:44:21.620
+So it asked me again for some inputs, you know, like what do I want to do here?
+
+00:44:22.100 --> 00:44:25.860
+Um, like how they want to execute this and I just said I would do c because that&#x27;s what I wanted to do
+
+00:44:26.500 --> 00:44:30.420
+Cool. So then it asked me where is this ad gonna link to so, you know
+
+00:44:30.420 --> 00:44:32.580
+Like what is the landing page that the audience is gonna?
+
+00:44:33.060 --> 00:44:37.940
+Um, go to so I just said add links to this here, which is the the quiz page
+
+00:44:38.980 --> 00:44:39.780
+cool
+
+00:44:39.780 --> 00:44:44.580
+Um, then it&#x27;s like kind of presented this if this is like, you know, like how we want to execute this
+
+00:44:44.580 --> 00:44:46.580
+I was like, yeah, cool cook
+
+00:44:47.700 --> 00:44:51.380
+So then it like went through a bunch of research, uh, whatever
+
+00:44:52.100 --> 00:44:54.980
+Um, and it said that this is how it wants to execute
+
+00:44:54.980 --> 00:44:57.300
+So it found a bunch of inspiration based on
+
+00:44:57.700 --> 00:44:59.940
+Um again, so that so it found
+
+00:45:00.580 --> 00:45:04.420
+Um, it went through index.md and what index.md is
+
+00:45:04.980 --> 00:45:08.180
+It is a static ad inspiration index and this is where we have
+
+00:45:08.740 --> 00:45:13.940
+A bunch of ad examples linked within the workspace again that, you know, like we&#x27;re analyzed. Um
+
+00:45:14.740 --> 00:45:17.183
+That we found when analyzing obviously like all of the ads
+
+00:45:17.183 --> 00:45:19.460
+that you know, like we made within the agency and like
+
+00:45:19.700 --> 00:45:25.060
+That we found and stuff like that and then it proposed like these ideas on how to execute it. Okay
+
+00:45:25.940 --> 00:45:27.940
+So then I was like, okay cool. Um
+
+00:45:30.260 --> 00:45:35.060
+And then the next step is it basically gives you a scaffold of how the ads are gonna look like
+
+00:45:35.620 --> 00:45:37.620
+Um, so you know, like I was like
+
+00:45:37.620 --> 00:45:39.620
+variation one is this um
+
+00:45:40.100 --> 00:45:43.780
+Three four or five whatever. Um, and I was like sounds good
+
+00:45:44.820 --> 00:45:46.820
+It then creates these sketches
+
+00:45:47.700 --> 00:45:49.700
+cool
+
+00:45:50.820 --> 00:45:53.941
+Okay, so so now we got to the part now we got to the part
+
+00:45:53.941 --> 00:45:56.900
+where I said that we&#x27;re gonna do this live on the call
+
+00:45:57.780 --> 00:46:01.539
+Because I did not actually do this yet. So this might this might fail.
+
+00:46:01.539 --> 00:46:04.980
+Um, i&#x27;m pretty sure it won&#x27;t because because george already like
+
+00:46:05.380 --> 00:46:09.380
+Chef up a bunch of ads just using this maybe george can also like come on
+
+00:46:09.620 --> 00:46:12.100
+Like come on the stage and show you guys, uh, what he did
+
+00:46:12.980 --> 00:46:17.220
+But essentially just like for time&#x27;s sake. Let me just say it approved execute
+
+00:46:18.580 --> 00:46:23.300
+So that it can cook but essentially now based on all these inputs and based on all these ideas
+
+00:46:23.620 --> 00:46:27.380
+Um, and obviously the previous kind of cooked because like my screen is not uh, is narrow
+
+00:46:27.860 --> 00:46:28.740
+um
+
+00:46:28.740 --> 00:46:30.340
+Maybe I can do this
+
+00:46:30.340 --> 00:46:32.980
+Uh, but but basically based on all of this
+
+00:46:33.620 --> 00:46:36.180
+Now it&#x27;s gonna execute and like here it explains you
+
+00:46:36.180 --> 00:46:38.740
+like why did it, you know, I decided to use the copy
+
+00:46:39.060 --> 00:46:41.222
+Obviously I didn&#x27;t like, you know tell it so like for example
+
+00:46:41.222 --> 00:46:43.140
+the headline here is four things that make you go bald
+
+00:46:43.620 --> 00:46:46.100
+This v2 is gonna be what&#x27;s actually making you go bald
+
+00:46:46.500 --> 00:46:49.220
+Uh, v3 is gonna be whatever v4
+
+00:46:50.180 --> 00:46:53.780
+Um, you know, like here it explains every word and where it comes from
+
+00:46:54.260 --> 00:46:57.060
+Um, sources call assets
+
+00:46:57.620 --> 00:46:58.980
+Um, things to know whatever
+
+00:46:59.460 --> 00:47:04.340
+Um, and now as you can see it is using figma to generate these static ads
+
+00:47:04.980 --> 00:47:05.780
+And uh
+
+00:47:06.740 --> 00:47:10.260
+I guess now we&#x27;re gonna see how it looks like I can answer questions in the meantime
+
+00:47:10.260 --> 00:47:19.735
+More on that than the static ads weekly call exactly more on that on monday bro.
+
+00:47:19.735 --> 00:47:25.700
+It&#x27;s it&#x27;s it&#x27;s a perfect layup for the monday call
+
+00:47:28.820 --> 00:47:31.504
+Can you show us how the growth guide looks like um, yeah,
+
+00:47:31.504 --> 00:47:34.420
+actually yeah while while it&#x27;s cooking i&#x27;m gonna show you that
+
+00:47:37.540 --> 00:47:39.540
+That is a good show
+
+00:48:05.540 --> 00:48:08.180
+Um, okay, can you guys see the growth guide?
+
+00:48:14.340 --> 00:48:17.140
+Yeah, so so basically this growth guide, um, is
+
+00:48:18.660 --> 00:48:24.580
+Um, like deployed on localhost, which means that this is a website, but only you can see it
+
+00:48:24.580 --> 00:48:26.260
+So it is kind of locally
+
+00:48:26.260 --> 00:48:30.580
+Um, you can also like ask Claude Code to just kind of deploy it. Um, like a versell
+
+00:48:30.820 --> 00:48:35.060
+Um, like random domain or something like that if you want to access it from anywhere
+
+00:48:35.460 --> 00:48:35.780
+um
+
+00:48:35.780 --> 00:48:37.860
+But essentially the growth guide
+
+00:48:38.340 --> 00:48:40.740
+Just surfaces what is within the workspace?
+
+00:48:41.060 --> 00:48:44.246
+Okay, so here you first see all the brands and by the way,
+
+00:48:44.246 --> 00:48:47.540
+we have the dark version as well for you guys who hate white
+
+00:48:48.020 --> 00:48:49.700
+um, but essentially here
+
+00:48:50.580 --> 00:48:53.620
+You see all the brands that onboard it so like i&#x27;m where it keeps cool
+
+00:48:54.100 --> 00:48:56.844
+Here I also can see all the documents that I have within
+
+00:48:56.844 --> 00:48:59.540
+the workspace so I can see the market research document
+
+00:48:59.940 --> 00:49:03.460
+You know cool. I can just like scroll and look through the research here if I want to
+
+00:49:04.020 --> 00:49:09.220
+Um, then I see avatars. I see desires learnings iteration playbook learnings playbook, uh, whatever
+
+00:49:09.620 --> 00:49:13.700
+um, then I have idea bank and this is where you store ideas
+
+00:49:14.020 --> 00:49:20.900
+So anytime when you get an idea, um, you can you know, just like add add an idea cool. I have an idea
+
+00:49:20.900 --> 00:49:26.420
+Okay, test stick it on the wall. Cool. Um, the next thing that you do is you basically put ideas
+
+00:49:26.580 --> 00:49:31.300
+You basically transfer ideas into a concept. So I want to say turn into concept
+
+00:49:31.860 --> 00:49:35.140
+Cool, then this is going to pop up and this is where you need to
+
+00:49:36.100 --> 00:49:37.940
+Um, give the concept a name cool
+
+00:49:38.420 --> 00:49:43.860
+You need to choose the avatar like which avatar is this ad for you choose the avatar cool
+
+00:49:44.260 --> 00:49:46.420
+What is the desire that we&#x27;re targeting with this ad?
+
+00:49:46.820 --> 00:49:48.420
+Cool, you choose that
+
+00:49:48.420 --> 00:49:52.740
+What is the type of the ad that we&#x27;re doing? So is it ideation? Is it is it imitation is it iteration?
+
+00:49:53.220 --> 00:49:54.820
+What is the format of the ad?
+
+00:49:54.900 --> 00:49:58.420
+Um, what is the awareness stage that we&#x27;re targeting with this ad and then here
+
+00:49:58.900 --> 00:50:02.340
+You basically need to provide what why and how um
+
+00:50:02.900 --> 00:50:05.060
+Fuck I thought that it&#x27;s not gonna let me um, but
+
+00:50:05.780 --> 00:50:07.780
+You basically need to write a memo
+
+00:50:07.780 --> 00:50:10.740
+On what are you doing? So what are you what do you want to test?
+
+00:50:11.140 --> 00:50:12.660
+Why do you want to test it?
+
+00:50:12.660 --> 00:50:15.540
+And how do you want to test it? Okay, so this helps you
+
+00:50:16.100 --> 00:50:20.580
+Spend some time and think about the idea that I want to do so that you don&#x27;t just like fucking spam it
+
+00:50:20.580 --> 00:50:23.540
+Okay, and the more information that you provide in this step
+
+00:50:23.940 --> 00:50:26.646
+The better the job ai is going to do later on when it you know,
+
+00:50:26.646 --> 00:50:29.860
+kind of helps you write copy when it helps you execute static ads and stuff
+
+00:50:29.860 --> 00:50:35.460
+Like that so the more time you spend on this here and the more kind of intent that you put in this to
+
+00:50:35.860 --> 00:50:37.860
+To really explain what you what you want to do
+
+00:50:38.020 --> 00:50:40.020
+um
+
+00:50:40.740 --> 00:50:41.540
+The
+
+00:50:41.540 --> 00:50:43.460
+The better the job that is going to happen later
+
+00:50:43.700 --> 00:50:49.380
+So that&#x27;s how you like then turn ideas into concepts then here you have a board with the steps
+
+00:50:49.380 --> 00:50:52.100
+So you have concepts you have briefing editing testing
+
+00:50:52.820 --> 00:50:54.740
+Learnings so that you can just like easily track
+
+00:50:55.220 --> 00:50:57.519
+Um, you know like what is happening with all of your ads
+
+00:50:57.519 --> 00:50:59.940
+and then I can just like, you know pull this into learnings
+
+00:51:00.340 --> 00:51:02.900
+And then the last step on the learnings is basically
+
+00:51:03.460 --> 00:51:05.460
+um, you need to
+
+00:51:05.540 --> 00:51:07.964
+Pull the learning so like, you know, is this ad a loser?
+
+00:51:07.964 --> 00:51:10.260
+Is this out a kpi winner? Is this out a spend winner?
+
+00:51:10.260 --> 00:51:11.700
+Is this out a breakthrough?
+
+00:51:11.700 --> 00:51:15.060
+Um, and you can basically just like, you know, then go
+
+00:51:15.620 --> 00:51:18.645
+To claude go back to Claude chat interface and you can ask hey,
+
+00:51:18.645 --> 00:51:20.820
+I want to do learnings on running low on hair
+
+00:51:21.140 --> 00:51:24.534
+um, you know like on this concept and then claude is going to help you do
+
+00:51:24.534 --> 00:51:28.020
+learnings based on the learnings playbook that we have within the workspace
+
+00:51:28.100 --> 00:51:31.540
+There is a very comprehensive learnings playbook on how to do learnings
+
+00:51:32.100 --> 00:51:34.965
+How you need to do learnings on us don&#x27;t get spent how we
+
+00:51:34.965 --> 00:51:37.780
+need to do ads that like do get spent but like, you know
+
+00:51:37.780 --> 00:51:40.340
+Do like shit. Um, and like you can just like, you know
+
+00:51:40.900 --> 00:51:43.380
+Learn about doing learnings as you&#x27;re using the workspace
+
+00:51:43.700 --> 00:51:45.540
+essentially, um
+
+00:51:45.540 --> 00:51:50.180
+So that&#x27;s that&#x27;s fucking sick and like here it kind of shows you the learnings playbook
+
+00:51:50.340 --> 00:51:50.900
+um, you know
+
+00:51:50.900 --> 00:51:54.260
+If you need to kind of take a look at it as you&#x27;re doing the learnings
+
+00:51:54.580 --> 00:51:57.700
+And it&#x27;s not gonna it&#x27;s not gonna let you make a verdict
+
+00:51:57.700 --> 00:52:00.100
+It&#x27;s not gonna let you tag the ad until you put in the learnings
+
+00:52:00.260 --> 00:52:03.175
+Because when you put in the learnings that is also stored
+
+00:52:03.175 --> 00:52:05.940
+for this brand in the learnings, uh, md for this brand
+
+00:52:06.260 --> 00:52:10.500
+And it basically closes the entire loop for the brand. Okay, and this is why
+
+00:52:11.060 --> 00:52:13.140
+um, you know, this is why you can essentially
+
+00:52:13.940 --> 00:52:18.180
+Or this is how you can, you know, like use this growth guide to basically make
+
+00:52:18.500 --> 00:52:23.140
+Fucking banger winning ads for brands, especially this is useful for for the bounty program. Um
+
+00:52:23.860 --> 00:52:27.380
+Jimmy asked is there a version of this that that full team can access no
+
+00:52:27.620 --> 00:52:31.540
+But you can just like literally take this and tell claude to optimize it for team access
+
+00:52:32.580 --> 00:52:34.580
+And then claude is gonna do it for you
+
+00:52:34.580 --> 00:52:38.100
+Um, and then yes, it is customizable. You can do whatever you want with this
+
+00:52:38.660 --> 00:52:42.816
+Um, and then here you also have results. So, you know, like you can
+
+00:52:42.816 --> 00:52:47.460
+basically filter results by avatars by desires by awareness stages by types
+
+00:52:47.460 --> 00:52:51.300
+Formats and then at the end you have analytics so that you can see how efficient you are
+
+00:52:51.300 --> 00:52:55.700
+You can see what is your hit rate and stuff like that. Um, so yeah, that is uh, that is a growth guide
+
+00:52:57.620 --> 00:52:59.620
+Let me see
+
+00:53:06.580 --> 00:53:11.140
+Okay, open the batch in figma. I think it&#x27;s done. I think it&#x27;s done guys
+
+00:53:19.700 --> 00:53:27.780
+Let me see. Holy AISlob incoming. Oh, no. It&#x27;s loading.
+
+00:53:30.900 --> 00:53:35.860
+Are you guys using this now in the agency? We&#x27;re using like not this growth guide exactly
+
+00:53:35.860 --> 00:53:40.660
+because we&#x27;re using a different growth guide. But we&#x27;re using something very similar. Very,
+
+00:53:40.660 --> 00:53:46.100
+very similar process. All right. Let me see the ads.
+
+00:53:49.700 --> 00:54:03.140
+Okay. Oh, fuck. Share the screen.
+
+00:54:10.260 --> 00:54:11.220
+Can you guys see my screen?
+
+00:54:16.180 --> 00:54:26.660
+You can. So these are the ads that AI just made. I didn&#x27;t do anything. And by the way,
+
+00:54:26.660 --> 00:54:35.300
+this is all editable. Like all of these things are editable inside Figma, which is crazy. So,
+
+00:54:35.300 --> 00:54:40.740
+you know, four things that make you go bald in flame, sculpt, stress, DHT, and then waiting.
+
+00:54:43.300 --> 00:54:48.660
+What&#x27;s actually making you go bald? Stress, sculpt inflammation. What?
+
+00:54:51.300 --> 00:54:56.660
+Turn off the other side. Oh, no. My bad. Sorry, guys. Wait.
+
+00:55:03.700 --> 00:55:17.060
+Okay. Let me know if you can see it.
+
+00:55:22.500 --> 00:55:28.900
+So, yeah. And this was a badge that I was testing earlier. Some of you guys maybe saw this as well
+
+00:55:30.180 --> 00:55:33.195
+in the keeps chat. So like this was all like also 100%
+
+00:55:33.195 --> 00:55:36.100
+generated by AI. Like I didn&#x27;t I didn&#x27;t do anything.
+
+00:55:38.100 --> 00:55:39.780
+So, yeah.
+
+00:55:40.820 --> 00:55:44.500
+If you guys want to learn more about this workflow and how to make static ads with this,
+
+00:55:45.860 --> 00:55:48.740
+I guess hop on the Monday call.
+
+00:55:51.060 --> 00:55:56.020
+Is this actually like good though? Like I think there&#x27;s definitely some work that needs to be done
+
+00:55:56.020 --> 00:56:02.500
+on these. But the point is like this is done in Figma so that number one, it gets stored. And like,
+
+00:56:02.500 --> 00:56:05.447
+for example, if I want to make like, I don&#x27;t know,
+
+00:56:05.447 --> 00:56:08.740
+let&#x27;s say I want to make a change on this ad right here.
+
+00:56:09.860 --> 00:56:14.100
+And I&#x27;m like, I&#x27;m just going to copy link to the selection. I&#x27;m going to go back to Claude. I&#x27;m going
+
+00:56:14.100 --> 00:56:21.540
+to paste there. I&#x27;m going to say copy here is way too long. Fix it, for example, just like very,
+
+00:56:21.540 --> 00:56:28.100
+very simple prompt. And now I think we should maybe see like Claude just like making the changes live.
+
+00:56:30.340 --> 00:56:35.140
+But yeah. Yeah, I&#x27;m pretty sure you can do one by one for sure. Why not?
+
+00:56:43.620 --> 00:56:47.300
+Did AI come up with design or is it all because it had prior training? Bro,
+
+00:56:48.100 --> 00:56:53.620
+of course, it&#x27;s because it had prior training like it is like it&#x27;s context. That&#x27;s what matters. Oh,
+
+00:56:53.620 --> 00:56:59.780
+yeah, here it is. It fixed it live. The copy is still kind of shit. So you still do need to adjust it.
+
+00:56:59.780 --> 00:57:05.140
+But like the design is much, much better. It&#x27;s like way better than if you generate this with
+
+00:57:07.300 --> 00:57:11.380
+if you generate this with fucking nano banana or whatever, and like it&#x27;s editable, you know,
+
+00:57:11.380 --> 00:57:17.620
+and you have it stored here like you have it stored. Right. And then, for example, if this ad,
+
+00:57:17.620 --> 00:57:22.180
+like if one of these variations does well, you can just tell Claude, hey, bro, we cooked with this one.
+
+00:57:22.180 --> 00:57:27.540
+Like, what did you do with this one? Right. You can just like do learnings essentially. So everything is
+
+00:57:27.540 --> 00:57:33.700
+in one place. But yeah, this is like George said very, very much work in progress. But this is what&#x27;s
+
+00:57:33.700 --> 00:57:41.620
+possible. Right. You know, you can literally just like print, print static ads in Figma with layers,
+
+00:57:42.980 --> 00:57:51.460
+you know, you know, from scratch with just a skill from Claude Code. So yeah, that is that. And then
+
+00:57:52.260 --> 00:58:02.820
+George can give you guys a lot more information on this Georgian vault on the call on Monday.
+
+00:58:11.140 --> 00:58:14.500
+If I have clients who use Google Sheets, growth guide should be using that at all.
+
+00:58:15.860 --> 00:58:20.980
+I mean, it&#x27;s not necessary. You can also just like tell Claude that you&#x27;re using it in Google Sheets
+
+00:58:20.980 --> 00:58:24.980
+instead. And you know, just like kind of pointed towards the Google Sheets, and then it&#x27;s going to
+
+00:58:24.980 --> 00:58:29.460
+use that as the growth guide. So I think you can do that as well. Like the, the beautiful thing about
+
+00:58:29.460 --> 00:58:34.180
+this is guys that you can like optimize and customize this workspace based on your needs,
+
+00:58:34.180 --> 00:58:38.580
+however you want and however you need. That is the, you know, like super nice thing.
+
+00:58:42.740 --> 00:58:46.340
+We can spam static ad bounties now. Yeah, pretty much.
+
+00:58:56.900 --> 00:59:01.940
+What will the future of CS look like with AI advancing? You did not watch how to stay ahead of AI video.
+
+00:59:02.500 --> 00:59:03.380
+Go watch that video.
+
+00:59:14.340 --> 00:59:20.420
+All right. I unfortunately do have to jump off now guys. Hopefully this was valuable to you.
+
+00:59:20.420 --> 00:59:27.860
+I will release the two new modules as well as this recording and as well as the workspace zip so that
+
+00:59:27.860 --> 00:59:33.300
+you can start onboarding it. And you can start cooking with it. I just have a call after this.
+
+00:59:33.300 --> 00:59:38.900
+And then right after the call, I&#x27;m going to, I&#x27;m going to do all of that and make an announcement so
+
+00:59:38.900 --> 00:59:43.700
+that you guys know when it&#x27;s live. So yeah, that was it guys. Thank you so much for jumping on. And
+
+00:59:43.700 --> 00:59:56.420
+uh, yeah, tap in on the Monday static ads call. It&#x27;s going to be fun. Have a good weekend.

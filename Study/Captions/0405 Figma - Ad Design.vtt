@@ -1,0 +1,1255 @@
+WEBVTT
+
+00:00:00.000 --> 00:00:04.080
+All right, people, welcome to part two of the Figma walkthrough.
+
+00:00:04.080 --> 00:00:10.320
+I hope that now you grasp the baseline of the Figma tool and know your way around the platform,
+
+00:00:10.320 --> 00:00:16.440
+which is our goal, because now we are going to dive slightly deeper and show you the very
+
+00:00:16.440 --> 00:00:19.280
+essentials that you need in order to design static ads.
+
+00:00:19.280 --> 00:00:25.600
+So you can think of this part too as a static ad slash e-commerce specific walkthrough of
+
+00:00:25.600 --> 00:00:26.600
+the Figma tool.
+
+00:00:26.600 --> 00:00:31.960
+Okay, to get started straightaway, we&#x27;re first going to break down the core essential that
+
+00:00:31.960 --> 00:00:33.520
+you need to understand.
+
+00:00:33.520 --> 00:00:35.480
+And that is a static ad frame.
+
+00:00:35.480 --> 00:00:38.840
+This is the foundation layer to every single ad that you design.
+
+00:00:38.840 --> 00:00:42.400
+This is what contains all your contents when it comes to an ad.
+
+00:00:42.400 --> 00:00:47.400
+And as you see here in the visual, this is our standard nine by 16 resolution that we
+
+00:00:47.400 --> 00:00:54.920
+went for because up until recently, we used the typical 1080 by 1920 resolution.
+
+00:00:54.920 --> 00:01:00.120
+However, there have been some recent meta updates that just kind of butchered that resolution.
+
+00:01:00.120 --> 00:01:05.400
+And we&#x27;re getting bad quality with it with it, as well as just the format was actually cutting
+
+00:01:05.400 --> 00:01:06.840
+into the into the creative.
+
+00:01:06.840 --> 00:01:07.960
+It wasn&#x27;t fully visible.
+
+00:01:07.960 --> 00:01:13.560
+So we decided to go and increase the overall resolution still in nine by 16 layout, except
+
+00:01:13.560 --> 00:01:15.600
+we&#x27;ve got a bigger frame.
+
+00:01:15.600 --> 00:01:19.800
+And that just works in your favor because you&#x27;re not able to export in higher quality,
+
+00:01:19.800 --> 00:01:22.640
+simply because of the size of the actual frame.
+
+00:01:22.640 --> 00:01:26.960
+Not to consider you all you need to know right now is that the standard with that you&#x27;re
+
+00:01:26.960 --> 00:01:32.120
+going to create for every single frame is 1440 by 2560 pixels.
+
+00:01:32.120 --> 00:01:37.240
+And now inside our file here that we just created in the previous video, I&#x27;m just going
+
+00:01:37.240 --> 00:01:39.800
+to remove every single thing here.
+
+00:01:39.800 --> 00:01:40.800
+Oh, great.
+
+00:01:40.800 --> 00:01:41.800
+Okay.
+
+00:01:41.800 --> 00:01:43.280
+It&#x27;s now onboarding you because I switched to my desktop version.
+
+00:01:43.280 --> 00:01:47.960
+As you saw there in just a second, we&#x27;ve got the baseline that you need to know how to
+
+00:01:47.960 --> 00:01:50.200
+create and that is a static ad frame.
+
+00:01:50.200 --> 00:01:52.440
+This is everything.
+
+00:01:52.440 --> 00:01:55.360
+This is exactly the frame that you&#x27;re going to build in.
+
+00:01:55.360 --> 00:01:56.640
+So we want to create that first.
+
+00:01:56.640 --> 00:02:01.280
+So what you&#x27;re going to do is click the frame right here, select the frame and the way that
+
+00:02:01.280 --> 00:02:06.160
+I like to use it is you just click it and it&#x27;s going to create for you like a very empty
+
+00:02:06.160 --> 00:02:08.520
+frame like this 100 by 100.
+
+00:02:08.520 --> 00:02:12.000
+And then you&#x27;re just going to put here in the width section in the dimensions and the
+
+00:02:12.000 --> 00:02:13.000
+right hand panel here.
+
+00:02:13.000 --> 00:02:16.640
+You&#x27;re just going to put in 1440 pixels.
+
+00:02:16.640 --> 00:02:18.480
+These are pixels by the way.
+
+00:02:18.480 --> 00:02:22.480
+And then as you can see, we&#x27;ve got the width going right there.
+
+00:02:22.480 --> 00:02:30.240
+And then for height, you&#x27;re going to put 2560 and that is going to give you your very first
+
+00:02:30.240 --> 00:02:31.440
+static ad frame.
+
+00:02:31.440 --> 00:02:32.920
+So congratulate yourself on that.
+
+00:02:32.920 --> 00:02:35.080
+You just created your first static ad frame.
+
+00:02:35.080 --> 00:02:42.240
+It&#x27;s named frame one, but we can truly do whatever you can rename it here, however you
+
+00:02:42.240 --> 00:02:43.440
+want.
+
+00:02:43.440 --> 00:02:46.760
+And that is what you need to understand right now.
+
+00:02:46.760 --> 00:02:50.920
+This is the foundation of every single ad that you&#x27;re going to build.
+
+00:02:50.920 --> 00:02:56.400
+Now if you want to do multiple ads, for example, you can just simply go ahead and do this,
+
+00:02:56.400 --> 00:03:01.440
+of course, and it&#x27;s already going to remember because famous more like that.
+
+00:03:01.440 --> 00:03:05.720
+This only happens when you&#x27;ve got like simplifies like this, where it&#x27;s only a couple of frames
+
+00:03:05.720 --> 00:03:07.960
+is going to create for you another frame here.
+
+00:03:07.960 --> 00:03:12.600
+Like when you click it, if for some reason for you, it defaults to 100, 100, you simply
+
+00:03:12.600 --> 00:03:17.640
+go in here and put in these dimensions.
+
+00:03:17.640 --> 00:03:22.720
+What&#x27;s also really cool is you can just select it and then copy and paste it and it&#x27;s going
+
+00:03:22.720 --> 00:03:23.960
+to create frame two.
+
+00:03:23.960 --> 00:03:25.480
+It&#x27;s going to name it properly.
+
+00:03:25.480 --> 00:03:29.520
+Now this doesn&#x27;t really matter because you&#x27;re going to name your own ads anyways, but you&#x27;ve
+
+00:03:29.520 --> 00:03:32.320
+got three empty frames right now.
+
+00:03:32.320 --> 00:03:36.680
+We can we can just put one my ad one, my ad.
+
+00:03:36.680 --> 00:03:43.120
+I don&#x27;t know how to count my bag guys and then my ad three.
+
+00:03:43.120 --> 00:03:47.200
+So now we got three different frames you ready to design ads in them.
+
+00:03:47.200 --> 00:03:51.440
+We successfully created our first frame or first static ad frame right here.
+
+00:03:51.440 --> 00:03:54.000
+As I said, this is where you&#x27;re going to actually build.
+
+00:03:54.000 --> 00:03:57.880
+If you saw the previous video, you know that frames actually contain all the elements that
+
+00:03:57.880 --> 00:04:03.760
+are inside of it so that this makes it really convenient for you to build ads inside of
+
+00:04:03.760 --> 00:04:08.560
+it and then also very conveniently export because whatever you put inside is just going to export
+
+00:04:08.560 --> 00:04:13.600
+that frame basically to as an image or whatever you select to export.
+
+00:04:13.600 --> 00:04:20.240
+Now the next important concept comes for your own organization, how you&#x27;re going to actually
+
+00:04:20.240 --> 00:04:21.800
+organize the workspace.
+
+00:04:21.800 --> 00:04:26.080
+Everybody&#x27;s going to have their own personal workflow and how they actually structure patches
+
+00:04:26.080 --> 00:04:30.280
+and how do they compile and add and this is something that you are going to develop over
+
+00:04:30.280 --> 00:04:31.880
+time as a designer.
+
+00:04:31.880 --> 00:04:36.560
+But if you want to follow a simple guideline like this, the way that we use it is we simply
+
+00:04:36.560 --> 00:04:41.040
+have the three variations up top that we design in like this would be one static, this would
+
+00:04:41.040 --> 00:04:44.200
+be another static and this would be a third static that underneath here.
+
+00:04:44.200 --> 00:04:48.440
+We also have another frame that is just going to contain different references.
+
+00:04:48.440 --> 00:04:52.200
+This will help you when you&#x27;re working with briefs, when you&#x27;re working with any type of
+
+00:04:52.200 --> 00:04:57.280
+inspiration for the ad that you&#x27;re developing instead of just switching windows and trying
+
+00:04:57.280 --> 00:05:01.040
+to locate your reference and like what is the ad that you&#x27;re inspired or if you&#x27;ve gotten
+
+00:05:01.040 --> 00:05:05.000
+like some inspiration from the brief, you can even paste in the entire brief into the
+
+00:05:05.000 --> 00:05:09.160
+into the reference tab just so that it&#x27;s more convenient for you to actually build and have
+
+00:05:09.160 --> 00:05:10.440
+everything on one page.
+
+00:05:10.440 --> 00:05:14.360
+We&#x27;ve noticed that this is this has been really helpful because you can simply build here
+
+00:05:14.360 --> 00:05:17.200
+up top and then you could go back and forth and look at the reference.
+
+00:05:17.200 --> 00:05:21.360
+You can truly like store whatever you come across here that is relevant for that batch.
+
+00:05:21.360 --> 00:05:24.360
+So that&#x27;s like a very brief breakdown of how we do it.
+
+00:05:24.360 --> 00:05:25.880
+Again, it&#x27;s just our process.
+
+00:05:25.880 --> 00:05:28.040
+It doesn&#x27;t mean that it&#x27;s going to work for you.
+
+00:05:28.040 --> 00:05:30.600
+This is something that you&#x27;re going to develop for yourself over time.
+
+00:05:30.600 --> 00:05:35.240
+The only thing I would encourage you is to stay organized and try and always maintain
+
+00:05:35.240 --> 00:05:40.040
+your batches because it&#x27;s just going to make the job a lot easier for yourself when you
+
+00:05:40.040 --> 00:05:43.480
+are actually building multiple batches and then for anybody else that comes into the
+
+00:05:43.480 --> 00:05:47.640
+file and wants to check out your work, wants to review your work is just going to make
+
+00:05:47.640 --> 00:05:49.000
+it a lot more simpler.
+
+00:05:49.000 --> 00:05:50.200
+So now jumping into Figma.
+
+00:05:50.200 --> 00:05:51.200
+All right.
+
+00:05:51.200 --> 00:05:55.520
+So we&#x27;re back into Figma and here we&#x27;ve got the three ads that we created for or the sake
+
+00:05:55.520 --> 00:06:01.880
+of this reference, I&#x27;m just going to fill them with a color pause so that you can easily
+
+00:06:01.880 --> 00:06:04.160
+tell where they are on the screen.
+
+00:06:04.160 --> 00:06:09.720
+And as you can see right now in the actual workspace and your file, they&#x27;re very organized
+
+00:06:09.720 --> 00:06:10.720
+and named.
+
+00:06:10.720 --> 00:06:13.920
+But say you start like this is one batch of as you did for a brand.
+
+00:06:13.920 --> 00:06:17.840
+Say you start working on, I don&#x27;t know, a couple of other, a couple of others here.
+
+00:06:17.840 --> 00:06:23.120
+Like for example, then you put them over here, then you do another to another one here.
+
+00:06:23.120 --> 00:06:27.640
+Then you can see how that just starts to pile up and it&#x27;s not very organized.
+
+00:06:27.640 --> 00:06:31.040
+And then the next time when you&#x27;re coming into the file, you might know where everything
+
+00:06:31.040 --> 00:06:33.320
+is, but other people won&#x27;t.
+
+00:06:33.320 --> 00:06:38.600
+And trust me, you will also forget and it was just, it will just make a very painful
+
+00:06:38.600 --> 00:06:40.800
+process, which is why we batch.
+
+00:06:40.800 --> 00:06:46.360
+And typically when you&#x27;re working with brands, this is the way that you&#x27;re going to get assigned,
+
+00:06:46.360 --> 00:06:48.120
+your design work, your design tasks.
+
+00:06:48.120 --> 00:06:51.760
+It&#x27;s not going to be a singular static that you&#x27;re going to create for brands.
+
+00:06:51.760 --> 00:06:56.160
+It&#x27;s usually going to be two or three variations, similar to videos.
+
+00:06:56.160 --> 00:07:03.320
+So we want to batch our work up for maintaining a clean file, first of all, so that it&#x27;s easy
+
+00:07:03.320 --> 00:07:07.560
+to navigate through and then most importantly, so that you can keep track of your batches
+
+00:07:07.560 --> 00:07:10.480
+and always know where everything is inside the file.
+
+00:07:10.480 --> 00:07:15.840
+So as we&#x27;ve seen in the actual slide right now, we got the ads right here.
+
+00:07:15.840 --> 00:07:18.440
+What I&#x27;m going to do is I&#x27;m going to create yet another frame.
+
+00:07:18.440 --> 00:07:20.760
+And for this one, I&#x27;m just going to drag it out like this.
+
+00:07:20.760 --> 00:07:26.880
+I always tend to like have it centered because I&#x27;m a psycho a bit and I just sent through
+
+00:07:26.880 --> 00:07:28.240
+everything.
+
+00:07:28.240 --> 00:07:36.040
+But again, you&#x27;re going to have this sort of container here, you can maybe or a bit,
+
+00:07:36.040 --> 00:07:39.440
+that is going to be your reference tab.
+
+00:07:39.440 --> 00:07:43.560
+And now notice that when you actually want to move around, right now it&#x27;s looking clean
+
+00:07:43.560 --> 00:07:45.360
+and you think it&#x27;s organized and all that.
+
+00:07:45.360 --> 00:07:54.360
+But when you&#x27;ve got thousands of these scattered everywhere, like so, it can get very messy
+
+00:07:54.360 --> 00:07:58.000
+and you&#x27;re going to want to move around with your batches, frequently, especially as these
+
+00:07:58.000 --> 00:08:03.760
+ads keep piling up, I&#x27;ve clearly differentiated ads from the reference tab.
+
+00:08:03.760 --> 00:08:08.840
+But this is still very if it&#x27;s still a bit messy simply because you would have to select
+
+00:08:08.840 --> 00:08:10.600
+the entire thing in order to move it around.
+
+00:08:10.600 --> 00:08:13.920
+And again, when you have a lot of ads, we want to prepare for that the fact that you&#x27;re
+
+00:08:13.920 --> 00:08:16.080
+going to build a lot of ads inside this file.
+
+00:08:16.080 --> 00:08:22.120
+So what I suggest you do next when you&#x27;re batching these up is you go ahead and select
+
+00:08:22.120 --> 00:08:23.880
+all these frames as I just did.
+
+00:08:23.880 --> 00:08:25.400
+And then you just simply frame it up.
+
+00:08:25.400 --> 00:08:27.320
+And sometimes it&#x27;s even tight like so.
+
+00:08:27.320 --> 00:08:32.560
+So I tend to just like increase the size of the frame here and then click inside the frame,
+
+00:08:32.560 --> 00:08:37.600
+do command A, which is going to select the entirety every single element inside of this
+
+00:08:37.600 --> 00:08:38.900
+frame.
+
+00:08:38.900 --> 00:08:43.240
+And then you could just go ahead and center it like so so that you have a bit more breathing
+
+00:08:43.240 --> 00:08:44.240
+room.
+
+00:08:44.240 --> 00:08:45.240
+And there we go.
+
+00:08:45.240 --> 00:08:49.120
+Now this is a batch and why is this easier to manipulate than stuff that I did before
+
+00:08:49.120 --> 00:08:52.200
+is now you don&#x27;t need to select the entire thing.
+
+00:08:52.200 --> 00:08:57.160
+You can just come in here, hold down the frame and you can move around the entire frame.
+
+00:08:57.160 --> 00:08:59.000
+This is not revolutionary technology.
+
+00:08:59.000 --> 00:09:04.480
+This is just me showing you how to stay organized within a file because it is going to help
+
+00:09:04.480 --> 00:09:05.880
+you down the line.
+
+00:09:05.880 --> 00:09:07.880
+Trust me.
+
+00:09:07.880 --> 00:09:11.680
+And if you don&#x27;t want to trust me, you can feel free to go ahead and work around your
+
+00:09:11.680 --> 00:09:15.000
+file like however you want to do.
+
+00:09:15.000 --> 00:09:19.080
+And then you will see for yourself, if you like the chaos, if not like I&#x27;ve had experiences
+
+00:09:19.080 --> 00:09:24.400
+with some designers that just completely don&#x27;t mind the actual chaos and their files are looking
+
+00:09:24.400 --> 00:09:25.400
+terrible.
+
+00:09:25.400 --> 00:09:26.840
+Like it&#x27;s all over the place.
+
+00:09:26.840 --> 00:09:28.520
+No one knows where anything is.
+
+00:09:28.520 --> 00:09:30.680
+But for them, that&#x27;s like part of the process.
+
+00:09:30.680 --> 00:09:33.560
+So it really does depend on what kind of a person are you.
+
+00:09:33.560 --> 00:09:36.360
+But again, this is just like a helpful tip to help you batch.
+
+00:09:36.360 --> 00:09:41.320
+And then another one is you can name your batches following the briefs that you give
+
+00:09:41.320 --> 00:09:47.640
+or if this is like a concept that you work on, you can put like my own concept here so
+
+00:09:47.640 --> 00:09:50.520
+that when you&#x27;re like searching through the file, you can easily find it.
+
+00:09:50.520 --> 00:09:57.800
+You can even use this here in order to directly locate your batch, which is another helpful
+
+00:09:57.800 --> 00:09:59.640
+tool, the search tool.
+
+00:09:59.640 --> 00:10:02.480
+So yeah, that is like how we batch.
+
+00:10:02.480 --> 00:10:05.400
+And now another helpful thing is now you&#x27;ve got a template.
+
+00:10:05.400 --> 00:10:10.440
+So now when you&#x27;re producing a new batch, it&#x27;s hell of a lot quicker to do so because
+
+00:10:10.440 --> 00:10:13.520
+you&#x27;re just going to copy and paste the entire batch.
+
+00:10:13.520 --> 00:10:15.240
+You&#x27;re going to remove the first two files.
+
+00:10:15.240 --> 00:10:18.840
+You&#x27;re going to sell you&#x27;re going to place in like new references that you found right
+
+00:10:18.840 --> 00:10:19.840
+here.
+
+00:10:19.840 --> 00:10:20.840
+You can select inside this frame.
+
+00:10:20.840 --> 00:10:24.320
+And if there were any content, you just delete them, select everything and then you just
+
+00:10:24.320 --> 00:10:25.480
+delete them.
+
+00:10:25.480 --> 00:10:32.480
+And then you&#x27;re building another concept from here develop V2, V3, for example, and then
+
+00:10:32.480 --> 00:10:36.160
+you got a new batch that is also organized.
+
+00:10:36.160 --> 00:10:41.000
+And it&#x27;s just a very simple thing to implement, but it&#x27;s going to pay out a lot because you&#x27;re
+
+00:10:41.000 --> 00:10:43.080
+going to able to navigate through your batches.
+
+00:10:43.080 --> 00:10:49.280
+What you can do is go ahead and place the headline like this here and I&#x27;m just going
+
+00:10:49.280 --> 00:10:55.160
+to increase the actual size of the copy here.
+
+00:10:55.160 --> 00:10:57.200
+And then you can just place a piece of text here.
+
+00:10:57.200 --> 00:11:03.120
+There&#x27;s just going to name your batch like so if you want to be just like a step more
+
+00:11:03.120 --> 00:11:04.120
+organized.
+
+00:11:04.120 --> 00:11:09.400
+But yeah, this again does really depend on the person and what you find comfortable.
+
+00:11:09.400 --> 00:11:12.960
+And that is the most important thing that you should organize and structure your files
+
+00:11:12.960 --> 00:11:17.960
+in your work exactly how it feels comfortable for you.
+
+00:11:17.960 --> 00:11:21.840
+Keeping in mind that you want to remove friction when making new batches.
+
+00:11:21.840 --> 00:11:24.480
+And this is something that I&#x27;m going to touch on even more later.
+
+00:11:24.480 --> 00:11:29.800
+But when it comes to Figma files, what&#x27;s really cool about Figma as a tool for designing is
+
+00:11:29.800 --> 00:11:34.360
+you&#x27;re never truly going to build everything from scratch every single time.
+
+00:11:34.360 --> 00:11:37.520
+The only thing that you&#x27;re going to build something from scratch inside a file is when
+
+00:11:37.520 --> 00:11:41.600
+you create a new file because you don&#x27;t have anything.
+
+00:11:41.600 --> 00:11:46.920
+But after that, for example, even this, I created this template here for my batch.
+
+00:11:46.920 --> 00:11:51.600
+And now within seconds I created another brief here that has a reference.
+
+00:11:51.600 --> 00:11:57.080
+And then what I do again is again, I&#x27;m just building and now I&#x27;ve got references right
+
+00:11:57.080 --> 00:11:59.720
+here that are both can be helpful.
+
+00:11:59.720 --> 00:12:04.240
+So maybe now I do like a headline here, for example.
+
+00:12:04.240 --> 00:12:08.880
+And so now when I create a new batch, I can just delete this and I can leave that headline
+
+00:12:08.880 --> 00:12:12.640
+if I know that I&#x27;m going to use it again and just maybe place it in the ad.
+
+00:12:12.640 --> 00:12:17.000
+And as you can see, you&#x27;re never truly building something from scratch unlike Photoshop.
+
+00:12:17.000 --> 00:12:22.160
+I&#x27;m going to argue Canva as well because they have different workspaces where it&#x27;s almost
+
+00:12:22.160 --> 00:12:27.960
+like sheets and like singular interfaces, you basically have different interfaces for
+
+00:12:27.960 --> 00:12:28.960
+every single batch here.
+
+00:12:28.960 --> 00:12:33.840
+It&#x27;s all in one place and you can just build on top of it, which is the most important
+
+00:12:33.840 --> 00:12:35.960
+thing because we want to move fast with statics.
+
+00:12:35.960 --> 00:12:40.640
+We want to be able to come in here and spend as little time as possible in order to produce
+
+00:12:40.640 --> 00:12:42.000
+a new batch of ads.
+
+00:12:42.000 --> 00:12:47.720
+And this comes really in handy because it&#x27;s a very simple way for you to keep building
+
+00:12:47.720 --> 00:12:50.520
+on your foundations and most importantly your design.
+
+00:12:50.520 --> 00:12:54.720
+So that is how you batch your ads and it&#x27;s a structure that you build over time.
+
+00:12:54.720 --> 00:12:58.760
+It&#x27;s something that&#x27;s going to come to you as you go, as you develop your own file, you&#x27;re
+
+00:12:58.760 --> 00:13:00.880
+going to find a system that works for you.
+
+00:13:00.880 --> 00:13:02.000
+And that is the beauty of it.
+
+00:13:02.000 --> 00:13:03.000
+Okay.
+
+00:13:03.000 --> 00:13:07.760
+Now next up we have the safe zone and this is where we&#x27;re going to start tailoring our
+
+00:13:07.760 --> 00:13:10.560
+design for the social media feed.
+
+00:13:10.560 --> 00:13:13.800
+Most importantly for meta and their safe zone guidelines.
+
+00:13:13.800 --> 00:13:17.240
+This is an optimization for their own guidelines.
+
+00:13:17.240 --> 00:13:18.240
+What does this mean?
+
+00:13:18.240 --> 00:13:23.840
+Well, when you have an ad inside of an actual social media feed, usually your entire ad
+
+00:13:23.840 --> 00:13:26.440
+like you have this example here is not going to get shown.
+
+00:13:26.440 --> 00:13:27.760
+That&#x27;s just the way that it is.
+
+00:13:27.760 --> 00:13:32.880
+That&#x27;s just how a bunch of these platforms online like Instagram, like Facebook, like
+
+00:13:32.880 --> 00:13:40.640
+TikTok, they pretty much cut up your format simply because they want their content to
+
+00:13:40.640 --> 00:13:42.240
+be consistent on the feed.
+
+00:13:42.240 --> 00:13:45.840
+And that is just a measure that they take because there&#x27;s a lot of people that upload
+
+00:13:45.840 --> 00:13:49.880
+content to social media and with that comes a lot of different formats.
+
+00:13:49.880 --> 00:13:57.160
+So the way that they optimize for it is they place a strict rule of the required resolution
+
+00:13:57.160 --> 00:14:01.720
+and size of the actual visual that you need to have in order to properly get displayed
+
+00:14:01.720 --> 00:14:02.760
+on the feed.
+
+00:14:02.760 --> 00:14:07.760
+And that is why we&#x27;re creating ads that have the nine by 16 layout, as I mentioned here
+
+00:14:07.760 --> 00:14:13.140
+in the previous slide right here is to optimize for that to make sure that we&#x27;re following
+
+00:14:13.140 --> 00:14:19.720
+the guideline when it comes to content inside of a social media feed, specifically Instagram,
+
+00:14:19.720 --> 00:14:21.000
+Facebook and TikTok.
+
+00:14:21.000 --> 00:14:22.720
+That is like the first thing.
+
+00:14:22.720 --> 00:14:28.400
+What also happens is these platforms also optimize their UI, their their interface for
+
+00:14:28.400 --> 00:14:31.320
+this resolution nine by 16.
+
+00:14:31.320 --> 00:14:38.280
+And with reels and with TikTok, you have the ability to scroll through media on a full
+
+00:14:38.280 --> 00:14:40.160
+screen layout.
+
+00:14:40.160 --> 00:14:44.200
+But this means it&#x27;s not like an Instagram post where you just have the one by one frame
+
+00:14:44.200 --> 00:14:47.880
+cut out and then you have UI above and underneath.
+
+00:14:47.880 --> 00:14:53.120
+But in this case, you have the actual UI covering your visuals, especially when it comes to
+
+00:14:53.120 --> 00:14:55.200
+reels and TikTok.
+
+00:14:55.200 --> 00:14:58.760
+That&#x27;s just the way that they laid it out because of the native video format.
+
+00:14:58.760 --> 00:15:01.560
+Again, these platforms optimize for video first.
+
+00:15:01.560 --> 00:15:06.640
+So they want that immersive experience on like a full screen view.
+
+00:15:06.640 --> 00:15:11.600
+So what they did is they they place their UI on top of the actual media.
+
+00:15:11.600 --> 00:15:15.880
+And that is why we have safe zones because what safe zones are you make sure that you
+
+00:15:15.880 --> 00:15:21.360
+optimize your content so that no UI is going to cover the key components of the creative.
+
+00:15:21.360 --> 00:15:24.000
+And you see these, you see this with video as well.
+
+00:15:24.000 --> 00:15:26.760
+You see this with statics pretty much the same.
+
+00:15:26.760 --> 00:15:32.160
+The key components like the headline, like the product visuals, the buttons as well, you
+
+00:15:32.160 --> 00:15:38.320
+want these to be in the one by one safe zone right here, which is 1440 pixels high.
+
+00:15:38.320 --> 00:15:41.920
+And then obviously 1440 pixels wide as well as I have here.
+
+00:15:41.920 --> 00:15:46.240
+So like this is guaranteed not to have any UI on it.
+
+00:15:46.240 --> 00:15:51.720
+No matter if you&#x27;re using like Instagram reels, you typically have likes, comments right here.
+
+00:15:51.720 --> 00:15:54.760
+You&#x27;ve got the captions right here, the profile picture and all that.
+
+00:15:54.760 --> 00:15:57.480
+It&#x27;s pretty much similar for TikTok as well.
+
+00:15:57.480 --> 00:16:02.760
+Even these platforms optimize their UI so that it&#x27;s so that it&#x27;s outside of these safe zones
+
+00:16:02.760 --> 00:16:08.840
+in order to give creators the freedom to actually be able to place their position there, key
+
+00:16:08.840 --> 00:16:12.600
+components of the content properly so that there is no overlay with the UI.
+
+00:16:12.600 --> 00:16:15.720
+Fortunately, there are some people that are not actually aware of this.
+
+00:16:15.720 --> 00:16:20.120
+And what happens is you&#x27;ve got like the key components, which is like the CTA button placed
+
+00:16:20.120 --> 00:16:20.920
+right here.
+
+00:16:20.920 --> 00:16:25.880
+And then when you actually upload it to a social media profile, like Instagram, for example,
+
+00:16:25.880 --> 00:16:30.120
+you&#x27;ve got the caption overlaying like the caption of the actual post overlaying the CTA
+
+00:16:30.120 --> 00:16:30.600
+button.
+
+00:16:30.600 --> 00:16:36.360
+And that way it just creates confusion, which makes the actual prospect just scroll away.
+
+00:16:36.360 --> 00:16:40.280
+But most importantly, even if you were to actually try and read what that says,
+
+00:16:40.280 --> 00:16:45.320
+it&#x27;s not clearly visible because you&#x27;ve got actual text, you&#x27;ve got the caption overlaying.
+
+00:16:45.320 --> 00:16:48.520
+Similar thing applies for above the fold as well.
+
+00:16:48.520 --> 00:16:54.360
+So how we optimize for that is we make sure that the key components of the ad are inside this one
+
+00:16:54.360 --> 00:16:59.640
+by one safe zone that way we know for certain that no crucial content is going to get cut out
+
+00:16:59.640 --> 00:17:05.000
+from the zoom in of the platform or there&#x27;s going to be UI all over our headlines or CTA
+
+00:17:05.000 --> 00:17:05.880
+buttons or whatnot.
+
+00:17:05.880 --> 00:17:09.480
+So the golden rule for static ads is you&#x27;ve got two safe zones.
+
+00:17:09.480 --> 00:17:14.600
+You&#x27;ve got the absolute mandatory one, which you want all your key components to be inside.
+
+00:17:14.600 --> 00:17:19.160
+And that is this one by one 1440 pixel safe zone.
+
+00:17:19.160 --> 00:17:24.120
+And then the other, which is a bit wider depending on the platform that it gets displayed on,
+
+00:17:24.120 --> 00:17:29.560
+depending on like the size of the caption and all that, you&#x27;ve got this 1440 by 1800 pixel
+
+00:17:29.560 --> 00:17:32.280
+safe zone or the four by five layout.
+
+00:17:32.280 --> 00:17:34.600
+This is more of like a fallback option.
+
+00:17:34.600 --> 00:17:38.680
+You have a chance for your content to be visible here as well.
+
+00:17:38.680 --> 00:17:44.040
+But again, the only content that we leave for this safe zone is usually like this
+
+00:17:44.040 --> 00:17:48.040
+claimer text or just something that&#x27;s a little less significant to the creative.
+
+00:17:48.040 --> 00:17:55.480
+We don&#x27;t want like the headline, the product or the CTA button to fall into the fallback safe zone,
+
+00:17:55.480 --> 00:17:58.840
+let alone the wider area of that.
+
+00:17:58.840 --> 00:18:04.120
+So we want most important thing that you have to take away from this is you need to keep everything
+
+00:18:04.120 --> 00:18:06.520
+inside of the one by one safe zone.
+
+00:18:06.520 --> 00:18:11.880
+However, this is very tough to tell when you&#x27;re actually designing inside Figma because you&#x27;re
+
+00:18:11.880 --> 00:18:16.920
+not designing on the actual social media platform, you&#x27;re designing inside of Figma.
+
+00:18:16.920 --> 00:18:23.240
+So what I&#x27;ll show you next is how to create these safe zones so that you can use them and make sure
+
+00:18:23.240 --> 00:18:29.640
+that none of your key components of the creative are falling out of this crucial safe zone.
+
+00:18:29.640 --> 00:18:32.440
+Okay, so I&#x27;m going to take this first batch that I created.
+
+00:18:32.440 --> 00:18:37.000
+I&#x27;m just going to slightly color this ad right here to be gray so that you can see everything
+
+00:18:37.000 --> 00:18:40.600
+properly and how are we going to create your safe zones?
+
+00:18:40.600 --> 00:18:46.200
+First, you want you want it to be on the creative at all times so that you can build on top of it,
+
+00:18:46.200 --> 00:18:51.560
+but you don&#x27;t want the safe zone to bother you while you&#x27;re designing.
+
+00:18:51.560 --> 00:18:58.200
+What I mean by this is if you were to just create it like this and then say 1440 by 1440,
+
+00:18:58.200 --> 00:19:00.760
+which is the one by one, there we go.
+
+00:19:00.760 --> 00:19:09.320
+I just created like a rectangle and centered it exactly that center of the ad placed it inside
+
+00:19:09.320 --> 00:19:17.800
+the my ad frame right here so that it&#x27;s inside. If you were to do something like this,
+
+00:19:19.320 --> 00:19:26.680
+first it would be very hard to export. You don&#x27;t want the actual safe zones to be visible
+
+00:19:26.680 --> 00:19:32.920
+on the final creative, obviously. So what we do is we remove the fill here and you now pretty
+
+00:19:32.920 --> 00:19:36.040
+much cannot see it. I&#x27;m not sure if you can even select it. No, you cannot select it.
+
+00:19:36.040 --> 00:19:41.000
+So you got to do here and click here. But what you can do is you can do a stroke.
+
+00:19:42.040 --> 00:19:48.360
+You put the stroke inside and you place you do like a three or let&#x27;s say a four pixel with
+
+00:19:50.040 --> 00:19:58.840
+wait my bad. Next up in order to make sure that it&#x27;s always visible and that you don&#x27;t miss it
+
+00:19:58.840 --> 00:20:03.480
+like ever because this is the most important part. You need to build inside of this area,
+
+00:20:03.480 --> 00:20:08.600
+especially the crucial components of the ad. You want to put it this bright red so that it&#x27;s
+
+00:20:08.600 --> 00:20:15.400
+always sticking out like no matter which colors you&#x27;re using. If it happens for you to use these
+
+00:20:15.400 --> 00:20:20.600
+bright red colors for some sort of a brand, you can change it to any other color. Just make sure
+
+00:20:20.600 --> 00:20:25.640
+there&#x27;s contrast so that you can always see it. For example, another good color of a safe zone is
+
+00:20:25.640 --> 00:20:34.200
+this fluorescent green. I just stick to the red one. I still didn&#x27;t have any encounters, any bad
+
+00:20:34.200 --> 00:20:41.560
+encounters or something like that. And we want it centered obviously. And now now you have your
+
+00:20:42.440 --> 00:20:47.320
+one by one safe zone like the crucial safe zone. And then what happens next is when you&#x27;re actually
+
+00:20:47.320 --> 00:20:55.560
+building here, you can make sure that it&#x27;s properly selected that it&#x27;s properly positioned and it&#x27;s
+
+00:20:55.560 --> 00:21:01.000
+not falling out like so or whatever. So next up, I&#x27;m going to show you how to create the...
+
+00:21:02.120 --> 00:21:08.600
+We can actually even name it. We can do unby one so that we know that this is the one by one safe zone
+
+00:21:08.600 --> 00:21:14.520
+when you&#x27;re looking at layers right here. Next up, you can just copy this one by one safe zone.
+
+00:21:14.520 --> 00:21:19.080
+And what you&#x27;re going to do is you&#x27;re just going to come in here. Now it&#x27;s selected. Now we can see that
+
+00:21:19.080 --> 00:21:24.600
+it&#x27;s the other safe zone here. What you&#x27;re going to do is you&#x27;re going to come in here and you&#x27;re just
+
+00:21:24.600 --> 00:21:34.200
+going to select the height and place that to be 1800. So that is T4 by 5 layout. And you can also
+
+00:21:34.200 --> 00:21:40.680
+rename it so that you can tell them apart within the layers here. There we go. So now it&#x27;s 4 by 5.
+
+00:21:41.240 --> 00:21:45.240
+And when you place it, when you center it like so,
+
+00:21:47.640 --> 00:21:54.040
+there we go. Now you can send this 4 by 5 to back as it is the secondary safe zone here.
+
+00:21:54.920 --> 00:22:01.160
+But you now have your safe zones within the static add. And this way, you can now
+
+00:22:01.960 --> 00:22:09.320
+build properly and make sure that your key contents are always going to be visible and that your
+
+00:22:09.320 --> 00:22:16.920
+add is not going to get cut out by the platform. However, the challenge that comes next is you
+
+00:22:16.920 --> 00:22:20.840
+actually building on top of these safe zones, especially when it comes to exporting, when it
+
+00:22:20.840 --> 00:22:25.800
+comes to building new ads with it, we want it again to make sure we want to make sure that it&#x27;s
+
+00:22:25.800 --> 00:22:30.760
+very simple and convenient for you to do so. And right now this could be tricky because what happens
+
+00:22:30.760 --> 00:22:36.840
+if you accidentally select this safe zone and then like the headline and then moves around
+
+00:22:37.480 --> 00:22:42.600
+or you want to select the text, but the text is kind of like very close here. And then when you
+
+00:22:42.600 --> 00:22:47.880
+come in here to select the text, you cannot actually select the safe zone or vice versa.
+
+00:22:47.880 --> 00:22:52.840
+So we want to make sure that the safe zones don&#x27;t actually bother you while you&#x27;re building,
+
+00:22:52.840 --> 00:22:58.360
+but that you&#x27;re able to always be aware of them. So how we do that is first, we&#x27;re going to come
+
+00:22:58.360 --> 00:23:03.880
+in here, select the one by one safe zone as well as the four by five, which are again, I didn&#x27;t
+
+00:23:03.880 --> 00:23:08.120
+actually mention they&#x27;re just simple rectangles that don&#x27;t have filled, they&#x27;re not filled with
+
+00:23:08.120 --> 00:23:12.840
+color or images, they just have strokes set to inside so that they&#x27;re not falling out of the
+
+00:23:12.840 --> 00:23:18.920
+creative. And you&#x27;re just gonna go ahead and select both of these layers and group them.
+
+00:23:20.120 --> 00:23:27.560
+And now we can name this group the safe zone like so so that you know that it&#x27;s the actual safe zone.
+
+00:23:27.560 --> 00:23:33.880
+It&#x27;s already way easier because you can now select the entire safe zone and they&#x27;re both
+
+00:23:33.880 --> 00:23:40.200
+gonna get selected and move around. So we&#x27;re gonna center it back again. However, this is still
+
+00:23:40.200 --> 00:23:45.400
+tough to actually work around because you can still select it and we want the safe zone to be
+
+00:23:45.400 --> 00:23:50.440
+neutral so that again, it&#x27;s not actually bothering you while you&#x27;re building, but you&#x27;re aware of it
+
+00:23:50.440 --> 00:23:56.360
+and you&#x27;re making sure that everything is compliant there. So what you can do is you can lock layers.
+
+00:23:57.000 --> 00:24:01.560
+Right here, you can select the safe zone layer, which is the group and you can just toggle this
+
+00:24:02.440 --> 00:24:07.480
+lock right there. And what that&#x27;s gonna do is you&#x27;re now gonna be able to select it. I&#x27;m just
+
+00:24:07.480 --> 00:24:12.920
+gonna demonstrate real quick on a rectangle right here because this we only have the strokes. But
+
+00:24:12.920 --> 00:24:18.120
+right here, when you select the rectangle and you lock it, right now I can select it. I can&#x27;t do
+
+00:24:18.680 --> 00:24:23.640
+anything. It&#x27;s locked there. I can&#x27;t move it around, but it&#x27;s visible. And that is what we want when
+
+00:24:23.640 --> 00:24:28.280
+we&#x27;re building the creative so that it&#x27;s there and it&#x27;s not bothering us, but we can build.
+
+00:24:28.280 --> 00:24:33.000
+Then when you&#x27;re actually ready to export your ad, we don&#x27;t want it exported with the actual
+
+00:24:33.000 --> 00:24:38.280
+safe zone moves. We don&#x27;t want them visible at all. So if your natural instinct is to delete it,
+
+00:24:38.280 --> 00:24:45.000
+you&#x27;re wrong. And that is because you are not optimizing for your work. Because what happens
+
+00:24:45.000 --> 00:24:50.360
+next is you&#x27;re gonna create a new batch. And then you&#x27;re gonna go ahead and create this from scratch.
+
+00:24:50.360 --> 00:24:53.800
+Or if you&#x27;re thinking, now I&#x27;m just gonna create it like this, and then I&#x27;m gonna delete it from
+
+00:24:53.800 --> 00:24:58.920
+the original. Fine, I guess they could work too. But it just doesn&#x27;t make a whole lot of sense
+
+00:25:00.040 --> 00:25:05.240
+to do it that way. What does make sense and how you how we usually do it so that you don&#x27;t
+
+00:25:05.240 --> 00:25:11.160
+accidentally delete it. And then you got a bullet from scratch. You can toggle this feature right
+
+00:25:11.160 --> 00:25:19.080
+here, which is the layer visibility. And this works similar to the lock layer, except it doesn&#x27;t
+
+00:25:19.080 --> 00:25:22.920
+actually remove the file. It just toggles its visibility as actually as the feature says.
+
+00:25:23.640 --> 00:25:28.200
+And what happens here is as you can see, now we&#x27;ve got it nested all the way to the bottom. That&#x27;s
+
+00:25:28.200 --> 00:25:32.920
+another thing. You always want to nest your safe zones all the way to the bottom so that you can
+
+00:25:32.920 --> 00:25:38.760
+actually click and work. And the safe zone is just sitting there at the bottom visible so that you
+
+00:25:38.760 --> 00:25:46.200
+know not to go over. But it&#x27;s not gonna interfere. And when it&#x27;s locked, not visible, you can just
+
+00:25:47.400 --> 00:25:52.120
+finish up your ad right here. Like so, for example, this is the final ad.
+
+00:25:53.400 --> 00:25:57.560
+And what you can do, you&#x27;re just gonna toggle the visibility and then boom, now you can go ahead
+
+00:25:57.560 --> 00:26:04.360
+and click here to 2x or 3x or typically for this resolution, we just keep it at one.
+
+00:26:05.480 --> 00:26:09.480
+Boom. And then you can export, you can see how the export is gonna look like you just click here
+
+00:26:09.480 --> 00:26:16.680
+and it&#x27;s gonna open up this folder. That way, when you&#x27;re actually building new ads, you can just come
+
+00:26:16.680 --> 00:26:23.880
+in here and just toggle the visibility, work on the ad. Like so, when you&#x27;re actually done,
+
+00:26:24.600 --> 00:26:29.800
+remove the visibility of the safe zones and another ad is ready. And again, it&#x27;s efficient,
+
+00:26:29.800 --> 00:26:36.360
+it&#x27;s lean, you&#x27;re able to build on top of your design while maintaining guidelines properly,
+
+00:26:36.360 --> 00:26:43.720
+I mean, making sure that your key contents of the ads are not getting cut out by the platform
+
+00:26:43.720 --> 00:26:49.640
+and there&#x27;s no UI overlay. Those are like the main optimizations. Because the worst thing that
+
+00:26:49.640 --> 00:26:56.440
+can happen is you can create a banger ad, but if UI covers your copy, like there&#x27;s nothing you can
+
+00:26:56.440 --> 00:27:02.520
+do about it and the chances of it converting just get less and less. And that&#x27;s it for the
+
+00:27:02.520 --> 00:27:08.600
+safe zone. This is one of the most important foundational layers right next to the static ad
+
+00:27:08.600 --> 00:27:14.600
+frame that you need to grasp from this video is you need to know to create a single frame in order
+
+00:27:14.600 --> 00:27:19.320
+to build your ad inside of it. And then you need to make sure that what you&#x27;re building inside of
+
+00:27:19.320 --> 00:27:26.200
+that frame, the ad that you&#x27;re creating is properly optimized for the social media feed.
+
+00:27:27.000 --> 00:27:32.120
+Because if it&#x27;s not, then lots of its components will not be visible and you&#x27;re pretty much
+
+00:27:32.120 --> 00:27:38.120
+shooting yourself in the foot there, you&#x27;re almost ensuring that it&#x27;s not going to perform and it&#x27;s
+
+00:27:38.120 --> 00:27:45.080
+not going to do well. So we need to learn these two as the absolute basics. So yeah, next up,
+
+00:27:45.080 --> 00:27:50.280
+final thing that I want to talk to you about in this video is the anatomy of a static ad.
+
+00:27:50.280 --> 00:27:56.680
+If you saw here on this previous slide, I had an example here where you&#x27;ve got the headline,
+
+00:27:56.680 --> 00:28:01.160
+you&#x27;ve got the clear visual of the product right there, and then you&#x27;ve got the CTA button right
+
+00:28:01.160 --> 00:28:09.000
+here. And I would sum this up as like the core layout of pretty much every single static ad
+
+00:28:09.000 --> 00:28:14.200
+out there. The three main components that every single ad needs to have, especially when it comes
+
+00:28:14.200 --> 00:28:21.320
+to static, you need a good headline, you need a scroll stopping visual, whether that&#x27;s a product
+
+00:28:21.320 --> 00:28:27.560
+or any type of visual related to the product. And you need your call to action, whether that&#x27;s a
+
+00:28:27.560 --> 00:28:33.000
+button, whether that&#x27;s like just sub headline text, wherever it is, you need to make sure that
+
+00:28:33.000 --> 00:28:38.120
+your static ads contain these three components. You&#x27;ll see there are exceptions depending on like
+
+00:28:38.120 --> 00:28:43.000
+the layout of the ad that we&#x27;re going for. For example, in previous video, I&#x27;ll talk to you about the
+
+00:28:44.200 --> 00:28:48.760
+native ad where it literally doesn&#x27;t have any copy, doesn&#x27;t have anything is just a visual,
+
+00:28:48.760 --> 00:28:54.760
+like it really depends on the actual type of an ad. But the most common components that you want to
+
+00:28:54.760 --> 00:29:01.080
+have on a static ad is a headline, a visual and a call to action. And don&#x27;t quote me, but the
+
+00:29:02.120 --> 00:29:09.640
+biggest winners that we had the most common layouts of our winners were exactly this
+
+00:29:09.640 --> 00:29:14.440
+simple headline, visual in the center of the creative and a call to action at the bottom, a lot of
+
+00:29:14.440 --> 00:29:20.520
+creatives that we see on the daily that are just crushing follow pretty much this simple layout.
+
+00:29:20.520 --> 00:29:26.600
+So again, it&#x27;s something that you do not need to overcomplicate. And you just need to thank for
+
+00:29:26.600 --> 00:29:32.040
+every single static ad that you&#x27;re building. Okay, what&#x27;s my headline here? What&#x27;s the visual
+
+00:29:32.040 --> 00:29:37.240
+that I&#x27;m executing? What&#x27;s the call to action? And always make sure you&#x27;re following, of course,
+
+00:29:37.240 --> 00:29:42.200
+text alignment at the basics of a clean layout, you want your ads to be looking as clean as possible,
+
+00:29:42.200 --> 00:29:49.240
+especially again, much, much more dependent on like the actual product and the brand. And what type
+
+00:29:49.240 --> 00:29:54.200
+of brand they are if they care about aesthetics, if they care about making sure that their product
+
+00:29:54.200 --> 00:30:01.000
+is premium or they want that grimy that in the dirt look, you know, like that those, I don&#x27;t know,
+
+00:30:01.000 --> 00:30:05.400
+if you&#x27;re selling some military boots, like you don&#x27;t want pretty studio renders of them, you want
+
+00:30:05.400 --> 00:30:11.240
+them like in action on the field. But yeah, you get what I&#x27;m talking about. You always think
+
+00:30:11.240 --> 00:30:16.680
+about your headlines, your visuals and your call to actions, most importantly, typically you&#x27;ll have
+
+00:30:16.680 --> 00:30:24.520
+all three in a creative sometimes, maybe one or two are missing. And occasionally you&#x27;ll have like
+
+00:30:24.520 --> 00:30:29.960
+just one and not the other two. That is how I would put like the most common layouts that I was
+
+00:30:29.960 --> 00:30:35.720
+seeing for static ads. So if you were to think of an anatomy, as I put here of a static ad,
+
+00:30:35.720 --> 00:30:40.120
+that is how I would show in what I would tell you what the anatomy would look like.

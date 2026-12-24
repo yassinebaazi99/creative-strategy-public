@@ -1,0 +1,39 @@
+Action Item - Static Ad Brief
+
+Interpret a creative brief and design your own batch from scratch. This exercise focuses on applying your design skills and creative judgment to produce professional-grade ad variations.
+
+This one gives you creative freedom and asks for your judgment. It's a review by Valter and George, not the plugin.
+This is how real client work runs. A creative strategist or copywriter hands you a brief, and you turn it into ads. Once you're accepted into the Bounty program, this batch can also be your first bounty submission.
+LINKS
+The brief ->
+Submit here ->
+
+Every brief has the same parts:
+- Client and product. Read the product page linked in the brief before you design anything.
+- Ad type and format. A 9:16 image ad with the key content inside the 1:1 safe zone.
+- Notes. The theme, the customer, the tone and how each ad should open and close.
+- Visual example. Use it for colors, fonts and highlights. Don't copy it three times.
+- Three variations, each with short visual notes and a written scaffold.
+Treat the notes as direction, not a checklist. Interpret them yourself, and don't run the brief through AI and ship what comes out.
+Note: Feel free to use assets from the previous action item, or directly from the brand website.
+WHAT TO DELIVER
+A batch of 3 static ads based on the brief:
+- 1440 x 2560 px (9:16) frames
+- Key content inside the 1:1 safe zone, with the safe zones hidden
+- Each ad named Client - Type - V# (for example Brand - IDEA - V1)
+HOW TO SUBMIT
+1. Copy the Figma link to your batch and set sharing to "Anyone with the link can view".
+2. Submit your link through the Ad Review channel.
+The process is similar as submitting your video ad action items for this one.
+
+Additional notes
+Keep the technical standard from Action Items I and II:
+- 1440 x 2560 px (9:16) frames
+- Key content inside the 1:1 safe zone
+- Safe zones hidden before you export
+- Each ad named Client - Type - V# (for example Keeps - IDEA - V1)
+On top of that, bring your own judgment to composition and layout, and use the principles from the module. The assets are there if you need them, but we encourage you to find your own on the brand's website and make the batch your own.
+You can build the batch in your My Static Ads Canvas file, so it sits alongside the rest of your work.
+If you're feeling stuck or need any help, reach out to us within the community!
+
+External links have been removed from this handout.

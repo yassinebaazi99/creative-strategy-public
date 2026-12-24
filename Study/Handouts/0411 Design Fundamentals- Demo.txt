@@ -1,0 +1,3 @@
+Design Fundamentals- Demo
+
+A demonstrative presentation on building ads, utilizing the material covered so far. This is where the fundamentals get taught the only way they stick - by rebuilding a real ad in Figma while I explain each move as I make it. You'll watch a clean frame come together and understand the reasoning in real time.

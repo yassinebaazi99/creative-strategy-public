@@ -1,0 +1,45 @@
+How To Set Up ABO Scaling Campaign
+
+Time Stamps:
+0:20 - Important Rule Before Doing This
+1:15 - Live Ad Account Data/Proof
+2:30 - ABO Scaling Campaign Setup
+6:39 - What Budget?
+7:45 - Still Use The Champions Adset?
+9:00 - ABO Testing Campaign (Not Creatives)
+11:20 - Performance From Attribution/Exclusion Tests
+13:20 - New Recent $25k/day Breakthrough Ad
+14:37 - What Meta Will Do With Overlap
+15:35 - Live Walkthrough Of "How To Setup"
+THIS WILL NOT FIX YOUR BAD ADS.
+IF YOU ARE LESS THAN $1K/DAY IN SPEND, FOCUS MORE ON WINNING ADS.
+ALSO, IF YOU DO NOT HAVE A MEDIA BUYER, WE RECOMMEND GETTING ONE BEFORE DOING THIS.
+MANAGING THIS MANY AD SETS REQUIRES MORE TIME & EFFORT.
+ABO Testing/Scaling Campaign (Recommended)
+#1 - Breakthroughs get their own ad set to scale further
+#2 - Spend Winners get their own ad set to throttle their spend
+#3 - KPI winners get their own ad set to see if they can take on more spend
+^ NEVER TURN OFF ANY OF THESE ADS IN THE MAIN CBO AFTER YOU DUPLICATE TO ABO (unless obviously performance is terrible, which is another video)
+#4 - Losers will move to zombie campaign
+These ad sets will have the same setup as the CBO ad sets
+#2 - What budget do you start these at?
+5-20% of total daily budget → remember you can always scale up (lower on initial spend on kpi winners, higher initial spend on breakthroughs)
+#3 - Are we still using a champions ad set?
+No.
+ABO Testing Only Campaign (Optional)
+Again, a separate campaign is OPTIONAL for this. We are currently just adding these as individual adsets in our main testing/scaling ABO campaign.
+Assuming the main CBO campaign is running on 7-day click attribution:
+Ad Set 1: Hard Exclusions
+Test the top ads again under 7-day click, but go very aggressive on exclusions. Exclude website visitors, add-to-carts, page engagers (365 days), past customers — basically every possible interaction a user might have with the brand
+The goal here is to force Facebook to go after net new people instead of spending on existing audience segments, since the main campaign is already doing that.
+Ad Set 2: 1 Day Click Attribution (Testing OR Scaling)
+Test the same top ads under 1-day click attribution, but with more relaxed exclusions (only exclude purchasers).
+1DC is naturally more conservative and tends to limit over-attribution, so we don’t need to be as aggressive with exclusions here.
+Ad Set 3: Incremental Attribution (Testing OR Scaling)
+Test the same top ads using incremental attribution settings, again with very strong exclusions to push Facebook toward net new acquisition.
+IN FINAL
+This isn’t our core campaign.
+The main CBO is still cruising and protecting baseline revenue. So even if one of these aggressive tests breaks, the overall business performance won’t break with it.
+This structure lets us push growth without destabilizing the foundation.
+
+External links have been removed from this handout.

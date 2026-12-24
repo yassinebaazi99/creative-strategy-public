@@ -1,0 +1,2467 @@
+The Execution Problem
+
+2.🆕 The Execution Problem - 👣 Evolve · Evolve.docx
+
+00:00 --> 00:03
+
+All right, guys, so in this module, we are going to get into the execution problem.
+00:03 --> 00:08
+
+And my goal with this is to hopefully help you guys understand why your ads are failing
+00:08 --> 00:13
+
+from an execution standpoint versus just the actual strategy behind it.
+00:13 --> 00:19
+
+Because as a result of you going through this, your strategy should be really good, right?
+00:19 --> 00:22
+
+The only thing that's actually going to be holding back is your execution.
+00:22 --> 00:28
+
+And so hopefully with this video, I can help you understand where some execution can go wrong
+00:28 --> 00:31
+
+and where execution is really good.
+00:31 --> 00:36
+
+And at the end of the day, try to correct your lens again on what you think good looks like.
+00:37 --> 00:41
+
+But again, the most important thing for you to do is you need to understand that you have
+00:41 --> 00:42
+
+to complete feedback loops.
+00:42 --> 00:47
+
+You have to, as a marketer, if you want to get better, you have to look at your ads that
+00:47 --> 00:55
+
+you make and remove any ego and ask yourself, hey, if this ad didn't work, why does it suck?
+00:55 --> 00:58
+
+Better yet, why don't people like this ad?
+00:58 --> 01:01
+
+Why doesn't the customer that I was trying to go after like this ad?
+01:01 --> 01:02
+
+What, where is that gap?
+01:03 --> 01:03
+
+Okay.
+01:05 --> 01:08
+
+And sometimes you might have to look at for 15 minutes and yes, you're going to suck at it
+01:08 --> 01:11
+
+at first, but you need to start with that.
+01:11 --> 01:15
+
+Then if your ad is actually working and getting some span and giving you direction, you need
+01:15 --> 01:17
+
+to understand why are people caring about this?
+01:17 --> 01:21
+
+What about this ad is interesting to this group of people?
+01:21 --> 01:23
+
+Like why, why do people care about this?
+01:23 --> 01:24
+
+Why is meta pushing this out?
+01:24 --> 01:26
+
+And why are people actually buying?
+01:26 --> 01:28
+
+You need to think from the customer perspective more than anything.
+01:28 --> 01:29
+
+Okay.
+01:29 --> 01:32
+
+And so unless you do that, you are not going to be able to get better.
+01:32 --> 01:33
+
+Okay.
+01:33 --> 01:37
+
+You're not going to be able to complete feedback loops to understand why things work and why
+01:37 --> 01:37
+
+they don't.
+01:37 --> 01:43
+
+And if you want to actually get really good at ads, you need to stop looking at just your
+01:43 --> 01:44
+
+ads.
+01:44 --> 01:48
+
+And you also need to go and look at ads that world-class marketers make.
+01:49 --> 01:49
+
+Okay.
+01:49 --> 01:54
+
+Because if you can go and look at other people's winning ads that you know are working for
+01:54 --> 02:00
+
+them, because again, the hack to this is to just really go onto ad spy and essentially
+02:00 --> 02:05
+
+break down and sort by shares, big brands and what their, what their top ads are and what
+02:05 --> 02:06
+
+ads are getting the most amount of shares.
+02:06 --> 02:09
+
+It's going to basically show you what the best ads are.
+02:09 --> 02:10
+
+Okay.
+02:10 --> 02:14
+
+And you need to understand like, oh, okay, that's what, that's what they're doing and try
+02:14 --> 02:18
+
+to reverse engineer and be like, okay, well, if that's what they're doing, wait, let
+02:18 --> 02:20
+
+me look at my ads, oh wait, my ads are not even close to that.
+02:20 --> 02:21
+
+They actually kind of suck.
+02:21 --> 02:21
+
+Okay.
+02:22 --> 02:27
+
+And so you need to really correct your lens on what a good ad is versus again, just completing
+02:27 --> 02:28
+
+feedback loops on your own winning ads.
+02:28 --> 02:31
+
+And you have to, again, get so into that.
+02:31 --> 02:33
+
+So before I even get into the execution problem, I do have a document that we're going to get
+02:33 --> 02:34
+
+into here.
+02:34 --> 02:37
+
+I need to make sure that you are focused on completing feedback loops on your own ads.
+02:37 --> 02:41
+
+And you are also focused on studying other people's ads as well.
+02:42 --> 02:42
+
+Okay.
+02:42 --> 02:44
+
+And so let's go ahead and jump in here.
+02:44 --> 02:49
+
+So when it comes to your ad concept angle variation format testing method, right?
+02:49 --> 02:53
+
+It's the idea of your tasks, how you're choosing to sell the product, the individual executions
+02:53 --> 02:57
+
+of the angle or angles, how you choose to deliver ad and how you are testing it marksman sniper.
+02:58 --> 03:00
+
+Now there's one other variable in here.
+03:00 --> 03:02
+
+And that variable is execution.
+03:03 --> 03:05
+
+And this is the biggest variable.
+03:07 --> 03:08
+
+How do we execute them?
+03:09 --> 03:14
+
+Now this here, identifying this, you could do all of this perfectly.
+03:14 --> 03:18
+
+I mean, although variation is essentially to do with execution, but you could do all of
+03:18 --> 03:19
+
+this perfectly.
+03:19 --> 03:22
+
+And if your execution sucks, your ad can still flop.
+03:22 --> 03:26
+
+And that's frustrating because it's like, well, I'm, I'm, I'm doing everything right,
+03:26 --> 03:29
+
+Spencer, but why are my ads still not working?
+03:29 --> 03:31
+
+It's a skill issue, but that's good.
+03:31 --> 03:34
+
+At least, you know, that it's a skill issue and you can work on that skill.
+03:34 --> 03:35
+
+Okay.
+03:35 --> 03:39
+
+And so even though you lay all of this out, your ad can still flop.
+03:39 --> 03:42
+
+And this is the part of marketing that so many marketers struggle with because they feel
+03:42 --> 03:43
+
+like they've done everything right.
+03:44 --> 03:47
+
+However, when it comes to the actual execution side of things, they've missed the mark.
+03:47 --> 03:47
+
+Okay.
+03:47 --> 03:49
+
+And it is one of the hardest things.
+03:50 --> 03:50
+
+Okay.
+03:50 --> 03:56
+
+And so even worse, what some marketers actually do, which helps them stay broke for even longer
+03:56 --> 04:00
+
+is they move on from angles or give up on angles simply due to the fact that they just don't
+04:00 --> 04:02
+
+know how to actually execute them properly.
+04:02 --> 04:06
+
+And so if you want to become a savage and you want to scale really fast, you need to get
+04:06 --> 04:07
+
+really good at execution.
+04:07 --> 04:13
+
+Now, a lot of people in here have a base level, you know, writing skillset, like, and everybody
+04:13 --> 04:19
+
+has Claude to be able to write at a, you know, above average level, but it's about understanding
+04:19 --> 04:23
+
+what good writing looks like and how to use the machines properly because someone who's
+04:23 --> 04:28
+
+a really great copywriter is going to be able to use AI tools better than someone who is
+04:28 --> 04:29
+
+not a good copywriter.
+04:30 --> 04:30
+
+Okay.
+04:30 --> 04:32
+
+Because they know what good looks like.
+04:32 --> 04:36
+
+And so at the end of the day, that's where, again, when I mentioned study other winning ads,
+04:36 --> 04:40
+
+right, take those ads, get the scripts from them and break them down and be like, what
+04:40 --> 04:41
+
+are they doing here?
+04:41 --> 04:43
+
+You've got to learn from those other ads.
+04:43 --> 04:48
+
+And the reason why I, in this video specifically, I'm not, I don't have any of those pulled up,
+04:48 --> 04:52
+
+but I want you to understand that that is the best way for you to learn for anybody to learn,
+04:52 --> 04:53
+
+because I'm not in your niche.
+04:53 --> 04:56
+
+I don't know what your product is for a lot of you guys.
+04:56 --> 05:00
+
+And so you need to go and look in your niche and be like, what are the scripts that people
+05:00 --> 05:01
+
+are using at big scale?
+05:02 --> 05:03
+
+And what are those ads look like?
+05:03 --> 05:07
+
+And now I know a lot of you do that, but you do that from a standpoint of like, oh, they're
+05:07 --> 05:09
+
+running this video ad with this hook.
+05:09 --> 05:10
+
+I'm just going to copy that.
+05:10 --> 05:14
+
+You don't actually look at it from a lens of like, how are they writing it?
+05:14 --> 05:15
+
+And what is that doing to the person?
+05:16 --> 05:20
+
+And the reason why I'm a broken record with this stuff is because the understanding is what
+05:20 --> 05:21
+
+actually allows you to grow and scale.
+05:21 --> 05:22
+
+Okay.
+05:22 --> 05:26
+
+I know we're off topic here, but it's just important whenever, like I need to hammer this
+05:26 --> 05:27
+
+down for you guys to understand.
+05:27 --> 05:28
+
+Okay.
+05:28 --> 05:32
+
+And so at the end of the day, this brings us to the most painful, however, most important
+05:32 --> 05:34
+
+lesson for all of you to know, which is the execution problem.
+05:35 --> 05:39
+
+The execution problem is basically when your angle is correct and you do understand your avatar.
+05:39 --> 05:45
+
+However, the way that you execute the ad, AKA the words you wrote and the content you used
+05:45 --> 05:47
+
+very simple, right?
+05:47 --> 05:52
+
+The words you wrote and the content you used was not good enough to actually convert the
+05:52 --> 05:52
+
+customer.
+05:52 --> 05:54
+
+Now, is it more complex than this?
+05:54 --> 05:55
+
+A hundred percent, right?
+05:55 --> 05:57
+
+There's editing styles.
+05:57 --> 06:00
+
+There's all, there's all kinds of different stuff, but I've just tried to simplify it down
+06:00 --> 06:05
+
+to a, the words that you wrote and whatever you chose to show visually was just not good
+06:05 --> 06:06
+
+enough to convert the customer.
+06:06 --> 06:06
+
+Okay.
+06:06 --> 06:07
+
+It didn't, it didn't land.
+06:07 --> 06:07
+
+Right.
+06:08 --> 06:13
+
+And this is where so many marketers struggle despite going deep and understanding their
+06:13 --> 06:13
+
+avatar.
+06:13 --> 06:13
+
+Okay.
+06:13 --> 06:16
+
+They just don't know how to properly communicate that understanding.
+06:17 --> 06:21
+
+And so now as a result of this training that you've gone through, you should have so many
+06:21 --> 06:25
+
+specifics and like one liners from looking at all these different sub avatars and their
+06:25 --> 06:25
+
+behaviors.
+06:25 --> 06:29
+
+And you'll notice in that training as well, I've said like a lot of the hooks are like,
+06:29 --> 06:34
+
+okay, I noticed that someone doesn't go to, or goes to the gym in the morning, um, to
+06:34 --> 06:37
+
+maybe avoid people at the gym or like goes to the gym late at night to avoid people.
+06:37 --> 06:38
+
+Guess what?
+06:38 --> 06:40
+
+You can just turn that into a headline, right?
+06:40 --> 06:42
+
+Go to the gym late to avoid everyone.
+06:42 --> 06:43
+
+Right.
+06:43 --> 06:44
+
+So that's why I've done it this way.
+06:44 --> 06:48
+
+Cause it's one of the simplest ways for you guys to learn how to basically write headlines
+06:48 --> 06:52
+
+and start to write hooks because you're just using things that are relatable, which is the
+06:52 --> 06:53
+
+best thing that you guys can do.
+06:53 --> 06:55
+
+And that's why I haven't gone overly complex.
+06:55 --> 07:00
+
+But my point is, is like, as a result of this training, you should have very specific lines
+07:00 --> 07:06
+
+and, and quotes and sayings from your ideal customer and from your avatars that you can
+07:06 --> 07:08
+
+essentially use to piece together and write your scripts.
+07:08 --> 07:12
+
+And again, because I also have given you guys formats for images, right?
+07:12 --> 07:18
+
+I've given you guys those image templates, basically like those, those are validated works.
+07:18 --> 07:19
+
+Like those are winners.
+07:19 --> 07:24
+
+So if that ad, if the, if you use that template and it doesn't work, there's one of two reasons
+07:24 --> 07:24
+
+why.
+07:24 --> 07:29
+
+So one, it just didn't work for like your product or your industry specifically.
+07:29 --> 07:33
+
+Although I would kind of bet that that's probably not the reason why the main reason is probably
+07:33 --> 07:34
+
+just because of what you put in it.
+07:35 --> 07:38
+
+Like the way that you execute the words that you use didn't work.
+07:38 --> 07:40
+
+And I have a perfect, perfect example of this that I actually want to show.
+07:41 --> 07:42
+
+All right.
+07:42 --> 07:47
+
+So this ad right here, we actually use this ad, this template here to create an ad for
+07:47 --> 07:48
+
+one of our brands.
+07:48 --> 07:53
+
+And we basically put, you know, photos here and we had a headline here and another headline
+07:53 --> 07:56
+
+here, and we tested this concept and it didn't work.
+07:56 --> 08:00
+
+And now a lot of you would be like, oh, this concept doesn't work or this format doesn't
+08:00 --> 08:01
+
+work.
+08:01 --> 08:09
+
+Well, a month later, literally a month later, someone basically made another ad with a, with
+08:09 --> 08:11
+
+different copy and different images.
+08:12 --> 08:15
+
+And it scaled to $15,000 a day in spend.
+08:17 --> 08:22
+
+So was it the format or was it the actual execution and what was inside of it?
+08:22 --> 08:24
+
+It was ladder, right?
+08:24 --> 08:26
+
+That format absolutely murdered.
+08:26 --> 08:30
+
+And so you guys are kind of eliminating variables here by using some of these proven formats
+08:30 --> 08:31
+
+that are winning.
+08:31 --> 08:34
+
+It's what you're putting inside of it and what you're showing.
+08:34 --> 08:37
+
+Again, the words that you're using and the content that you're using to show it, that's
+08:37 --> 08:38
+
+not working.
+08:39 --> 08:39
+
+Okay.
+08:39 --> 08:43
+
+So you can kind of be like, oh, well, that's kind of nice to know, right?
+08:43 --> 08:47
+
+Like if these ads don't work for you, it's probably due to what you put in them and what
+08:47 --> 08:47
+
+you showed.
+08:47 --> 08:48
+
+Okay.
+08:48 --> 08:50
+
+So this is another great example.
+08:50 --> 08:52
+
+Like this ad right here, I had someone message me and it's like, oh yeah, like this is not
+08:52 --> 08:53
+
+working.
+08:53 --> 08:57
+
+And then literally for one of our clients, we have an exact replicate of this ad, obviously
+08:57 --> 08:58
+
+not selling socks.
+08:59 --> 09:04
+
+It's a different product where she just basically use this kind of idea of the headline and use
+09:04 --> 09:05
+
+these call out points.
+09:05 --> 09:07
+
+And now that ad spending $700 a day for them.
+09:07 --> 09:08
+
+And I didn't even make it for them.
+09:08 --> 09:10
+
+I was just like, Hey, just fill in this template and focus on these things.
+09:10 --> 09:11
+
+And they made it and boom.
+09:11 --> 09:15
+
+And now this ad scaled them from like $200 a day in spend to $700 a day in spend, right?
+09:15 --> 09:16
+
+Smaller level.
+09:16 --> 09:20
+
+But you guys can understand that like this will help you eliminate some of the execution problem
+09:20 --> 09:23
+
+because there's templates here of you guys to literally use that are working at scale.
+09:23 --> 09:26
+
+It's the context in here that makes it works.
+09:26 --> 09:30
+
+So you can at least know if you're testing those it's what's inside those.
+09:31 --> 09:35
+
+Now that doesn't mean just as an FYI that you should only test these ads.
+09:35 --> 09:36
+
+You can test different formats.
+09:37 --> 09:37
+
+Please do.
+09:38 --> 09:38
+
+Right.
+09:38 --> 09:42
+
+But what I'm saying is, is like, at least, you know, Hey, if this ad doesn't work is
+09:42 --> 09:44
+
+probably because I sucked.
+09:44 --> 09:47
+
+Like what I wrote in here for my brand just didn't make sense.
+09:47 --> 09:49
+
+And that's good to know because guess what?
+09:49 --> 09:50
+
+That's one less variable that you have to worry about.
+09:51 --> 09:51
+
+Okay.
+09:51 --> 09:55
+
+And so just know at the end of the day, that's that for kind of the scripts.
+09:55 --> 09:57
+
+When you really understand your avatar headlines come a lot more naturally.
+09:57 --> 10:01
+
+And then when you have formats like this and templates, that's not one.
+10:01 --> 10:02
+
+That's another one.
+10:02 --> 10:04
+
+You have templates like this.
+10:04 --> 10:10
+
+This is where you can really, really know like, okay, I just need to focus on what is
+10:10 --> 10:11
+
+going inside of it.
+10:11 --> 10:14
+
+And I need to just make sure that I'm using language that my customers would use.
+10:14 --> 10:16
+
+And I need to make sure that I execute it.
+10:16 --> 10:19
+
+If I need to optimize it in any way, I need to execute it a better way.
+10:19 --> 10:19
+
+Okay.
+10:20 --> 10:24
+
+And so the only other thing here is when it comes to videos and when it comes to just
+10:24 --> 10:27
+
+much more copyright in general, there's still a lot of opportunity for you to fail.
+10:28 --> 10:29
+
+And again, I don't want you to fail.
+10:30 --> 10:35
+
+However, just like how you are aware of avatars, I'm going to try to make you aware of different
+10:35 --> 10:37
+
+reasons why your ads are not working.
+10:37 --> 10:41
+
+At least things that I wish somebody told me so I could use them to kind of study my
+10:41 --> 10:41
+
+ad differently.
+10:41 --> 10:47
+
+And you're going to notice a lot of these are going to be much more like about the customer.
+10:47 --> 10:50
+
+There are some other ones in here as well that aren't, but I want you to know that like
+10:50 --> 10:54
+
+this list of reasons why your ads are failing is hopefully going to help you get better at
+10:54 --> 10:55
+
+reviewing your ads as well.
+10:55 --> 10:56
+
+Okay.
+10:56 --> 10:59
+
+And so what I have listed below are very common reasons why your ad is not working.
+10:59 --> 11:03
+
+I don't know how many ads I've reviewed by at this point, but at the end of the day,
+11:03 --> 11:07
+
+this is not every single reason as to why, but this is plenty enough reasons.
+11:07 --> 11:10
+
+If you ask me that I can confidently say has led to ads failing.
+11:10 --> 11:11
+
+Okay.
+11:11 --> 11:15
+
+Some of them recent, some of them from a long time ago that still apply, but I just want
+11:15 --> 11:19
+
+you guys to know, like this list is definitely a list that I would use.
+11:19 --> 11:20
+
+Okay.
+11:20 --> 11:23
+
+So number one, your copywriting lacks emotional impact.
+11:24 --> 11:24
+
+Okay.
+11:24 --> 11:27
+
+Your ad doesn't make people feel anything.
+11:27 --> 11:30
+
+You want people to feel something.
+11:30 --> 11:35
+
+And the more it feels like an internal conversation your avatar would have in their own head, the
+11:35 --> 11:37
+
+higher the emotional impact.
+11:37 --> 11:37
+
+Okay.
+11:37 --> 11:44
+
+And so even if we just go and take a look at this template, imagine we go from saying lose
+11:44 --> 11:48
+
+weight to lose the muffin top for good.
+11:49 --> 11:53
+
+Think about how much more specific that is and how much more relatable that is for someone
+11:53 --> 11:56
+
+who's like been told that they have a muffin top or knows they have a muffin top.
+11:57 --> 11:58
+
+Right.
+11:58 --> 11:59
+
+Now I want to go to another example here.
+12:00 --> 12:02
+
+This one here, teen always grumpy.
+12:02 --> 12:06
+
+That makes me immediately think like, gosh, like I can remember being a teenager and being
+12:06 --> 12:07
+
+grumpy, right?
+12:07 --> 12:11
+
+It makes me feel something or it creates this visual in my head.
+12:11 --> 12:17
+
+That is a very, very powerful thing, but you need to understand that you really need to make
+12:17 --> 12:18
+
+sure people feel something.
+12:18 --> 12:22
+
+Cause a lot of you guys write headlines that nobody cares about.
+12:22 --> 12:22
+
+Okay.
+12:22 --> 12:24
+
+Like here's another really good one here, right?
+12:25 --> 12:26
+
+14 plus hours of no swelling.
+12:26 --> 12:29
+
+Now this might, you might think, well, this doesn't really make me feel anything.
+12:29 --> 12:34
+
+I can think about like, if I'm someone who spends all day on my feet, like I'm a construction
+12:34 --> 12:35
+
+worker, I work long days.
+12:35 --> 12:39
+
+I know what it's like to have my feet swollen, right?
+12:39 --> 12:41
+
+Or like my legs just feel swollen.
+12:41 --> 12:43
+
+This is 14 plus hours with no swelling.
+12:43 --> 12:45
+
+That makes me feel something.
+12:45 --> 12:45
+
+Right.
+12:46 --> 12:52
+
+So at the end of the day, the more that you can make people feel in your ads, usually we
+12:52 --> 12:53
+
+have found the better.
+12:53 --> 12:54
+
+Okay.
+12:54 --> 12:55
+
+Now you can make them feel happy.
+12:55 --> 12:57
+
+You can make them feel kind of a little bit scared.
+12:57 --> 12:59
+
+You can sometimes make them feel sad.
+12:59 --> 13:03
+
+As long as you're tying it back around at the end of the day, your copywriting, if it lacks
+13:03 --> 13:08
+
+emotional impact, it's going to be very hard for you to get someone really hooked in.
+13:09 --> 13:09
+
+Okay.
+13:10 --> 13:12
+
+Second one, your ad doesn't create curiosity.
+13:13 --> 13:18
+
+Curiosity is one of the most important things to leverage in execution because without it, nobody
+13:18 --> 13:20
+
+will care to watch your ad or click through.
+13:21 --> 13:27
+
+You need to naturally give people a reason to actually care and then stop what they are doing.
+13:27 --> 13:29
+
+We're back here and watch and click your ad.
+13:30 --> 13:30
+
+Right.
+13:30 --> 13:32
+
+So you need to drive curiosity guys.
+13:33 --> 13:33
+
+Right.
+13:33 --> 13:40
+
+So if for some reason you have never heard of Nutella and you saw this and it said, this
+13:40 --> 13:41
+
+is bread.
+13:41 --> 13:42
+
+This is breakfast.
+13:42 --> 13:44
+
+You might be like, well, what is like, that looks kind of good.
+13:44 --> 13:45
+
+Like, what is this?
+13:45 --> 13:45
+
+Click.
+13:46 --> 13:48
+
+Oh, it's this hazelnut spread.
+13:48 --> 13:51
+
+That is, that looks delicious and tastes like chocolate.
+13:51 --> 13:52
+
+Well, there you go.
+13:52 --> 13:52
+
+Right.
+13:52 --> 13:54
+
+It's a stupid example, but you guys get the point.
+13:54 --> 13:54
+
+Okay.
+13:55 --> 13:56
+
+Your ad has to create curiosity.
+13:57 --> 13:58
+
+It has to give someone a reason to keep watching.
+13:59 --> 14:02
+
+Maybe some of you, if you're more advanced copywriters, I've heard of like open loops.
+14:02 --> 14:05
+
+You're going to give people a reason to keep watching more and pulling the video, but even
+14:05 --> 14:06
+
+on your statics as well.
+14:07 --> 14:07
+
+Right.
+14:07 --> 14:12
+
+Now you can make bold claims in your statics a hundred percent like this 12 hour shift shoes.
+14:13 --> 14:16
+
+But even then this creates curiosity, right?
+14:17 --> 14:19
+
+How is this a shift for like what?
+14:21 --> 14:21
+
+Right.
+14:22 --> 14:24
+
+I accidentally lost 12 pounds at 52.
+14:24 --> 14:27
+
+If that doesn't create curiosity, I don't know what does.
+14:27 --> 14:28
+
+Okay.
+14:29 --> 14:31
+
+So your ad doesn't create curiosity.
+14:31 --> 14:32
+
+That's why it fails.
+14:32 --> 14:33
+
+Your ad doesn't create suspense.
+14:34 --> 14:36
+
+There's no reason for the person to keep watching your ad.
+14:36 --> 14:40
+
+And I'm just going to add a little thing here that this is mainly for video, but like once
+14:40 --> 14:43
+
+you've hooked someone in and this does actually apply to the website as well, but your ad
+14:43 --> 14:44
+
+doesn't create suspense just to keep it simple.
+14:45 --> 14:46
+
+There's no reason for the person to keep watching your ad.
+14:47 --> 14:49
+
+Once you've hooked somebody in, that's only the first step.
+14:49 --> 14:52
+
+You need to maintain the suspense in order for people to continue to watch your ad.
+14:53 --> 14:58
+
+If there's no reward coming or no reason for someone to keep watching, then why would
+14:58 --> 14:58
+
+they keep watching?
+14:59 --> 15:00
+
+Like I want you guys to think of Mr. Beast.
+15:00 --> 15:04
+
+I'm going to give you some examples as well, but like Mr. Beast will always say,
+15:04 --> 15:09
+
+and then all the way at the end, we are going to, you know, light someone on fire for, for
+15:09 --> 15:11
+
+a million dollars, whatever it is.
+15:11 --> 15:11
+
+Right.
+15:11 --> 15:14
+
+And so it's like, then you want to watch the video to get to the end.
+15:14 --> 15:18
+
+Now you don't want to miss anything, but you're going to keep watching until you see the end
+15:18 --> 15:18
+
+of it.
+15:18 --> 15:18
+
+Right.
+15:18 --> 15:23
+
+He always kind of like shows, he kind of like creates, I don't know what the, what the
+15:23 --> 15:24
+
+actual term is in writing.
+15:24 --> 15:25
+
+I want to say cliffhanger.
+15:25 --> 15:26
+
+It's not a cliffhanger.
+15:26 --> 15:29
+
+It's a, it's like a preview of what's to come.
+15:29 --> 15:30
+
+Basically, there's a better word for it.
+15:30 --> 15:31
+
+It'll come to me at some point.
+15:31 --> 15:35
+
+But my point is, is like, even then, like, for example, I watched this golf guy, his name
+15:35 --> 15:36
+
+is Bryson DeChambeau.
+15:36 --> 15:37
+
+I don't know if he's a golfer.
+15:37 --> 15:40
+
+You guys probably know him, but he creates these YouTube videos and he has a series called
+15:40 --> 15:40
+
+break 50.
+15:40 --> 15:45
+
+And just that series in itself creates suspense while watching this guy play golf.
+15:45 --> 15:47
+
+You're not just watching somebody play golf.
+15:47 --> 15:51
+
+You're watching to see if he's actually going to accomplish this thing, which is break 50,
+15:51 --> 15:53
+
+which means like he's going to shoot below a 50.
+15:53 --> 15:57
+
+And so that gives the, the user is dumb as it sounds a reason to keep watching.
+15:57 --> 16:00
+
+And in your guys's ads, you can do the same thing, right?
+16:00 --> 16:04
+
+Like an example that I can think of right away is, you know, I, there's this great ad from
+16:04 --> 16:08
+
+first day that says, you know, three red flags that your child has a vitamin deficiency.
+16:09 --> 16:09
+
+Guess what?
+16:10 --> 16:13
+
+I'm going to keep watching because even though it doesn't seem like it.
+16:13 --> 16:16
+
+And even though I didn't say like, here's what's coming at the end, like a Mr. Beast
+16:16 --> 16:21
+
+video, you need to understand that like, okay, well, I'm going to get rewarded by watching
+16:21 --> 16:25
+
+this video because I'm going to know for a fact that my kid doesn't have a vitamin
+16:25 --> 16:25
+
+deficiency.
+16:26 --> 16:26
+
+Okay.
+16:26 --> 16:31
+
+And so when you guys are trying to think through like, okay, why, you know, going back now
+16:31 --> 16:34
+
+with even just these three things and looking at your ads, you might be like, wow, my ad
+16:34 --> 16:35
+
+doesn't make people feel anything.
+16:35 --> 16:36
+
+It doesn't create curiosity.
+16:36 --> 16:37
+
+It's just boring.
+16:37 --> 16:40
+
+And I don't really give anybody a reason to keep watching.
+16:40 --> 16:41
+
+And there's not really any reward.
+16:41 --> 16:43
+
+And people in marketing would call it a payoff.
+16:43 --> 16:45
+
+There's no payoff at the end, right?
+16:45 --> 16:47
+
+There's no reason for someone to keep watching.
+16:47 --> 16:51
+
+And so that is like one of the most important things when it comes to video ads specifically
+16:51 --> 16:54
+
+is like, there has to be a reward for someone to watch this video.
+16:55 --> 16:55
+
+And guess what?
+16:56 --> 16:59
+
+A lot of you are good at getting people to watch, but then there's no actual reward.
+17:00 --> 17:01
+
+Like there is no payoff.
+17:01 --> 17:04
+
+And so that would be like, if Mr. Beast's video is going to, at the end, we're going to
+17:04 --> 17:05
+
+light someone on fire.
+17:05 --> 17:08
+
+And then, you know, he gets through all the other stages and then nobody gets lit on fire
+17:08 --> 17:09
+
+at the end.
+17:09 --> 17:09
+
+Right.
+17:09 --> 17:11
+
+If he did that one time, guess what?
+17:11 --> 17:12
+
+Nobody's going to watch his stuff anymore.
+17:12 --> 17:15
+
+Cause he just basically, he click baited you.
+17:15 --> 17:15
+
+Right.
+17:15 --> 17:16
+
+And that's where kind of like clickbait comes from.
+17:16 --> 17:21
+
+But like at the end of the day, that payoff and that reward that you give someone for
+17:21 --> 17:25
+
+watching the ad is what increases conversion rate when they actually click the ad to go
+17:25 --> 17:25
+
+and buy.
+17:26 --> 17:27
+
+Okay.
+17:27 --> 17:29
+
+Your ad is too complex.
+17:29 --> 17:33
+
+If your ad retired than a grade six level, it's probably going over people's heads.
+17:33 --> 17:33
+
+Okay.
+17:34 --> 17:36
+
+You need to use language that more people understand.
+17:36 --> 17:38
+
+And my favorite tool for this is the Hemingway app.
+17:38 --> 17:41
+
+You guys can literally go here and look at this.
+17:41 --> 17:44
+
+Just this one term, metabolic gummies.
+17:44 --> 17:47
+
+This is postgraduate reading level.
+17:47 --> 17:47
+
+Okay.
+17:48 --> 17:51
+
+What if I just say gummies for your tummy?
+17:53 --> 17:54
+
+Grade three.
+17:55 --> 17:56
+
+Look at that.
+17:56 --> 18:01
+
+I go from metabolic gummies, which most people don't even know what that means to gummies for
+18:01 --> 18:02
+
+your tummy.
+18:02 --> 18:03
+
+And all of a sudden everybody gets it.
+18:04 --> 18:06
+
+Like, like, think about that, right?
+18:06 --> 18:11
+
+Like some of you guys think you're so smart and you're using these terms that are like,
+18:11 --> 18:13
+
+Oh, this is a fancy new mechanism.
+18:13 --> 18:16
+
+But again, it's, you have to explain it in a way that makes sense.
+18:16 --> 18:16
+
+Right.
+18:16 --> 18:22
+
+And I love using AI for this because when you give your mechanism or you give something to
+18:22 --> 18:23
+
+Hemingway like this, right.
+18:23 --> 18:25
+
+And it tells you what grade level it's at.
+18:25 --> 18:30
+
+And then you ask AI or you ask Claude to dumb it down to a grade five or grade six level and
+18:30 --> 18:30
+
+rewrite it.
+18:30 --> 18:30
+
+Right.
+18:30 --> 18:35
+
+If you guys remember, I had a 12 year old definition.
+18:35 --> 18:36
+
+Why did I have that?
+18:36 --> 18:38
+
+So hopefully everybody understands it.
+18:38 --> 18:38
+
+Right.
+18:39 --> 18:40
+
+So don't try to be smart.
+18:40 --> 18:46
+
+So if you take your script and put it in here and you realize that a postgraduate level,
+18:46 --> 18:48
+
+you might want to dumb down your script.
+18:48 --> 18:49
+
+And I'm telling you that actually might help it.
+18:50 --> 18:51
+
+I'm being dead serious.
+18:51 --> 18:52
+
+Okay.
+18:53 --> 18:54
+
+Your ad uses empty claims.
+18:54 --> 19:04
+
+This is one of the most painful things that I see all the time is you just make claims with
+19:04 --> 19:04
+
+zero proof.
+19:05 --> 19:10
+
+So for example, you say that you have the best X or you're better than Y, but you fail to
+19:10 --> 19:12
+
+provide an actual reason for people to believe.
+19:12 --> 19:16
+
+And the reason why I have actual reason actually underline here is because more importantly,
+19:16 --> 19:18
+
+you fail to provide a reason that people even care about.
+19:19 --> 19:19
+
+Right.
+19:19 --> 19:22
+
+Like sometimes you guys will make an ad like an us versus them.
+19:22 --> 19:27
+
+And it's like, ours has this ZTR XO one freaking mech.
+19:27 --> 19:29
+
+And it's like, bro, I don't know what that is.
+19:29 --> 19:30
+
+I don't care.
+19:31 --> 19:31
+
+I'd scroll.
+19:32 --> 19:33
+
+You know what I mean?
+19:33 --> 19:34
+
+Or again, you're like, we're the best.
+19:34 --> 19:35
+
+Of course you're the best.
+19:36 --> 19:37
+
+Everybody's going to say they're the best.
+19:37 --> 19:37
+
+Right.
+19:38 --> 19:42
+
+Like, imagine if you guys saw an ad for me where I was like, you know, I have the best
+19:42 --> 19:43
+
+e-com community.
+19:44 --> 19:45
+
+It's like, of course I'm going to say that.
+19:46 --> 19:47
+
+What proof do I have?
+19:47 --> 19:48
+
+It's like, well, we're number one on school.
+19:49 --> 19:50
+
+Well, guess what?
+19:50 --> 19:53
+
+Just by saying I'm number one on school, it's probably going to make people believe that
+19:53 --> 19:54
+
+my community is pretty good.
+19:54 --> 19:56
+
+I didn't have to tell them that my community is good.
+19:56 --> 19:57
+
+I just, I just use proof.
+19:57 --> 19:58
+
+Hey, we're number one school.
+19:59 --> 20:00
+
+Probably means we're pretty good.
+20:00 --> 20:01
+
+It's like Hermosie.
+20:01 --> 20:02
+
+I sold my company.
+20:02 --> 20:04
+
+You know, I'm worth over a hundred million dollars.
+20:05 --> 20:06
+
+Probably know what I'm talking about.
+20:07 --> 20:07
+
+Right.
+20:07 --> 20:10
+
+So a lot of you guys are making these claims, but it's like, they're empty.
+20:11 --> 20:12
+
+Of course, you're, of course, you're going to say you're the best.
+20:12 --> 20:15
+
+Of course, you're going to say that this product, your competitor's product sucks.
+20:15 --> 20:16
+
+Cause this goes in the inverse too.
+20:17 --> 20:18
+
+Don't use that product.
+20:18 --> 20:22
+
+It's like, and this gets me into like your bossy claims where so many people do this as
+20:22 --> 20:24
+
+well, where it's like, I love bossy claims.
+20:24 --> 20:25
+
+I think they're the funniest.
+20:25 --> 20:29
+
+Cause you guys literally make claims where it's like, stop what you're doing and watch
+20:29 --> 20:31
+
+the next five seconds or stop scrolling and watch this.
+20:31 --> 20:32
+
+Right.
+20:32 --> 20:34
+
+Have these worked for some people?
+20:34 --> 20:34
+
+Sure.
+20:34 --> 20:39
+
+But at the end of the day, it's like, bro, you didn't give me a, like, give me a reason
+20:39 --> 20:39
+
+to stop.
+20:40 --> 20:41
+
+Don't just tell me to stop.
+20:42 --> 20:42
+
+Right.
+20:42 --> 20:47
+
+At least if you just try to do something where it's like, if you have X thing, give me five
+20:47 --> 20:48
+
+seconds and I'll show you how to get rid of it.
+20:49 --> 20:49
+
+All right.
+20:50 --> 20:51
+
+I'll give you five seconds.
+20:51 --> 20:51
+
+You gave me a reason.
+20:52 --> 20:55
+
+But if you're saying watch these next five seconds, like nobody's going to, why?
+20:56 --> 20:56
+
+I don't care.
+20:57 --> 20:57
+
+Right.
+20:58 --> 20:59
+
+So think about this guys.
+20:59 --> 21:03
+
+Like a lot of you guys use these claims and you don't even know it, but hopefully this
+21:03 --> 21:04
+
+is bringing light to it.
+21:04 --> 21:04
+
+Okay.
+21:05 --> 21:07
+
+Your ad uses repetitive claims.
+21:07 --> 21:10
+
+You add your ad uses repetitive claims.
+21:11 --> 21:15
+
+If you're making the same claims the same way that your competitors are, there's no reason
+21:15 --> 21:17
+
+for people to believe you instead.
+21:18 --> 21:19
+
+Right.
+21:19 --> 21:23
+
+Like I saw this when I was making ads for life in the beginning, I was like, I was doing
+21:23 --> 21:27
+
+all this research and I was like, all right, everybody wants fast hair drying without heat
+21:27 --> 21:27
+
+damage.
+21:28 --> 21:29
+
+And so what did I do?
+21:29 --> 21:30
+
+I wrote that headline.
+21:30 --> 21:31
+
+I was like, oh, this is going to crush.
+21:31 --> 21:32
+
+Everybody wants it.
+21:32 --> 21:37
+
+And then one click into the Facebook ad library, I saw literally every single hair drying brand
+21:37 --> 21:40
+
+in existence was making the same claim, fast hair drying without heat damage.
+21:41 --> 21:43
+
+So it's like, are they going to believe me?
+21:44 --> 21:45
+
+Probably not.
+21:45 --> 21:45
+
+Right.
+21:45 --> 21:49
+
+It doesn't mean I can't find a new way to execute it.
+21:49 --> 21:54
+
+But again, if what you're saying is the same thing that everybody else is saying, why would
+21:54 --> 21:54
+
+they believe you?
+21:54 --> 21:55
+
+There's no point.
+21:56 --> 21:59
+
+So again, some of you guys are doing this stuff and you don't realize it.
+21:59 --> 22:02
+
+Your ad has a written script and not a spoken one.
+22:02 --> 22:03
+
+This is actually some sauce here.
+22:03 --> 22:05
+
+I'm going to give credit to golf him, by the way.
+22:05 --> 22:09
+
+But this is something that so many people forget that the way you speak is a lot different
+22:09 --> 22:10
+
+than the way you write.
+22:10 --> 22:14
+
+So if you write a script and give it to an AI for a voiceover, it's not going to sound
+22:14 --> 22:14
+
+natural.
+22:15 --> 22:18
+
+You need to make sure you upload scripts that sound spoken.
+22:19 --> 22:24
+
+So my favorite is like use voice to text or just use AI to say, hey, rewrite this.
+22:24 --> 22:25
+
+So it sounds more spoken.
+22:25 --> 22:26
+
+Right.
+22:27 --> 22:30
+
+So when you guys are like thinking like sometimes when I'm reading, what if I was just like,
+22:30 --> 22:34
+
+your ad is written in the way that you want to write it and uses words that you use instead
+22:34 --> 22:35
+
+of using your customer.
+22:35 --> 22:38
+
+Like, you know, there's like a lot of your guys' voiceover sound like that.
+22:38 --> 22:40
+
+And it's like, there's no, there's no tonality.
+22:40 --> 22:45
+
+There's no pauses, there's no ums, there's no likes or anything like that.
+22:45 --> 22:46
+
+And I'm professional of that.
+22:46 --> 22:49
+
+But at the end of the day, you guys have to understand that you need to write your scripts
+22:49 --> 22:53
+
+like they're spoken and not like they're written.
+22:53 --> 22:53
+
+Okay.
+22:53 --> 22:54
+
+It should be formally written.
+22:55 --> 22:55
+
+It should be spoken.
+22:55 --> 23:00
+
+It should be loose, it should be casual, especially for a lot of you and where you're at.
+23:00 --> 23:01
+
+I love this one.
+23:01 --> 23:02
+
+You wrote the ad for yourself.
+23:03 --> 23:08
+
+Your ad is written in a way that you want to write it and uses the words that you want
+23:08 --> 23:12
+
+to use instead of using customers' exact words and writing it in a way that your customers
+23:12 --> 23:13
+
+would like.
+23:13 --> 23:18
+
+Number one thing I see, like sometimes I see ads and I'm just like, why would someone buy
+23:18 --> 23:18
+
+from this?
+23:19 --> 23:22
+
+I'm like, this is so dumb, but it crushes because I guess what?
+23:22 --> 23:23
+
+I'm not the avatar.
+23:23 --> 23:25
+
+For a lot of the brands, I'm not the avatar.
+23:25 --> 23:26
+
+Okay.
+23:27 --> 23:32
+
+But you need to understand that when you're writing ads, you have to write it for the
+23:32 --> 23:37
+
+person and use their language and their words and their tones and their whatever they use.
+23:37 --> 23:38
+
+You can't use your own.
+23:39 --> 23:39
+
+Okay.
+23:40 --> 23:42
+
+The angle in your ad is too broad.
+23:42 --> 23:46
+
+Now, because of the avatar training, hopefully this is not a problem for you guys, but some
+23:46 --> 23:50
+
+of you are just making ads or writing ads in a way that are just not relatable enough.
+23:50 --> 23:54
+
+And so oftentimes after doing this training, you just ignore the training.
+23:55 --> 23:59
+
+And so you do all this work and then you go and you're like, all right, let's go and copy
+23:59 --> 24:00
+
+Spencer's template here.
+24:00 --> 24:03
+
+And then you just, you don't even think about, you just copy this exact same headline.
+24:03 --> 24:06
+
+You're like, you fully forget all of the avatar work that you did.
+24:07 --> 24:08
+
+Don't, don't be that person.
+24:08 --> 24:09
+
+Okay.
+24:10 --> 24:16
+
+Use the training that you have and make sure you actually use it in your, in your writing.
+24:16 --> 24:19
+
+The angle in your ad is being said by everyone else.
+24:19 --> 24:21
+
+The angle that you're going after is very competitive angle.
+24:21 --> 24:22
+
+We already kind of touched that one.
+24:22 --> 24:24
+
+That's the sophistication.
+24:24 --> 24:26
+
+So using repetitive claims.
+24:26 --> 24:27
+
+Okay.
+24:27 --> 24:31
+
+And I will actually, I might just leave this one separate because this is not saying you're
+24:31 --> 24:32
+
+saying it the same way.
+24:32 --> 24:36
+
+So I would just say like repetitive claims is a little bit different than you're using
+24:36 --> 24:40
+
+an angle that everyone else is using because you can use the same angle that a lot of people
+24:40 --> 24:41
+
+use.
+24:42 --> 24:48
+
+But most of you probably don't have the skillset to out market someone, right?
+24:48 --> 24:48
+
+Some of you do.
+24:48 --> 24:49
+
+And that's why you crush.
+24:50 --> 24:55
+
+But a lot of you are getting slapped in the face because you don't have a great copywriting
+24:55 --> 24:55
+
+skillset.
+24:56 --> 24:59
+
+And so that's why you might need to use different angles.
+25:00 --> 25:03
+
+Or again, you better get better at saying you better get better.
+25:03 --> 25:07
+
+You need to get better at how you communicate the angle, which is copywriting.
+25:07 --> 25:08
+
+Okay.
+25:08 --> 25:12
+
+The style of editing that you're using doesn't resonate with the demographic.
+25:13 --> 25:15
+
+Now, I know I say demographics don't matter.
+25:15 --> 25:18
+
+However, when it comes to consuming content, they definitely do.
+25:18 --> 25:18
+
+Okay.
+25:18 --> 25:23
+
+You might be making ads that you think look good for as a 20 to 25 year old or inverse.
+25:23 --> 25:28
+
+You might be 50 to 65 running an ad for a 20 to 25 year old, but you need to make ads for
+25:28 --> 25:30
+
+whoever the actual demographic is.
+25:30 --> 25:30
+
+Okay.
+25:30 --> 25:34
+
+You need to align your lens with your customer.
+25:34 --> 25:40
+
+And I have a great example of this because we literally had a ad today where we did like
+25:40 --> 25:44
+
+a VSL for a 25 to 35 year old demographic.
+25:44 --> 25:45
+
+Now think about that, right?
+25:46 --> 25:50
+
+A VSL just doesn't really make sense for a 25 year old.
+25:51 --> 25:55
+
+You know, like the ads that really convert for 25 to 30 year olds are like, you know,
+25:56 --> 26:00
+
+girls sitting in their car, drinking matcha, talking about the new product that they tried.
+26:00 --> 26:00
+
+Right.
+26:00 --> 26:00
+
+Yeah.
+26:00 --> 26:06
+
+Here we are trying to write this crazy educational VSL science visuals all over the place.
+26:06 --> 26:07
+
+You know what I'm saying?
+26:07 --> 26:08
+
+So it's just like, it's not really aligned.
+26:08 --> 26:12
+
+Now, again, if your ad is good enough, it doesn't matter really how you show it.
+26:12 --> 26:14
+
+But at the end of the day, it's part of it.
+26:14 --> 26:17
+
+And I just want you guys to know that sometimes the editing style that you're using is like to
+26:17 --> 26:18
+
+look cool and look good.
+26:18 --> 26:20
+
+But at the end of the day, it just matters what performs.
+26:20 --> 26:21
+
+That's all that matters.
+26:22 --> 26:22
+
+Okay.
+26:22 --> 26:24
+
+And the final one here is you chose a bad format.
+26:25 --> 26:30
+
+Potentially the ad format that you chose to execute the video just wasn't the best way to
+26:30 --> 26:31
+
+execute it.
+26:31 --> 26:31
+
+Right.
+26:31 --> 26:32
+
+Kind of aligned with this one.
+26:32 --> 26:37
+
+But for example, if you decided to just do a static ad, just because, you know, just because
+26:37 --> 26:37
+
+that was easy.
+26:38 --> 26:43
+
+If that format doesn't work, or if that ad concept doesn't work, that doesn't mean the
+26:43 --> 26:44
+
+angle doesn't work.
+26:44 --> 26:45
+
+It just means that maybe you chose a bad format.
+26:46 --> 26:49
+
+Or again, maybe the execution of how you said it just wasn't that good.
+26:50 --> 26:50
+
+Okay.
+26:50 --> 26:52
+
+And so you need to test a better execution of it.
+26:53 --> 26:53
+
+Right.
+26:54 --> 26:55
+
+Love this point down here.
+26:56 --> 27:01
+
+Just know that the easier the format is, the better the messaging and copy has to be.
+27:01 --> 27:04
+
+Think about how easy it is for you to make an image ad.
+27:04 --> 27:05
+
+You've got these templates.
+27:05 --> 27:05
+
+Boom.
+27:05 --> 27:08
+
+You throw in a headline that Claude gives you and you test it.
+27:08 --> 27:10
+
+Do you know how many more people are doing that?
+27:10 --> 27:15
+
+Like, I'd say at least dozens, probably hundreds, likely thousands.
+27:17 --> 27:17
+
+Right.
+27:18 --> 27:23
+
+So the easier it is to do, the more everybody else does it.
+27:23 --> 27:28
+
+So just know, again, if it's very easy to do, you better be really good at it.
+27:29 --> 27:29
+
+All right.
+27:29 --> 27:32
+
+So I want you guys to understand that and make a mental note of that.
+27:32 --> 27:34
+
+Now let's just get into some action items here for you guys.
+27:34 --> 27:41
+
+So it's like, okay, how do we, how do we actually go through and make sure it's not an angle problem versus an execution problem?
+27:41 --> 27:43
+
+Well, number one is you can test multiple formats per angle.
+27:43 --> 27:43
+
+Right.
+27:43 --> 27:50
+
+So version A, say, say concept, concept one, you test product photography and headline format.
+27:50 --> 27:51
+
+Right.
+27:51 --> 27:55
+
+Concept two, you test a static graphic design format.
+27:55 --> 27:55
+
+Right.
+27:55 --> 27:57
+
+Maybe you go to like an us versus them or something else.
+27:57 --> 28:01
+
+And then concept three, you know, because you've gotten direction from these, you tested voiceover with B-roll.
+28:01 --> 28:02
+
+Right.
+28:02 --> 28:05
+
+If all three fail, it's likely to do with your strategy.
+28:05 --> 28:14
+
+Again, unfortunately for some of you, it could still be due to execution, but it, that's just say that the way that you're executing your strategy is just not working.
+28:14 --> 28:14
+
+Right.
+28:15 --> 28:22
+
+If two fail, but one provides direction or one fails and to provide direction or whatever it is, or one of them actually wins, then it's execution.
+28:22 --> 28:25
+
+And you just need to focus on communicating it even better to get even better results.
+28:25 --> 28:29
+
+So, you know, the angles there, but you just need to keep executing it better and better and better.
+28:29 --> 28:41
+
+Now there is a point where depending on the angle, maybe it's only so scalable, but for most of you, you don't have to worry about that, but just understand once you find something that is kind of working, just continue to focus on the execution and saying it different with the sniper method.
+28:41 --> 28:43
+
+And obviously testing different formats.
+28:43 --> 28:51
+
+Using proven creative templates again, before testing new avatars and angles, validate your creative execution ability using winning ad structures from your account.
+28:52 --> 28:55
+
+And then similar winning ad structures from the industry as a whole.
+28:55 --> 28:55
+
+Okay.
+28:55 --> 28:59
+
+And again, when I say structures, I mean how you wrote the video and edited the ad itself.
+28:59 --> 29:03
+
+So technically the format, and then just like how you wrote the script.
+29:03 --> 29:10
+
+If you have that, you can reuse that to test other angles that can help you with validating new avatars.
+29:10 --> 29:12
+
+But again, two important things down here.
+29:12 --> 29:15
+
+If you're testing vastly different avatars, okay.
+29:15 --> 29:21
+
+Then you might need to optimize a different, again, script and a different version of ad or type of ad for it.
+29:21 --> 29:22
+
+Right?
+29:22 --> 29:27
+
+So you can't just take your script and take your ad and be like, all right, I need to remake this for this angle.
+29:27 --> 29:28
+
+Can that work?
+29:28 --> 29:28
+
+Yes.
+29:29 --> 29:31
+
+But you have to understand, think about the avatar as well.
+29:31 --> 29:32
+
+Don't just be a robot.
+29:32 --> 29:35
+
+Don't just be like, okay, I copy this script and then I copy on that angle.
+29:35 --> 29:36
+
+And now we go.
+29:36 --> 29:36
+
+Right?
+29:36 --> 29:38
+
+Think, okay, what is this angle?
+29:38 --> 29:39
+
+Who is this person seeing the ad?
+29:39 --> 29:43
+
+Would this script, if I rewrote it for this angle, actually make sense to this person?
+29:44 --> 29:45
+
+That's what you need to do.
+29:45 --> 29:52
+
+And then number two, again, what is winning in your account is obviously not winning because you want to scale further.
+29:53 --> 29:57
+
+I've said this so many times, but at the end of the day, some of you guys get caught up like doing iterations on ads that aren't winning.
+29:58 --> 29:58
+
+Right?
+29:58 --> 30:08
+
+Obviously do iterations on ads that are, that are getting spent because there's probably something in there that if you actually just look deeper and complete feedback loops, like actual feedback loops, rather than just being like, let me test new hooks.
+30:08 --> 30:14
+
+You actually test real, like real learnings of all the things that we just talked about above and even more.
+30:15 --> 30:21
+
+To figure out why someone cares and how you can go and understand more about that person to make a better ad, execute it better.
+30:22 --> 30:23
+
+Then that's fine.
+30:23 --> 30:32
+
+But for a lot of you, you should be analyzing ads that are actually scaling further so you can see how they were executed so you can learn from their execution so you can execute your own ads better.
+30:33 --> 30:33
+
+I'll say that again.
+30:33 --> 30:36
+
+Go and study other winning ads like this.
+30:37 --> 30:37
+
+Right?
+30:37 --> 30:41
+
+How, Spencer, how have you gotten so, how have you gotten better than most people at creating winning ads?
+30:42 --> 30:45
+
+I just look at a ton of them and then guess what?
+30:45 --> 30:46
+
+I break them down.
+30:47 --> 30:51
+
+Number one, this ad again uses clever wordplay with one simple word accidentally.
+30:51 --> 30:58
+
+This choice of words creates curiosity in the user of how does someone accidentally lose that much weight or must be nice.
+30:58 --> 30:59
+
+How did they do it?
+31:00 --> 31:00
+
+Right?
+31:02 --> 31:02
+
+Okay.
+31:02 --> 31:03
+
+How can I apply that to my ads?
+31:05 --> 31:06
+
+Number two, they call out points.
+31:06 --> 31:13
+
+Again, leverage incredible visual language around blocking fat cells from forming and dissolving old fat.
+31:13 --> 31:15
+
+How can I use more visual words?
+31:15 --> 31:17
+
+How can I use words that put a picture in my brain?
+31:17 --> 31:18
+
+Right?
+31:18 --> 31:21
+
+Number three, they leverage the law of unique numbers.
+31:21 --> 31:22
+
+At least that's what I call it.
+31:22 --> 31:26
+
+Notice how they say 12 pounds and 52 and 56.4.
+31:26 --> 31:34
+
+As those numbers all help to make this ad more believable, the numbers are more random compared to 10 pounds or 50 or 60%, which can be easily faked.
+31:34 --> 31:44
+
+Here's three learnings I took from this that I can pull from this ad that has nothing to do with really anything other than just like what it's doing to the person.
+31:45 --> 31:45
+
+Right?
+31:46 --> 31:49
+
+And so now I can go and try to apply that to my ads.
+31:50 --> 31:52
+
+So if you want to get better at writing ads, just go and study them.
+31:53 --> 31:53
+
+Literally.
+31:54 --> 31:55
+
+Final one here is creative benchmarks.
+31:56 --> 32:02
+
+No, this is going to create a ton of copium, but just know, like for us, 25% hook rate, try to get that.
+32:02 --> 32:05
+
+Hold rate should be 30% of whatever your hook rate is.
+32:05 --> 32:06
+
+So this is why it's not a flat number.
+32:07 --> 32:11
+
+It's so, for example, 30% of 25% is 7.5%.
+32:11 --> 32:12
+
+Okay?
+32:12 --> 32:17
+
+So that would mean if I had a hook rate of 25%, I'd want to see at least a hold rate of 8%.
+32:17 --> 32:22
+
+And again, the way that we calculate hold rate, it's not three second plays by impressions.
+32:22 --> 32:23
+
+It's through plays by impressions.
+32:23 --> 32:25
+
+I don't know why we do it that way.
+32:25 --> 32:26
+
+That's just how we do it.
+32:26 --> 32:28
+
+And then CTR is at least 1%.
+32:28 --> 32:28
+
+Okay?
+32:28 --> 32:34
+
+If your ads are below these metrics, they might not be resonating.
+32:35 --> 32:37
+
+But again, these are soft metrics.
+32:37 --> 32:41
+
+There are ads with 50% hook rates that suck and ads with 20% hook rates that crush.
+32:41 --> 32:42
+
+So don't live or die by these.
+32:42 --> 32:45
+
+They'll be like, oh, this didn't have a 25% hook rate.
+32:45 --> 32:45
+
+Okay.
+32:45 --> 32:46
+
+Need to change the hook.
+32:46 --> 32:46
+
+Right?
+32:47 --> 32:49
+
+Focus on what actually matters, which is ROAS and CPA.
+32:50 --> 32:50
+
+Okay?
+32:50 --> 32:53
+
+You can use these as a guide to help you understand if people are actually engaging with your ads
+32:53 --> 32:56
+
+and clicking through, but do not live and die by these.
+32:56 --> 32:57
+
+Okay?
+32:57 --> 33:00
+
+And now two final FAQs that I had come up that I just want to answer.
+33:00 --> 33:04
+
+If you guys have more FAQs as well, I'm happy to film a part two for this execution problem.
+33:04 --> 33:06
+
+But now I just really want to start focusing on execution for you guys.
+33:06 --> 33:09
+
+So I can film modules of me creating this stuff live.
+33:09 --> 33:13
+
+But the question is, how long should you test a specific avatar and angle until you write
+33:13 --> 33:13
+
+off that avatar?
+33:14 --> 33:15
+
+There is no set amount.
+33:15 --> 33:15
+
+Okay?
+33:16 --> 33:19
+
+With that said, if you've tested a marksman concept, because I'm just going to try to
+33:19 --> 33:20
+
+simplify this down for you guys.
+33:20 --> 33:24
+
+If you've tested a marksman concept, so like you've tested like that angle with a bunch
+33:24 --> 33:25
+
+of, with a few different other angles.
+33:25 --> 33:25
+
+Okay?
+33:26 --> 33:30
+
+But you were confident and it didn't work, but you were confident in that avatar.
+33:31 --> 33:35
+
+You can definitely test a second batch using a sniper method approach to give it a true
+33:35 --> 33:36
+
+shot and try to validate it.
+33:36 --> 33:41
+
+After that, if you complete a feedback loop on the ad and you are confident that it was
+33:41 --> 33:44
+
+an execution issue and you're like, shit, I didn't create any curiosity.
+33:44 --> 33:45
+
+I didn't have any reward.
+33:45 --> 33:47
+
+I didn't have any reason for someone to keep watching.
+33:47 --> 33:49
+
+I didn't make people feel anything.
+33:49 --> 33:50
+
+Gosh.
+33:50 --> 33:50
+
+All right.
+33:50 --> 33:52
+
+I need to, I need to execute this way better.
+33:52 --> 33:54
+
+Well, then you can make a third.
+33:54 --> 33:58
+
+However, you ask me anything after three is likely just a sign that you can't execute this
+33:58 --> 33:59
+
+angle probably.
+33:59 --> 34:00
+
+And so you might just need to move on.
+34:01 --> 34:01
+
+Okay.
+34:02 --> 34:05
+
+And notice here I'm saying angle, not so much avatar.
+34:05 --> 34:10
+
+When it comes to avatars, I really think you guys only should be focusing on one, maybe
+34:10 --> 34:11
+
+two avatars.
+34:11 --> 34:15
+
+Again, if you're sub a hundred K per month, if you're above a hundred K per month, then
+34:15 --> 34:17
+
+you should really still only be focusing on one and two.
+34:17 --> 34:19
+
+You just need to make sure you have avatars that are working.
+34:19 --> 34:23
+
+So if you want to test more broad avatars in the, or you want to test, sorry, not broad,
+34:23 --> 34:25
+
+you just want to do more avatar testing in the beginning.
+34:25 --> 34:30
+
+You can, but just understand that like, the more that you stay surface level with avatars
+34:30 --> 34:35
+
+to just test them, the less that you're going to actually, you know, stand out because most
+34:35 --> 34:37
+
+people just test surface level avatars.
+34:37 --> 34:41
+
+So that's why I like the idea of like, all right, I've done the research to know like, this is a
+34:41 --> 34:48
+
+person, this is a core based avatar, core desire based avatar that I really know that I can help.
+34:48 --> 34:52
+
+Now it's just a matter of figuring out the different specifics of the sub avatar and the specific
+34:52 --> 34:52
+
+angles.
+34:52 --> 34:56
+
+And then more importantly, the execution that's going to resonate with them.
+34:56 --> 34:59
+
+I don't really like seeing people go surface level with avatars and jumping from avatar to
+34:59 --> 34:59
+
+avatar.
+34:59 --> 35:02
+
+I just don't, you get rewarded for going deeper and understanding people.
+35:03 --> 35:03
+
+Trust me on that.
+35:04 --> 35:06
+
+How many concepts should I make on an angle?
+35:06 --> 35:08
+
+If it's a losing ad, it's the same as above.
+35:08 --> 35:09
+
+If it's a winning ad, you can make as many as you want.
+35:09 --> 35:13
+
+Just be careful on iteration overload, because at some point you can over iterate on an angle
+35:13 --> 35:16
+
+and you might need to take a break and focus on other angles.
+35:16 --> 35:19
+
+So you can just give your brain a reset and give it space to be creative.
+35:20 --> 35:23
+
+And so that is everything in this document around the execution problem.
+35:23 --> 35:27
+
+I hope this was helpful for you guys to understand why your ads are likely sucking.
+35:27 --> 35:30
+
+I tried to make this a little bit more evergreen.
+35:30 --> 35:35
+
+There's obviously another module in Evolve that talks about how to ask specific questions
+35:35 --> 35:37
+
+like, hey, was it educational?
+35:37 --> 35:38
+
+Was it entertaining?
+35:39 --> 35:40
+
+Did you use a label?
+35:40 --> 35:41
+
+There's all different things there.
+35:41 --> 35:45
+
+And those are going to come later in the copywriting sections for those of you involved.
+35:45 --> 35:49
+
+But for everybody else, hopefully this helps you understand why your ads are sucking.
+35:50 --> 35:52
+
+And again, if you just want to stop sucking at ads,
+35:53 --> 35:54
+
+two things for you to do.
+35:54 --> 35:58
+
+Complete feedback loops on every ad and go and study other winning ads.
+35:58 --> 36:00
+
+That's literally all you need to do.
+36:00 --> 36:04
+
+Like I'm telling you, like you go and study other ads and you're like, oh, wow,
+36:04 --> 36:05
+
+this is how they're copywriting.
+36:05 --> 36:08
+
+Even take the script and give it to Claude and say, Claude, what are these people doing?
+36:09 --> 36:10
+
+How are they writing this script?
+36:11 --> 36:12
+
+Guess what?
+36:12 --> 36:13
+
+Claude's probably going to give you some pretty good information.
+36:14 --> 36:16
+
+Oh, they're using this technique and that technique.
+36:16 --> 36:18
+
+Huh, I should try that technique.
+36:19 --> 36:20
+
+That's how you get better execution.
+36:20 --> 36:20
+
+Okay.
+36:20 --> 36:21
+
+So hopefully that makes sense, guys.
+36:21 --> 36:24
+
+Again, I hope this was helpful for you all to tie everything in.
+36:24 --> 36:27
+
+And again, execution is one of the hardest things, but guess what?
+36:27 --> 36:28
+
+It's a skill issue.
+36:28 --> 36:30
+
+And so if you just get better, all of a sudden you start making a lot more money.

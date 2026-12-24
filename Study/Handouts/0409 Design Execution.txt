@@ -1,0 +1,3 @@
+Design Execution
+
+You know how to hold the pencil, now learn what to write down. Design has right and wrong approaches, and this chapter goes through every part of a static and the thinking behind its placement, sizing and color.

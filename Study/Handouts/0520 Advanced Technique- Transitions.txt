@@ -1,0 +1,3 @@
+Advanced Technique- Transitions
+
+How to make two separate clips feel like one continuous shot, using the last frame of one and the first frame of the next. Simple to do, but it costs more, so here's when it's worth it. Live example included.

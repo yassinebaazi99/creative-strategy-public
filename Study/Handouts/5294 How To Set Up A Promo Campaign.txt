@@ -1,0 +1,11 @@
+How To Set Up A Promo Campaign
+
+We only run this type of campaigns during sale periods. Mother's Day, BFCM, etc.
+1 CBO campaign
+3 Ad sets total
+1 Broad ad set
+1 WARM60 ad set - FB Engagers, IG Engagers, 95% Video Viewers over the last 60 days
+1 HOT90 ad set - Website visitors, view content, add to cart, initiate checkout over last 90 days
+For the ads just put sale banners over existing best ads, and introduce some simple product image ads that mention the sale.
+Keep it simple.
+We usually don't do retargeting but the only time we do is during a sale. Having 3 ad sets like this in a CBO means FB will spend on wherever it thinks will do the best.

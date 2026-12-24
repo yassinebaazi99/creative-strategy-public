@@ -1,0 +1,1006 @@
+How To Write Video Ads - Part 1
+
+9.🆕 How To Write Video Ads - Part 1 - 👣 Evolve · Evolve.docx
+
+00:00 --> 00:04
+
+Okay, so in this video, I'm going to be walking through part one of how to use the prompt that
+00:04 --> 00:10
+
+you guys are going to be given here. It's basically been beginnerified, if that makes
+00:10 --> 00:16
+
+sense to help you guys like really be actionable. And it understands that a lot of you guys don't
+00:16 --> 00:18
+
+have probably a lot of content, you probably don't have a content creator, you probably,
+00:19 --> 00:21
+
+you know, don't want to film it. And so we're gonna get into like how to actually edit the
+00:21 --> 00:25
+
+videos and stuff like that as well. And we'll, we'll get into that. But for the sake of this
+00:25 --> 00:29
+
+prompt, and for the sake of this video, I'm just going to show you how to run it. And to help you
+00:29 --> 00:33
+
+understand kind of what is happening, and then show you basically how to use it. Okay. And so
+00:33 --> 00:36
+
+again, you're gonna need to make sure that you have your master doc here. And you guys should
+00:36 --> 00:42
+
+always be doing research. Okay. So for example, one thing that I didn't do here that I want to call out
+00:42 --> 00:50
+
+is that when I came up with my new ad idea to do an iteration of this angle here, or this sub avatar
+00:50 --> 00:55
+
+test, because the sub avatar test is over, and we're going to kind of walk through it. I want to make
+00:55 --> 00:59
+
+sure you guys understand that you should be doing more research after you gain,
+00:59 --> 01:03
+
+direction. Okay. And so for example, this batch one, you guys saw me do this in the image section,
+01:03 --> 01:08
+
+we tested these three different angles. And what I actually found is that this angle specifically,
+01:08 --> 01:13
+
+is the one that did the best. Now I'm going to make sure that this just loads in the
+01:13 --> 01:18
+
+meta side of things. It does beautiful. And here, this was the one that did the best. It said eating
+01:18 --> 01:24
+
+only 1200 calories is easy with Diaglomera, right? And so this was the ad that actually outperformed
+01:24 --> 01:27
+
+all the other ones. Now, how much did it outperform? Well, it didn't actually get that much
+01:27 --> 01:32
+
+spend. It got like, I don't know, it was like less than 5% of spend or 5% of spend. It did get some
+01:32 --> 01:36
+
+purchases. So the purchases were profitable. So it actually is like still running the account,
+01:36 --> 01:40
+
+but it wasn't an ad that scaled. And all I care about, if you ask me at least, is an ad that scales.
+01:40 --> 01:44
+
+And like for this client, obviously they're at a little bit more scale than most of you guys are going
+01:44 --> 01:49
+
+to be right. But the point is, is that they're still, you know, at a scale where it's like,
+01:49 --> 01:53
+
+you know, we're not spending 30 K a day. Okay. And so what I want you to know here is I,
+01:53 --> 01:57
+
+is I process learnings and this is exactly how you guys will do this. So I'm calling this a losing
+01:57 --> 02:01
+
+ad again, because it, it didn't get turned off after seven days, but it had less than 10% of the
+02:01 --> 02:07
+
+total ad spend. Okay. And so out of these specific headlines and angles that we tested, um, I noticed
+02:07 --> 02:12
+
+that the eating only 1200 calories is easy actually got the majority of spend. And so here were my
+02:12 --> 02:15
+
+learnings just so you guys can see. Okay. Unfortunately, this did not get significant
+02:15 --> 02:19
+
+spend. They did get some purchases. However, it was much more like retargeting based and not very
+02:19 --> 02:23
+
+scalable. And out of the end, how did I do that? Well, I saw it was more retargeting based because
+02:23 --> 02:28
+
+like the frequency was decently high. And again, it was getting purchases, but it wasn't sucking up
+02:28 --> 02:32
+
+a bunch of spend. And so that tells me it's likely more retargeting based. Okay. Now out of the
+02:32 --> 02:36
+
+hooks that I tested for the image ads, eating only 1200 calories is easy is what actually performed the
+02:36 --> 02:40
+
+best. It got the most spend and it actually was the only version of the ads that actually got
+02:40 --> 02:45
+
+purchases. But again, this is still not great. CTR was below 1%. So that's actual click through. Right.
+02:45 --> 02:49
+
+And I think overall this ad failed, this is just kind of like the more data driven. Right. But I think
+02:49 --> 02:55
+
+this ad failed because it's just a very basic ad, right? It's not anything crazy. Right. Um, it doesn't
+02:55 --> 03:00
+
+really make me feel anything too power. I'm like, Oh, like, you know, this does make me feel maybe a
+03:00 --> 03:04
+
+little bit bad where I'm like, Oh, well how, you know, like it's not easy for me, like good for you.
+03:04 --> 03:09
+
+You know what I'm saying? Again, always just try to take the customer's perspective, but going back here,
+03:09 --> 03:12
+
+I think overall this ad failed because it's a very basic ad. It didn't really have much going on in
+03:12 --> 03:17
+
+it. I feel like there was a lot, uh, on the ad. And on top of that, I don't really think. And when I
+03:17 --> 03:22
+
+say there, there wasn't much going on in it, I mean, like it was just very, very simple ad. There was
+03:22 --> 03:26
+
+obviously a lot of call outs here, but even looking at this kind of hard to read, you know, it's, it's
+03:26 --> 03:30
+
+just overall, I don't really think it was that great of an ad. I don't think there was a landing page
+03:30 --> 03:33
+
+that was like that congruent. So we were just saying this to a very basic landing page that didn't
+03:33 --> 03:38
+
+really talk much about cravings. Um, and so that was definitely something to do with it. If you ask me,
+03:38 --> 03:41
+
+um, although that doesn't mean I'm going to go build a landing page, it just means I'm going to try to
+03:41 --> 03:44
+
+build a better version of this video that explains more of it, or a better version of this ad that
+03:44 --> 03:49
+
+explains more AKA video. Uh, so this seemed like an ad that somebody would click and likely need more
+03:49 --> 03:53
+
+information, but just really wasn't something that was compelling. Right. I also feel like we made a
+03:53 --> 03:58
+
+pretty empty claim about how eating only 1200 calories is easy with a specific thing. And then we
+03:58 --> 04:02
+
+didn't really explain it further. Right. So it just kind of left the customer thinking, sure, it's easy,
+04:02 --> 04:05
+
+right. Uh, with your product, of course, it's going to be easy with your product. I'm scrolling
+04:05 --> 04:09
+
+by this, right? So need to do a better job of building trust or a video in order to bring this
+04:09 --> 04:14
+
+home and need to do a lot more showing rather than telling. Okay. And so what I did here is I
+04:14 --> 04:17
+
+complete, this is done. Guess what? I've done my learns was losing ad. We move on. Okay.
+04:18 --> 04:22
+
+Bash number three. Well, we're going to do a 1200 calorie iteration. That's my concept. Okay.
+04:22 --> 04:27
+
+Same desire angle is now just focusing on this idea of making eating less calories easy. Like
+04:27 --> 04:31
+
+it doesn't have to be 1200. It's just less calories in general. That could also be a learning, like
+04:31 --> 04:37
+
+maybe 1200, maybe it being 1200 calories and being that specific is like potentially too specific.
+04:37 --> 04:41
+
+Like maybe people are trying to eat, um, you know, some people eat more than that or whatever it is
+04:41 --> 04:44
+
+like that could be something to consider. So I will consider that when writing, but again, here's my
+04:44 --> 04:49
+
+hypothesis, right? So I'm creating this ad because I saw that it did actually get traction from, you
+04:49 --> 04:52
+
+know, just the ads that we tested. And I think this is a, you know, a real pain point for
+04:52 --> 04:56
+
+that specific avatar around being in a deficit. And so I know most people trying to lose weight
+04:56 --> 04:59
+
+obviously need something to support them to the deficit. And so I want to help them understand
+04:59 --> 05:02
+
+how we eat 1200 calories is actually easy and leverage the information that I have to build
+05:02 --> 05:06
+
+belief around our mechanism. There's a very skeptical market that's heard everything for
+05:06 --> 05:11
+
+cravings. And so I want to make sure that I really show my understanding of what, uh, you know,
+05:11 --> 05:15
+
+what they're doing rather than telling them this is, this is easy with no additional context,
+05:15 --> 05:21
+
+right? Going back to that show, don't tell, right? I want to show how it's easy, right? I don't
+05:21 --> 05:24
+
+want to just say it's easy. I want to show them how it's easy. And so I'm going to get
+05:24 --> 05:27
+
+into that as well about how we're going to optimize that script. Cause that's a very,
+05:27 --> 05:31
+
+very important thing, right? We're kind of tapping into this easy thing, but rather than
+05:31 --> 05:34
+
+just saying, it's easy, how do I show that it's easy, right? How do I help them say that?
+05:34 --> 05:39
+
+It's like, you know, I have breakfast and I'm still not even hungry by dinner. Like sometimes
+05:39 --> 05:44
+
+I just, I just skip lunch. Well, that shows that it's pretty easy, right? I'm not telling
+05:44 --> 05:46
+
+them it's easy. I'm showing them. And so we're going to talk about that a little bit
+05:46 --> 05:51
+
+more, like I said. Um, but now what you guys are going to need to use this prompt. Okay.
+05:51 --> 05:55
+
+I actually have already ran it through here and we're going to talk about this, but basically
+05:55 --> 05:58
+
+I'm going to, I'm going to do a new cloud window for you guys. So you can see what's
+05:58 --> 06:02
+
+going on here. All right, perfect. So what you're going to do is you are going to copy
+06:02 --> 06:09
+
+this prompt, which is a mega prompt. I'm not going to lie. This I think is, yeah, 38 pages. Um,
+06:09 --> 06:16
+
+there's a lot in here guys. Okay. Uh, this, yeah, yeah, I don't, I was a little questionable
+06:16 --> 06:21
+
+sharing this, but it being shared, I don't care. Um, trying to provide value. We're going to paste
+06:21 --> 06:24
+
+this prompt in here. Okay. And you're just going to go ahead and hit enter. Now, again, if you have
+06:24 --> 06:31
+
+a cloud project, which I hope most of you do, um, you can put this inside of your cloud project.
+06:31 --> 06:35
+
+Okay. And now once it's going to go ahead and retrieve context, I guess about Spencer,
+06:35 --> 06:39
+
+using a media says, got it. I've absorbed the entire framework. Here's what we're going to do.
+06:39 --> 06:43
+
+Um, it's going to start talking about this stuff. And then what it's going to ask you is previous
+06:43 --> 06:48
+
+script performance review. So it's going to ask you to complete a feedback loop before getting into
+06:48 --> 06:53
+
+it. Okay. So previous script performance, have you tested any video ad scripts for the diet or avatar
+06:53 --> 06:59
+
+angle before? If yes, paste the scripts and clarify winner versus loser. Now I believe this has
+06:59 --> 07:04
+
+additional context from just the other window, uh, that I've used point is, is it's going to say,
+07:04 --> 07:10
+
+okay, like, have you tested the video ad scripts for the diet or avatar angle before? And we're going
+07:10 --> 07:16
+
+to say, yes, we, we have. Right. And what I actually originally did is I screenshotted the initial,
+07:16 --> 07:21
+
+uh, video. So let me, or images. So let me go ahead and do that. All right. And so what I did here is I took
+07:21 --> 07:29
+
+screenshots of all of these ads. Okay. And so here I'm going to copy this and I am going to paste this
+07:29 --> 07:33
+
+into Claude. And I actually just had Claude confirm. It's just, I've used this prompt so many times,
+07:33 --> 07:37
+
+stress testing it for you guys that it just sits like, all right, I know we're running this video.
+07:37 --> 07:41
+
+Um, but here I'm going to paste all of this in and I'm going to show you guys what I actually did.
+07:41 --> 07:48
+
+So I took all of these screenshots. Okay. And then I pasted them in. And then what I actually had
+07:48 --> 07:54
+
+written before as well, let me go ahead and copy it is I said the following. I said, Hey, number one,
+07:54 --> 07:58
+
+uh, I have not tested a video script, but I did test image ads or image ads around this English
+07:58 --> 08:03
+
+specifically. And unfortunately did not get significant spend. They did get some purchases.
+08:03 --> 08:08
+
+However, it was much more retargeting based and not very scalable. Okay. Beautiful. And it says here,
+08:08 --> 08:12
+
+which scripts perform best, which perform worse out of the hooks tested, which one got the ad spend.
+08:12 --> 08:17
+
+So out of the hooks that I tested for the image ads, eating only 1200 calories is easy is what
+08:17 --> 08:21
+
+actually performed the best. But again, still not great. CTR is below 1%. And so now I'm kind of
+08:21 --> 08:26
+
+adding in like, were there any metrics, but I basically am just kind of copy and pasting my
+08:26 --> 08:31
+
+learns. And even if you guys want to come in here and say, like, just copy this once you do it,
+08:32 --> 08:36
+
+then that is great. Right. So we can go in and we can actually paste this in here as well.
+08:36 --> 08:42
+
+I've got too many clods open, but basically here I could also just paste my learnings. Okay. Um,
+08:42 --> 08:47
+
+I'm going to say there's the hooks, uh, CTR was below that. And then again, I said, I think overall,
+08:47 --> 08:52
+
+this ad failed because it was very basic. So this just says like, what are the main reasons you think
+08:52 --> 08:57
+
+people did or did not care about this ad? And do you have any new learnings in general? Okay. And so
+08:57 --> 09:02
+
+here I can go ahead and paste this in. I'm also just going to paste the updated version. Um, and then here,
+09:02 --> 09:06
+
+I just said, as of right now, no new learnings outside of that. Now, if I did have other learnings
+09:06 --> 09:11
+
+where, Hey, maybe another ad started to pick up some spend, or you had a script that was working or
+09:11 --> 09:15
+
+like, I, you just got learnings in general. Maybe it's like, Hey, I just studied this winning ad and
+09:15 --> 09:20
+
+notice that this hook seems to be working well, or I just learned these new things while these are some
+09:20 --> 09:23
+
+new learnings that I have, then you can paste those in here. But for now, I'm just saying there's no
+09:23 --> 09:27
+
+other learnings. And now what we're doing here is we're trying to complete the feedback loop.
+09:27 --> 09:31
+
+Okay. And so what I'm going to do now just to provide extra context, because what it's going
+09:31 --> 09:36
+
+to do is it's going to ask you for the additional documents. And I'm just going to pull up this one
+09:36 --> 09:41
+
+here, because as you could see, um, I already kind of preloaded this with all of the documents.
+09:41 --> 09:46
+
+And so Claude likely already has this, but the thing that I wanted to show you guys is that it's
+09:46 --> 09:52
+
+going to ask you to complete a feedback loop. And so now I've basically given this, um, the actual
+09:52 --> 09:55
+
+context of everything that's going on. And then here's this. Now let's build this right.
+09:55 --> 09:59
+
+Before I write anything, I need four critical inputs from you. I need the angle and avatar,
+09:59 --> 10:02
+
+like what specifically are we going after to your hypothesis. And again, Claude already knew this,
+10:02 --> 10:05
+
+but I just asked it to like play dumb. Like it doesn't know anything. You guys shouldn't have
+10:05 --> 10:10
+
+to do that, but it's like, what is your hypothesis? Uh, any angle specific information and the required
+10:10 --> 10:16
+
+documents. So the documents that you guys are going to need here are going to be the new mechanism
+10:16 --> 10:21
+
+prompt that you guys should run. So you guys can copy this new mechanism prompt, and then you can just
+10:21 --> 10:25
+
+paste this in here. You're also going to want the new information prompt. Again, this is a
+10:25 --> 10:29
+
+deep research prompt that you should have already processed. Uh, and once you have that new
+10:29 --> 10:32
+
+information, you're also going to paste that in there. It's going to give you some really good
+10:32 --> 10:36
+
+data. Uh, and then you're just going to want to put in the angle and avatar and then a hypothesis.
+10:36 --> 10:42
+
+And so here I'll say, here is the angle and avatar. And again, this is where we go into the section
+10:42 --> 10:48
+
+here, right? And we copy all of this information, right? Now we can copy this. This is everything
+10:48 --> 10:55
+
+that I wrote around the dieter specifically. I might also even throw in this screenshot of the actual,
+10:55 --> 10:59
+
+um, you know, I don't have any advice, but just wanted to say, I feel this so hard. Uh, so we can
+10:59 --> 11:05
+
+come in and we can paste this in here. Okay. And then here, we're going to say, here is my hypothesis,
+11:05 --> 11:09
+
+right? And where do we pull this from? Well, we pull this from our growth guide. I'm recreating this
+11:09 --> 11:13
+
+ad because I saw that did actually get traction, blah, blah, blah, blah. We already went through this,
+11:13 --> 11:17
+
+right? And so now we can paste this in here as well. We're going to go ahead and hit enter. And
+11:17 --> 11:22
+
+now again, we're doing so much more groundwork before we actually just tell Claude to write a
+11:22 --> 11:27
+
+script. We're actually giving it the information that it needs in order for you guys to actually
+11:27 --> 11:33
+
+get a prompt or you actually get a script that is, you know, 75 to 80%, you know, done. So this is
+11:33 --> 11:37
+
+Gold Spencer. The customer's language is chef kiss deficits suck. Can't control myself around mac and
+11:37 --> 11:41
+
+cheese. Food has become numbers, right? It's using all this stuff. So I have two of four required
+11:41 --> 11:45
+
+documents, new mechanism, new information, the two documents that they need the product document and
+11:45 --> 11:49
+
+customer data document. That's my bad. So I'm actually going to go back in and we're going to
+11:49 --> 11:52
+
+grab the product document, which you guys should also have. Again, if you guys don't remember the
+11:52 --> 11:56
+
+product document, it's the one that we did a while ago. So we're going to paste this in here. And then
+11:56 --> 11:59
+
+you're just going to add context. If you guys don't have reviews, you don't have feedback, you don't
+11:59 --> 12:03
+
+have any of this kind of stuff, then that's fine. I'm actually going to say, although I have a ton of
+12:03 --> 12:07
+
+reviews for the sake of this, assuming that you guys might not have a lot of reviews, I'm just not going to put it
+12:07 --> 12:21
+
+in the original prompt. All right, cool. And now as you can see, this is I have everything. Here's what I'm
+12:21 --> 12:26
+
+working with. Document analysis, subtext extraction, dieter, avatar core pain, pain points, the mechanism
+12:26 --> 12:31
+
+that creates new hope, a big four strategy here question before I write social proof critical for
+12:31 --> 12:36
+
+compliance. I have 12,000 women in memory. Is that accurate? If not, what's the real number? So you'll
+12:36 --> 12:42
+
+notice here that I'm also trying to make sure that you guys are using data that is actually real and
+12:42 --> 12:48
+
+you're not just making stuff up. Okay. And so here, I'm just going to say 1000 to 10,000, I'll say
+12:48 --> 12:52
+
+thousands of women, tell me the truth, and I'll structure the proof properly. And I'll just say,
+12:52 --> 12:56
+
+okay, well, it's 1000 to 10,000, I'll use 1000s of women. And Claude is probably gonna say, okay,
+12:56 --> 13:00
+
+great. And again, this is for the social proof. If you guys don't have any, again, it gave you an option.
+13:00 --> 13:05
+
+It said, okay, a hundred or no data. I'll use clinical trial data, 90 women or skip volume claims.
+13:05 --> 13:09
+
+Okay. Because sometimes if you don't have the ability to say thousands of women using this or
+13:09 --> 13:13
+
+hundreds of women are using this, then it's probably not a good thing to say. All right. And so I'm
+13:13 --> 13:15
+
+going to go ahead and let Claude cook. And then we're going to come back and take a look at what
+13:15 --> 13:19
+
+it wrote. All right, let's take a look now, because this is actually your first take. I've had to write
+13:19 --> 13:22
+
+quite a few scripts now, but let's just see what this one does. So locked and loaded social proof
+13:22 --> 13:28
+
+thousands of women. Now I'm writing a production ready script. So you guys can read through this as much as
+13:28 --> 13:31
+
+you want. It looks like actually it might still be writing and potentially had a glitch. It might
+13:31 --> 13:36
+
+need a format in a second. I don't know why the table didn't format. That's actually a good glitch
+13:36 --> 13:41
+
+to see. But you could see it's actually writing out a bunch more. Let me wait to see if the table
+13:41 --> 13:46
+
+will fix itself. Otherwise, this is a new glitch that I haven't seen. And I think Claude might be
+13:46 --> 13:50
+
+tripping out, but let me see. All right. It looks like Claude messed up. Anyways, here we go.
+13:50 --> 13:57
+
+So let's take a look here. Okay. So part one, three hook variations. Okay. And so hook A is science
+13:57 --> 14:03
+
+discovery. So it says after 40, your body makes three times more of this enzyme. Pretty interesting.
+14:03 --> 14:08
+
+Okay. And then you'll notice here that says visual instruction and it says grid bank footage. And we're
+14:08 --> 14:13
+
+going to get to that in a second, but 45 year old woman looking frustrated at bathroom scale,
+14:13 --> 14:17
+
+shaking her head, quick cut to closeup of her face, showing stress, text overlay. After 40,
+14:17 --> 14:22
+
+your body makes three times more of this enzyme. Super interesting. Okay. So this is kind of coming
+14:22 --> 14:26
+
+in and providing new information. And I'm going to show you guys like, ah, I'll just show you right
+14:26 --> 14:32
+
+now because let's just see if we actually go to a tool that we're going to get to in a second where
+14:32 --> 14:36
+
+you can, it's called grid bank. Maybe you guys have heard of this. Maybe you haven't, but you can
+14:36 --> 14:41
+
+literally just search this stuff up. And this is to hopefully show you how actionable I've made this.
+14:41 --> 14:46
+
+And then as you can see here, there's literally just a video of a girl getting on a scale,
+14:46 --> 14:51
+
+right. And then like looking up and being frustrated, right? Here's another one. I think
+14:51 --> 14:55
+
+of a girl, she's like, looks like she's full. Um, here's one of a girl, like, you know, scale,
+14:55 --> 15:00
+
+but she's obviously not 40. This would probably be the clip that I would use, right? You can also
+15:00 --> 15:04
+
+see there's this one here of someone like getting on a scale, right? There's a bunch of different
+15:04 --> 15:08
+
+clips here that we could actually use to bring to life. Now I'm going to get to grid bank and all
+15:08 --> 15:12
+
+that kind of stuff in another video, but I wanted to show you guys what the structure here is for
+15:12 --> 15:15
+
+this. So you guys can see that I'm trying to make this as actual as possible. Okay. The next one that
+15:15 --> 15:22
+
+we have here is why eating 1200 calories feels like torture, right? Pretty interesting. You know,
+15:22 --> 15:25
+
+maybe I would want to expand more on this, but I'm just showing you guys the prompt. We're going to
+15:25 --> 15:30
+
+get into how to optimize this validation and empathy can't stop thinking about food. It's not your fault.
+15:30 --> 15:36
+
+Okay. Part three or part two. Now we have bridge variations. Okay. And so what you'll notice is that
+15:36 --> 15:40
+
+for each hook, we actually have three different bridges. So you'll see here, it says after your
+15:40 --> 15:45
+
+body makes three times more of this enzyme, and then it goes into this bridge, it's called DPP4,
+15:45 --> 15:50
+
+and it destroys your appetite hormone every two minutes. So your brain never gets the signal to
+15:50 --> 15:57
+
+stop eating. That's why every diet feels impossible. Interesting. Okay. Let's read hook B and bridge B.
+15:57 --> 16:02
+
+Why eating 1200 calories feels like torture. It's because your body doesn't, it's because your body's
+16:02 --> 16:07
+
+destroying the hormone that tells you when you're full every two minutes, an enzyme called DPP4 breaks
+16:07 --> 16:13
+
+it down. Your brain never gets the stop eating signal. It's not willpower. It's biology. Okay. How
+16:13 --> 16:18
+
+about hook C can't stop thinking about food. It's not your fault. Your body's making three times more of
+16:18 --> 16:23
+
+an enzyme called DPP4. It destroys your appetite hormone every two minutes. And that's why you feel
+16:23 --> 16:28
+
+out of control. That's why 1200 calories feels impossible. Your body's literally fighting you. And so what you'll
+16:28 --> 16:34
+
+notice here is that we are actually kind of extending each hook to almost eight seconds. And this is
+16:34 --> 16:42
+
+something that we started doing as of late to try to add more congruence into our ads and essentially
+16:42 --> 16:47
+
+allowing meta to see that they are more different. Okay. So like, we're not just testing three different
+16:47 --> 16:53
+
+hooks here. We're testing kind of like three different hooks and bridges. Now you can use, um, you know,
+16:53 --> 16:57
+
+an evergreen hold, for example, where if you don't want to do these three different variations,
+16:57 --> 17:00
+
+you don't have to most of these, if you just optimize them, and I'll show you how to do that,
+17:00 --> 17:05
+
+you could just kind of create one kind of evergreen hold. Uh, but my point is, is we're actually
+17:05 --> 17:11
+
+extending through, uh, thorough, thoroughly and communicating everything that needs to be
+17:11 --> 17:15
+
+communicated from this initial hook. Okay. And then part three is the universal hold. And you'll notice
+17:15 --> 17:21
+
+this has basically broken up into objection, claim, proof, benefit, and then secondary. And then we have
+17:21 --> 17:24
+
+CTA. And so I know what you're thinking. You've tried supplements before they didn't work,
+17:24 --> 17:29
+
+but here's what they didn't have. Metaglow has diglomera, the first ingredient clinically proven
+17:29 --> 17:35
+
+to block DPP four, which means your body finally stops destroying your appetite hormone proof in a
+17:35 --> 17:41
+
+12 week study with 90 women. They increased GLP one by 68% in a 24% fewer calories in the first week,
+17:41 --> 17:46
+
+not by forcing themselves because they're, um, because their brain, but because their brain finally
+17:46 --> 17:50
+
+gotten, you'll notice clot is, you know, it's not writing like it's entirely spoken. And we're going to
+17:50 --> 17:55
+
+get to that too. Uh, but because their brain finally got the signal to stop eating thousands
+17:55 --> 18:00
+
+of women have already tried this. Imagine eating breakfast and not thinking about lunch at 10 AM
+18:00 --> 18:04
+
+walking past the vending machines at 3 PM without even looking and going to bed without rating the
+18:04 --> 18:09
+
+pantry. That's what happens when your appetite hormone actually works. Plus it has marine collagen
+18:09 --> 18:14
+
+for your skin and joints. Your appetite can finally calm down the next two weeks. Try it for 60 days.
+18:14 --> 18:19
+
+If it doesn't work, we'll refund you because you're not weak. Your body hasn't been fighting you.
+18:19 --> 18:24
+
+It's $47 a month, $39 per jar. And it, I don't know why it has the per jar. It's per package. Uh,
+18:24 --> 18:28
+
+if you get the three month bundle and thousands of women already stopped thinking about food all day,
+18:29 --> 18:34
+
+tap below to try Metaglow kind of like how that rhymes. Okay. And then here we have part five. It's
+18:34 --> 18:38
+
+going to start to explain everything that it did. And this is the section that I definitely want you
+18:38 --> 18:42
+
+guys to start understanding and reading where it says, Hey, part five, here's how the scripts are
+18:42 --> 18:47
+
+combined. Uh, what change hooks and bridge are matched. Uh, what stays identical hold in CTA total
+18:47 --> 18:52
+
+length is about 43 to 45 seconds. And you'll notice that most of these ads will be max 45 seconds.
+18:52 --> 18:57
+
+Okay. Uh, the strategic explanation. So now it's going to incorporate some of this copyright strategies
+18:57 --> 19:02
+
+that we just went over, right? So new and only hook a three times more of this enzyme after 40 novel
+19:02 --> 19:08
+
+mechanism plus age specific specificity. I can't say that word ever. Uh, all bridges DPP four as a
+19:08 --> 19:13
+
+villain. Okay. Claim first ingredient clinically proven to block DPP four owns a new category
+19:13 --> 19:19
+
+and prove 68% GLP one increase unprecedented, unprecedented result. Okay. Easy and anybody safe
+19:19 --> 19:23
+
+and predictable, big and fast mechanism used here. It's the natural GLP one protection system.
+19:24 --> 19:28
+
+Diaglomera blocks DPP four. This creates new hope because it validates their struggle. Uh,
+19:28 --> 19:32
+
+it's not another metabolism booster. It, uh, you know, rides those epic awareness without
+19:32 --> 19:36
+
+categorizing it, uh, and has clinical proof. Okay. So explains why previous attempts failed.
+19:36 --> 19:40
+
+Uh, and then target awareness levels. This is product where they've tried supplements before
+19:40 --> 19:43
+
+and they are skeptical. I would say this kind of gets into a little bit of problem aware as well.
+19:43 --> 19:46
+
+We're kind of talking about here, like, you know, after 40, your body makes three times
+19:46 --> 19:51
+
+more of this enzyme. That's almost kind of like an unaware hook. A lot of people might not know this.
+19:51 --> 19:56
+
+Right. And again, I've, I've tried to correct Claude at times. This Claude will struggle with
+19:56 --> 20:00
+
+awareness levels. I have a video in Evolve that talks about this, where it actually like kind of gets
+20:00 --> 20:05
+
+confused. But again, this is where that's why it like, it's, it's not that big of a deal because what we're
+20:05 --> 20:09
+
+trying to focus on here is just making the best script that we can. Okay. Um, and we kind of get
+20:09 --> 20:13
+
+into refining market awareness levels at a more advanced stage. Uh, but then down here again,
+20:13 --> 20:17
+
+we're getting into show, don't tell walking past vending machine, going to bed without renting
+20:17 --> 20:21
+
+pantry, visual shows before and after. Um, I think we can do this better. And I'm going to show you
+20:21 --> 20:25
+
+guys how to make this better with Claude as well. When we go to refining and then slippery slope,
+20:25 --> 20:30
+
+every line creates curiosity for the next, no stopping until the CTA better tables, uh, should render
+20:30 --> 20:34
+
+now or better tables should render. Now it's just saying it actually did its job. So there we go.
+20:34 --> 20:38
+
+All right. And so now once you have this, you guys will likely have, that's the prompt.
+20:39 --> 20:44
+
+This doc here, if you guys want to use a Google doc, okay. And you guys can fill this up and follow
+20:44 --> 20:48
+
+just the very basic where it's like, all right, variation one, we have this, this, this, and this,
+20:49 --> 20:52
+
+and then we have the hold, right? And so what you guys will do is you will go into Claude
+20:52 --> 20:56
+
+and you'll copy. Okay. So here's hook one. I'm going to go in here and we have hook one,
+20:56 --> 21:02
+
+and then we're going to also paste in the bridge. And so hook one bridge is here. Okay. And then
+21:02 --> 21:05
+
+we're just going to pop that in just like that. There we go. Now we have that. I'm not going to
+21:05 --> 21:08
+
+show you for the rest of it, but it's very, very simple. You guys can figure out how to do that.
+21:08 --> 21:13
+
+And then obviously you would put in the content. So here you could go back into the prompt and here
+21:13 --> 21:18
+
+you could grab, you know, the footage woman holding, uh, or what is this woman in part a 45 year
+21:18 --> 21:23
+
+looking frustrated, um, shaking her head. Right. And so here put this under the content, right?
+21:23 --> 21:27
+
+So 45 year old, uh, woman looking frustrated at the bathroom scale, shaking her head. And again,
+21:27 --> 21:32
+
+this is, if you guys have an editor, um, I'm going to show you again, the options that you can go
+21:32 --> 21:36
+
+through, uh, for getting this content and this kind of stuff. Now, what I'm going to actually do is I'm
+21:36 --> 21:41
+
+actually going to use something called Milanote. Now you don't have to use this. This is like 16 bucks a
+21:41 --> 21:47
+
+month, but I just prefer to be a lot more visual with how I do things. And that when I send briefs to
+21:47 --> 21:52
+
+my editors, it's in a way that is like nice and open for them. Now, again, if you guys are editing this
+21:52 --> 21:55
+
+stuff yourself, you likely don't need to do this. You can kind of just work straight out of Claude,
+21:55 --> 21:59
+
+or you can put it inside the brief, however, is organized for you. But this is how I actually
+21:59 --> 22:04
+
+prefer to do it when I have the hook and the bridge kind of in here and then one big hold. And then for
+22:04 --> 22:08
+
+me, when I go through to rewrite this stuff, it makes it a lot simpler and a lot easier for me to
+22:08 --> 22:13
+
+kind of go through. Now, what I will say is that you guys shouldn't really be focusing on the visuals
+22:13 --> 22:20
+
+yet. What I would recommend doing is actually going through and getting the script in a place where you
+22:20 --> 22:24
+
+have everything laid out again, whether it's the doc or whether you want to use something like
+22:24 --> 22:28
+
+Milanote, like I'm using. And I know before you guys ask, I don't have a template that I can give
+22:28 --> 22:33
+
+you. Unfortunately, Milanote doesn't allow you like copy and paste like a Google doc. So you would just
+22:33 --> 22:36
+
+basically have to recreate this if you do decide to use Milanote. But a lot of you guys don't need to
+22:36 --> 22:41
+
+use this. There's also free tools. You can use something like fig jam. So it's like figma's version
+22:41 --> 22:46
+
+of fig of that's like a free version. You guys can use that if you want. But for me, we and at the
+22:46 --> 22:50
+
+agency, we use Milanote. And obviously, I'm going to be sending this to an editor. I'm not going to be
+22:50 --> 22:53
+
+editing this video. We're going to talk about that. But the most important thing here is you'll notice
+22:53 --> 22:57
+
+I didn't make this a very simple copy paste. And that's because I want you guys to think through
+22:57 --> 23:03
+
+each and every single line. Okay, so here's the objection line. Here is the claim line. Here is
+23:03 --> 23:10
+
+the proof line. And then here is the benefit line. Okay. And again, you don't have to follow this to a
+23:10 --> 23:15
+
+T. This is just a very simplified and organized structure for you guys to, you know, see. And then here,
+23:15 --> 23:19
+
+we're going to get down to the CTA. And now again, CTA can also go down here. Sometimes we
+23:19 --> 23:24
+
+separate this as well. But for the sake of just writing, I'm going to kind of just put this all
+23:24 --> 23:29
+
+all together. I kind of like that. And then there we go. We've copied everything over. Now,
+23:29 --> 23:34
+
+the most important thing for you guys to know is that it's giving you information of like what it's
+23:34 --> 23:38
+
+doing. So that way you can rework with Claude on this script, which I will show you how to do.
+23:39 --> 23:44
+
+But you can also come in, pull up your research doc, and you can start to plug in,
+23:44 --> 23:49
+
+do more research and kind of re-optimize the script. And that's what I'm going to show you
+23:49 --> 23:52
+
+how to do in part two. But for example, this right here, I know what you're thinking. You've tried
+23:52 --> 23:58
+
+supplements before. They didn't work. I hate this. I mean, this is a terrible line. We can get way
+23:58 --> 24:03
+
+more specific. And this is where sometimes you got to pull up a Reddit thread and you got to start
+24:03 --> 24:09
+
+doing some more research to actually make this stuff better. Now, Spencer, why does this suck? Well,
+24:09 --> 24:14
+
+it's because this is just very generic. I know what you're thinking. You've tried supplements
+24:14 --> 24:18
+
+before. They didn't work. Well, what supplements have they tried? It's not specific enough. You know
+24:18 --> 24:22
+
+what I'm saying? So I would start going through here and I'd really start looking at this. What are
+24:22 --> 24:26
+
+some things that they've tried? You've probably tried relying on your willpower. You've probably
+24:26 --> 24:32
+
+tried this. You've probably heard of the big thing, but none of it is really working or you're not
+24:32 --> 24:37
+
+sure that you want to trust it. Maybe I start going that direction. But my point is,
+24:37 --> 24:40
+
+we're going to get in and we're going to start to optimize this together. I just wanted to show you
+24:40 --> 24:46
+
+guys how to use this prompt. So that way you can get the initial brief and the initial script done.
+24:46 --> 24:50
+
+And then we can start getting into how to polish it and how to turn it into an actual winning script.
+24:50 --> 24:55
+
+Because right now, this is not a winning script. We need to make this way better. And that's where
+24:55 --> 25:00
+
+most of you guys are just going to use this and send it off. But this is like this difference
+25:00 --> 25:05
+
+right here. What I'm about to do in part two to make it that much better by going deeper into
+25:05 --> 25:09
+
+research, pulling customer specific language, because Claude is close again, going to get you
+25:09 --> 25:13
+
+70, 80% of the way there. You need to take it to get it to a hundred percent. And again, because a lot
+25:13 --> 25:18
+
+of you guys can't test and spam a lot of ads, you need to be focusing on intent. And so we're going to
+25:18 --> 25:21
+
+get to that. I just wanted to make this first video show you how to use the prompt. I know it was a
+25:21 --> 25:25
+
+little bit kind of messy because I had to tell Claude to prompt me on specific things and the chart was
+25:25 --> 25:30
+
+broken, but this is stuff that you guys are going to deal with when you're kind of using AI. So hopefully it
+25:30 --> 25:33
+
+just kind of shows you how to troubleshoot a little bit, but most of you guys have a brain. And then
+25:33 --> 25:38
+
+we're going to get into how to optimize this specific script and get it prime for an editor. And then
+25:38 --> 25:42
+
+also, if you guys don't have an editor, I'll show you what you guys can do from there.

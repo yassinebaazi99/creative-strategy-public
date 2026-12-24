@@ -1,0 +1,340 @@
+How To See If You Should Turn Off High-Spend Ads
+
+6.How To See If You Should Turn Off High-Spend Ads - Evolve Start.docx
+
+00:00 --> 00:28
+
+All right, guys, so super quick, this is this has been a question that's been coming up a lot. And we've actually started to better understand this. And I want to just give you guys a decision making framework when it comes to actually turning off DCTs that get a lot of spend. So there's two scenarios where this happens. Okay, so scenario number one, when you launch a new DCT, sometimes it will suck up a lot of spend, and it will not actually get you guys the KPI that you want to see.
+00:28 --> 00:56
+
+So for example, if I show you guys this new creative that we recently launched, this was March 19 that we launched it, you could see on the 20th. And that this DCT number two up here sucked up all of the spent. Look at this, we got wrecked 0.97 extra turn aspen. Okay, so it's spent 1.6 of the 2.4k budget. Okay. Now what you're going to notice here is that one of two things is going to happen. Let's actually just check the 19th just to make sure we can see how this did.
+00:56 --> 01:26
+
+Okay, so it actually got around, we should be clicking on the new one. So this one here, so got around $280 in spend. And it is at a 2.11. The next day, it sucked up all of the spend. And what happened with 0.97 overall account kind of got wrecked. Okay, well, let's leave it for one more day. Well, we left it for one more day. And we noticed that the overall account was actually still at KPI. Now we did scale down. So that's something that we have to take into consideration. But what you're going to notice here is that Facebook actually stopped spending money on it.
+01:26 --> 01:32
+
+right now why would facebook do that well facebook saw this as an opportunity to drive down our cost
+01:32 --> 01:36
+
+per purchase and get us more purchases but what ended up happening is it just didn't have the
+01:36 --> 01:40
+
+conversion rate to hold up this conversion rate is terrible aov was also terrible as well cost
+01:40 --> 01:44
+
+per click was sensational and that's why facebook really really pushed it because like holy shit we
+01:44 --> 01:49
+
+got opportunity to scale here but it didn't scale and so again the next day we on the 21st it went
+01:49 --> 01:55
+
+from that 1900 to 800 right and now look at this number 152 started to pick up spend and this thing
+01:55 --> 02:01
+
+started to absolutely smash and now we go to the 22nd and now we've got dct number two actually still
+02:01 --> 02:06
+
+getting a decent amount of spend but not all of it but look it actually had good performance this day
+02:06 --> 02:11
+
+and so this is why we just left it on now if performance had stayed like this where it was
+02:11 --> 02:16
+
+sucking up all the spend and still eating shit after two days we'd probably turn that off and if
+02:16 --> 02:21
+
+your budget is 20k per day or 25k per day so you have a zero on this you might not be able to afford
+02:21 --> 02:25
+
+that so you should probably message us about custom rules and stuff like that because if something sucks
+02:25 --> 02:30
+
+up spend and is really really fucking the entire account she's my canadian then you're probably
+02:30 --> 02:35
+
+going to want to have something that that cuts that um now if we go to the 23rd let's take a look at
+02:35 --> 02:40
+
+sunday well sunday let's see looks like we actually launched a new batch of ads that actually picked up
+02:40 --> 02:45
+
+majority of spend again i'm telling you guys like the creative team is fucking cooking um so at the end of
+02:45 --> 02:50
+
+the day you can see down here so batch number two just started getting less and less spent like like it just
+02:50 --> 02:54
+
+started getting nothing and if you look now march 24th it's still barely getting a span and this is
+02:54 --> 02:59
+
+probably an ad that we're going to kill um but now you can see dct number 152 started pulling all the
+02:59 --> 03:03
+
+spend so what ended up happening here because so far we had batch number four that was ripping we had
+03:03 --> 03:10
+
+batch number two that was ripping and now batch number 152 is just pulling everything 2.23 overall
+03:10 --> 03:17
+
+account was a 1.9 not great now yesterday how did we do well 152 started ripping again again 2.58 how are we
+03:17 --> 03:22
+
+doing today and you'll notice we actually scaled budgets almost 3k and spend 2.8 right 152 is still
+03:22 --> 03:27
+
+doing it but again now we've left batch number two on and it's at a 5x today this batch number four
+03:27 --> 03:31
+
+8x today the point is here that i'm trying to get at is if we take a look at this over the last seven
+03:31 --> 03:36
+
+days there's a lot of shit that happened over those last seven days right what we can see here is that
+03:36 --> 03:43
+
+this 152 is getting the bulk of spend at 2.55x return on ad spend now the question that i want to answer
+03:43 --> 03:48
+
+for you guys here now that you can see how ads are going back and forth is we need to consider a few
+03:48 --> 03:54
+
+things so number one let's go to a different account over here that is going to be a little bit easier
+03:54 --> 04:01
+
+for you guys to see this situation we have this ad set over here batch number one it spent 12k in total
+04:01 --> 04:07
+
+instead of 2.49x return on ad spend and now let's take a look at the frequency it's a 1.54 okay cool
+04:07 --> 04:13
+
+let's just say we're not happy with that 2.49x return on ad spend because we got batch number six
+04:13 --> 04:19
+
+down here where we're like what the hell this thing's at a 3.62 you know return on ad spend why
+04:19 --> 04:23
+
+aren't we spending more on this well the first thing that you always want to check is whether or not it's
+04:23 --> 04:28
+
+view through data or click through data we run seven day click mainly for most of our brands now it
+04:28 --> 04:33
+
+doesn't mean you have to as well but we know all of this is click based data so so we're clear on that
+04:33 --> 04:37
+
+and if you guys were on call today you probably heard nahal talk about all he cares about is click
+04:37 --> 04:43
+
+based data that's all we care about okay so this has a 26 cpa 2.5x and now what i want you guys to
+04:43 --> 04:49
+
+understand when it comes to potentially killing an ad like this is okay well let's say this ad right
+04:49 --> 04:55
+
+here it's got a 2.67 right even though the cpa is higher it doesn't matter right let's say and we
+04:55 --> 05:00
+
+were talking about batch number six i'll bring it back if we were to this is the decision making
+05:00 --> 05:05
+
+framework you guys need to make if we were to 3x this budget this is spending 4k per day this is
+05:05 --> 05:14
+
+spending 12 if we were to 3x this budget do you think this would get better than a 2.49 probably
+05:14 --> 05:20
+
+not right i mean if we were to 3x the budget on this entire campaign we probably would not hold a 2.38
+05:20 --> 05:26
+
+we spent 30k last seven days i don't know if that's gonna hold okay and same thing with down here
+05:26 --> 05:33
+
+we have batch number six 743 dollars in spend 3.6 but spencer my best ads are getting spent okay well
+05:33 --> 05:40
+
+let's think about it this way what if we were to literally 10 maybe i think this is like a 20x what
+05:40 --> 05:49
+
+if we were to 20x the budget on this do you think this would go from a 3.6 and still hold a 3.6 if we
+05:49 --> 05:55
+
+were to 20x the fucking budget on this probably not now the thing is is this is actually probably a new
+05:55 --> 06:00
+
+ad batch number six i don't know where it went we might have just launched it yeah it looks like down
+06:00 --> 06:06
+
+here this one here specifically we just launched um when when is the date uh created i don't have date
+06:06 --> 06:10
+
+created let me pull it up all right so batch number six was literally launched like two days ago right
+06:10 --> 06:14
+
+and so now that we can see here got a hundred dollars to spend and this might still get more spend you can
+06:14 --> 06:19
+
+also see batch number five was a new one that we just launched this launched on the 24th so let's
+06:19 --> 06:24
+
+take a look at this one just for fun as well um let's see so batch number i've just got to pull this
+06:24 --> 06:29
+
+out carefully batch number we're on six we're on number five this one looks like it started ripping
+06:29 --> 06:35
+
+so this had a hundred dollars in spend on the 24th and then it looks like it ripped up on the 25th so
+06:35 --> 06:42
+
+25th boom look at that 1x ate complete shit had 2k in total spend did not convert the next day look at
+06:42 --> 06:47
+
+that down to 600 now it's doing better let's see how it does day three okay and so the thing is is meta is
+06:47 --> 06:51
+
+going to push your spend around based on what you give it but what i want you guys to understand here
+06:51 --> 06:57
+
+is that if the overall account performance is good then we're good right it it really does not matter
+06:57 --> 07:00
+
+um and you're going to have slower days you're going to have better days but what i'm trying to get
+07:00 --> 07:05
+
+you guys to understand is even here in this instance right say your top performing ad is getting
+07:05 --> 07:09
+
+to 1x and let me actually just pull up one more ad account to pull this point home all right so let's
+07:09 --> 07:15
+
+take a look at this one right so batch number five up here last seven days spent 9k at a 1.23x we might
+07:15 --> 07:21
+
+be like ah bro this is this is so hurt like bro i've got i've got uh you know actually doesn't look
+07:21 --> 07:26
+
+like we have any other ads that are doing math look at this one down here edit number 12 bro 2.7x
+07:26 --> 07:31
+
+it's like man it's got 81 dollars in spend all right let's 100x this and see what happens okay
+07:31 --> 07:37
+
+but the point is is even here you might want this 1.76 right 1.23 might really piss you off
+07:37 --> 07:45
+
+but think about it this way again if we were to double this ad set do we think this 1.76 would
+07:45 --> 07:51
+
+be better than 1.23 probably not and then on top of that if you go to frequency you can also see
+07:51 --> 07:56
+
+very clearly this is retargeting this is very very obvious it's not always obvious this is a 1.13
+07:56 --> 07:59
+
+frequency this thing's prospecting this thing is just doing straight retargeting right what about
+07:59 --> 08:03
+
+this one down here this one's a low frequency this one could probably do some prospecting this one's
+08:03 --> 08:08
+
+spending 5k oh shit it's getting 1.24 if we were to double the spend on this or even for example if we
+08:08 --> 08:15
+
+were to turn this ad off and you keep budgets the same we have to find ten thousand dollars for this
+08:15 --> 08:20
+
+to go in here and now on top of that this ad that is retargeting for you also has a lot less retargeting
+08:20 --> 08:24
+
+because you just lost an ad that was doing ten thousand dollars you know over the last seven days
+08:25 --> 08:29
+
+prospecting okay and so i want you guys to think through this stuff and really make sure when it
+08:29 --> 08:34
+
+comes to turning off top spending ads if it's a new ad then great but for example look at this today
+08:34 --> 08:39
+
+again i'm telling you guys like the the creative team is cracked right now what did we do we weren't
+08:39 --> 08:46
+
+complaining in chat about oh stupid freaking meta like oh it doesn't uh it doesn't freaking work like
+08:46 --> 08:51
+
+you know the top spending ad is dumb we need to redo our our whole media buying strategy and you know
+08:51 --> 08:57
+
+i need to go cope on twitter or you know dct bro literally look at this we just launched a new ad
+08:57 --> 09:02
+
+today literally or it was last night it was it was yesterday when we launched this fucking ad 25th it
+09:02 --> 09:07
+
+was literally yesterday sucked up 3.8k in spend ripping out a 1.7 for this brand their subscription
+09:07 --> 09:12
+
+brand just so you guys understand and then we want this to be a lot better but this is why we focus
+09:12 --> 09:16
+
+on creatives guys like this is why we do that and this is an ad that is probably going to get better
+09:16 --> 09:23
+
+this is day one right and so what i want you guys to understand here is that we need you to really
+09:23 --> 09:29
+
+consider and make decisions properly on top spending ads if it's a new top spending ad it starts sucking
+09:29 --> 09:35
+
+up spend and it eats shit then i would recommend if you're at below 10k or below 20k per day spends
+09:35 --> 09:41
+
+probably maybe give it a day or two obviously if you're even if you're above like 15 or 20k you should
+09:41 --> 09:46
+
+probably just keep an eye on it and have rules just in case because you can always turn an ad back on
+09:46 --> 09:49
+
+and you don't want it to like fully tank and again that can happen at times but again what you'll
+09:49 --> 09:55
+
+notice is meta will likely pull spend down and so all i'm trying to get at here is at the end of the
+09:55 --> 10:00
+
+day this is why we always leave top spending ads on that are older right and say for example so you
+10:00 --> 10:04
+
+guys have ads that have spent hundreds of thousands of dollars but you know you're considering turning
+10:04 --> 10:08
+
+that off look at this mashup number five this was our top spender look at this it's just it's not
+10:08 --> 10:12
+
+getting anything now because what do we do we found a better ad we just made a better ad that's all we did
+10:12 --> 10:16
+
+guys okay and the team is doing everything that you guys have involved is exactly what our team is
+10:16 --> 10:20
+
+doing we're going through there and updating more as you guys understand but i wanted to film a loom
+10:20 --> 10:24
+
+to help you guys understand how hopefully you guys can see some winning ads i just showed you like
+10:24 --> 10:28
+
+like three different ads this is all the last seven days like when i say that the creative team is
+10:28 --> 10:33
+
+cracked like team is cracked right now we've got to get um these these accounts scaling so we locked in
+10:33 --> 10:38
+
+a little bit but the point is here is like this is why you shouldn't turn off ads that are top
+10:38 --> 10:42
+
+spending and that's the framework that we use in a long rant put short so hopefully that makes sense
+10:42 --> 10:46
+
+and hopefully this helps you guys uh better have some live examples in the account better understand
+10:46 --> 10:50
+
+how to turn ads off and on and also see some winners so you know it's real and things can actually
+10:50 --> 10:51
+
+pull spend

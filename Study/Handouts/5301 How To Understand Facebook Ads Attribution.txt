@@ -1,0 +1,739 @@
+How To Understand Facebook Ads Attribution
+
+2.How To Understand Facebook Ads Attribution - Evolve Start Here E.docx
+
+00:00 --> 00:05
+
+All right, so in this video, we talked about the importance of understanding click-based
+00:05 --> 00:09
+
+attribution or just the different types of attribution that are inside of Meta.
+00:10 --> 00:15
+
+So the first thing that I want you to understand is that Meta uses attribution settings in two
+00:15 --> 00:15
+
+ways.
+00:15 --> 00:19
+
+One is to help it learn who to go after.
+00:20 --> 00:24
+
+So for example, it's going to actually optimize around all of the different things that you
+00:24 --> 00:25
+
+tell it to do.
+00:25 --> 00:30
+
+So if you're running lowest cost, highest volume, and you're on a seven-day clicker,
+00:30 --> 00:37
+
+one-day view ratio, what Meta is going to do is it's going to use this attribution to learn
+00:37 --> 00:41
+
+from basically those parameters.
+00:41 --> 00:46
+
+And so for you right now, that might be a little bit over your head.
+00:46 --> 00:47
+
+If it isn't, then great.
+00:47 --> 00:51
+
+But the second thing that you need to understand is this is actually how Meta will report data
+00:51 --> 00:52
+
+back to you.
+00:52 --> 00:59
+
+So the purchases that it actually puts inside of the ads manager are also based off of these
+00:59 --> 00:59
+
+parameters.
+00:59 --> 01:08
+
+So if somebody clicks an ad and purchases within seven days, then you will be credited a purchase.
+01:08 --> 01:08
+
+Okay.
+01:08 --> 01:13
+
+And Loom is not showing me my little pen thing, but I can't draw anymore.
+01:13 --> 01:17
+
+But anyhow, you will be credited a purchase if someone clicks your ad.
+01:17 --> 01:23
+
+Say, for example, it's Monday today, someone clicks your ad, and then on Sunday, they purchase.
+01:24 --> 01:25
+
+Meta will count that as a purchase.
+01:25 --> 01:26
+
+Okay.
+01:26 --> 01:32
+
+But if they were to click the ad on Monday and they don't purchase until next Wednesday, so
+01:32 --> 01:35
+
+like 10 days go by, Meta will not take credit for that.
+01:35 --> 01:35
+
+Okay.
+01:36 --> 01:37
+
+Unless they click an ad again.
+01:37 --> 01:41
+
+So say, for example, if they click an ad on Monday and then they click an ad the next
+01:41 --> 01:45
+
+Tuesday and then purchase on Wednesday, of course, Meta will take credit for that.
+01:45 --> 01:47
+
+But hopefully you get my point here.
+01:47 --> 01:52
+
+Now, what some people don't understand is that one day view is also an attribution model
+01:52 --> 01:53
+
+inside of Meta.
+01:53 --> 01:55
+
+Now, why does Meta do this?
+01:55 --> 01:58
+
+Well, there is some place for view through attribution.
+01:58 --> 02:03
+
+If you ask me, for example, if you're a brand that doesn't have a lot of data and you're just
+02:03 --> 02:08
+
+trying to, you know, get people in front and say, for example, somebody clicks your ad on
+02:08 --> 02:12
+
+Monday and then two weeks go by and they keep seeing your ads, keep seeing your ads.
+02:12 --> 02:16
+
+And then they see your ad, you know, at lunch while they're on their phone and then decide
+02:16 --> 02:19
+
+to go and purchase later that night on their laptop.
+02:19 --> 02:22
+
+And Meta has, you know, the data to match them up.
+02:22 --> 02:26
+
+It will credit that ad with view through attribution purchases.
+02:26 --> 02:29
+
+Now, the reason why I'm explaining all this to you is because it's important for you to
+02:29 --> 02:32
+
+understand about how it can actually scale your ad account.
+02:32 --> 02:32
+
+Okay.
+02:32 --> 02:36
+
+And so for you to actually be able to see how much view through and how much click through
+02:36 --> 02:40
+
+attribution you have, you need to scroll down and you need to go to compare attribution
+02:40 --> 02:41
+
+settings.
+02:41 --> 02:44
+
+Now, what you'll do here is you'll be able to click seven day click.
+02:45 --> 02:46
+
+You can also click one day click as well.
+02:46 --> 02:48
+
+And I will click that for the sake of it.
+02:48 --> 02:52
+
+There's choose conversion count down here, which says, see every conversion that happened
+02:52 --> 02:53
+
+after an ad view or a click.
+02:53 --> 02:58
+
+And then this one is see only the first conversion that happened after an ad view or end click.
+02:58 --> 03:02
+
+And so this actually is pretty interesting because this kind of tells you like how many people
+03:02 --> 03:03
+
+purchase.
+03:03 --> 03:07
+
+It doesn't tell you new customers specifically, but it does tell you, you know, specifically
+03:07 --> 03:10
+
+just the first conversion, not if people bought multiple times.
+03:10 --> 03:15
+
+But the point of this is, as if I go into our main campaign here and actually let me just
+03:15 --> 03:16
+
+check to make sure that's all good to show.
+03:17 --> 03:18
+
+And we're all good.
+03:18 --> 03:23
+
+Now, if we jump into here, you can see that a lot of the purchases.
+03:23 --> 03:24
+
+That we're coming in.
+03:24 --> 03:28
+
+So if I filter by spend here, you'll be able to see all the ads that got spent from September
+03:28 --> 03:30
+
+1st to September 30th.
+03:30 --> 03:35
+
+We had $5,000 in spend and we had 120 total purchases.
+03:35 --> 03:38
+
+And now this is what most people think is just total purchases, right?
+03:38 --> 03:45
+
+But if you actually take a look at this, you can see that 77 of those 120 purchases were
+03:45 --> 03:52
+
+a one day view purchase, meaning that only 43 of them actually came from people clicking
+03:52 --> 03:53
+
+the ad.
+03:53 --> 03:58
+
+So the reason why this is important is because if we actually go into something called scaling
+03:58 --> 04:03
+
+protocol, now that all the sirens are gone inside of here, you'll notice that in this
+04:03 --> 04:10
+
+actual chart, we ask if more than 60% of the purchases are from click based attribution
+04:10 --> 04:14
+
+data or is click based attribution data actually meeting KPI.
+04:15 --> 04:20
+
+OK, and so, for example, if we go over here and we scroll to the right, you could see our
+04:20 --> 04:28
+
+return on ad spend goes from a 5.32 all the way down to a 2.24 on seven day click conversion
+04:28 --> 04:28
+
+only.
+04:28 --> 04:30
+
+Now, how does that happen?
+04:30 --> 04:34
+
+What is the most common reason why there's like so much view through data?
+04:34 --> 04:37
+
+It's mainly because of these few things that we've noticed.
+04:37 --> 04:38
+
+OK, first is email.
+04:39 --> 04:45
+
+So if you send an email, for example, and you do a drop or whatever, you do something that
+04:45 --> 04:48
+
+sends an email and you get a lot of people who come and purchase from that, Facebook will
+04:48 --> 04:52
+
+have a spike in attribution that day because obviously it gets a lot of people to come and
+04:52 --> 04:52
+
+buy.
+04:52 --> 04:55
+
+OK, that's the most common thing that applies to everyone.
+04:55 --> 04:57
+
+The second most common thing is returning customers.
+04:57 --> 05:01
+
+So if you've got you have a high returning customer rate, a lot of your returning customers are
+05:01 --> 05:02
+
+just purchasing anyways.
+05:03 --> 05:08
+
+But Facebook is taking that attribution on a view through level because, again, Facebook's
+05:08 --> 05:11
+
+job is to get you the highest volume of purchases at the lowest cost.
+05:11 --> 05:15
+
+And who is going to buy at a very low cost?
+05:15 --> 05:18
+
+Probably somebody that already knows you and has already bought from you.
+05:18 --> 05:25
+
+OK, and so when you give the machine the option to basically give attribution and optimize based
+05:25 --> 05:29
+
+off of one day view data and you have a lot of returning customers, you're going to see
+05:29 --> 05:31
+
+a very high view through data.
+05:31 --> 05:33
+
+OK, that's just what happens.
+05:33 --> 05:37
+
+Now, the third thing that is not as common for a lot of you, but if you're actually building
+05:37 --> 05:40
+
+a brand and kudos to you, you have organic presence.
+05:40 --> 05:44
+
+And this is what exactly happened to this brand specifically, where they have a lot of influencers
+05:44 --> 05:47
+
+and they have a lot of other things that are going on.
+05:47 --> 05:52
+
+And so Facebook right now is just collecting attribution from all these other platforms,
+05:52 --> 05:53
+
+hard work.
+05:53 --> 05:58
+
+And what ends up happening is you start inflating your Facebook data and you might start overspending
+05:58 --> 05:58
+
+dramatically.
+05:59 --> 06:04
+
+And what happens is in this instance, you might be wondering, well, you spent 7K at a five.
+06:04 --> 06:05
+
+Why didn't you spend more?
+06:05 --> 06:12
+
+It's because our actual seven day click KPI was not meeting the target KPI that we had.
+06:12 --> 06:15
+
+We were trying to be like a 2.53 X on seven day click basis.
+06:15 --> 06:18
+
+OK, and so now we're seeing way more one day view data, which is not good.
+06:19 --> 06:21
+
+Now, the other metric in here is one day click.
+06:21 --> 06:21
+
+This is good.
+06:21 --> 06:26
+
+This is just good for you to see how many people actually buying within 24 hours of clicking
+06:26 --> 06:26
+
+your ad.
+06:26 --> 06:28
+
+That kind of shows you the overall effectiveness of your ad.
+06:29 --> 06:31
+
+It also helps you better understand a little bit more of your customer journey.
+06:31 --> 06:36
+
+You know, for example, if you test a new creative and say the first day it doesn't get the
+06:36 --> 06:40
+
+best return on ad spend, well, it might just take a little bit longer for people to actually
+06:40 --> 06:42
+
+purchase, where sometimes seven day click and one day click are very close.
+06:42 --> 06:48
+
+Now, for most of you, you might not be dealing with this severe amount of one day view attribution.
+06:48 --> 06:52
+
+But the thing that I want you to understand is that this is something that is very, very,
+06:52 --> 06:56
+
+very important as you start to scale and as you start to become a bigger brand.
+06:56 --> 06:56
+
+Okay.
+06:56 --> 07:01
+
+And so now what we decided to do for this brand specifically, let me go ahead and slide over.
+07:01 --> 07:07
+
+So in this next month here, you'll see that we actually launched a seven day click only campaign.
+07:08 --> 07:12
+
+And this is also a reminder to test your LPs because our LP campaign was actually the top
+07:12 --> 07:15
+
+performing one also on seven day click attribution.
+07:15 --> 07:21
+
+If I pull this out and what you'll notice inside of here is that our all acquisition campaign
+07:21 --> 07:28
+
+actually only spent $8,000 at a, of course, 7.79 X reported return on ad spend.
+07:28 --> 07:33
+
+But again, if we go into the compare attributions, we go to seven day click and we scroll over,
+07:33 --> 07:39
+
+we can see that our actual return on ad spend on a click basis was 2.83.
+07:40 --> 07:45
+
+However, for our seven day click specific campaign, which I'm going to get into in a second and show
+07:45 --> 07:50
+
+you guys was at a 3.13 and was also at far more scale.
+07:50 --> 07:53
+
+We spent, I believe it was $24,000.
+07:53 --> 07:59
+
+So three times as much at a higher return on ad spend simply by changing the attribution setting
+07:59 --> 08:04
+
+and letting Facebook start to optimize more for click based customers rather than view through
+08:04 --> 08:04
+
+customers, right?
+08:04 --> 08:07
+
+Like, look at this, you're looking at a 7.79 X return on ad spend.
+08:07 --> 08:08
+
+Most people would lose their mind.
+08:08 --> 08:09
+
+Like, oh my God, it's insane.
+08:09 --> 08:13
+
+But we know deep on a deeper level that this data is not incremental.
+08:14 --> 08:15
+
+Okay.
+08:15 --> 08:20
+
+And that is the whole goal of Facebook is if you want Facebook to drive sales on the store
+08:20 --> 08:22
+
+that you can actually see.
+08:22 --> 08:22
+
+Okay.
+08:22 --> 08:25
+
+And so that's why we track seven day click basis.
+08:25 --> 08:28
+
+And that's why it's so important for you to actually look into that.
+08:28 --> 08:32
+
+Now, if you have a tool like triple whale, I'm actually going to explain the difference
+08:32 --> 08:34
+
+of that as well in this video or probably in another video.
+08:34 --> 08:38
+
+But that's the difference between TA and TA plus view.
+08:38 --> 08:39
+
+Okay.
+08:39 --> 08:43
+
+Because we want to eliminate the view through data, not saying that view through data doesn't
+08:43 --> 08:43
+
+play a part.
+08:43 --> 08:46
+
+It definitely can, but it's not incremental.
+08:47 --> 08:47
+
+Okay.
+08:47 --> 08:52
+
+And so that's why when we're looking at our overall sales and our ads and how well they're
+08:52 --> 08:55
+
+performing, we're constantly looking at seven day click attribution.
+08:55 --> 09:00
+
+Let me actually go ahead and jump into these ad sets to show you the ads as well, or not the
+09:00 --> 09:02
+
+ads as well, but to show you it was the same ads running.
+09:03 --> 09:03
+
+All right.
+09:03 --> 09:04
+
+So here we are.
+09:04 --> 09:06
+
+This is the seven day click one day view campaign.
+09:06 --> 09:07
+
+All right.
+09:07 --> 09:10
+
+And as I click in here, you can see we have our champions ad running.
+09:10 --> 09:13
+
+We have our DCTs, AI DCT there, DCT 114.
+09:13 --> 09:15
+
+You can see all of the DCTs that were running.
+09:16 --> 09:20
+
+And if we go into the seven day click campaign again over here, there's obviously not as many
+09:20 --> 09:21
+
+in there because we started this.
+09:21 --> 09:23
+
+I think it actually started it later in the month.
+09:24 --> 09:26
+
+I want this to load without, there we go.
+09:26 --> 09:27
+
+So seven day click campaign.
+09:27 --> 09:31
+
+If we click inside of here, you can see there's all the same ones, AI DCT, all that kind of
+09:31 --> 09:31
+
+stuff.
+09:31 --> 09:33
+
+And this was the campaign that absolutely crushed it.
+09:33 --> 09:37
+
+Now, the reason why I said multiple attribution is because our team accidentally sent this up
+09:37 --> 09:38
+
+as a seven day click one day view.
+09:38 --> 09:40
+
+And I got really mad at them and I said, no.
+09:41 --> 09:42
+
+And so they switched it.
+09:42 --> 09:45
+
+But the point of this is, is that is why attribution matters.
+09:45 --> 09:46
+
+And that's why you need to understand it.
+09:46 --> 09:46
+
+Okay.
+09:46 --> 09:52
+
+So just to be clear, this does not mean that you should go and set seven day click just because
+09:52 --> 09:54
+
+of this, just because of these results.
+09:54 --> 09:54
+
+Okay.
+09:54 --> 09:58
+
+This client had a very specific view through problem.
+09:58 --> 10:00
+
+How do you know what is a specific view through problem?
+10:00 --> 10:07
+
+Well, I would say if more than 60% of your purchases are, sorry, more than, more than half
+10:07 --> 10:12
+
+of your purchases are coming from view through, which in this instance, it was for this client,
+10:12 --> 10:12
+
+right?
+10:12 --> 10:16
+
+We had, I believe it was, let me just take a look, compare attribution setting, seven day
+10:16 --> 10:16
+
+click.
+10:16 --> 10:20
+
+They had 234 total purchases and 77 of them were seven day click.
+10:20 --> 10:24
+
+So that means 77 of the 234 was 32%.
+10:24 --> 10:28
+
+So only 32% of their purchases were actually from people clicking the ads.
+10:28 --> 10:34
+
+So that means the other hundred and however many, almost 200 purchases came from view through
+10:34 --> 10:39
+
+attribution, which means that they had basically 70% of their purchases were just people viewing
+10:39 --> 10:40
+
+the ad and not even clicking it.
+10:40 --> 10:41
+
+Right.
+10:41 --> 10:45
+
+And this also sometimes gives you insights of like, you might see an ad like this, right?
+10:45 --> 10:49
+
+It had nine purchases and you might be like, why isn't Facebook scaling this harder?
+10:50 --> 10:52
+
+This had zero click through purchases, right?
+10:52 --> 10:55
+
+So Facebook was literally just showing this to people and collecting attribution.
+10:55 --> 10:56
+
+And that was it.
+10:56 --> 10:56
+
+Okay.
+10:56 --> 10:59
+
+And this is one of the biggest things we see with brands that are struggling to scale.
+10:59 --> 11:03
+
+But long story short is that this does not mean you have to run seven day click.
+11:03 --> 11:05
+
+Does this mean that you should test it?
+11:05 --> 11:07
+
+I 100% would say it's worth a test for you.
+11:07 --> 11:11
+
+Is this going to scale your ad account from a thousand to $10,000 per day?
+11:11 --> 11:11
+
+Absolutely not.
+11:12 --> 11:15
+
+But is this going to help drive more incrementality, especially if you're a bigger brand?
+11:16 --> 11:16
+
+100%.
+11:16 --> 11:16
+
+Okay.
+11:16 --> 11:19
+
+Because you need to make sure that you're not overspending on meta.
+11:19 --> 11:23
+
+And if you feel like you're having rollercoaster days, go and check your view through attribution
+11:23 --> 11:25
+
+because you might have some bad view through attribution.
+11:26 --> 11:30
+
+Even with our brands where say it's the inverse, say 77%.
+11:30 --> 11:31
+
+So I don't know what this is.
+11:31 --> 11:34
+
+Let's just say like 160 is rough math around that.
+11:34 --> 11:39
+
+So 170 of our purchases are coming from click-based data.
+11:39 --> 11:44
+
+So say it's the inverse, say now 70% of our purchases are click-based.
+11:45 --> 11:49
+
+Even in that instance, sometimes we still test a seven day click campaign just to see if Facebook
+11:49 --> 11:50
+
+optimizes differently.
+11:50 --> 11:54
+
+But it's important for you to understand the attribution settings inside of here.
+11:54 --> 11:59
+
+Now, unless you're a brand spending like over $100,000 per day, you probably don't need to
+11:59 --> 12:02
+
+worry about one day click attribution or anything like that.
+12:03 --> 12:07
+
+Just know that we at the agency only really use two attribution settings.
+12:08 --> 12:11
+
+One is seven day click and one day view or one day view.
+12:11 --> 12:14
+
+And that's for brands that are usually at lower spends that need more data.
+12:14 --> 12:20
+
+And when I say lower spends, like less than $1,000 per day, or even if you're spending less
+12:20 --> 12:24
+
+than $1,000 per day, but you have like in that instance that I showed with, uh, with this
+12:24 --> 12:27
+
+brand here, we were spending less than $1,000 per day, but the view through was just terrible.
+12:27 --> 12:29
+
+It's still worth a switch.
+12:29 --> 12:32
+
+But for most of you guys that don't have really big brand presence, it's not really needed.
+12:33 --> 12:37
+
+And I would say if you're spending above $1,000 per day, or again, you have bad view through
+12:37 --> 12:40
+
+attribution, you should be using seven day click.
+12:40 --> 12:40
+
+Okay.
+12:40 --> 12:42
+
+So hopefully that makes sense.
+12:42 --> 12:46
+
+If you guys have any questions about this as always ask me in the chat, um, but hope this
+12:46 --> 12:47
+
+helps clarify things.
+12:47 --> 12:50
+
+And if you're a bigger brand struggling with view through attribution, or like you can't
+12:50 --> 12:54
+
+figure out maybe why you're scaling is a little bit rocky, or you want to see if this can help
+12:54 --> 12:58
+
+improve your overall performance, because it does help the machine learn off of data that
+12:58 --> 13:00
+
+is from people clicking and not just viewing.
+13:01 --> 13:03
+
+This is definitely recommended as a test.
+13:03 --> 13:03
+
+Okay.

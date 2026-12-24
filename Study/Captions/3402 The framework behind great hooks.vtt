@@ -1,0 +1,613 @@
+WEBVTT
+
+00:00:00.000 --> 00:00:03.520
+All right, now in this video, we&#x27;re going to talk about the framework behind great hooks.
+
+00:00:03.520 --> 00:00:07.356
+Now, I want to talk about this before we actually get into the actual writing of hooks, because I
+
+00:00:07.356 --> 00:00:08.920
+think it&#x27;s important for you guys to understand these frameworks.
+
+00:00:08.920 --> 00:00:13.680
+Now, I didn&#x27;t put this into a fancy slide, just because we&#x27;re kind of getting more into some of the
+
+00:00:13.680 --> 00:00:17.640
+tactical stuff here. But essentially, the hook is the number one job of the writer.
+
+00:00:17.640 --> 00:00:24.760
+If your ad is not working, it is 98%, probably 99% of the time due to your hook, okay?
+
+00:00:24.760 --> 00:00:28.733
+And the number one thing that I need you guys to understand, and I have this great example here to
+
+00:00:28.733 --> 00:00:33.280
+help it kind of hit home, is your hook has to be sticky, okay?
+
+00:00:33.280 --> 00:00:35.440
+And I&#x27;m going to give full credit to Adley here.
+
+00:00:35.440 --> 00:00:38.527
+You guys will see kind of her information, some of her stuff down below.
+
+00:00:38.527 --> 00:00:44.240
+Your hook has to create an itch, okay? And then you can&#x27;t scratch that itch, okay?
+
+00:00:44.240 --> 00:00:46.840
+And what that does is that keeps the user engaged.
+
+00:00:46.840 --> 00:00:52.360
+I want to use the example of phishing, because it is going to be a great, like a very visual example
+
+00:00:52.360 --> 00:00:57.440
+for you guys. But when you&#x27;re phishing, you don&#x27;t just want the fish to bite on the hook and then fall
+
+00:00:57.440 --> 00:01:00.484
+off, right? Like, imagine you&#x27;re fishing and you get the fish on the hook.
+
+00:01:00.484 --> 00:01:02.040
+You&#x27;re like, oh, we got a fish on the hook, right?
+
+00:01:02.040 --> 00:01:05.360
+And then it&#x27;s like, you do one reel and it&#x27;s like, and then the fish falls off.
+
+00:01:05.360 --> 00:01:06.895
+And then you do it again, you get, oh, we got a bite.
+
+00:01:06.895 --> 00:01:12.046
+You do one reel and the fish falls off. It&#x27;s like, it doesn&#x27;t matter if you have the best hook in the
+
+00:01:12.046 --> 00:01:17.480
+world for getting the fish to grab on. If it can&#x27;t keep them on, it&#x27;s a terrible hook, okay?
+
+00:01:17.480 --> 00:01:20.807
+So I need you guys to understand that. Like, some of you guys are so obsessed, and I was too.
+
+00:01:20.807 --> 00:01:24.364
+It was the exact same way. I was so obsessed with high hook rates.
+
+00:01:24.364 --> 00:01:28.280
+But it does not matter if they don&#x27;t keep watching, okay?
+
+00:01:28.280 --> 00:01:34.600
+And so again, you want the fish to stay on the hook so you can fully reel it in, right?
+
+00:01:34.600 --> 00:01:38.380
+The same idea applies to hooks on your ads, all right?
+
+00:01:38.380 --> 00:01:41.734
+You might have a great hook that gets a lot of bites, but you don&#x27;t want bites.
+
+00:01:41.734 --> 00:01:46.920
+You want sales, right? And so if you can&#x27;t reel it in, then who cares, right?
+
+00:01:46.920 --> 00:01:51.347
+So again, content creator goals. I want you guys to understand that for me to kind of develop this
+
+00:01:51.347 --> 00:01:54.120
+framework, or not even me develop it. This is actually fully credit to Adley.
+
+00:01:54.120 --> 00:01:57.470
+I&#x27;m just kind of sharing it with you guys. And I&#x27;ve kind of added my own examples and stuff like that
+
+00:01:57.470 --> 00:02:02.708
+and stolen one of hers. But essentially here, like when you study some of the people who are the best
+
+00:02:02.708 --> 00:02:06.936
+in the world at creating hooks, you start to pick things up, okay?
+
+00:02:06.936 --> 00:02:14.433
+And so you have to understand that content creators, like their content is not forced to audiences
+
+00:02:14.433 --> 00:02:17.800
+like we are forcing to audience with our ads, okay?
+
+00:02:17.800 --> 00:02:23.720
+We have an advantage as marketers because we are forcing our content onto people.
+
+00:02:23.720 --> 00:02:28.967
+Content creators don&#x27;t have that luxury. They have to just compete in the freaking auction of just
+
+00:02:28.967 --> 00:02:33.298
+millions and millions of videos at this point every single day, right?
+
+00:02:33.298 --> 00:02:38.440
+And so you have to understand like their goal and their success metrics are insane, okay?
+
+00:02:38.440 --> 00:02:45.120
+So what they actually want is 90% retention for the first six seconds.
+
+00:02:45.120 --> 00:02:51.627
+So I want you guys to think how like one second, two second, three second, four seconds, five seconds,
+
+00:02:51.627 --> 00:02:55.920
+six, like six full seconds where 90% of people are watching.
+
+00:02:55.920 --> 00:03:01.984
+Like that is astronomically high compared to what most of you guys are able to actually get with your
+
+00:03:01.984 --> 00:03:05.320
+ads, okay? And so when I study from these people, I&#x27;m like, hey, you know what?
+
+00:03:05.320 --> 00:03:11.840
+If I could even just get 45% of people, that&#x27;s going to like probably be a banging ad, okay?
+
+00:03:11.840 --> 00:03:18.028
+But we have to strive high, okay? And so my point with this is hook must haves are emotions, curiosity
+
+00:03:18.028 --> 00:03:22.880
+gaps, and high stakes. Now, not every single hook that works has to have all three of these.
+
+00:03:22.880 --> 00:03:27.320
+Again, there are obviously hooks that don&#x27;t have all three, but a lot of great hooks do.
+
+00:03:27.320 --> 00:03:30.739
+They have emotion, they have curiosity gap, and they have high stakes, okay?
+
+00:03:30.739 --> 00:03:32.146
+And we&#x27;re going to break some of this stuff down.
+
+00:03:32.146 --> 00:03:33.760
+Emotion not so much. You guys kind of know what that is.
+
+00:03:33.760 --> 00:03:37.432
+But curiosity gaps and high stakes, as you guys can probably see down below, we&#x27;re going to get a lot
+
+00:03:37.432 --> 00:03:40.967
+into those in their own modules. But first example here, and this is one that I&#x27;m stealing from Adley
+
+00:03:40.967 --> 00:03:46.976
+because I love it so much. The hook is this 25-year-old knows exactly how I&#x27;m going to die just from
+
+00:03:46.976 --> 00:03:52.063
+this. Okay. Does that have emotion? Yeah. That kind of scares me.
+
+00:03:52.063 --> 00:03:58.040
+Like, okay, I have like this fear emotion. Like this guy knows I&#x27;m going to die, right?
+
+00:03:58.040 --> 00:04:01.440
+Curiosity gap. How does a 25-year-old know how I&#x27;m going to die?
+
+00:04:01.440 --> 00:04:04.631
+That&#x27;s kind of, that&#x27;s a huge gap that we have to bridge.
+
+00:04:04.631 --> 00:04:08.360
+And is dying high stakes? Yeah, it&#x27;s pretty high stakes.
+
+00:04:08.360 --> 00:04:13.811
+Okay. And what this is, is this is an entertainment wrapper that funnels all the way down to a genetic
+
+00:04:13.811 --> 00:04:19.400
+testing kit. Okay. At the end of the day, they&#x27;re selling a genetic testing kit.
+
+00:04:19.400 --> 00:04:22.920
+There&#x27;s nothing that crazy or that unique about it.
+
+00:04:22.920 --> 00:04:25.160
+But this one tells you how you&#x27;re going to die.
+
+00:04:25.160 --> 00:04:28.651
+That is how they have positioned it. You guys are going to, you guys are going to hear positioning
+
+00:04:28.651 --> 00:04:31.398
+over and over and over again because positioning is everything.
+
+00:04:31.398 --> 00:04:37.280
+All right. That&#x27;s an insane example, but they essentially made themselves their own category of like,
+
+00:04:37.280 --> 00:04:41.680
+Hey, here&#x27;s, you know, exactly how you&#x27;re going to find out when you&#x27;re going to die.
+
+00:04:41.680 --> 00:04:43.720
+Now, this is an actual video. This is not made up.
+
+00:04:43.720 --> 00:04:45.600
+Like this is an actual video that went super viral.
+
+00:04:45.600 --> 00:04:48.452
+I tried to find the example. I couldn&#x27;t find it.
+
+00:04:48.452 --> 00:04:50.955
+But anyways, like this is a legitimate video.
+
+00:04:50.955 --> 00:04:54.200
+Okay. Full credit to Adley here. I fully stole this from her.
+
+00:04:54.200 --> 00:04:56.790
+It&#x27;s actually in her thing as well, which you guys will find down below.
+
+00:04:56.790 --> 00:04:58.520
+But I want to share this because it&#x27;s so powerful.
+
+00:04:58.520 --> 00:05:00.960
+Here&#x27;s one that I stole from the authority one, right?
+
+00:05:00.960 --> 00:05:03.960
+This is how my nonverbal toddler found his voice.
+
+00:05:03.960 --> 00:05:05.855
+What kind of emotion does that create? That creates hope.
+
+00:05:05.855 --> 00:05:08.060
+Kind of creates a sympathy. Like, oh my goodness.
+
+00:05:08.060 --> 00:05:10.349
+Like, wow, this is, this is an incredible story.
+
+00:05:10.349 --> 00:05:14.505
+Like this is possible. Right? How did a nonverbal toddler find its voice?
+
+00:05:14.505 --> 00:05:17.063
+It&#x27;s nonverbal. How, how did it find its voice?
+
+00:05:17.063 --> 00:05:21.800
+Right? And then high stakes. The, the kid was diagnosed, or at least that&#x27;s what this is communicating
+
+00:05:21.800 --> 00:05:25.640
+as nonverbal. So it&#x27;s like, that&#x27;s pretty high stakes.
+
+00:05:25.640 --> 00:05:27.880
+Like this kid was essentially done for. Right?
+
+00:05:27.880 --> 00:05:31.700
+And then it found his voice. Right? Very high stakes, especially for parents that potentially think
+
+00:05:31.700 --> 00:05:36.510
+that their kid might be nonverbal. Right? And again, if this works for a nonverbal toddler, don&#x27;t you
+
+00:05:36.510 --> 00:05:38.760
+think it&#x27;s going to work for ones that aren&#x27;t?
+
+00:05:38.760 --> 00:05:42.640
+Yeah. Right? All of these copywriting pencils, as you can see, they&#x27;re starting to come together.
+
+00:05:42.640 --> 00:05:47.377
+Here&#x27;s another amazing one that I love. I&#x27;ve had four cats in my life and I&#x27;m embarrassed to say, I
+
+00:05:47.377 --> 00:05:49.600
+just learned this. Now, does this have emotion?
+
+00:05:49.600 --> 00:05:52.571
+Yeah. It literally says embarrassed. Right? I&#x27;m embarrassed.
+
+00:05:52.571 --> 00:05:56.760
+Right? It&#x27;s a, that&#x27;s a motion that so many people can tap into curiosity.
+
+00:05:56.760 --> 00:06:01.990
+What did this authority just learn? Okay. This person has four cats and like, they just learned this.
+
+00:06:01.990 --> 00:06:05.200
+Like what, what did they learn? And then high stakes.
+
+00:06:05.200 --> 00:06:08.320
+Where&#x27;s the high stakes here? Well, it&#x27;s actually in the visual.
+
+00:06:08.320 --> 00:06:15.002
+Okay. This is literally a video of this guy. Like the hook starts with him throwing four cats into a
+
+00:06:15.002 --> 00:06:17.542
+boat. And it&#x27;s like, whoa, whoa, whoa, whoa. Wait a second.
+
+00:06:17.542 --> 00:06:19.868
+What is this catch just like flying in the air in a lake?
+
+00:06:19.868 --> 00:06:23.080
+Like what is going on? Right? That is the high stakes.
+
+00:06:23.080 --> 00:06:27.813
+So high stakes aren&#x27;t always in the text. It can also be in the visual, which is important.
+
+00:06:27.813 --> 00:06:30.840
+Why your editors need to understand this stuff as well.
+
+00:06:30.840 --> 00:06:35.394
+And for you, where it&#x27;s like, you don&#x27;t have to incorporate all of these things into your written
+
+00:06:35.394 --> 00:06:39.160
+hook. Some of it can be supported with the visual as well.
+
+00:06:39.160 --> 00:06:43.367
+Even though this cat being thrown in the boat has nothing to do with the fact that, you know, this guy
+
+00:06:43.367 --> 00:06:45.733
+saying I&#x27;ve had four cats in my life. I&#x27;m embarrassed to say, I just learned this.
+
+00:06:45.733 --> 00:06:48.319
+It just creates high stakes. It&#x27;s like, whoa, what&#x27;s going on?
+
+00:06:48.319 --> 00:06:50.960
+Like what&#x27;s going to happen to this cat? Like, and then they&#x27;re kind of like locked in.
+
+00:06:50.960 --> 00:06:54.803
+Now, this might be more of a bite hook where a lot of people stop to just watch this, like make sure
+
+00:06:54.803 --> 00:06:56.800
+the cat&#x27;s okay. And then they don&#x27;t care. And they scroll on.
+
+00:06:56.800 --> 00:07:00.212
+But again, there&#x27;s high stakes here because like, what&#x27;s going to happen to this cat?
+
+00:07:00.212 --> 00:07:05.273
+Right? Visual high stakes. Okay. Another great thing over here when it comes to like the framework
+
+00:07:05.273 --> 00:07:07.720
+behind great hooks is starting in the action.
+
+00:07:07.720 --> 00:07:10.470
+Don&#x27;t overly explain what you&#x27;re talking about.
+
+00:07:10.470 --> 00:07:14.560
+Just, just start it right in the action. And this applies even to yap sessions here.
+
+00:07:14.560 --> 00:07:17.838
+Now I&#x27;m going to show you guys a very extreme example of this.
+
+00:07:17.838 --> 00:07:23.240
+That is again, like a pretty large winning ad, but this ad is just titled choking incident.
+
+00:07:23.240 --> 00:07:26.560
+And this guy is literally like the first 12 seconds is choking.
+
+00:07:26.560 --> 00:07:29.564
+Like, is this not high stakes? Uh, yeah. Is there emotion in this?
+
+00:07:29.564 --> 00:07:32.000
+A hundred percent. Like you&#x27;re freaking out right now.
+
+00:07:32.000 --> 00:07:34.263
+And then again, is there a curiosity gap? It&#x27;s like, yeah.
+
+00:07:34.263 --> 00:07:36.930
+Like what is, what&#x27;s going on? Like what&#x27;s going to happen to this guy?
+
+00:07:36.930 --> 00:07:39.488
+Like this guy&#x27;s literally choking. And then it goes, Hey, I&#x27;m Spencer.
+
+00:07:39.488 --> 00:07:42.040
+Great name. Uh, Spencer Kelly. I&#x27;m an emergency technician.
+
+00:07:42.040 --> 00:07:46.803
+Boom. Authority. Right. I get countless emergency calls and there&#x27;s one type of call that still haunts
+
+00:07:46.803 --> 00:07:52.821
+me. It&#x27;s the choking one. Right. And so again, they started right in the action and then they start to
+
+00:07:52.821 --> 00:07:58.069
+explain it. Right. So, you know, add these framework is you&#x27;ll get, to the point eventually.
+
+00:07:58.069 --> 00:08:02.400
+Right. But even for yap sessions here, like here&#x27;s another one of just like this authority, again,
+
+00:08:02.400 --> 00:08:05.880
+talking about pros and cons. He&#x27;s not saying like, I&#x27;m going to pause it here.
+
+00:08:05.880 --> 00:08:09.985
+He&#x27;s not saying here are, you know, here&#x27;s our, here, I&#x27;m going to explain to you today what the pros
+
+00:08:09.985 --> 00:08:11.822
+and cons of this thing are. If you want to learn.
+
+00:08:11.822 --> 00:08:13.720
+It&#x27;s like, no, he just, he just gets straight to it.
+
+00:08:13.720 --> 00:08:16.653
+He&#x27;s like, drink alcohol. If you want to destroy your liver.
+
+00:08:16.653 --> 00:08:21.557
+Right. So boom, he goes straight to the point and he starts comparing these things one-to-one.
+
+00:08:21.557 --> 00:08:24.536
+Right. And so you have to think about that. Like that&#x27;s right in the action.
+
+00:08:24.536 --> 00:08:27.120
+Even though he&#x27;s just talking, there&#x27;s no like actual action.
+
+00:08:27.120 --> 00:08:31.000
+There&#x27;s no person actually joking, but he&#x27;s getting straight to the point.
+
+00:08:31.000 --> 00:08:35.080
+He&#x27;s starting it in the action and he&#x27;s not overly explaining it.
+
+00:08:35.080 --> 00:08:38.040
+Okay. The next one down here is have zero backstory.
+
+00:08:38.040 --> 00:08:40.600
+I&#x27;m just going to scroll down so you can see all this has your backstory.
+
+00:08:40.600 --> 00:08:45.640
+So again, we are making videos that users were not planning on watching, right?
+
+00:08:45.640 --> 00:08:47.960
+They&#x27;re scrolling through their feed. They&#x27;re just trying to be entertained.
+
+00:08:47.960 --> 00:08:53.068
+They&#x27;re not planning on watching. And they didn&#x27;t specifically go on Netflix and be like, I want to
+
+00:08:53.068 --> 00:08:58.040
+learn about it&#x27;s crazy as this is like, I don&#x27;t, I wanted to learn about Epstein files.
+
+00:08:58.040 --> 00:08:59.720
+You don&#x27;t like, you don&#x27;t go watch that documentary on Netflix.
+
+00:08:59.720 --> 00:09:01.480
+Like you didn&#x27;t personally choose to do that.
+
+00:09:01.480 --> 00:09:06.673
+You are being interrupted. Okay. And so you can&#x27;t make them feel like they&#x27;re missing something about
+
+00:09:06.673 --> 00:09:08.920
+you or that like, they don&#x27;t like, they don&#x27;t know.
+
+00:09:08.920 --> 00:09:11.360
+It&#x27;s not like, if you know, you know, sort of thing, right?
+
+00:09:11.360 --> 00:09:14.440
+There has to be zero backstory. Everybody has to just be able to get it.
+
+00:09:14.440 --> 00:09:18.164
+Or at least the person that you&#x27;re targeting has to be able to get it just by seeing it.
+
+00:09:18.164 --> 00:09:21.680
+Right. If they feel like they&#x27;re missing something, they&#x27;re like, wait, what, what is going on?
+
+00:09:21.680 --> 00:09:25.280
+Like, they&#x27;re just going to scroll. Okay. Zero chaos.
+
+00:09:25.280 --> 00:09:27.760
+This is another one that is super important, right?
+
+00:09:27.760 --> 00:09:33.815
+A lot of you guys do this crazy editing. There&#x27;s so many things to focus on.
+
+00:09:33.815 --> 00:09:37.264
+There&#x27;s like this sensory overload. And at the end of the day, a confused brain will scroll again.
+
+00:09:37.264 --> 00:09:41.475
+You might get bites, but if, if the person was just confused and like, what is going on?
+
+00:09:41.475 --> 00:09:45.080
+They&#x27;re just going to scroll. And the biggest, biggest, biggest, biggest thing here.
+
+00:09:45.080 --> 00:09:50.976
+And I love that Abby calls this out. And cause it applies so much to marketing is we want people to be
+
+00:09:50.976 --> 00:09:55.080
+curious, curious, not confused. I just made up my own word.
+
+00:09:55.080 --> 00:09:59.820
+We want them curious, not confused. Right. So when in doubt, dumb it down, right?
+
+00:09:59.820 --> 00:10:04.746
+Just try to simplify it down. And again, we want people to be curious, but we do not want them to be
+
+00:10:04.746 --> 00:10:07.320
+confused. Okay. And then another, just a good note from Adley.
+
+00:10:07.320 --> 00:10:10.800
+And again, you guys can check out Violish. It&#x27;s full credit to them for this framework.
+
+00:10:10.800 --> 00:10:15.080
+And there&#x27;s a lot of other things that I&#x27;ve taken from there to apply and share with you guys here.
+
+00:10:15.080 --> 00:10:17.080
+But I always try to give credit where credit is due.
+
+00:10:17.080 --> 00:10:20.920
+Adley is a killer. I&#x27;ve seen her speak, uh, at, on stages and stuff like that.
+
+00:10:20.920 --> 00:10:24.820
+I&#x27;ve, you know, I&#x27;ve gone through her programs multiple times and, you know, she is just a killer when
+
+00:10:24.820 --> 00:10:28.600
+it comes to just creating content and you can check out her profile and all that kind of stuff.
+
+00:10:28.600 --> 00:10:31.560
+I&#x27;ll actually link it here. So you guys go check her out and just watch her videos too.
+
+00:10:31.560 --> 00:10:34.280
+It&#x27;s she, she literally practices what she preaches.
+
+00:10:34.280 --> 00:10:37.680
+And I want to show you one video specifically that like really hit home for me.
+
+00:10:37.680 --> 00:10:40.680
+All right. Amazing. So here&#x27;s Adley here again, 1.2 million followers.
+
+00:10:40.680 --> 00:10:44.600
+Like she practices what she preaches 62 million views, a hundred million views guys.
+
+00:10:44.600 --> 00:10:49.223
+Like, you know, she knows how to create curiosity gaps, but I want to share this video specifically.
+
+00:10:49.223 --> 00:10:52.320
+Cause when I first watched this video, I was like, I get it.
+
+00:10:52.320 --> 00:10:59.000
+So let&#x27;s go ahead and play this video. Video using pregnancy test for.
+
+00:10:59.000 --> 00:11:09.547
+I got it. Do you have a hammer? So if I was going to make a video first, I would probably start doing
+
+00:11:09.547 --> 00:11:13.424
+something like this. Now I&#x27;m taking something that people associate with happiness and I&#x27;m destroying
+
+00:11:13.424 --> 00:11:19.363
+it in order to stop the scroll, grab attention, immediately spark an emotion and installing a
+
+00:11:19.363 --> 00:11:22.360
+curiosity gap to keep that emotion in the forefront of their minds.
+
+00:11:22.360 --> 00:11:27.285
+Next, I&#x27;ll do something intentional, like setting this aside to anchor something that will make sense
+
+00:11:27.285 --> 00:11:32.120
+later as a retention tactic. Next, I&#x27;ll take the blue pieces here and drop them in something useful to
+
+00:11:32.120 --> 00:11:36.733
+me, but doesn&#x27;t add up yet to the viewer. I obviously don&#x27;t have the materials or know how for this
+
+00:11:36.733 --> 00:11:41.198
+niche. So I found some videos online. I would show how I&#x27;ve molded these items into a gold setting and
+
+00:11:41.198 --> 00:11:45.369
+memorialized one of the most important moments in someone&#x27;s life into a beautiful keepsake.
+
+00:11:45.369 --> 00:11:49.913
+Because if 99% of us are just mindlessly scrolling Instagram and you come across a girl trying to
+
+00:11:49.913 --> 00:11:52.480
+promote her small jewelry business, you&#x27;re probably not going to care.
+
+00:11:52.480 --> 00:11:56.947
+I&#x27;m probably not going to care. But with this model, you see that way more of us are willing to watch
+
+00:11:56.947 --> 00:12:01.729
+this video and slowly be psychologically funneled into an emotional connection with this jewelry
+
+00:12:01.729 --> 00:12:05.800
+company that we never would have been open to learning about or discovering otherwise.
+
+00:12:05.800 --> 00:12:10.511
+So that&#x27;s maybe one of the ways that I would market a small jewelry company on Etsy using the
+
+00:12:10.511 --> 00:12:13.280
+BillionView formula. So absolutely savage, right?
+
+00:12:13.280 --> 00:12:16.992
+When we think about that and we, you know, just to zoom out here and going to kind of scroll back up
+
+00:12:16.992 --> 00:12:20.620
+and wrap this up. When you think about that, it&#x27;s like, oh, wow.
+
+00:12:20.620 --> 00:12:25.909
+Yeah, that is very clear. It&#x27;s very obvious rather than, hey, I&#x27;m Sarah and I have this jewelry
+
+00:12:25.909 --> 00:12:31.320
+company. It&#x27;s like they do something that, again, has emotion, has a curiosity gap, has high stakes,
+
+00:12:31.320 --> 00:12:33.407
+right? And they&#x27;re able to funnel people through.
+
+00:12:33.407 --> 00:12:36.760
+And we&#x27;re going to talk about that as well and the two different types of hooks that you can use.
+
+00:12:36.760 --> 00:12:39.981
+Because obviously that&#x27;s a hook that applies to essentially everybody or at least people who, you
+
+00:12:39.981 --> 00:12:43.640
+know, care about pregnancy tests. But again, anybody can watch that hook, right?
+
+00:12:43.640 --> 00:12:46.184
+And so, again, that&#x27;s the framework behind great hooks.
+
+00:12:46.184 --> 00:12:51.855
+Huge, huge shout out to Adley. I&#x27;m not even going to pretend that, like, this is all 100% me.
+
+00:12:51.855 --> 00:12:55.692
+She is an incredible content creator. And again, when you study some of the best content creators and
+
+00:12:55.692 --> 00:13:01.085
+what they do and the systems and the processes that they follow, it can be applied to ads and it can
+
+00:13:01.085 --> 00:13:02.229
+absolutely crush for you.

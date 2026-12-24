@@ -1,0 +1,9 @@
+Customer Phone Call Research
+
+Call a customer who has placed a higher than average purchase order and follow a script along the lines of this
+Hey NAME, it's YOUR NAME calling from YOUR BRAND, is now a bad time to talk?
+Yes = Make sure you schedule a time to call back
+No = Move forward
+I saw you just placed an order with us, and I wanted to, 1. personally thank you for supporting our brand, and 2. Just ask if you could explain a little bit more about how you got to our brand.
+Let them talk for as long as possible.
+You're looking into better understand their journey what they were looking for, and some of the things that they were potentially going through that ultimately made them purchase your product.

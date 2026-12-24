@@ -1,0 +1,850 @@
+WEBVTT
+
+00:00:00.000 --> 00:00:03.640
+All right, now in this video, we&#x27;re gonna talk about the two ways to write great hooks.
+
+00:00:03.640 --> 00:00:10.600
+Now, first one here is make a promise, okay? So whenever you have a hook and you make a promise, you
+
+00:00:10.600 --> 00:00:16.360
+better deliver it, okay? And so when you make a promise, that is a great way to write a hook.
+
+00:00:16.360 --> 00:00:20.927
+But again, you have to be able to deliver. Now, the second way that most of you are probably familiar
+
+00:00:20.927 --> 00:00:25.679
+with is open a loop or create an itch, okay? And this is one of those things where like, okay, I don&#x27;t
+
+00:00:25.679 --> 00:00:29.400
+have all the information. I want to keep watching, but this better be worth it, okay?
+
+00:00:29.400 --> 00:00:32.040
+And we&#x27;ll talk about all the different stages and stuff like that as well.
+
+00:00:32.040 --> 00:00:36.040
+But essentially, these are the two ways that you can write great hooks, okay?
+
+00:00:36.040 --> 00:00:40.763
+Now, the first thing is you have to ask yourself before you write your hook, am I gonna make a promise
+
+00:00:40.763 --> 00:00:45.233
+or am I gonna open a loop, okay? Part of how you figure that out is you simply ask yourself which one
+
+00:00:45.233 --> 00:00:47.400
+is more interesting, okay? And this is full credit to Harry.
+
+00:00:47.400 --> 00:00:50.900
+You know, you guys, I always give credit to Harry down below when he helps crystallize things.
+
+00:00:50.900 --> 00:00:54.520
+But this is just a really good way to see it, okay?
+
+00:00:54.520 --> 00:01:00.727
+So, if you have, you know, context where like, if you leave in the context, and you guys will see the
+
+00:01:00.727 --> 00:01:05.000
+examples down below, but if you leave in the context, if you leave in what Harry would call the meat
+
+00:01:05.000 --> 00:01:09.896
+of the ad, then just make a promise. Because if the actual context, if the actual thing that you&#x27;re
+
+00:01:09.896 --> 00:01:13.000
+talking about is super interesting, just make a promise, right?
+
+00:01:13.000 --> 00:01:15.440
+Or somebody will find it interesting, just make a promise, okay?
+
+00:01:15.440 --> 00:01:21.480
+And so, again, you will make a promise in your hook when the context, the idea is really good and it&#x27;s
+
+00:01:21.480 --> 00:01:27.880
+really interesting, okay? Now, if your context itself, if the meat itself is not interesting, then you
+
+00:01:27.880 --> 00:01:33.520
+want to open a loop, okay? And a lot of times in advertising, our context is essentially like the
+
+00:01:33.520 --> 00:01:38.764
+product at times. And so, we really want to make sure that, you know, we are kind of leaning more on
+
+00:01:38.764 --> 00:01:42.760
+the side of open loops, which is what you will see me talk a lot more about down below.
+
+00:01:42.760 --> 00:01:45.535
+But leave it in the context is also a great way to do it.
+
+00:01:45.535 --> 00:01:51.590
+You guys will see examples of that. Now, number one thing here that I want to talk about, because I
+
+00:01:51.590 --> 00:01:56.531
+easily got confused on this, or it is very easy to get confused, so I&#x27;m going to try to do my best of
+
+00:01:56.531 --> 00:02:00.947
+like, okay, when I overanalyze things or overlook at things, do I get confused when I&#x27;m trying to
+
+00:02:00.947 --> 00:02:04.046
+identify, hey, is this at a promise? Is this at an open loop?
+
+00:02:04.046 --> 00:02:07.678
+You&#x27;ll notice a lot of stuff you see on your timeline is neither.
+
+00:02:07.678 --> 00:02:13.060
+It&#x27;s just like, blah. But my point is, is I want to make sure that before I go into the examples, that
+
+00:02:13.060 --> 00:02:19.240
+it&#x27;s very clear that sometimes open loops, or most of the times, open loops will have some form of a
+
+00:02:19.240 --> 00:02:25.680
+promise inside of them, okay? Because for me, it was very easy for me to kind of look at different
+
+00:02:25.680 --> 00:02:27.554
+open loops and be like, oh, is that a promise?
+
+00:02:27.554 --> 00:02:32.300
+Or wait, or is that an open loop? Like, they both will make you stop, okay?
+
+00:02:32.300 --> 00:02:35.240
+And that&#x27;s the reason why they both make great hooks, okay?
+
+00:02:35.240 --> 00:02:40.898
+But the most important thing here that you guys have to see is that when you truly make a promise in
+
+00:02:40.898 --> 00:02:46.443
+your hook, you&#x27;re essentially giving the person all of the information that they need in the hook.
+
+00:02:46.443 --> 00:02:51.263
+Like, they know exactly what they&#x27;re about to watch, essentially, but they still want to click it.
+
+00:02:51.263 --> 00:02:56.663
+They still want to watch it, right? So that&#x27;s how you know you&#x27;ve made a promise, where it&#x27;s like
+
+00:02:56.663 --> 00:03:01.624
+someone could read your hook and be like, okay, I know exactly what this is about to talk about, and
+
+00:03:01.624 --> 00:03:07.257
+either I want to watch it or I don&#x27;t. And again, if you saying exactly what you&#x27;re about to talk about
+
+00:03:07.257 --> 00:03:11.080
+is interesting, then that&#x27;s essentially making a promise, okay?
+
+00:03:11.080 --> 00:03:15.880
+An open loop or opening a loop is more focused on, like, withholding information.
+
+00:03:15.880 --> 00:03:20.872
+So see it this way as, like, promise, here&#x27;s everything, and then open loop is like, what&#x27;s going to
+
+00:03:20.872 --> 00:03:22.760
+happen? You&#x27;re kind of withholding that information.
+
+00:03:22.760 --> 00:03:25.200
+Like, I&#x27;m just going to give you a little bit of information, okay?
+
+00:03:25.200 --> 00:03:29.480
+Meaning, again, we don&#x27;t give enough for people to fully understand what&#x27;s going on.
+
+00:03:29.480 --> 00:03:34.726
+And so because of that, open loops are a very, you know, strong way to keep people watching and, you
+
+00:03:34.726 --> 00:03:37.760
+know, have them, you know, listen to what you&#x27;re saying, okay?
+
+00:03:37.760 --> 00:03:42.769
+So make a promise. I&#x27;m going to start here. So the first one is he covered his floor with 100,000
+
+00:03:42.769 --> 00:03:48.600
+pennies, okay? Again, you, by reading this hook, you&#x27;re like, okay, either I want to watch this or I
+
+00:03:48.600 --> 00:03:51.640
+don&#x27;t, right? There&#x27;s no, like, information being withheld.
+
+00:03:51.640 --> 00:03:55.733
+Now, in the actual title itself, and I want you guys to see this, right?
+
+00:03:55.733 --> 00:03:59.594
+135 million views, okay? So he covered his floor with 100,000 pennies.
+
+00:03:59.594 --> 00:04:04.035
+Here&#x27;s what it looks like now. Again, this here&#x27;s what it looks like now is essentially a bit of an
+
+00:04:04.035 --> 00:04:06.280
+open loop because you&#x27;re like, well, I wonder what it looks like, right?
+
+00:04:06.280 --> 00:04:09.920
+So again, there are always going to be a lot of these strategies kind of being combined.
+
+00:04:09.920 --> 00:04:13.733
+And I talk about that down below as well. But the main thing here is like, listen, you promised
+
+00:04:13.733 --> 00:04:17.800
+someone that they are going to see 100,000 pennies on a floor, okay?
+
+00:04:17.800 --> 00:04:21.760
+So if I&#x27;m going to watch this, I better see 100,000 pennies.
+
+00:04:21.760 --> 00:04:24.880
+If not, you&#x27;ve broken my trust and I&#x27;m just going to scroll, right?
+
+00:04:24.880 --> 00:04:30.160
+So a different kind of like open loop or a more open loop version, something that doesn&#x27;t have like a
+
+00:04:30.160 --> 00:04:34.360
+strong promise is you&#x27;ll never believe what he covered his floor with, okay?
+
+00:04:34.360 --> 00:04:37.656
+Now, in that instance, I could be covering my floor with anything.
+
+00:04:37.656 --> 00:04:41.360
+But because I covered it with 100,000 pennies, it&#x27;s obviously a little bit more interesting, right?
+
+00:04:41.360 --> 00:04:43.920
+Because why? Because nobody covers their floor with 100,000 pennies.
+
+00:04:43.920 --> 00:04:48.180
+If I said, you know, again, this is an example of context being interesting versus context being
+
+00:04:48.180 --> 00:04:54.645
+boring. If I said he covered his floor with hardwood, nobody would care, right?
+
+00:04:54.645 --> 00:04:59.026
+Because it&#x27;s just like everybody does that. But if I was trying to potentially sell hardwood, you&#x27;d be
+
+00:04:59.026 --> 00:05:01.600
+like, you&#x27;ll never believe what he covered his floor with, right?
+
+00:05:01.600 --> 00:05:06.048
+And then I could be like, he flew out to this country and I could tell a story about how this person
+
+00:05:06.048 --> 00:05:10.573
+got like the world&#x27;s finest hardwood. And that&#x27;s why you should buy our hardwood because we go to all
+
+00:05:10.573 --> 00:05:13.800
+these ends to do this, right? It&#x27;s like, thankfully, you don&#x27;t have to fly to France to get it.
+
+00:05:13.800 --> 00:05:18.147
+You can just buy it from us, right? That would be an example of opening a loop when you don&#x27;t have
+
+00:05:18.147 --> 00:05:21.800
+that good of context. But again, because he&#x27;s covering his floor with 100,000 pennies, that&#x27;s
+
+00:05:21.800 --> 00:05:25.400
+interesting, right? That the thought process is like, if I read this, I&#x27;m like, oh, that&#x27;s
+
+00:05:25.400 --> 00:05:27.600
+interesting. I&#x27;ll watch this or that&#x27;s interesting.
+
+00:05:27.600 --> 00:05:32.120
+Click. Okay. Another example down here is lighter versus lollipop, right?
+
+00:05:32.120 --> 00:05:37.080
+There&#x27;s no real like open loop here. Obviously, there&#x27;s a question of like, what&#x27;s going to happen,
+
+00:05:37.080 --> 00:05:40.592
+right? But at the end of the day, this is a promise.
+
+00:05:40.592 --> 00:05:44.655
+When you see this video, if you click on it, again, 33 million views down here.
+
+00:05:44.655 --> 00:05:48.120
+If you click on this, you know, you&#x27;re going to see a lighter and a lollipop.
+
+00:05:48.120 --> 00:05:53.195
+At least you better, right? Again, an open loop version of this, which is again, not as strong because
+
+00:05:53.195 --> 00:05:56.520
+the context of this is super good where it&#x27;s like lighter versus lollipop.
+
+00:05:56.520 --> 00:05:59.247
+It&#x27;s like, why are we, what&#x27;s going to happen there, right?
+
+00:05:59.247 --> 00:06:02.160
+Like, that&#x27;s kind of weird. And that creates this gap, right?
+
+00:06:02.160 --> 00:06:05.604
+This curiosity gap of like, what&#x27;s going to, I mean, you can kind of envision what&#x27;s going to happen,
+
+00:06:05.604 --> 00:06:09.985
+but you still want to see it, right? So again, if you wanted to just do like a pure open loop version
+
+00:06:09.985 --> 00:06:14.680
+where you don&#x27;t really make a promise, you can just say, I can&#x27;t believe this only takes 0.1 seconds.
+
+00:06:14.680 --> 00:06:16.760
+And then it&#x27;s like, people don&#x27;t know what they&#x27;re about to watch.
+
+00:06:16.760 --> 00:06:21.000
+But again, you&#x27;re withholding information versus you&#x27;re just telling them what they&#x27;re about to see.
+
+00:06:21.000 --> 00:06:24.816
+Okay. We scroll down to another one. This one is my favorite.
+
+00:06:24.816 --> 00:06:28.720
+You guys will see why. And all these are linked, by the way, so you guys can go watch these videos,
+
+00:06:28.720 --> 00:06:33.686
+but this is making the world&#x27;s hardest omelet without beating the eggs day 253.
+
+00:06:33.686 --> 00:06:37.520
+Now, again, this is one of those things we&#x27;re like, this is kind of interesting.
+
+00:06:37.520 --> 00:06:42.507
+Let me see what&#x27;s going to go on. Right. And again, context is we&#x27;re making an omelet without beating
+
+00:06:42.507 --> 00:06:46.480
+it, right? Not only are we making an omelet, we&#x27;re making the world&#x27;s hardest omelet.
+
+00:06:46.480 --> 00:06:52.939
+Okay. So this is the promise. So I better see an omelet being made a very hard omelet being made
+
+00:06:52.939 --> 00:06:58.200
+without beating. Right. And so again, the open loop version of this could be like the omelet technique
+
+00:06:58.200 --> 00:07:02.525
+that took 253 days to master. That could be, you know, more of an open loop where it&#x27;s like, oh, well,
+
+00:07:02.525 --> 00:07:05.880
+what is he going to do? But here he&#x27;s saying he&#x27;s going to make an omelet without beating it.
+
+00:07:05.880 --> 00:07:07.640
+And I do really just want to show you guys this video.
+
+00:07:07.640 --> 00:07:21.800
+All right, here we go. Making the world&#x27;s hardest omelet without beating the eggs.
+
+00:07:21.800 --> 00:07:25.903
+All right. So obviously, obviously this is a bit of a troll.
+
+00:07:25.903 --> 00:07:29.772
+Scroll in the comments. Like, obviously this is, this is rage bait.
+
+00:07:29.772 --> 00:07:32.880
+Okay. So rage bait is definitely a way to go viral, right?
+
+00:07:32.880 --> 00:07:37.453
+This thing got 23 million views is as for someone who wasn&#x27;t going to beat the eggs, beat the shit out
+
+00:07:37.453 --> 00:07:39.600
+of the eggs. You&#x27;re right. You didn&#x27;t beat the eggs.
+
+00:07:39.600 --> 00:07:46.137
+You killed them. Right. So this is basically like, this video is hilarious, but this is basically rage
+
+00:07:46.137 --> 00:07:50.739
+bait, right? Where it&#x27;s like, you make this crazy claim and you&#x27;re like making the world&#x27;s hardest
+
+00:07:50.739 --> 00:07:56.626
+omelet stuff. And then it&#x27;s, it&#x27;s such a, like a stupid thing that, you know, you just do like, you do
+
+00:07:56.626 --> 00:07:59.340
+the thing that you, you do the opposite of what you said you were going to do.
+
+00:07:59.340 --> 00:08:04.365
+Right. And it&#x27;s, it&#x27;s just funny. Whereas this here, if I said lighter versus lollipop, and then I, I
+
+00:08:04.365 --> 00:08:06.209
+was like, Hey, by the way, my name&#x27;s Spencer.
+
+00:08:06.209 --> 00:08:08.680
+And I&#x27;m like, no, like, you know, it&#x27;s just like, I&#x27;m gone.
+
+00:08:08.680 --> 00:08:14.175
+Right. Um, so again, the point of this is, is you don&#x27;t want to really do what this guy did, but in
+
+00:08:14.175 --> 00:08:16.400
+this instance, he just kind of made a joke of it.
+
+00:08:16.400 --> 00:08:21.040
+And he essentially got a lot of people to comment as a result of him just trolling.
+
+00:08:21.040 --> 00:08:24.480
+Right. Cause he really made you think that he was going to make it all without beating it.
+
+00:08:24.480 --> 00:08:26.880
+And then again, he didn&#x27;t just like kind of beat it.
+
+00:08:26.880 --> 00:08:29.200
+He went in there and he just hammered them. Right.
+
+00:08:29.200 --> 00:08:34.233
+And so he kind of escalated it. So he just made a joke out of it rather than like actually taking a
+
+00:08:34.233 --> 00:08:38.440
+whisk. He just made a joke out of it. Okay. And so again, the props there all made sense.
+
+00:08:38.440 --> 00:08:41.560
+He had chopsticks rather than like a whisk or like a spatula.
+
+00:08:41.560 --> 00:08:42.960
+It&#x27;s like, why does he have chopsticks? Right.
+
+00:08:42.960 --> 00:08:45.171
+So there&#x27;s a lot of elements really working here.
+
+00:08:45.171 --> 00:08:48.480
+And I want you guys to understand that again, this is making a promise.
+
+00:08:48.480 --> 00:08:53.080
+Now he didn&#x27;t deliver this promise, but obviously he did it in a way that was funny.
+
+00:08:53.080 --> 00:08:58.261
+And now again, this is something where you guys have to be careful with breaking promises, but the way
+
+00:08:58.261 --> 00:09:03.480
+that he did it by escalate with escalation is just, again, it was a great way to make a viral video.
+
+00:09:03.480 --> 00:09:07.960
+Right. Now the king of promises. And again, credit to Harry for this is Mr.
+
+00:09:07.960 --> 00:09:10.880
+Beast. Like if you really want to see like, what is a promise?
+
+00:09:10.880 --> 00:09:14.861
+All Mr. Beast does is he just, he just makes promises.
+
+00:09:14.861 --> 00:09:18.720
+Right. So $456,000 squid game in real life. Right.
+
+00:09:18.720 --> 00:09:21.200
+What are you going to want? You&#x27;re going to get a squid game in real life.
+
+00:09:21.200 --> 00:09:25.320
+Right. Lastly, the circle wins $500,000. You know exactly what you&#x27;re going to watch.
+
+00:09:25.320 --> 00:09:29.320
+World&#x27;s most expensive flights. You basically know exactly what you&#x27;re going to watch.
+
+00:09:29.320 --> 00:09:31.400
+Now this one, potentially more of an open loop.
+
+00:09:31.400 --> 00:09:33.320
+Well, it&#x27;s like, well, what is the world&#x27;s most expensive flight?
+
+00:09:33.320 --> 00:09:37.944
+He doesn&#x27;t actually say it fully. But again, you know what you&#x27;re getting into $1 versus a hundred
+
+00:09:37.944 --> 00:09:42.085
+million dollar car. You know, you&#x27;re going to see a $1 car and a hundred million dollar car.
+
+00:09:42.085 --> 00:09:46.782
+Right. And so my point is, is you&#x27;re going to be able to take really good inspiration from like
+
+00:09:46.782 --> 00:09:50.388
+promises and like whether or not you&#x27;re making promises by kind of seeing what Mr.
+
+00:09:50.388 --> 00:09:53.280
+Beast does. But the point of this is, is again, this is promises.
+
+00:09:53.280 --> 00:09:58.360
+If your context is good, just say it. If it&#x27;s not, then we need to make more of an open loop.
+
+00:09:58.360 --> 00:10:01.120
+Okay. And so open loops are what I&#x27;m going to get into down here.
+
+00:10:01.120 --> 00:10:05.447
+Now I&#x27;m going to run through some examples, but we&#x27;re going to really dive deeper into open loops with
+
+00:10:05.447 --> 00:10:11.040
+our actual copywriting stuff down below. But again, right here, open loops are taking the context out.
+
+00:10:11.040 --> 00:10:15.240
+Okay. And again, to even quote Harry, he says, trying to basically delete the product.
+
+00:10:15.240 --> 00:10:18.641
+It goes from like, oh, this is interesting. Or, hey, this looks good.
+
+00:10:18.641 --> 00:10:21.160
+Click to wait, wait, what&#x27;s, what&#x27;s going to happen?
+
+00:10:21.160 --> 00:10:23.880
+Like it&#x27;s one of these things where you&#x27;re, what&#x27;s, what is going to happen?
+
+00:10:23.880 --> 00:10:25.600
+You&#x27;re not sure. You don&#x27;t have the information.
+
+00:10:25.600 --> 00:10:29.640
+Right. And so for example, this video here, which shoes will protect your feet the most.
+
+00:10:29.640 --> 00:10:32.560
+Right. And what does he do in the visual? He has high stakes, right?
+
+00:10:32.560 --> 00:10:35.760
+He&#x27;s jumping on a bed of nails in bare feet. Right.
+
+00:10:35.760 --> 00:10:38.023
+And then your question here is like, holy crap.
+
+00:10:38.023 --> 00:10:40.720
+Like which, which one is actually going to protect your feet the most?
+
+00:10:40.720 --> 00:10:44.150
+But more importantly, is he actually about to jump on this bed of mail bed of nails?
+
+00:10:44.150 --> 00:10:48.507
+Right. Um, now if we wanted to just for the sake of this, like just to kind of show you guys how you
+
+00:10:48.507 --> 00:10:51.480
+can write either way, uh, because the context of this was still pretty decent.
+
+00:10:51.480 --> 00:10:54.840
+He could say jumping on a bed of nails in Crocs, right?
+
+00:10:54.840 --> 00:10:56.877
+Cause that&#x27;s actually something that he does in this video.
+
+00:10:56.877 --> 00:11:00.555
+It&#x27;s actually the first thing he does. Um, but again, he went with the, which shoes will protect your
+
+00:11:00.555 --> 00:11:04.329
+feet the most. And he got 132 million views in nine months.
+
+00:11:04.329 --> 00:11:06.600
+Right. Kind of crazy. Now let&#x27;s go down to this one.
+
+00:11:06.600 --> 00:11:08.952
+Again, you guys have seen this ad before, but again, just breaking it down.
+
+00:11:08.952 --> 00:11:11.571
+Right. Watch out for these ingredients when buying shampoo, right?
+
+00:11:11.571 --> 00:11:14.720
+Your, your first thought is, well, like what ingredients do I need to look out for?
+
+00:11:14.720 --> 00:11:18.600
+Right. You&#x27;re not sitting here wondering, like, I wonder what&#x27;s going to happen.
+
+00:11:18.600 --> 00:11:22.160
+You&#x27;re more looking at this of like, I wonder what ingredients she&#x27;s going to tell me.
+
+00:11:22.160 --> 00:11:27.935
+Right. Because again, I talked about this before in a shorter YouTube video about how you can withhold
+
+00:11:27.935 --> 00:11:31.080
+information that is potentially harmful to a person.
+
+00:11:31.080 --> 00:11:34.040
+And that is 100% going to stop their school. Right.
+
+00:11:34.040 --> 00:11:37.780
+They want to make sure that they&#x27;re not like in, in danger.
+
+00:11:37.780 --> 00:11:39.960
+Right. That&#x27;s kind of where the monkey brain goes.
+
+00:11:39.960 --> 00:11:42.280
+Like, Hey, I&#x27;m subconscious. Like, wait, are we in danger here?
+
+00:11:42.280 --> 00:11:46.337
+Right. It doesn&#x27;t know the difference. When you say, watch out, it automatically triggers that kind
+
+00:11:46.337 --> 00:11:48.920
+of, wait, are we in danger? And you focus in right.
+
+00:11:48.920 --> 00:11:52.160
+Versus like, these are the best ingredients. It&#x27;s like, you, you probably won&#x27;t care.
+
+00:11:52.160 --> 00:11:55.080
+Right. So again, using this, it creates a curiosity gap.
+
+00:11:55.080 --> 00:11:56.840
+It&#x27;s like, what ingredients do I need to look out for?
+
+00:11:56.840 --> 00:12:00.640
+Right. Here&#x27;s another one. Watch what eggs will do to your old dog&#x27;s body.
+
+00:12:00.640 --> 00:12:05.040
+What do eggs do? Right. Again, this is another like curiosity gap where it&#x27;s like, well, what are they
+
+00:12:05.040 --> 00:12:10.180
+going to do? Now, this is where I was talking about up above where again, a lot of open loops do
+
+00:12:10.180 --> 00:12:15.234
+promise something, right? So when I take a look at watch what eggs do to your old dog&#x27;s body, if I
+
+00:12:15.234 --> 00:12:19.877
+don&#x27;t talk about eggs and old dogs, like, again, I&#x27;m going to be pissed, but same thing here, right?
+
+00:12:19.877 --> 00:12:23.080
+If I don&#x27;t talk about ingredients for shampoo, I&#x27;m going to be pissed.
+
+00:12:23.080 --> 00:12:27.645
+Same thing with this. If I don&#x27;t actually test different shoes when jumping on a bed of nails, I&#x27;m
+
+00:12:27.645 --> 00:12:31.850
+going to be pissed. So no matter what, just because you&#x27;re opening a loop doesn&#x27;t mean you have that
+
+00:12:31.850 --> 00:12:36.977
+you can&#x27;t deliver. You have to deliver. The open loop is just the fact that you&#x27;re withholding more
+
+00:12:36.977 --> 00:12:42.080
+information. Okay. And so now if we scroll down further into some like promise open loops combined,
+
+00:12:42.080 --> 00:12:45.808
+again, they are all relatively combined. But again, this is just something where if it&#x27;s easier for
+
+00:12:45.808 --> 00:12:50.280
+your brain to see them kind of working together again, here&#x27;s how to bathe your dog without water
+
+00:12:50.280 --> 00:12:53.720
+juxtaposition. One of the best ways to create an open loop.
+
+00:12:53.720 --> 00:12:59.027
+How is she going to do that? Right? Like if you are, if you are reading your hook and you ask
+
+00:12:59.027 --> 00:13:03.105
+yourself, like, how is that possible? Or like, what, what do I need to look out for?
+
+00:13:03.105 --> 00:13:07.040
+Or like, what is going to happen? That&#x27;s how, you know, you&#x27;ve created more of an open loop.
+
+00:13:07.040 --> 00:13:13.320
+But again, we also promise that we are going to show you how to bathe the dog without water.
+
+00:13:13.320 --> 00:13:17.556
+Right? And so you can&#x27;t just be like, oh, you know, here&#x27;s how, here&#x27;s how I bathe my dog without
+
+00:13:17.556 --> 00:13:20.560
+water and then not talk about it. You have, you have to talk about it as well.
+
+00:13:20.560 --> 00:13:24.770
+Okay. So you are making a promise, even though you are opening a loop, same thing here.
+
+00:13:24.770 --> 00:13:29.859
+Right? How ice cubes clean a scorching pan. Now, this is one of those things where there is a
+
+00:13:29.859 --> 00:13:33.095
+juxtaposition here with ice cubes and scorching pan, like hot and cold.
+
+00:13:33.095 --> 00:13:38.000
+Very, very simply. But the main thing with this is this is more of a promise, right?
+
+00:13:38.000 --> 00:13:42.320
+Like I&#x27;m basically saying like these ice cubes clean a scorching pan.
+
+00:13:42.320 --> 00:13:44.480
+It&#x27;s like, you know what you&#x27;re going to get, right?
+
+00:13:44.480 --> 00:13:47.480
+That is the context. Ice cubes on a scorching pan.
+
+00:13:47.480 --> 00:13:49.720
+That&#x27;s the promise. I better see how it cleans it.
+
+00:13:49.720 --> 00:13:53.565
+But again, there&#x27;s also this open loop of like, how does that clean it?
+
+00:13:53.565 --> 00:13:55.840
+Like, that&#x27;s kind of weird. Like, how does that happen?
+
+00:13:55.840 --> 00:13:58.520
+Again, kind of promises and open loops working together.
+
+00:13:58.520 --> 00:14:02.552
+Obviously this leans more towards the promise side because I&#x27;m literally saying what&#x27;s going to
+
+00:14:02.552 --> 00:14:06.715
+happen. And again, if we just wanted to like cut this down completely, we could just say like ice
+
+00:14:06.715 --> 00:14:10.732
+cubes clean a scorching pan and people will just want to click it and see what happens.
+
+00:14:10.732 --> 00:14:14.480
+Right? Because again, it&#x27;s unique where this is more like, here&#x27;s how to bathe your dog without water.
+
+00:14:14.480 --> 00:14:16.899
+And we&#x27;re saying like, Hey, I&#x27;m going to show you how to do it.
+
+00:14:16.899 --> 00:14:21.348
+So I&#x27;m withholding information. Right? And then if we scroll down one more, this is another really
+
+00:14:21.348 --> 00:14:24.160
+great one, which is like, hands down the coolest kids craft.
+
+00:14:24.160 --> 00:14:26.800
+Right? Your first thought is, well, like what&#x27;s the craft, right?
+
+00:14:26.800 --> 00:14:29.680
+You&#x27;ve opened a loop. You haven&#x27;t said, this is the coolest kids craft.
+
+00:14:29.680 --> 00:14:33.120
+You&#x27;ve just said, you know, you&#x27;ve made, made the user think like, well, what is it?
+
+00:14:33.120 --> 00:14:36.360
+What is the craft? Right? But again, you are making a promise here as well.
+
+00:14:36.360 --> 00:14:42.160
+This better be a bad-ass kids craft, right? This better be cool because if it&#x27;s just some basic
+
+00:14:42.160 --> 00:14:44.400
+crayon, you know, drawing book, I&#x27;m going to be pissed.
+
+00:14:44.400 --> 00:14:48.457
+Right? So again, you can go and see it. It&#x27;s like this glow in the dark, kind of, uh, write your name
+
+00:14:48.457 --> 00:14:50.096
+on it. It&#x27;s, it&#x27;s, it&#x27;s a cool product. Right?
+
+00:14:50.096 --> 00:14:55.417
+And so my point is, is even when you&#x27;re opening loops, uh, sometimes you are, you are promising a lot
+
+00:14:55.417 --> 00:14:58.480
+as well. And again, in most cases you are promising.
+
+00:14:58.480 --> 00:15:03.760
+The difference is we&#x27;re withholding more information in open loops versus, you know, promises where
+
+00:15:03.760 --> 00:15:08.560
+we&#x27;re literally just stating, I&#x27;m going to make the world&#x27;s hardest omelet lighter versus lollipop.
+
+00:15:08.560 --> 00:15:13.040
+Okay. And then as we scroll down here, I just have a little kind of actionable exercise for you guys.
+
+00:15:13.040 --> 00:15:18.230
+Again, some are clear promises, some are clear open loops, some are a mix of both together, but I want
+
+00:15:18.230 --> 00:15:21.640
+to show you here are two of this guy&#x27;s most viral videos.
+
+00:15:21.640 --> 00:15:25.680
+Okay. This one says, I&#x27;ve never been so shocked by a surrendered dog.
+
+00:15:25.680 --> 00:15:29.120
+This one says Lucy had given up on life until she met the pack.
+
+00:15:29.120 --> 00:15:31.640
+Right? What is an open loop? What is a promise?
+
+00:15:31.640 --> 00:15:33.440
+Well, this is definitely more of an open loop.
+
+00:15:33.440 --> 00:15:37.240
+If you didn&#x27;t figure that one out, right? I&#x27;ve never been so shocked by a surrender dog.
+
+00:15:37.240 --> 00:15:39.000
+Well, what, what happened? What did the dog do?
+
+00:15:39.000 --> 00:15:43.744
+Why is he so shocked? Right? If you have a lot of questions after reading a hook, that&#x27;s more of an
+
+00:15:43.744 --> 00:15:48.600
+open loop where here I can see Lucy had given up on life until she met the pack.
+
+00:15:48.600 --> 00:15:54.440
+I know what&#x27;s going to happen. I know that Lucy is, was clearly like not really happy, was a sad dog.
+
+00:15:54.440 --> 00:15:57.948
+And now after meeting the pack, she&#x27;s obviously living a better life.
+
+00:15:57.948 --> 00:16:00.960
+Right? And she&#x27;s, she&#x27;s much happier and obviously she&#x27;s doing better.
+
+00:16:00.960 --> 00:16:03.828
+And so I know what I&#x27;m going to get, but I still am very interested.
+
+00:16:03.828 --> 00:16:06.160
+I want to see what&#x27;s going on with Lucy. Like, look, look how cute she is.
+
+00:16:06.160 --> 00:16:12.457
+Right? And so that&#x27;s an example of making a promise and also open loops, just crushing.
+
+00:16:12.457 --> 00:16:17.520
+Okay. They both work. You just need to understand that when your context is very interesting, right?
+
+00:16:17.520 --> 00:16:19.680
+You can, you can just state it and it can work great.
+
+00:16:19.680 --> 00:16:24.253
+And then again, if you just want to withhold more information or kind of keep the user guessing and
+
+00:16:24.253 --> 00:16:27.160
+like have them like, wait, what&#x27;s I need, I need to see.
+
+00:16:27.160 --> 00:16:30.165
+I need to learn more. That&#x27;s when you can kind of use more open loops.
+
+00:16:30.165 --> 00:16:31.960
+Okay. And I wanted to show you this one as well.
+
+00:16:31.960 --> 00:16:38.943
+The power of copywriting in general, not just open loops and promises, but just copywriting in
+
+00:16:38.943 --> 00:16:45.160
+general. If you look at this from CBS mornings, and again, regardless of the channel, this is
+
+00:16:45.160 --> 00:16:47.960
+California floats shade balls to battle drought.
+
+00:16:47.960 --> 00:16:53.200
+Right? And this got 300,000 views. Okay. 300,000 views.
+
+00:16:53.200 --> 00:16:58.160
+This title says, why are 96 million black balls on this reservoir?
+
+00:16:58.160 --> 00:17:05.591
+This got 96 million views. Okay. And the difference here is that there&#x27;s so much about this copy that
+
+00:17:05.591 --> 00:17:10.120
+actually like makes it makes this version so much better outside of just the open loop.
+
+00:17:10.120 --> 00:17:14.160
+But again, the first question you have is why are there 96 million balls on this reservoir?
+
+00:17:14.160 --> 00:17:17.280
+Right? And again, to an extent, there is still a promise here.
+
+00:17:17.280 --> 00:17:20.240
+I better see these 96 million balls on a reservoir.
+
+00:17:20.240 --> 00:17:22.280
+But again, it&#x27;s an open loop. Why are they all there?
+
+00:17:22.280 --> 00:17:25.600
+Like, what are they doing? Like, why? What is happening?
+
+00:17:25.600 --> 00:17:29.320
+Right? And you&#x27;ll notice here, there&#x27;s also no demographic exclusion.
+
+00:17:29.320 --> 00:17:32.280
+Like for me, if I read this and I&#x27;m not in California, I don&#x27;t care.
+
+00:17:32.280 --> 00:17:34.196
+Right? I&#x27;m like, oh, California is cool. Right?
+
+00:17:34.196 --> 00:17:36.320
+And then again, float shade balls to battle drought.
+
+00:17:36.320 --> 00:17:40.050
+Like I already know here where it&#x27;s like, okay, these shade balls are battling a drought.
+
+00:17:40.050 --> 00:17:43.400
+Right? It&#x27;s clearly been said like what these balls are doing.
+
+00:17:43.400 --> 00:17:49.040
+But here we don&#x27;t say that we withhold that information that these are here to battle a drought.
+
+00:17:49.040 --> 00:17:51.920
+And we also don&#x27;t mention that it&#x27;s in California.
+
+00:17:51.920 --> 00:17:56.160
+We saved that for the video. And the difference is, I don&#x27;t even know what that is.
+
+00:17:56.160 --> 00:17:59.320
+You know, a hundred million views versus 300 K views.
+
+00:17:59.320 --> 00:18:04.960
+Right? That&#x27;s a pretty massive difference just because of copy, obviously a bit of a better headline.
+
+00:18:04.960 --> 00:18:07.840
+You&#x27;ve got a person in the, in the visual versus just this.
+
+00:18:07.840 --> 00:18:10.520
+Right? And this is more interesting. People like to see people.
+
+00:18:10.520 --> 00:18:15.703
+But my point with this is, is like, I want you guys to understand that copywriting is so powerful and
+
+00:18:15.703 --> 00:18:19.000
+hooks are the most powerful tool that you have.
+
+00:18:19.000 --> 00:18:20.920
+And so you have to know how to write great ones.
+
+00:18:20.920 --> 00:18:22.827
+And these are the two ways to do it.

@@ -1,0 +1,36 @@
+.xpFilm img{object-position:center 48%}
+.xpFilm span{border-radius:7px;bottom:7px;left:7px}
+#player.reading{aspect-ratio:auto;background:#222452;user-select:text}
+#player.reading>:not(#readerBody){display:none!important}
+#readerBody{display:flex;flex-direction:column;gap:14px;min-height:315px;padding:clamp(20px,3vw,38px) clamp(19px,3vw,38px) 19px}
+.rdHeader,.rdButtons,.rdLocal,.rdLocal span{display:flex;gap:11px;align-items:center}
+.rdHeader{justify-content:space-between;color:#c4c8ff;font:650 12px var(--display);text-transform:uppercase;letter-spacing:1px}
+.rdHeader time{font:500 12px var(--mono);letter-spacing:0}
+#readerTitle{font:700 clamp(20px,1.9vw,27px)/1.25 var(--display);letter-spacing:-.65px}
+.rdLines{margin:4px 0 12px;flex:1;max-height:29vh;overflow:auto}
+.rdLines p{overflow-wrap:anywhere}
+#readerText{color:white;font-size:clamp(17px,1.5vw,22px);letter-spacing:-.25px;line-height:1.46}
+#readerNext{color:#c5c8e6;font-size:15px;line-height:1.47;margin-top:10px}
+#readerSeek{width:100%;accent-color:#a6aeff;margin:0;cursor:pointer}
+.rdButtons{gap:5px;flex-wrap:wrap;user-select:none}
+.rdButtons button,.rdButtons select{font-size:13px;font-weight:560;letter-spacing:-.15px;min-height:36px;padding:7px;border-radius:8px;color:white}
+.rdButtons button:hover,.rdButtons select{background:#ffffff18}
+.rdButtons button[data-reader=play]{background:white;color:#272853;min-width:119px;padding:7px 12px}
+.rdButtons button[data-reader=choose]{margin-left:auto;border:1px solid #ffffff4d;padding-inline:11px}
+.rdButtons select{border:none;cursor:pointer}
+.rdButtons select option{color:#20254b;background:#fff}
+.rdLocal{padding:11px 0 2px;font-size:12px;color:var(--sub)}
+.rdLocal span{margin-right:auto;overflow-wrap:anywhere;gap:6px}
+.rdLocal button{color:var(--blue);font-weight:580;flex-shrink:0}
+#readerBody button:focus-visible{outline-color:white}
+.shot .crop img{width:100%!important;height:100%!important;inset:0!important;object-fit:cover!important;transform:none!important}
+@container (max-width:492px){
+ #readerBody{gap:10px;padding:19px 15px 15px}
+ .rdHeader{font-size:10px;letter-spacing:.4px}
+ .rdHeader time{font-size:10px}
+ .rdButtons button[data-reader=choose]{width:100%;margin-top:7px}
+ .rdButtons select{margin-left:auto}
+ #readerNext{font-size:13px}
+}
+@media(max-width:500px){.rdLocal{flex-wrap:wrap}.rdLocal span{width:100%}}
+

@@ -1,0 +1,358 @@
+How To View Attribution in TW Triple Whale
+
+3.How To View Attribution in TW Triple Whale - Evolve Start Here E.docx
+
+00:00 --> 00:04
+
+In this video, we're covering how to use TripleWell. A lot of you guys have it,
+00:04 --> 00:09
+
+don't know how to use it. You guys wonder why is the Roast, TripleWell and Facebook Ads different?
+00:09 --> 00:13
+
+So how do you actually use it? How do you make decisions? What do you trust? In this video,
+00:13 --> 00:19
+
+we're going to cover how to take a look at the attribution models and what attribution model
+00:19 --> 00:26
+
+to use for each platform. Alright, first off, Metal Ads. So what attribution platforms do we have?
+00:27 --> 00:31
+
+First one being TripleAttribution and TripleAttribution+Views. These are the default ones.
+00:31 --> 00:38
+
+TripleAttribution just means that it's ClickTrue only. TripleAttribution+Views means it's ClickTrue+ViewTrue.
+00:38 --> 00:44
+
+By default, Facebook Ads is 7-day Click, 1-day View. Meaning if you look at TripleAttribution+Views,
+00:45 --> 00:50
+
+usually it's more accurate to the Facebook Ads Roast, but that doesn't matter. We want to see
+00:50 --> 00:56
+
+what's the most accurate, right? What's the most incremental? So we only take a look at the ClickTrue
+00:56 --> 01:04
+
+Roast. So 7-day Click on Facebook or TripleAttribution inside TripleWell. So when we look at Facebook Ads,
+01:04 --> 01:09
+
+we usually look at it from CA because this is what we want to see for incrementality. I don't care if
+01:09 --> 01:15
+
+you have a lot of ViewTrue Roast, that doesn't matter. I want to see what is converting people from ClickTrue.
+01:16 --> 01:23
+
+Okay, now that we get that out of the way, what else do we have? That's Total Impact as well. Total Impact is,
+01:23 --> 01:28
+
+they say it's some AI model. I'm not too sure about that, but you need to enable the
+01:29 --> 01:35
+
+surveys in Tripable to get this feature. It's super easy. Just like on the left where my mouse is,
+01:35 --> 01:40
+
+you can see it. It's like a Settings button, just set up surveys through there and then this will be
+01:40 --> 01:49
+
+set up. Take some time, then you'll be more accurate over time. Okay. Total Impact, we don't take a look at it on a channel
+01:49 --> 01:58
+
+perspective. You want to take a look at it from a more holistic view of the whole business once it loads.
+01:58 --> 02:06
+
+So the point of Total Impact is to see which platforms are the most incremental. So if I look at TripleAttribution,
+02:06 --> 02:12
+
+for example, it's going to report that if you hover over this icon, that this purchases over here and
+02:12 --> 02:18
+
+this revenue doesn't actually match my Shopify revenue. And even if you go to individual Facebook Ads or Google Ads
+02:18 --> 02:24
+
+in platform, the revenue reported in total is always going to be higher because ad platforms want to
+02:24 --> 02:29
+
+take credit and make you spend more there. So how do you know which one is actually generating the most
+02:30 --> 02:40
+
+revenue incrementality? Supposedly Total Impact is used for that. So let load. Okay. Now,
+02:40 --> 02:46
+
+instead of previously, it was like 500k plus revenue, it's 390, which is more accurate to what we're seeing
+02:46 --> 02:54
+
+for ads only. Okay, great. And then which platforms actually generated the revenue for that? We see that
+02:54 --> 02:59
+
+the ones that drove top of the funnel, obviously it's meta with the most revenue. Roads looks good as
+02:59 --> 03:07
+
+well. Other platforms like AppLevin, for example, didn't actually drive any income mentality. And the
+03:07 --> 03:13
+
+caveat with this is total impact is not the end all be all. It's the most accurate also. Because in a lot of
+03:13 --> 03:23
+
+cases, Google Ads, like in platform 66X, total impact 66, 2.4. And for all of you guys, if you're not running
+03:23 --> 03:29
+
+display or YouTube on Google Ads, Google Ads total impact is always going to be very, very low. And
+03:29 --> 03:35
+
+that's normal because Google Ads, if you don't run YouTube and display, it's not meant to do, you know,
+03:35 --> 03:41
+
+prospecting. It's just meant to, you know, capture the demand, right? Retargeting bottom of funnel,
+03:41 --> 03:48
+
+whatever you want to call it. So it's fine if the income mentality is not there. But it's just something
+03:48 --> 03:53
+
+that you need to take note of. But it's always good to compare top of funnel channels like meta,
+03:53 --> 03:59
+
+TikTok, AppLevin with total impact as well to see which one is the most incremental. But besides that,
+03:59 --> 04:08
+
+going back into Facebook Ads, we take a look at it from Drupal attribution. All right. And we don't
+04:08 --> 04:16
+
+use Drupal well to decide, you know, ad level or ad set level base decisions. Why? If you look at it,
+04:17 --> 04:26
+
+total triple attribution, Facebook ROAS is 2.4. Triple build ROAS is 2.38. Okay, great. Sort of similar.
+04:27 --> 04:34
+
+But the issue is this. There is a big difference between even platform compared to the ROAS shows
+04:34 --> 04:42
+
+over here on this row. Why? If you scroll down, there's a thing called triple survey. And triple survey
+04:42 --> 04:45
+
+basically means people fill up the survey. They see they come from Facebook Ads.
+04:46 --> 04:50
+
+Triple will can attribute which ad specifically it came from. It's not going to give you random data.
+04:51 --> 04:57
+
+So it just bunches it up under triple survey. In total, it looks correct. Individually,
+04:57 --> 05:01
+
+as the campaign ad set ad, it doesn't look that correct. So I wouldn't base my decisions off
+05:02 --> 05:09
+
+triple will in terms of, you know, more individual campaigns, ad sets, ads. I want to look at it,
+05:09 --> 05:14
+
+use triple to look at it from whole channel perspective. Is meta ads in general doing well?
+05:14 --> 05:20
+
+And besides that, benefit of triple will is looking at the new customer ROAS. And you can check LTV as
+05:20 --> 05:26
+
+well. LTV is a separate topic. I want to see like incrementality, right? It's the main, it's the main
+05:26 --> 05:33
+
+word for this video. Am I actually getting new customers from this? For all of you guys, you know, you
+05:33 --> 05:37
+
+guys have a dropship turn brand. It doesn't matter too much. But for a lot of you guys who have
+05:38 --> 05:44
+
+subscriptions or more well established brands, NC ROAS is very, very important because you can have a
+05:44 --> 05:52
+
+2x ROAS on Facebook Ads in platform, but then you actually have a 0.8 new customer ROAS. And if you
+05:52 --> 05:57
+
+don't generate new customers, obviously if your LTV is bad, in the long run, it's hard to make your word.
+05:59 --> 06:04
+
+And why is that? It's because that means that each purchase you get, you know, won't generate to,
+06:05 --> 06:10
+
+it won't be as incremental. You're just targeting the same customers that have bought before. It's the
+06:10 --> 06:16
+
+problem. They might have already bought, like, even if you didn't push it to them, for example. So this is
+06:16 --> 06:23
+
+why we track new customer ROAS. Alright, Facebook Ads is pretty then straightforward. Important thing I
+06:23 --> 06:29
+
+forgot to mention earlier is making sure you click on this over here. It says "Attribution Window" and
+06:29 --> 06:36
+
+"Substribution Filter". "Attribution Model" basically means right now on Facebook Ads, it's a 7-day click,
+06:36 --> 06:42
+
+right? Back in the day, it used to be 28 days attribution. So if someone purchased 28 days
+06:43 --> 06:49
+
+from clicking your ad or viewing your ad, it still counts the attribution. Right now Facebook Ads,
+06:49 --> 06:55
+
+change it to 7. In the triple world, you can set it to different ones. I recommend setting it to 14 days.
+06:56 --> 07:00
+
+Sometimes, I think by default, you might set it to lifetime, which is very inaccurate.
+07:01 --> 07:05
+
+So in case you're seeing like some ridiculous numbers, double check your attribution window.
+07:06 --> 07:11
+
+Subscription Filter is a really good one as well. For all of you guys who run subscription brands,
+07:12 --> 07:18
+
+how do you actually take a look at the ROAS from people who aren't, you know, like already subscribed,
+07:18 --> 07:26
+
+like what's my new customer ROAS, etc. You can toggle this on and off, wherever you see fit to make your
+07:26 --> 07:32
+
+decisions. But like I said, it's not a good idea to take a look at it from the ad side or ad perspective.
+07:33 --> 07:39
+
+Campaign level is still okay. You know, but like I said, I'm honest, accurate, did the triple survey.
+07:39 --> 07:45
+
+I like to look at it from a whole channel. Next up, popular one, Google Ads.
+07:47 --> 07:53
+
+Google Ads is much, much more complicated to take a look at due to the fact it's hard to check
+07:53 --> 08:00
+
+incrementality for Google Ads. So I wouldn't take a look at total impact too much overall, unless you have,
+08:00 --> 08:08
+
+like I said, YouTube display. So what do we actually do then? TA for Google Ads tends to,
+08:09 --> 08:15
+
+in most cases, it actually bumps up the Google Ads ROAS. This isn't accurate also.
+08:16 --> 08:23
+
+Why? Because it also means for branded search, it will attribute it the same ROAS, or what is it?
+08:23 --> 08:30
+
+Yeah, 28 and 24, 20 and 21 for branded search. But branded search isn't incremental, right? People
+08:30 --> 08:37
+
+search for you. They already know you. It helps, but like 20x ROAS isn't 20x ROAS actually.
+08:38 --> 08:44
+
+So what do we actually do then for Google Ads? Obviously for like non-brand search, pretty straightforward.
+08:45 --> 08:52
+
+3x, okay, it's pretty accurate. Not bad. So I like to compare multiple different attribution models for
+08:52 --> 09:01
+
+Google Ads. Besides looking at TA, TA+U doesn't apply for non-YouTube. You look at it from first click
+09:01 --> 09:07
+
+and last click to compare as well. First click, straightforward like it says, credit given to the
+09:07 --> 09:14
+
+first channel click. Last click, credit given to the last channel click. So last click, if they actually
+09:14 --> 09:21
+
+went on Facebook Ads and then they saw your search up your Google Ads, last click was what's going to be
+09:21 --> 09:30
+
+attributing towards it. First click just means that they actually clicked on your search first, let's say
+09:30 --> 09:36
+
+your search ad and then you purchase through it. It gets attributed to that. So let's say I look at first click.
+09:39 --> 09:47
+
+Alright, so we're on first click now. So let's look at the shopping campaign. Shopping, alright, it's at a 3x ROAS
+09:47 --> 09:53
+
+according to first click, which means that it's not so different from Google in platform. They likely
+09:53 --> 10:01
+
+search up the term of the brand and not as in like the brand name, but the product name, the product category,
+10:01 --> 10:08
+
+for example, and the shopping optimized SEO for that. People are actually coming in from our SEO optimized
+10:08 --> 10:15
+
+titles, not from the brand name itself. Compare that to last click, you know, this is a 3x ROAS on shopping.
+10:20 --> 10:28
+
+Okay, let's see. Standard shopping is now 2x. Meaning it's actually doing some prospecting because it's not
+10:28 --> 10:34
+
+retargeting. The retargeting ROAS is only a 2x. But people are seeing us on, you know, this shopping campaign
+10:34 --> 10:39
+
+first click into it, they convert through other platforms later on. Maybe it could be different
+10:39 --> 10:45
+
+campaigns, it could be performance max, or it could be Facebook. We don't know. That's the point of first
+10:45 --> 10:54
+
+click and last click. Let's now compare it to triple attribution. Okay, now shopping campaign,
+10:55 --> 11:02
+
+triple attribution, 3.7, 4, 3.4. Overall, I'm feeling good about this campaign. Outbreak,
+11:02 --> 11:09
+
+even let's say our target is 3x. I know that triple attribution, on target. First click,
+11:10 --> 11:18
+
+on target as well. My hypothesis is that this campaign, then, it will be quite incremental.
+11:18 --> 11:23
+
+And of course, we double check new customer ROAS, looking good as well. First click, what's my new
+11:23 --> 11:30
+
+customer ROAS? 3x on target as well. Therefore, my assumption is that this standard shopping is actually
+11:30 --> 11:39
+
+doing prospecting for us. Just to recap in case you guys got confused with this. I checked first click,
+11:40 --> 11:48
+
+people clicked on the shopping campaign first, and then they converted through other campaigns or through
+11:48 --> 11:56
+
+other platforms. We verified that through last click, which had a 2x ROAS. And then, you also double check it
+11:56 --> 12:02
+
+with TA. New customer ROAS on both look good. ROAS on both looks good. Therefore, shopping campaign, I can
+12:02 --> 12:08
+
+assume it's incremental growth. So, in that case, I'll keep scaling this one. It is on target.
+12:10 --> 12:18
+
+All right. More of a technical video. But now you've learned how to use Triple Wheel, what attribution models
+12:18 --> 12:25
+
+to look at for Meta and Google Ads. TikTok, pretty much same like Meta. Look at it from TA, look at it from
+12:26 --> 12:33
+
+Total Impact. Same thing. The rest of the other platforms, I think a lot of you guys aren't already on,
+12:33 --> 12:39
+
+anyway, so it doesn't matter too much. App Libin, for example, I look at it same way. I look at Facebook,
+12:39 --> 12:49
+
+TA, Total Impact. That should cover most of the big ones. Snapchat also, same thing. TA, Total Impact.
+12:50 --> 12:58
+
+All about Pinterest, TA, Total Impact. Those are the most common models to take a look at. Besides that,
+12:58 --> 13:03
+
+you make sure that the subscription filter and attribution is, you know, where you want it to be.
+13:03 --> 13:10
+
+And for Google Ads, more complicated. You want to compare TA, first click, last click. If you do
+13:10 --> 13:16
+
+actually have YouTube display, then Total Impact to see how incremental is your YouTube campaign.
+13:17 --> 13:22
+
+I don't have a good example to show you guys, but YouTube usually runs at like break even or below one
+13:23 --> 13:30
+
+in platform, but in Total Impact, it actually has a much higher ROAS. That should be it for this video.

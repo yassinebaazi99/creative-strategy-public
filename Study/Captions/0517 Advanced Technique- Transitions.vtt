@@ -1,0 +1,166 @@
+WEBVTT
+
+00:00:00.000 --> 00:00:04.528
+All right, so the first advanced technique is transitions and I almost feel bad
+
+00:00:04.528 --> 00:00:09.000
+calling it a advanced technique because it&#x27;s really really simple to pull off.
+
+00:00:09.000 --> 00:00:15.000
+The only reason why this and it basically in the advanced techniques is because it boosts
+
+00:00:15.000 --> 00:00:20.933
+up the cost of your ad by about 50% because on every scene, or up to 50% but because you
+
+00:00:20.933 --> 00:00:27.000
+don&#x27;t have to do it on every scene, but you basically spend more money to do them and it&#x27;s
+
+00:00:27.000 --> 00:00:30.818
+necessary to pull off a winner. That&#x27;s why they are in this place and
+
+00:00:30.818 --> 00:00:35.018
+pulling them off is actually really, really simple and I&#x27;m going to show you
+
+00:00:35.018 --> 00:00:39.000
+how they work and then actually do a live example for you in the system.
+
+00:00:39.000 --> 00:00:43.762
+So going back to what a transition actually is and it is actually very simple.
+
+00:00:43.762 --> 00:00:49.851
+So you have one video and you have the second video and you want to basically make it look like it&#x27;s
+
+00:00:49.851 --> 00:00:56.000
+one continuous piece of footage and how you do that is you take the last frame from your first video.
+
+00:00:56.000 --> 00:01:02.592
+And the first frame from your next video and basically combine them in a video generation model.
+
+00:01:02.592 --> 00:01:06.398
+You take these two images and you prompt the AI to make
+
+00:01:06.398 --> 00:01:10.000
+a generation based on what like what you want to do.
+
+00:01:10.000 --> 00:01:13.570
+You can zoom out you can zoom in and you or you can just basically transform
+
+00:01:13.570 --> 00:01:17.000
+it but I&#x27;m going to show you how this one works but this is basically it.
+
+00:01:17.000 --> 00:01:21.474
+That&#x27;s why I said I almost feel bad to include this into the advanced section because
+
+00:01:21.474 --> 00:01:26.000
+it&#x27;s really not that hard. It&#x27;s just about the expense and when you actually use them.
+
+00:01:26.000 --> 00:01:31.500
+So yeah, I mean, that&#x27;s pretty much it. And then you have some editing
+
+00:01:31.500 --> 00:01:37.000
+side of things that you can do in order to make them look even better.
+
+00:01:37.000 --> 00:01:39.598
+But again, it will show this by the end of this video.
+
+00:01:39.598 --> 00:01:43.000
+So let&#x27;s switch into the software. All right, we&#x27;re in this assignment.
+
+00:01:43.000 --> 00:01:47.719
+We have two videos that look completely different but we know we now want to make a
+
+00:01:47.719 --> 00:01:53.000
+transition that goes from this video to this video. So it basically makes sense in the story.
+
+00:01:53.000 --> 00:01:57.714
+And so what we will do is now we will first of all watch this video and see if you want to use it.
+
+00:01:57.714 --> 00:02:01.000
+And I want to use it. It&#x27;s nothing crazy. It&#x27;s just for the example.
+
+00:02:01.000 --> 00:02:05.384
+But we have the second scene right here. So for the story, so you know what&#x27;s happening.
+
+00:02:05.384 --> 00:02:08.389
+I think you guys can pretty much see that he has a receiving
+
+00:02:08.389 --> 00:02:11.000
+hairline and he is like looking at it in his mirror.
+
+00:02:11.000 --> 00:02:16.380
+And in real time, while this is happening, we see the DHD focal, which is killing hair.
+
+00:02:16.380 --> 00:02:20.598
+So what we want to do is we want to show the viewer visually what is
+
+00:02:20.598 --> 00:02:25.000
+happening in the hairline and to do that, we want to make a transition.
+
+00:02:25.000 --> 00:02:29.523
+So what do we do? We have two videos generated. So this feature in the app only works if you have
+
+00:02:29.523 --> 00:02:34.000
+two videos generated that you&#x27;re happy with, because then you have the last frame from this one.
+
+00:02:34.000 --> 00:02:38.630
+And technically you have the first frame from this one because you already generated
+
+00:02:38.630 --> 00:02:43.696
+the video and you go into the first video, you press this button right here, the transition,
+
+00:02:43.696 --> 00:02:48.000
+and then you can go ahead and describe what you want to see in the transition.
+
+00:02:48.000 --> 00:02:53.014
+You can use the standard prompt, which is basically, he creates you a random transition.
+
+00:02:53.014 --> 00:02:58.479
+It&#x27;s something that, you know, if you have, if you don&#x27;t want to you spend like a lot of time to
+
+00:02:58.479 --> 00:03:04.000
+like create this and you just want to have like fast outputs with still nice looking transitions,
+
+00:03:04.000 --> 00:03:15.667
+then you can do that. But for this instance, I will do something specific.
+
+00:03:15.667 --> 00:03:32.000
+So we zoom into the man&#x27;s hair, hairline, oops, in the first frame, and end up in the micro world of his
+
+00:03:32.000 --> 00:03:46.500
+scalp, where we see the red DHT for legal from the end frame on a hair string of her womb, just give it
+
+00:03:46.500 --> 00:04:01.000
+like the idea that you want to do. And now it&#x27;s, it goes ahead, takes a screenshot from the last frame.
+
+00:04:01.000 --> 00:04:05.500
+And basically creates a transition for you. So let&#x27;s now wait until it&#x27;s done.
+
+00:04:05.500 --> 00:04:10.000
+All right, now we have the transition ready and we can just take a look at it.
+
+00:04:10.000 --> 00:04:12.887
+See what&#x27;s happening. Yeah, that&#x27;s pretty good.
+
+00:04:12.887 --> 00:04:18.000
+And now you just download all the scenes, you drag and drop them into your software.
+
+00:04:18.000 --> 00:04:23.297
+And then you need to get structure right.
+
+00:04:23.297 --> 00:04:32.000
+And then you can see we zoom in and then we continue with the video.
+
+00:04:32.000 --> 00:04:47.000
+Can swell use mix to make it a bit better.
+
+00:04:47.000 --> 00:04:53.000
+And obviously we can make this a bit faster as well.
+
+00:04:53.000 --> 00:04:57.311
+And there you go. That&#x27;s pretty much the transition that you need that you want to do.
+
+00:04:57.311 --> 00:05:00.631
+And you can do this with multiple different scenes and variations.
+
+00:05:00.631 --> 00:05:04.000
+So yeah, that&#x27;s pretty much it. And I see you guys in the next one.

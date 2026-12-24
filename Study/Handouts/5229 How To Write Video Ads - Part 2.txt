@@ -1,0 +1,1963 @@
+How To Write Video Ads - Part 2
+
+10.🆕 How To Write Video Ads - Part 2 - 👣 Evolve · Evolve.docx
+
+00:00 --> 00:05
+
+Alright guys, so welcome back to part two where we are now going to go in and we're going to optimize the heck out of the script.
+00:05 --> 00:13
+
+Now, just for the sake of me, you know, just kind of wanting to be in the zone because I think it's very important for you to be in the zone when you're trying to write and just kind of get lost in the sauce.
+00:13 --> 00:21
+
+And what I would recommend, by the way, like this is very, very serious, like your phone, wherever your phone is, like it sounds everywhere, like just throw that shit outside.
+00:22 --> 00:41
+
+Okay, like, make sure you just get rid of it. Because I'm telling you, it's gonna be so hard for you to concentrate if you have all this other stuff going on, you've got notifications on on your whatever it is, like just turn everything away for you to write, you need to sit down and like lock yourself in Eugene Schwartz used to have a great saying where he would say he sits down at a desk.
+00:41 --> 00:54
+
+And if you need to even dedicate another area for your writing, like say, I don't know, I need to go sit over in the corner to do my writing, have a dedicated writing spot where all you can do for 30 minutes is just right, because I'm telling you, this will make a big difference.
+00:54 --> 01:04
+
+You are going to sit there for the first five minutes back, gosh, like I don't know what to do. Or you might, you know, just prolong or, you know, procrastinate and spend two hours thinking about writing it.
+01:04 --> 01:33
+
+But once you just sit down, and once you just give yourself nothing to do, but right, within a matter of minutes, I honestly say within five to 10 minutes, you're going to start writing, it's just like your brain, you're going to get bored. And so you're going to do that. And as long as all of your distractions are outside of reach, then you're good. Okay, and it's very, very important, okay, because it's very hard for you to actually write a copy, if you have all these distractions around you, okay, it requires 100% absolute focus. Now, let's go ahead and jump in to what have I done? Okay, because I've actually been working on this for probably about 20 minutes.
+01:34 --> 02:02
+
+What I actually did is I when I was looking at this across the hooks, I saw there was a hook there that I really wanted to and this is a learning that I've had recently, and I'm sharing it with you guys where I wanted to optimize for something called slightly lower valence, which just means like it's a little bit more I don't want to say fear driven, but it's essentially just like tapping into some of that, you know, rather than like, you're going to lose weight, it's like, hey, like, this might be a problem. Okay. And so that's called lower valence. We talked about that at a higher level later on in evolve.
+02:02 --> 02:32
+
+But I'm giving basically people a reason to watch to make sure that they're not doing something wrong with their diet. And I really like this idea, because when you can hook someone in to make sure that something is not wrong with them, it really holds attention well to ensure that they aren't at risk. So can we optimize a hook for the script using this idea. And so this is something where Claude came back said three signs your body's working against your diet, warning signs about your appetite or warning signs your appetite hormone is broken, the diet mistake making you hungrier and why you can't stop thinking about food.
+02:32 --> 02:35
+
+I really love this as like three signs your body's working against your diet.
+02:35 --> 02:43
+
+But the problem is, is like this isn't actually a concept that I can work with based off of
+02:43 --> 02:45
+
+what I what we have so far.
+02:45 --> 02:49
+
+OK, but what you can do, and I actually forgot to do this, is you can come in here and guess
+02:49 --> 02:49
+
+what?
+02:50 --> 02:51
+
+We can add that as a new concept.
+02:51 --> 02:54
+
+OK, I'm actually going to give this a cloth, right?
+02:54 --> 02:57
+
+So three signs your body's working against your diet.
+02:58 --> 03:02
+
+This could be really interesting to get people who are on a diet to be like, why?
+03:02 --> 03:04
+
+I wonder if my body is actually working against me.
+03:04 --> 03:05
+
+Right.
+03:05 --> 03:07
+
+Really good way to keep attention.
+03:07 --> 03:11
+
+Again, curiosity, holding attention, giving people, giving people reason to keep watching.
+03:11 --> 03:14
+
+OK, and so I'm trying that down as an idea for later.
+03:14 --> 03:14
+
+But I came back in.
+03:14 --> 03:18
+
+I said, I like the idea of if you're dieting, then you might have this broken hormone.
+03:18 --> 03:20
+
+But this just doesn't sound right.
+03:20 --> 03:23
+
+And so I basically like saw what Claude wrote and I was like, I really like this.
+03:23 --> 03:28
+
+You know, I just want to say like, hey, if you're doing this on a diet, you might have
+03:28 --> 03:28
+
+this issue.
+03:28 --> 03:31
+
+And so Claude came back and said, if you think about food all day, your appetite hormone might
+03:31 --> 03:32
+
+be broken.
+03:32 --> 03:35
+
+If you're always hungry on 1200 calories, your body might be fighting you.
+03:35 --> 03:37
+
+I was like, oh, I like that.
+03:37 --> 03:41
+
+And so I came back to Claude and I said, I really like, you know, if 1200 calories is impossible,
+03:41 --> 03:42
+
+you're missing this hormone.
+03:43 --> 03:45
+
+But isn't DDP for not a hormone?
+03:45 --> 03:46
+
+Again, it's an enzyme, right?
+03:47 --> 03:49
+
+And Claude saying shit, Spencer, you're right.
+03:49 --> 03:49
+
+I know.
+03:50 --> 03:54
+
+This is again, why you guys can't blindly trust AI because AI is again, it fills in a lot
+03:54 --> 03:56
+
+of gaps for you, but it's not always right.
+03:56 --> 04:01
+
+And so then it came back and it said, if 1200 calories feels impossible, your appetite hormone
+04:01 --> 04:02
+
+is being destroyed.
+04:02 --> 04:06
+
+And I love this because most people are going to say, yeah, that is impossible.
+04:06 --> 04:11
+
+But now there's this thing where it's like, well, what appetite hormone is being destroyed?
+04:11 --> 04:12
+
+I'm interested, right?
+04:13 --> 04:13
+
+I am hooked in.
+04:14 --> 04:19
+
+I'm going to bet money that that hook is going to perform the best, but I just want to say
+04:19 --> 04:25
+
+that sometimes I am wrong with that, but here are the actual hooks and the bridges that I
+04:25 --> 04:26
+
+have put together here.
+04:26 --> 04:26
+
+Okay.
+04:26 --> 04:30
+
+And so this is after me kind of going through and optimizing things off of the original script.
+04:30 --> 04:35
+
+So hook number one is after 40, your body makes three times more of this one enzyme that
+04:35 --> 04:37
+
+makes calorie deficits impossible.
+04:38 --> 04:39
+
+Now you might be looking at the same Spencer.
+04:39 --> 04:41
+
+Why, why are you writing after 40?
+04:41 --> 04:43
+
+You don't, what, what do you weigh?
+04:43 --> 04:44
+
+Where's, where's the demographic?
+04:44 --> 04:45
+
+I don't see 40 here.
+04:46 --> 04:50
+
+And again, guys, this is where you know your customer and know who you're going after.
+04:51 --> 04:54
+
+A lot of these customers are going to have implied demographics.
+04:54 --> 04:54
+
+Okay.
+04:54 --> 04:59
+
+And I also know just from the ad account, based on what we're spending, that 40 plus is really
+04:59 --> 04:59
+
+a lot of our age.
+04:59 --> 05:04
+
+Now I might drop this and you'll notice that I don't actually, well, I do mention this in
+05:04 --> 05:04
+
+the bridge.
+05:04 --> 05:09
+
+I might change this, but I'm going to kind of go after more of a, of an older demographic
+05:09 --> 05:09
+
+here.
+05:09 --> 05:10
+
+Okay.
+05:10 --> 05:13
+
+So 40 plus, because I just know that that is where a lot of our customers are.
+05:13 --> 05:15
+
+Is specifically for this brand.
+05:15 --> 05:16
+
+So digressing on that point.
+05:16 --> 05:21
+
+The first hook is after 40, your body makes three times more of this one enzyme that makes
+05:21 --> 05:22
+
+calorie deficits impossible.
+05:22 --> 05:24
+
+Quite interesting, right?
+05:24 --> 05:29
+
+My doctor told me it's called DPP four, and it's literally breaking down your I'm full hormone
+05:29 --> 05:30
+
+every two minutes.
+05:31 --> 05:36
+
+Basically, this one enzyme is what is why you have to avoid walking past the kitchen pantry,
+05:36 --> 05:38
+
+even after you just ate.
+05:38 --> 05:41
+
+And so how did I optimize this from what it was before?
+05:41 --> 05:44
+
+Cause I want to go up and show you guys what this, what the bridge was before, where it
+05:44 --> 05:46
+
+says, uh, it destroys your appetite hormone every two minutes.
+05:46 --> 05:48
+
+So your brain never gets a signal to stop eating.
+05:48 --> 05:50
+
+That's why every diet feels impossible.
+05:50 --> 05:53
+
+And so what you'll notice here is I kind of blended some of this stuff into the hook.
+05:53 --> 05:54
+
+And again, this is not the final version.
+05:54 --> 05:57
+
+This is just a check-in to show you guys of like where I'm going.
+05:57 --> 06:00
+
+Cause I don't want to get to the final version without showing you guys kind of through the
+06:00 --> 06:01
+
+progression.
+06:01 --> 06:04
+
+Um, and so here I'm, I'm probably going to clean this up because it's a little bit wordy
+06:04 --> 06:05
+
+and all that kind of stuff.
+06:05 --> 06:07
+
+But my idea is now I'm, what am I doing?
+06:07 --> 06:13
+
+I'm going back into the research and I want to start reading about some of these things
+06:13 --> 06:15
+
+that people are doing right now here.
+06:15 --> 06:20
+
+If I'm taking a look at this, it's like continuing, continuously restricting yourself, um, you
+06:20 --> 06:23
+
+know, being mindful of everything that goes in the mouth, all the, all these kinds
+06:23 --> 06:23
+
+of things.
+06:23 --> 06:27
+
+And then I, you know, I was jumping into Reddit and I was watching some of this stuff and people
+06:27 --> 06:29
+
+say like, they have to avoid the kitchen and stuff like that.
+06:29 --> 06:33
+
+And I was like, okay, well that is again, showing, not telling I'm explained to them
+06:33 --> 06:37
+
+that I, you know, like I understand this pain point, like I have to avoid walking past the
+06:37 --> 06:37
+
+kitchen pantry.
+06:37 --> 06:41
+
+And so I said kitchen pantry a little bit more specific than just avoiding the kitchen, but
+06:41 --> 06:45
+
+that's where I'm pulling that research and putting this in because Claude is not always
+06:45 --> 06:45
+
+going to do that.
+06:46 --> 06:50
+
+And so that's where you have to come in and do research while you're writing this.
+06:50 --> 06:50
+
+Okay.
+06:51 --> 06:54
+
+And so you can see here, I was looking at, you know, like anyone having benefited from weight
+06:54 --> 06:55
+
+loss supplements.
+06:55 --> 06:57
+
+So I was doing some more research on supplements and stuff like that as well.
+06:57 --> 06:59
+
+But my point is, is here's the first hook that I wrote.
+06:59 --> 07:01
+
+And then here is the bridge.
+07:01 --> 07:04
+
+The next one I have is the one that I just showed you guys, which is the, if 1200 calories
+07:04 --> 07:08
+
+feels impossible, your appetite hormone is likely being destroyed.
+07:08 --> 07:10
+
+Now, if I'm someone where it's like, yeah, this is impossible.
+07:10 --> 07:11
+
+What does this mean?
+07:11 --> 07:13
+
+Like, what do you mean it's being destroyed?
+07:13 --> 07:14
+
+Don't know this, right?
+07:14 --> 07:15
+
+New information.
+07:15 --> 07:15
+
+Okay.
+07:15 --> 07:20
+
+After 40, your body makes three times more of one enzyme that makes calorie deficits impossible.
+07:20 --> 07:24
+
+Now, am I shooting myself in the foot by saying after 40 here and potentially could this hook
+07:24 --> 07:29
+
+in people who aren't 40, a hundred percent, but this is just the data that I have from
+07:29 --> 07:29
+
+the information.
+07:29 --> 07:32
+
+I'm not going to lie to people and say, well, this happens when you're 30, but at the end
+07:32 --> 07:34
+
+of the day, I have information that says this.
+07:34 --> 07:35
+
+Okay.
+07:35 --> 07:37
+
+And so then you'll notice it's very similar to this.
+07:38 --> 07:39
+
+This is literally the exact same hook.
+07:40 --> 07:44
+
+And so you might be like, well, Spencer, why, why are you using this bridge in the hook?
+07:44 --> 07:46
+
+Well, it's because I also like this as a hook.
+07:46 --> 07:50
+
+And there's actually a strategy that we will talk about later on, which is, well, not later
+07:50 --> 07:52
+
+on in this program, but it's called a media res.
+07:52 --> 07:55
+
+And basically what that means is like, you're just kind of starting right in the middle.
+07:55 --> 07:58
+
+And so at the end of the day, you're not really like leading or hooking someone in.
+07:58 --> 08:01
+
+You're just saying like, Hey, after 40, like you just get straight to the point.
+08:01 --> 08:02
+
+That's basically what that means.
+08:03 --> 08:03
+
+Okay.
+08:03 --> 08:05
+
+And it's literally breaking down your I'm full hormone.
+08:05 --> 08:09
+
+Basically this one hormone, you'll notice I've basically made these two bridges essentially
+08:09 --> 08:10
+
+the same.
+08:10 --> 08:12
+
+I've just kind of put a hook in front of this one.
+08:12 --> 08:12
+
+Okay.
+08:12 --> 08:14
+
+And the next one I have over here is very similar.
+08:14 --> 08:17
+
+I don't think I changed this one yet, but it says, can't stop thinking about food.
+08:17 --> 08:18
+
+It's not your fault.
+08:18 --> 08:18
+
+Okay.
+08:19 --> 08:23
+
+After 40, and this is just a super relatable hook that I'm trying to go into, right?
+08:23 --> 08:27
+
+After 40, your body starts making three times more, blah, blah, blah, blah.
+08:27 --> 08:30
+
+And this one thing destroys your appetite hormone every two minutes.
+08:30 --> 08:31
+
+And I love this as well.
+08:32 --> 08:33
+
+Again, you'll see this in all of them.
+08:33 --> 08:38
+
+And then here I change it just slightly where I say, and exactly why food noise never stops
+08:38 --> 08:42
+
+and why staying below your calorie limit is literally impossible, right?
+08:42 --> 08:43
+
+Or feels impossible.
+08:43 --> 08:44
+
+Okay.
+08:44 --> 08:47
+
+Again, I'm going to clean this up as well, but you'll notice I'm taking a little bit of a
+08:47 --> 08:47
+
+different swing here.
+08:47 --> 08:52
+
+But at the end of the day, you can kind of see how I am working with these hooks to get
+08:52 --> 08:52
+
+them to where they want to go.
+08:53 --> 08:57
+
+Now, where I've done the most amount of work is actually in the whole, because I was really
+08:57 --> 08:58
+
+not a fan of how this came out.
+08:58 --> 09:00
+
+And I mentioned this in the first video.
+09:00 --> 09:00
+
+It says, I know what you're thinking.
+09:00 --> 09:02
+
+You've tried supplements before and they didn't work.
+09:02 --> 09:04
+
+That to me is just not specific enough.
+09:04 --> 09:08
+
+And so what I started doing is when I was writing this, I said, all right, well, you've probably
+09:08 --> 09:09
+
+seen, because what are we?
+09:09 --> 09:11
+
+I mean, I don't want to categorize myself.
+09:11 --> 09:15
+
+And just FYI, I'm actually going to put this back into the AI and say, here's the script
+09:15 --> 09:15
+
+that I wrote.
+09:15 --> 09:19
+
+Let me know where it has issues based off of the prompt, because I'm likely going to change
+09:19 --> 09:23
+
+this because I've kind of categorized myself here with natural weight loss strategies, which
+09:23 --> 09:24
+
+I don't want to do.
+09:24 --> 09:27
+
+So we'll see what that looks like in the next version, the next check-in.
+09:27 --> 09:28
+
+But this is just what I wrote.
+09:28 --> 09:30
+
+And I kind of came in and I just rewrote a lot of this.
+09:30 --> 09:32
+
+And so I'm going to try to help you guys understand what I'm thinking.
+09:32 --> 09:37
+
+But I basically said, okay, you know, you've probably seen all of the natural weight loss strategies,
+09:37 --> 09:40
+
+but the problem is, is none of them work long-term, right?
+09:40 --> 09:42
+
+So I'm kind of, here's, here's this objection, right?
+09:42 --> 09:46
+
+And I know a lot of people say it doesn't work long-term and they don't work because they
+09:46 --> 09:48
+
+only fix half of the problem.
+09:48 --> 09:50
+
+Now, again, I'm providing new information.
+09:50 --> 09:54
+
+I say they only boost your satiety hormones.
+09:54 --> 09:56
+
+I can, I don't know what is wrong with me.
+09:56 --> 09:57
+
+English is just not my strength.
+09:58 --> 09:59
+
+They only boost basically.
+09:59 --> 10:02
+
+I've wondered, I might change this to GLP one as well, but I might say they only boost,
+10:02 --> 10:05
+
+you know, your fullness hormone, none of them protect it.
+10:05 --> 10:10
+
+And this to me is the unique mechanism that I've now identified.
+10:10 --> 10:13
+
+And, you know, this is obviously something that was probably in here.
+10:13 --> 10:15
+
+I think this is medical mechanisms.
+10:15 --> 10:18
+
+So they have, um, where is it?
+10:18 --> 10:18
+
+Five new mechanisms.
+10:18 --> 10:21
+
+The natural GLP one protection system, literally the first one I'm an idiot.
+10:22 --> 10:23
+
+So it was right there.
+10:23 --> 10:24
+
+Okay.
+10:24 --> 10:29
+
+Everyone knows this, but nobody's ever mentioned, uh, this enzyme that destroys GLP one.
+10:29 --> 10:35
+
+And so diglomera, basically what this allows you to do is essentially protect your hormone.
+10:35 --> 10:38
+
+And so when I saw that, I was like, that is genius.
+10:39 --> 10:39
+
+Okay.
+10:39 --> 10:40
+
+And so here, okay.
+10:40 --> 10:41
+
+None of them protect it.
+10:41 --> 10:46
+
+Well, your body may see some improvements for the first couple of days, but then your
+10:46 --> 10:48
+
+body catches up, produces more DPP four.
+10:48 --> 10:50
+
+And all of a sudden this should be on one line.
+10:50 --> 10:52
+
+You're back to cravings.
+10:52 --> 10:52
+
+Right.
+10:52 --> 10:54
+
+And now it's like, oh, that kind of makes sense.
+10:54 --> 10:54
+
+Right.
+10:55 --> 10:56
+
+None of these.
+10:56 --> 10:59
+
+And I might, I don't want to say natural weight loss strategies again, because I was trying
+10:59 --> 11:03
+
+to avoid categorizing myself, but none of these fixes actually fix the real source
+11:03 --> 11:05
+
+that is destroying it.
+11:05 --> 11:05
+
+Right.
+11:05 --> 11:07
+
+Now that needs to be cleaned up a little bit.
+11:07 --> 11:09
+
+Then I say, except for metaglow, right?
+11:09 --> 11:13
+
+Metaglow is the first collagen to have diglomera inside.
+11:13 --> 11:16
+
+And this rare African fruit, which is actually diglomera is, I got to do a little bit more
+11:16 --> 11:20
+
+research on that just to confirm is the only ingredient that has been clinically proven
+11:20 --> 11:22
+
+to block DPP four.
+11:22 --> 11:25
+
+Again, I need to validate these claims, but I'm, I was just in the flow.
+11:25 --> 11:25
+
+I was just writing.
+11:25 --> 11:27
+
+I'm gonna come back and clean this stuff up later.
+11:27 --> 11:27
+
+Right.
+11:28 --> 11:31
+
+Meaning it tells your body to finally stop destroying your satiating hormone.
+11:32 --> 11:34
+
+I'm literally, I am so sorry for anybody who is an English major.
+11:35 --> 11:36
+
+So you can stay full.
+11:36 --> 11:38
+
+And then I go into proof, right?
+11:38 --> 11:45
+
+In a 12 week study with 90 women, they saw an increase GLP one, but or an increase of GLP
+11:45 --> 11:46
+
+one by 58%.
+11:46 --> 11:47
+
+Again, this is not reading properly.
+11:47 --> 11:48
+
+I'm going to clean it up.
+11:48 --> 11:56
+
+And on average, they ate 25% fewer calories in the first, okay, in the first seven days,
+11:56 --> 12:01
+
+not by white knuckling their way through or filling themselves with synthetic hormones.
+12:01 --> 12:05
+
+Now I'm really kind of digging in the knife for those Ozempic takers, right?
+12:05 --> 12:13
+
+But by simply protecting their hormones, um, and I might add more, you know, with diglomera,
+12:13 --> 12:14
+
+right?
+12:14 --> 12:16
+
+Or I might just say Metaglow.
+12:16 --> 12:18
+
+I might, I might figure that out now.
+12:18 --> 12:22
+
+And as a result, their brain finally got the signal to stop eating.
+12:22 --> 12:26
+
+And now thanks to Metaglow, thousands of other women with intense cravings are seeing the
+12:26 --> 12:27
+
+same.
+12:27 --> 12:29
+
+Now I might not say intense here.
+12:29 --> 12:32
+
+I might change this, but again, I'm saying, I'm again, I'm going after that sub avatar of
+12:32 --> 12:33
+
+women who have cravings.
+12:33 --> 12:38
+
+Imagine actually being satisfied while in a deficit or no longer having to stay busy just
+12:38 --> 12:40
+
+so you can stop thinking about food.
+12:40 --> 12:42
+
+That's what happens when your appetite hormone.
+12:42 --> 12:45
+
+Again, I'm going to have to make sure all of the language is the same here.
+12:45 --> 12:47
+
+Appetite hormone is protected.
+12:47 --> 12:51
+
+And what I mean by that is when I keep saying appetite hormone, satiating hormone, all that
+12:51 --> 12:54
+
+kind of stuff, I got to make sure it's all aligned, uh, is actually protected.
+12:54 --> 12:57
+
+Plus it has marine collagen for your skin and joints.
+12:57 --> 13:00
+
+And if you're over 40, you know, your skin and joints need all the love they can get.
+13:01 --> 13:02
+
+This company is so confident.
+13:02 --> 13:04
+
+And you'll notice I'm kind of saying this from like third person.
+13:05 --> 13:06
+
+Why am I doing that?
+13:06 --> 13:09
+
+Because I don't want to make it sound like it's coming from the company.
+13:09 --> 13:12
+
+I want to make it sound like I'm kind of a reporter on this.
+13:12 --> 13:13
+
+This company is so confident.
+13:13 --> 13:17
+
+You'll love Metaglow that you can try it for 60 days risk-free.
+13:17 --> 13:20
+
+And if it doesn't work, they'll refund you.
+13:20 --> 13:22
+
+Your body has been fighting against your diet.
+13:22 --> 13:24
+
+Metaglow helps you fight back.
+13:24 --> 13:25
+
+Try it for less than $2 a day.
+13:25 --> 13:26
+
+Okay.
+13:26 --> 13:27
+
+And so there we go.
+13:27 --> 13:31
+
+And so now I've kind of gotten this script in a way where it's like, it's kind of Spencer-ified
+13:31 --> 13:32
+
+and I, and I really like it.
+13:32 --> 13:33
+
+I like how it flows.
+13:33 --> 13:36
+
+I like how it feels, but I need, cause everybody has their own style of writing.
+13:36 --> 13:40
+
+And so I have a very specific way of writing, but now what I'm going to do is I'm going to
+13:40 --> 13:41
+
+take this and I'm going to run it back to the prompt.
+13:42 --> 13:43
+
+I'll be like, Hey, where, where did I mess up here?
+13:43 --> 13:47
+
+Because just like how AI can mess up, I can mess up.
+13:47 --> 13:48
+
+Okay.
+13:48 --> 13:50
+
+And so I'm going to take these scripts that I have.
+13:50 --> 13:51
+
+I'm going to run them back through.
+13:51 --> 13:54
+
+I'm going to get some more feedback, complete some more feedback loops.
+13:54 --> 13:58
+
+I'm going to, Hey, confirm this and confirm that I might do a little bit more research as
+13:58 --> 14:00
+
+well, but I wanted to show you guys how I took that initial script.
+14:00 --> 14:05
+
+And honestly, a lot of it, I kind of just rewrote it, but I was following this idea of protecting
+14:05 --> 14:06
+
+your home.
+14:06 --> 14:08
+
+Cause I, I really loved it.
+14:08 --> 14:11
+
+I'm still using a lot of this great, great, um, pull here.
+14:11 --> 14:17
+
+I'm also using this kind of benefit, um, scenario here, using the secondary benefit, you know,
+14:17 --> 14:20
+
+kind of talking about how these other things don't have Diaglomera.
+14:20 --> 14:23
+
+I did kind of extend the objection a little bit longer, right?
+14:23 --> 14:26
+
+You've probably seen another natural weight loss strategy, blah, blah, blah, blah, blah.
+14:26 --> 14:27
+
+None of them protect it, right?
+14:27 --> 14:32
+
+That I'm kind of talking now into the claim here where I'm saying they only fix half the problem.
+14:32 --> 14:34
+
+That's why they didn't work, which makes sense.
+14:35 --> 14:38
+
+And so now, you know, we're going to get into the final part of this, which is going to be
+14:38 --> 14:39
+
+piecing this all together.
+14:39 --> 14:41
+
+So just want to share this with you guys, wanted to help you guys understand.
+14:41 --> 14:45
+
+And again, we're going to get into like how to fill this in with content and all that kind
+14:45 --> 14:45
+
+of stuff as well.
+14:45 --> 14:49
+
+But it's important that again, you guys are taking the time to go deep on this stuff and
+14:49 --> 14:54
+
+making sure that you are writing and then coming back, checking with AI and just going
+14:54 --> 14:55
+
+back and forth.
+14:55 --> 14:55
+
+Right?
+14:55 --> 15:00
+
+So I would rather see you guys spend a whole day on one brief, making it as good as you
+15:00 --> 15:03
+
+possibly can versus trying to do five a day.
+15:03 --> 15:03
+
+Okay.
+15:03 --> 15:04
+
+You don't need to worry about volume right now.
+15:04 --> 15:09
+
+You just need to worry about one to two really good briefs per day and or sorry, one brief,
+15:09 --> 15:10
+
+I would say even per day.
+15:11 --> 15:14
+
+And especially if they're videos, that is going to get you to the point where you're actually
+15:14 --> 15:19
+
+really going deep and you know that you're putting your best foot forward and putting your
+15:19 --> 15:19
+
+best work out there.
+15:19 --> 15:20
+
+Okay.
+15:20 --> 15:23
+
+So I'm going to go ahead, work on this brief a little bit more, and then we're going to
+15:23 --> 15:23
+
+tap back in.
+15:24 --> 15:27
+
+Alrighty guys, we are now back and not sure how long it took.
+15:27 --> 15:27
+
+I don't know.
+15:27 --> 15:29
+
+Maybe it was like 45 minutes or something like that.
+15:29 --> 15:32
+
+Did a lot more research and basically just got to the point where like, as you guys can
+15:32 --> 15:34
+
+see, like just the level of depth.
+15:34 --> 15:37
+
+And I want you guys to know, like once you get in the flow of doing this stuff every day,
+15:37 --> 15:39
+
+like it's pretty easy to kind of get in the flow.
+15:39 --> 15:43
+
+I'm obviously having to stop having to record, having to like, you know, deal with other
+15:43 --> 15:46
+
+business stuff because I'm obviously not a dedicated copywriter at the company.
+15:47 --> 15:50
+
+But once you're kind of in the flow, I just want to show you guys that it's like, you
+15:50 --> 15:53
+
+know, you don't really have an excuse to not get an ad done per day, but here's the
+15:53 --> 15:55
+
+final ad that I came up with.
+15:55 --> 15:58
+
+And so it might be a little bit different than what you saw before.
+15:58 --> 16:04
+
+But I'm going to try to scroll through the actual process here of what I did while using
+16:04 --> 16:05
+
+Claude as well.
+16:05 --> 16:07
+
+And some of the research that I did, but here we go.
+16:07 --> 16:08
+
+This is actually still the same.
+16:08 --> 16:12
+
+And then as you can see, I actually adjusted this to saying scientists call it DPP4.
+16:12 --> 16:17
+
+And the reason why I did that is because I like how this still keeps the authority frame
+16:17 --> 16:21
+
+rather than saying a doctor, we just say a scientist and it steals authority, but it doesn't
+16:21 --> 16:24
+
+make this first person because this is not a first person video that we're shooting here.
+16:24 --> 16:27
+
+This is kind of more of like a third person AI voiceover thing.
+16:27 --> 16:28
+
+Okay.
+16:28 --> 16:32
+
+Now scientists call it DPP4 and it's literally breaking down your fullness hormone.
+16:32 --> 16:35
+
+And now you'll notice that I did some extra research with Claude.
+16:35 --> 16:39
+
+So I'll try to scroll back up as well and kind of give you guys an inside look on what I was
+16:39 --> 16:40
+
+doing.
+16:40 --> 16:42
+
+I had Claude do a little bit of research.
+16:42 --> 16:44
+
+I was pasting in some Reddit threads here.
+16:45 --> 16:49
+
+I'm going to keep going and try to find some of the stuff that I think is important.
+16:49 --> 16:53
+
+But basically I asked Claude to do some research to say, Hey, what do people actually call this
+16:53 --> 16:53
+
+thing?
+16:53 --> 16:55
+
+And a lot of people said, Hey, they call it the fullness hormone.
+16:55 --> 16:57
+
+And so that's what I'm calling it.
+16:57 --> 16:57
+
+Okay.
+16:57 --> 16:59
+
+Using my customer's data to actually do it.
+16:59 --> 17:03
+
+Uh, this one enzyme, and I should probably correct this to being straightforward.
+17:04 --> 17:08
+
+Uh, this one enzyme, uh, is why you have to avoid walking past the kitchen pantry, even
+17:08 --> 17:09
+
+after you just ate.
+17:09 --> 17:12
+
+Uh, and now again, we'll have to see how this does.
+17:12 --> 17:15
+
+I'm not too sure how I feel about this bridge specifically, but we'll see how it goes.
+17:15 --> 17:19
+
+And then you'll notice over here, I actually adjusted this hook to saying if 1200 calories
+17:19 --> 17:23
+
+feel like torture, your phone, your fullness hormone is likely being destroyed.
+17:23 --> 17:27
+
+And now this is again, me just using proper customer language.
+17:27 --> 17:29
+
+A lot of people said it feels like torture when you're eating this low.
+17:29 --> 17:31
+
+And so again, I'm tapping into that.
+17:31 --> 17:37
+
+I'm not saying if 1200 calories feels impossible, like how I had before I've transitioned it into
+17:37 --> 17:39
+
+torture because that's what my customers actually use, right?
+17:39 --> 17:41
+
+Using the data from this.
+17:41 --> 17:43
+
+And I'll show you another example where I actually use this as well.
+17:43 --> 17:47
+
+You can see how you searched up slut, uh, to find a specific thing.
+17:47 --> 17:50
+
+And then I ended up changing this one to here's why you can't stop thinking about food all day.
+17:51 --> 17:55
+
+Um, and so I felt this would be kind of an interesting educational one as well for people
+17:55 --> 17:56
+
+who are obviously problem aware.
+17:56 --> 17:58
+
+You'll notice most of these are all problem aware.
+17:58 --> 17:59
+
+Okay.
+17:59 --> 18:03
+
+This is a little bit more around gallery deficits feeling impossible.
+18:03 --> 18:05
+
+Again, problem aware, 1200 calories feeling like torture, problem aware.
+18:06 --> 18:08
+
+Uh, here's why you can't stop thinking about food all day, problem aware.
+18:08 --> 18:08
+
+Okay.
+18:09 --> 18:11
+
+And then you'll see how I kind of go through this process here.
+18:11 --> 18:12
+
+I educate them on the problem.
+18:12 --> 18:15
+
+And then we transition into what I feel like is a much stronger hold.
+18:15 --> 18:20
+
+And so now I mentioned with Claude before, and I want to try to go back up and explain
+18:20 --> 18:23
+
+how, you know, I basically, I got some feedback from Claude.
+18:23 --> 18:25
+
+I'm going to see if I can find this one here.
+18:25 --> 18:27
+
+I was like, Hey, does this categorize us?
+18:27 --> 18:30
+
+And it said, yes, this does kind of categorize us, whatever it is.
+18:30 --> 18:37
+
+And now there are going to be times where, you know, I wanted to say that like, yes, these
+18:37 --> 18:40
+
+principles and these copywriting things are important to follow, but sometimes it's hard
+18:40 --> 18:41
+
+to follow them to a T.
+18:41 --> 18:41
+
+Okay.
+18:41 --> 18:45
+
+But you want to try to do your best to make sure that you're, you know, going through
+18:45 --> 18:46
+
+it.
+18:46 --> 18:46
+
+Right.
+18:46 --> 18:49
+
+Um, and, and following it to an extent.
+18:49 --> 18:49
+
+Okay.
+18:49 --> 18:55
+
+And so what I'm trying to find here is essentially the area where I asked, you know, Claude to
+18:55 --> 19:00
+
+basically re explain this because I didn't feel like supplements in general was specific enough.
+19:00 --> 19:05
+
+And so here I am slightly categorizing myself, but I'm doing so in a way that is hopefully
+19:05 --> 19:09
+
+going to be worth the trade-off because I'm building more trust.
+19:09 --> 19:14
+
+So my objection here is you've tried GLP one supplements appetite, and I might switch
+19:14 --> 19:16
+
+this to natural, but I have natural alternatives over here.
+19:16 --> 19:17
+
+So I've kind of left this.
+19:17 --> 19:20
+
+I'm actually not going to change the script anymore because it's, it's done to the point.
+19:20 --> 19:21
+
+Okay.
+19:21 --> 19:24
+
+So you've tried GLP one supplements, appetite suppressants and natural alternatives.
+19:24 --> 19:27
+
+Now, the one thing that I want to talk about here is just GLP.
+19:27 --> 19:32
+
+I might change this to GLP one boosters, but I didn't want people to think of that as like
+19:32 --> 19:32
+
+the injection.
+19:33 --> 19:36
+
+And I said, basically the problem is none of these work long-term.
+19:37 --> 19:41
+
+The reason why they don't work is that they only fix half of the problem.
+19:41 --> 19:43
+
+They only boost your fullness hormone.
+19:43 --> 19:45
+
+None of them protect it.
+19:45 --> 19:49
+
+So your body may see some improvement for the first couple of days, but as soon as it catches
+19:49 --> 19:51
+
+up, it produces more DPP four.
+19:51 --> 19:54
+
+And the next thing you know, you're elbow deep in a bag of something crunchy.
+19:54 --> 19:56
+
+And how did I get that?
+19:56 --> 19:56
+
+Something crunchy.
+19:57 --> 20:00
+
+Well, because I found that even though this is a different sub avatar, I mean, this is
+20:00 --> 20:04
+
+all kind of going around people who are struggling again with the main desire.
+20:04 --> 20:06
+
+I want to be in control of my cravings.
+20:06 --> 20:10
+
+And so here you'll notice I'm pulling some things from some, from this entire doc in general.
+20:10 --> 20:12
+
+So I'm a slut for crunch was then used.
+20:12 --> 20:14
+
+I was like, well, next thing you know, you're deep in a bag of something crunchy.
+20:14 --> 20:17
+
+I didn't say deep in a bag of chips, although that could be more specific and good.
+20:17 --> 20:21
+
+I just wanted to leave it more broad for people who just want to eat something crunchy, which
+20:21 --> 20:23
+
+a lot of people seem to want.
+20:23 --> 20:29
+
+None of these fixes in quotations actually fixes the real source of your cravings, except
+20:29 --> 20:29
+
+for Metaglow.
+20:29 --> 20:31
+
+And now we transition into this.
+20:31 --> 20:35
+
+And you'll notice here that I was, I actually took some lines and this is what I was trying
+20:35 --> 20:39
+
+to show you guys is, you know, I took specific lines here and I was like, you know, here,
+20:39 --> 20:43
+
+here's the one where I was trying to show you guys before I was like, I feel like you've
+20:43 --> 20:44
+
+tried other supplements for appetite control.
+20:44 --> 20:46
+
+It's just so broad and not specific enough.
+20:46 --> 20:47
+
+I was like, I like this one better.
+20:47 --> 20:50
+
+I'm like, boom, here's a bunch of information from a Reddit thread.
+20:50 --> 20:50
+
+What did I do?
+20:50 --> 20:53
+
+I went into Reddit and I just copied a bunch of this stuff.
+20:53 --> 20:56
+
+I went to specific threads and I copied all the way down and I just pasted it in here.
+20:56 --> 20:57
+
+Now, should I read this?
+20:57 --> 21:00
+
+Yes, but I'm trying to focus on getting the script done.
+21:00 --> 21:04
+
+And so I'm trying to support quad with getting specific information, right?
+21:04 --> 21:04
+
+So a hundred percent, right.
+21:04 --> 21:07
+
+That line is the most specific and powerful here it goes.
+21:07 --> 21:09
+
+It's like my take, go with your gut, go with this.
+21:10 --> 21:12
+
+It added some other optimizations like, okay, great.
+21:12 --> 21:15
+
+And I said, what about adding something in the line that says, you know, you don't want
+21:15 --> 21:17
+
+to inject yourself with synthetics.
+21:17 --> 21:20
+
+And it said, Hey, you know, you could do this, but I'm not really sure.
+21:20 --> 21:24
+
+End of the day, I was just having conversations with Claude line by line while I'm writing this.
+21:24 --> 21:26
+
+And that's why it's important to go through line by line.
+21:27 --> 21:31
+
+And so here, if we scroll down to this line specifically, I was like, Hey, is this true?
+21:31 --> 21:33
+
+Is this an African rare fruit?
+21:33 --> 21:35
+
+It's like, well, there's nothing that shows that it's rare.
+21:35 --> 21:39
+
+I was like, you know, is diglomera actually a rare African fruit extract?
+21:39 --> 21:39
+
+Let me check.
+21:39 --> 21:41
+
+It is, but it doesn't say it's unclear if it's rare.
+21:41 --> 21:43
+
+Might not be the best to say rare.
+21:43 --> 21:44
+
+I'm fine with saying it.
+21:44 --> 21:45
+
+Some claims you can push some claims.
+21:45 --> 21:46
+
+You don't want to push.
+21:47 --> 21:50
+
+If we scroll down a little bit further, I think I wanted to get to the point where I was showing
+21:50 --> 21:56
+
+you guys about a specific line where I wanted some, you know, comedic relief.
+21:56 --> 21:57
+
+So let me jump into that.
+21:57 --> 22:00
+
+Here's actually the example where I'm saying, what about the I'm full hormone?
+22:00 --> 22:04
+
+Can you do some deep research around customers that you say I'm full hormone doesn't exist,
+22:04 --> 22:04
+
+right?
+22:04 --> 22:08
+
+So like, that was something I just want to call it, but like, this doesn't exist in natural
+22:08 --> 22:08
+
+language, right?
+22:09 --> 22:13
+
+Search health articles, uh, Reddit forums, customer reviews, didn't search the entire, you know,
+22:13 --> 22:17
+
+internet, but what people actually say, the hormone that keeps you feeling full fullness,
+22:17 --> 22:18
+
+hormones, satiating hormone, right?
+22:18 --> 22:20
+
+So appears in some articles.
+22:20 --> 22:25
+
+So customers describe the function feeling full, keeps you full longer, tells your brain, uh,
+22:25 --> 22:29
+
+you're satisfied the hormones that tells you when you're full, uh, when researching supplements,
+22:29 --> 22:31
+
+they search GLP one supplements and GLP one booster.
+22:31 --> 22:36
+
+My recommendation stands use a dual approach fullness hormone for emotional and GLP one for
+22:36 --> 22:36
+
+clinical.
+22:36 --> 22:37
+
+Okay.
+22:37 --> 22:38
+
+Um, so why I'm full doesn't work.
+22:38 --> 22:40
+
+It's just giving me some final information.
+22:40 --> 22:43
+
+Uh, I said, Hey, can I get your final thoughts on my other two hooks and bridges?
+22:43 --> 22:45
+
+So I had it scanned through these as well.
+22:45 --> 22:46
+
+And it gave me some information.
+22:46 --> 22:48
+
+That's how I optimize a little bit better.
+22:48 --> 22:51
+
+I said, I went with this, um, I wanted to exclude the demographic.
+22:51 --> 22:52
+
+And so that's what we did.
+22:52 --> 22:54
+
+Um, I said, I like this, blah, blah, blah, blah, blah.
+22:55 --> 22:55
+
+You guys can see the point.
+22:55 --> 22:57
+
+I'm just showing you this quickly.
+22:57 --> 22:59
+
+So you guys can understand how I'm communicating.
+22:59 --> 23:00
+
+And I said, here's the line that I'm looking for.
+23:01 --> 23:04
+
+I want to add some comedic relief with this line, but I need a specific pain point.
+23:04 --> 23:07
+
+That's mentioned from one of the threads and data that my customers would say.
+23:08 --> 23:09
+
+Um, I go, here's the line.
+23:09 --> 23:10
+
+And then I said, Hey, so you have context.
+23:10 --> 23:11
+
+Here's the before.
+23:11 --> 23:12
+
+And here's the after.
+23:12 --> 23:14
+
+And I said, love the idea of comedic relief.
+23:14 --> 23:16
+
+And it came in and started giving me some recommendations.
+23:16 --> 23:18
+
+And I said, how about this?
+23:18 --> 23:22
+
+Um, you know, you're knee deep in a bag of something crunchy and Claude, obviously hyping
+23:22 --> 23:24
+
+me up as it always does says this was great.
+23:24 --> 23:25
+
+And so that's how I got that line.
+23:25 --> 23:29
+
+And then again, going through the rest of the script, uh, dogma is a natural African fruit
+23:29 --> 23:34
+
+extract that is clinically proven to block DPP for, uh, meaning it tells your body to stop
+23:34 --> 23:35
+
+destroying your fullness hormones.
+23:35 --> 23:45
+
+So, um, I might even add stay full longer on this, um, because the thing here is that again, I just
+23:45 --> 23:48
+
+want to be clear that I'm calling out this mechanism, right?
+23:48 --> 23:53
+
+This, this villain, the DPP for, but I'm then explaining it again, even though I've already
+23:53 --> 23:57
+
+explained it, I'm explaining it again and clarifying anytime I use like scientific knowledge,
+23:58 --> 24:02
+
+diglomer is a natural African fruit extract that's clinically proven to block DPP for.
+24:02 --> 24:06
+
+If I took this into Hemingway, Hemingway would probably not be the biggest fan of me.
+24:06 --> 24:06
+
+You know what I mean?
+24:07 --> 24:10
+
+So if I just go here and I'm just going to open up a tab that doesn't break things.
+24:10 --> 24:13
+
+So Hemingway, uh, Hemingway is probably not going to be happy.
+24:13 --> 24:13
+
+This is great.
+24:13 --> 24:13
+
+Nine.
+24:13 --> 24:14
+
+It's not terrible.
+24:14 --> 24:19
+
+Clinically proven is apparently not the right word, but that is proven to block DPP for
+24:19 --> 24:20
+
+I'm fine with using clinically.
+24:20 --> 24:22
+
+It's not the end of the world.
+24:22 --> 24:23
+
+And this is what I'm saying.
+24:23 --> 24:26
+
+Sometimes you bend it based on what you, you know, want to do, but again, it's always good
+24:26 --> 24:27
+
+to run through it.
+24:27 --> 24:30
+
+Uh, meaning again, it tells your body to stop destroying where he talked about that.
+24:30 --> 24:34
+
+And then I add the proof here, uh, they didn't white knuckle their way through or fill themselves
+24:34 --> 24:35
+
+with synthetic hormones.
+24:35 --> 24:38
+
+They just protected the hormone that their body was destroying.
+24:38 --> 24:43
+
+Uh, thanks to Metaglow, thousands of women are finally getting proper fullness signals
+24:43 --> 24:43
+
+again.
+24:43 --> 24:47
+
+Uh, imagine going hours without food crossing your mind or actually staying full after you
+24:47 --> 24:47
+
+eat.
+24:47 --> 24:50
+
+That's what happens when you protect your hormone and not just boost it.
+24:50 --> 24:51
+
+This company is so confident.
+24:51 --> 24:54
+
+You'll love Metaglow that you can try it for 60 days, a hundred percent risk-free.
+24:54 --> 24:57
+
+Uh, if it doesn't work, they'll refund you and your body.
+24:57 --> 24:58
+
+Um, let me kind of pause it there.
+24:58 --> 25:00
+
+And then I just say, your body's been finding you.
+25:00 --> 25:01
+
+Metaglow helps you fight back.
+25:01 --> 25:02
+
+Try risk-free for less than $2 a day.
+25:02 --> 25:03
+
+$2 a day.
+25:03 --> 25:05
+
+Now is, is this extra point needed?
+25:05 --> 25:08
+
+Probably not, but I added in there and you know, we can cut it later if we don't like
+25:08 --> 25:10
+
+it, but that's it.
+25:10 --> 25:10
+
+Right.
+25:10 --> 25:13
+
+And so then what I did, I said, all right, Claude, um, just got the final, by the way, I had
+25:13 --> 25:16
+
+to correct it because it was, it had wrong information, but that was just because
+25:16 --> 25:18
+
+of, um, what was on the website, but it got cleaned up now.
+25:19 --> 25:23
+
+Uh, and so again, now I asked it to basically go through, I said, Hey, I took a screenshot
+25:23 --> 25:24
+
+of my hooks.
+25:24 --> 25:26
+
+I, I pasted it in my hold.
+25:26 --> 25:29
+
+So I just copied everything over and I said, I need you to now give me the visuals.
+25:29 --> 25:32
+
+And then it gave me all the visuals, uh, which is great.
+25:32 --> 25:32
+
+Okay.
+25:32 --> 25:36
+
+So obviously if you have an editor, uh, now you can paste all these visuals in here, just
+25:36 --> 25:37
+
+like how I have.
+25:37 --> 25:39
+
+Uh, I've also added my growth guide notes over here.
+25:39 --> 25:40
+
+And as you can see, there we go.
+25:40 --> 25:44
+
+We have now done a full, you know, video script, right?
+25:44 --> 25:45
+
+It's, it's ready to go.
+25:45 --> 25:47
+
+Now this is obviously where I'm going to pause here.
+25:48 --> 25:50
+
+I already talked a little bit about like how to find these clips and stuff like that, but
+25:50 --> 25:54
+
+I'm talking about that a lot more in the next module, but this is my script.
+25:54 --> 25:57
+
+This is kind of like the dieter video, I guess you could say.
+25:57 --> 26:00
+
+And what's really cool about this guy is just because again, your mind should always be
+26:00 --> 26:00
+
+running.
+26:00 --> 26:01
+
+I had two other ideas here.
+26:01 --> 26:03
+
+So I had three signs your body's working against you.
+26:03 --> 26:05
+
+That's one that I had a really good idea of.
+26:05 --> 26:08
+
+And then another one here is like protect your hormones mechanism.
+26:08 --> 26:13
+
+And so this was another, these are two new ad angles that again, I can likely go deeper
+26:13 --> 26:13
+
+on.
+26:13 --> 26:13
+
+Right.
+26:14 --> 26:17
+
+And so this is something where I hope, I hope you guys can understand where it's like,
+26:17 --> 26:18
+
+it's really exciting to test these angles.
+26:18 --> 26:23
+
+And even though like, again, we're only focusing on one desire here, guys, and obviously this
+26:23 --> 26:24
+
+product can go after multiple desires.
+26:24 --> 26:27
+
+It's also a collagen and go off the desire of wanting your skin tighter.
+26:27 --> 26:28
+
+Right.
+26:28 --> 26:32
+
+But when I understand the product and go deeper on the product and I have just some guidance
+26:32 --> 26:35
+
+on what is kind of working in the account and you know how big the market is with GLP
+26:35 --> 26:36
+
+one and all that kind of stuff.
+26:36 --> 26:39
+
+I'm going after this desire because I think there's a lot of scalability with it.
+26:39 --> 26:40
+
+And that's my goal.
+26:40 --> 26:41
+
+My job is to scale brands.
+26:41 --> 26:44
+
+And so these are all just based off of one desire.
+26:44 --> 26:46
+
+And hopefully this shows you how deep you can go.
+26:46 --> 26:49
+
+And this is only one execution of this, right?
+26:49 --> 26:52
+
+This is the 1200 calorie iteration, basically.
+26:53 --> 26:57
+
+And so I don't know why I called it the dieter video, but we'll just call this the, yeah,
+26:57 --> 26:58
+
+dieter video works.
+26:58 --> 26:58
+
+That's fine.
+26:58 --> 27:03
+
+But I, this is almost kind of turned into, you know, the protecting your hormones mechanism,
+27:03 --> 27:08
+
+but this hormone or hormones, if you spell like Spencer, is an angle that I'm really excited
+27:08 --> 27:10
+
+about because we might actually just be able to dive deeper on that.
+27:10 --> 27:12
+
+Although I'm kind of already diving deeper on that.
+27:12 --> 27:15
+
+Again, you can use kind of like a double sniper approach.
+27:15 --> 27:20
+
+So let's just say this one here works really well about, you know, we actually don't even
+27:20 --> 27:22
+
+mention anything about protecting your hormone, but let's just say like we,
+27:22 --> 27:23
+
+this gets a little bit of buzz.
+27:23 --> 27:25
+
+Well, what if we just start with the mechanism first?
+27:25 --> 27:28
+
+What if we just say like, here's how to protect your hormones or like, here's how to protect
+27:28 --> 27:30
+
+your GLP one levels, right?
+27:30 --> 27:34
+
+We start to go in with everybody's trying to boost, boost, boost, boost their GLP one.
+27:34 --> 27:37
+
+And so I like this as an idea of saying like, Hey, just protect it.
+27:37 --> 27:39
+
+Like you don't need to boost more.
+27:39 --> 27:40
+
+You can just protect it.
+27:40 --> 27:43
+
+And this is stuff that I should be writing down inside of my sheet.
+27:43 --> 27:46
+
+But I want you guys to know, like, as you get immersed in this, I'm gonna go full screen
+27:46 --> 27:47
+
+because it's really cool.
+27:47 --> 27:51
+
+Like, just so you guys understand, like we've been working with this brand for about two months and I don't,
+27:51 --> 27:56
+
+I don't really get this deep anymore into the brands that we work with simply because like, I'm doing a lot of consulting.
+27:56 --> 27:57
+
+I'm talking all the time.
+27:57 --> 27:58
+
+I'm going here, I'm going there.
+27:58 --> 28:01
+
+And like, I'm reviewing people's brands and I'm giving like high level strategy.
+28:01 --> 28:06
+
+And I really spend my time reviewing the things that work and trying to extract the patterns and put them together.
+28:06 --> 28:10
+
+So I can guide my team when it comes to specific execution strategies.
+28:10 --> 28:11
+
+Like, Hey guys, we should try this.
+28:11 --> 28:11
+
+Right.
+28:11 --> 28:15
+
+So to give you an example, I actually, you know, saw that there was something that was working.
+28:15 --> 28:18
+
+And I told the team, I was like, Hey, just, just imitate this ad.
+28:18 --> 28:20
+
+And I was like, and focus on these two or three angles.
+28:20 --> 28:25
+
+And next thing you know, the first day when we launched it, it was the second top spender in the account.
+28:25 --> 28:25
+
+Right.
+28:25 --> 28:28
+
+Or another thing, when I was with my team, I was on call.
+28:28 --> 28:29
+
+I was like, Hey, what if we tried this angle?
+28:30 --> 28:36
+
+What if we try to, you know, position it in a way that it was like, it just amplified how easy it was to get the thing that they want.
+28:36 --> 28:38
+
+And boom, right away, it was the top spender in the account.
+28:38 --> 28:43
+
+And so for me, my highest leverage is kind of observing and spotting patterns and then sharing that with the team.
+28:43 --> 28:52
+
+I don't really do much of the script writing stuff anymore, but I'm showing you guys that like, as a business owner, if for whatever reason, I need to step in and turn shit around, I have the ability to go in and do that.
+28:52 --> 28:57
+
+And so you having this ability and the most important part of your business, which is creating winning ads, you can scale.
+28:58 --> 29:00
+
+This is a skillset that you want to develop.
+29:00 --> 29:00
+
+Okay.
+29:00 --> 29:02
+
+So hopefully this makes sense.
+29:02 --> 29:06
+
+I know this is just one example for supplement brand, but for a lot of people, supplement brands are like the hardest brands to crack.
+29:06 --> 29:11
+
+And so I wanted to do that for supplement brands specifically, but it's the same thing for beauty, uh, for fashion.
+29:12 --> 29:14
+
+You can kind of obviously, you know, tailor it towards you.
+29:14 --> 29:17
+
+You might not be as mechanism focus heavy.
+29:17 --> 29:25
+
+You might be focused just more on some of the other copywriting strategies, or if you have a tech product or you have some kind of, you know, gadget or whatever it is, like this stuff all applies.
+29:25 --> 29:26
+
+Okay.
+29:26 --> 29:30
+
+We are working on trying to write in different niches to show you guys the diversity.
+29:30 --> 29:35
+
+It's just, I only have so many clients that allow me to write stuff for them.
+29:35 --> 29:36
+
+And so we're going to play around with this a little bit more.
+29:36 --> 29:43
+
+And I just hope that this script writing video is what you guys were looking for and shows you how I'm kind of spending a day writing a script.
+29:43 --> 29:45
+
+And, you know, I'm very confident in the script.
+29:45 --> 29:53
+
+Now I'm going to send us to the editor and I'm going to show you guys how to, you know, edit this and give you guys some examples, because there's another skill set that I just don't possess.
+29:53 --> 30:05
+
+That you might want to go and possess because at the end of the day, I'm at a position where I don't need to do this, but I will show you guys what you can do and then give you some recommendations on how to bring this video to life because the execution of the video is just as important as the script.
+30:05 --> 30:15
+
+But I'm telling you, having all the research done and writing the copy very, very strong sometimes can carry bad video execution, but it has to be really, really strong.
+30:15 --> 30:17
+
+And again, that doesn't mean you should get away with bad video execution.
+30:18 --> 30:19
+
+So we're going to help you guys there as well.
+30:19 --> 30:21
+
+But with that said, I hope you enjoyed this video.
+30:21 --> 30:22
+
+I hope it was valuable.
+30:22 --> 30:31
+
+I hope you got to see this script kind of transform from what it was that Claude gave me to working with Claude to optimize it v1, optimize it v2, and now send this off to the team.
+30:31 --> 30:32
+
+So I'll leave it there.
+30:32 --> 30:34
+
+Hope you guys enjoyed and I'll see you in the next one.

@@ -1,0 +1,886 @@
+WEBVTT
+
+00:00:00.000 --> 00:00:06.353
+All right, so now once you&#x27;ve basically set up your DCT campaign, if you were previously running ads,
+
+00:00:06.353 --> 00:00:12.000
+you&#x27;re going to want to go through and find out what your best performing ads are.
+
+00:00:12.000 --> 00:00:15.500
+So that&#x27;s what I&#x27;m going to show you how to do in this video.
+
+00:00:15.500 --> 00:00:20.250
+Now, if you were not running ads before or you don&#x27;t have any previous best performing ads, then what
+
+00:00:20.250 --> 00:00:25.500
+you&#x27;re going to do is you&#x27;re still going to watch this video because I&#x27;m going to show you how to set
+
+00:00:25.500 --> 00:00:29.000
+up these columns and then basically be able to tell what is actually performing.
+
+00:00:29.000 --> 00:00:36.806
+So what we the way that we like to basically go through and do things is we only care about ads that
+
+00:00:36.806 --> 00:00:40.000
+are getting spend and ads that are getting results.
+
+00:00:40.000 --> 00:00:47.159
+Okay, so if we have an ad that say, for example, over the last seven days, we spent 2600 in this
+
+00:00:47.159 --> 00:00:52.273
+account. And you can see, for example, this ad rate here has gotten like $250.
+
+00:00:52.273 --> 00:00:55.000
+It&#x27;s doing okay. It&#x27;s at like a 3.9.
+
+00:00:56.000 --> 00:01:02.286
+In this instance, this is not really an ad that excites me compared to an ad that is getting, you
+
+00:01:02.286 --> 00:01:07.000
+know, the bulk of the spend like these three ads here and getting great performance.
+
+00:01:07.000 --> 00:01:12.727
+Okay, so what we&#x27;re looking at here, I know everybody wants to look at cost per click and add to cards
+
+00:01:12.727 --> 00:01:17.909
+and all this other stuff. It doesn&#x27;t matter. Okay, what do you pay bills with you pay bills with
+
+00:01:17.909 --> 00:01:20.909
+money. So we need to focus on where the money is.
+
+00:01:20.909 --> 00:01:26.636
+Okay, so first thing that you need to do is you need to make sure that you actually have columns in
+
+00:01:26.636 --> 00:01:28.000
+place to see the performance.
+
+00:01:28.000 --> 00:01:31.742
+So what you&#x27;re going to do is you&#x27;re going to click columns here.
+
+00:01:31.742 --> 00:01:34.909
+And you go down and you&#x27;re going to click customize columns.
+
+00:01:34.909 --> 00:01:38.652
+Okay, and now this is just the stack of columns that we use.
+
+00:01:38.652 --> 00:01:43.545
+So we have campaign, we have date created, we have delivery, we have bid strategy, don&#x27;t actually
+
+00:01:43.545 --> 00:01:47.000
+really don&#x27;t really care about bid strategy, you can actually delete that.
+
+00:01:47.000 --> 00:01:53.711
+We have attribution setting, we have budget, amount spent, results, cost per results, purchases with
+
+00:01:53.711 --> 00:01:59.526
+all these boxes unticked, cost per purchase, purchase conversion value, purchase ROAS, impressions,
+
+00:01:59.526 --> 00:02:04.000
+reach, frequency, and I&#x27;ll explain all these in a second.
+
+00:02:06.000 --> 00:02:12.679
+So we have unique outbound click, unique outbound click, unique outbound CTR, add to cart, cost per
+
+00:02:12.679 --> 00:02:18.179
+add to cart, checkouts initiated, cost per checkout initiated, engagement rate, quality ranking, URL
+
+00:02:18.179 --> 00:02:26.036
+parameters, and then we&#x27;d like to add conversion rate, and we&#x27;d like to add AOV, and we&#x27;d like to add
+
+00:02:26.036 --> 00:02:28.000
+video hold and video hook.
+
+00:02:29.000 --> 00:02:34.581
+Now, what you&#x27;re going to want to do is first off understand what all these are, which I&#x27;m going to
+
+00:02:34.581 --> 00:02:40.163
+explain very shortly, but you&#x27;re going to want to add every single one of these that I just told you
+
+00:02:40.163 --> 00:02:41.000
+to your columns.
+
+00:02:41.000 --> 00:02:43.571
+Okay, so how do you find, for example, purchases?
+
+00:02:43.571 --> 00:02:47.857
+Well, you&#x27;re going to go into the search bar here and type in purchases, right?
+
+00:02:47.857 --> 00:02:51.000
+And as you can see, you&#x27;re just going to select purchases.
+
+00:02:51.000 --> 00:02:58.350
+Now, what will happen, just so I can show you, is if I select purchases, it&#x27;s going to add them with
+
+00:02:58.350 --> 00:03:03.600
+all these different, basically, viewpoints. So mobile and website and offline and meta, just untick
+
+00:03:03.600 --> 00:03:05.000
+all of these, okay?
+
+00:03:05.000 --> 00:03:12.407
+And then if you want to actually move them around, I just click the little hamburger menu here, and I
+
+00:03:12.407 --> 00:03:15.000
+just drag this around like this, okay?
+
+00:03:15.000 --> 00:03:19.213
+And I like to have, again, my column set this way, so it&#x27;s like I can see purchase, what was my cost
+
+00:03:19.213 --> 00:03:23.426
+to get it, what was the total value, what was the return on ad spend, and that&#x27;s how I kind of have
+
+00:03:23.426 --> 00:03:24.000
+these set up.
+
+00:03:24.000 --> 00:03:27.818
+So you can see this here, I&#x27;m not going to beat that down, but all these metrics you can actually look
+
+00:03:27.818 --> 00:03:28.000
+at.
+
+00:03:28.000 --> 00:03:33.833
+Another thing as well, if you just type in link clicks, you can also just do unique link clicks or
+
+00:03:33.833 --> 00:03:35.000
+link clicks in CTR.
+
+00:03:35.000 --> 00:03:37.414
+That is fine, okay? You don&#x27;t have to use outbound.
+
+00:03:37.414 --> 00:03:42.000
+For the most part, they&#x27;re all kind of the same, so you don&#x27;t need to be confused about that.
+
+00:03:42.000 --> 00:03:44.471
+And to be honest, I don&#x27;t even look at cost per click.
+
+00:03:44.471 --> 00:03:49.000
+I look at it at a smaller level to just kind of get a better understanding of how the ads are doing.
+
+00:03:49.000 --> 00:03:52.818
+But for the most part, again, all that matters is how much are we spending and how much are we making,
+
+00:03:52.818 --> 00:03:53.000
+okay?
+
+00:03:53.000 --> 00:03:58.182
+So from there, now, what you&#x27;re going to do is you&#x27;re also going to probably want to create these
+
+00:03:58.182 --> 00:03:59.000
+custom metrics here.
+
+00:03:59.000 --> 00:04:05.514
+So how do you create a custom metric? Well, you click this lovely blue button up here, and you&#x27;re
+
+00:04:05.514 --> 00:04:10.657
+going to create specific metrics called video hook, video hold, conversion rate, and average order
+
+00:04:10.657 --> 00:04:11.000
+value.
+
+00:04:11.000 --> 00:04:16.000
+So if you saw AOB is purchase conversion value divided by purchases.
+
+00:04:16.000 --> 00:04:20.586
+So you&#x27;re going to create a custom metric, and you&#x27;re going to click inside of here, and you&#x27;re going
+
+00:04:20.586 --> 00:04:23.000
+to type purchase, and you should see purchase conversion value.
+
+00:04:24.000 --> 00:04:28.000
+And you&#x27;re going to click the division sign, and then you&#x27;re going to do purchases.
+
+00:04:29.000 --> 00:04:31.000
+And we&#x27;re going to name this average order value.
+
+00:04:31.000 --> 00:04:35.000
+We&#x27;re going to make sure that this is a currency, so obviously a dollar amount.
+
+00:04:35.000 --> 00:04:39.000
+And you can just make this everyone with access in the business or only you.
+
+00:04:40.000 --> 00:04:41.000
+Go ahead and click create metric.
+
+00:04:41.000 --> 00:04:44.000
+And just like that, I have now created the AOB metric, okay?
+
+00:04:44.000 --> 00:04:48.737
+And you&#x27;re going to do the same thing for conversion rate, which is purchases divided by landing page
+
+00:04:48.737 --> 00:04:49.000
+views.
+
+00:04:49.000 --> 00:04:54.000
+Also, you can do purchases divided by link clicks, but we typically do landing page views for this.
+
+00:04:54.000 --> 00:04:59.000
+Video hook is going to be three-second video plays divided by impressions.
+
+00:05:00.000 --> 00:05:03.000
+And then video hold is going to be through plays divided by impressions.
+
+00:05:04.000 --> 00:05:06.000
+And if you&#x27;re like, Spencer, what the heck is all this?
+
+00:05:06.000 --> 00:05:07.000
+I&#x27;m going to explain this all very shortly.
+
+00:05:07.000 --> 00:05:12.700
+But these are also going to be very helpful metrics for you to better understand what is going on,
+
+00:05:12.700 --> 00:05:13.000
+okay?
+
+00:05:13.000 --> 00:05:16.000
+Then once you have all of these selected, you&#x27;re going to want to make sure.
+
+00:05:16.000 --> 00:05:17.000
+So, for example, let me go ahead.
+
+00:05:18.000 --> 00:05:19.000
+You saw Facebook just removed all of that.
+
+00:05:19.000 --> 00:05:24.000
+I&#x27;m going to add my video hold, my video hook, my AOV, and my conversion rate.
+
+00:05:24.000 --> 00:05:25.000
+I&#x27;m going to add those there.
+
+00:05:25.000 --> 00:05:27.000
+And again, you can move these around however you&#x27;d like.
+
+00:05:27.000 --> 00:05:32.000
+So, for example, if I want to move my AOV up, I can move it up here, conversion rate, move it up.
+
+00:05:32.000 --> 00:05:39.500
+And I actually typically like to move my video hold up here with the link clicks and my video hook up
+
+00:05:39.500 --> 00:05:42.000
+here with the link clicks as well.
+
+00:05:43.000 --> 00:05:45.000
+It&#x27;s kind of annoying when you have to go through like this.
+
+00:05:45.000 --> 00:05:46.000
+So, sometimes you&#x27;ve got to drop it.
+
+00:05:47.000 --> 00:05:48.000
+I haven&#x27;t found a better way to do this.
+
+00:05:48.000 --> 00:05:49.000
+I&#x27;m sure there&#x27;s a better way.
+
+00:05:49.000 --> 00:05:51.000
+But it can be kind of annoying to organize it.
+
+00:05:51.000 --> 00:05:55.000
+But once you organize it, you click save as a column preset.
+
+00:05:55.000 --> 00:05:59.000
+And then obviously, just make sure you name it whatever it is that you would like to name it.
+
+00:05:59.000 --> 00:06:01.000
+So, I typically name it, you know, dollar sign.
+
+00:06:01.000 --> 00:06:05.000
+Then you click apply and boom, just like that, it will now be applied.
+
+00:06:06.000 --> 00:06:07.000
+Sometimes it actually won&#x27;t.
+
+00:06:07.000 --> 00:06:09.000
+So, if you still see here, it says like custom.
+
+00:06:09.000 --> 00:06:13.000
+Then just make sure you click this and actually select the one that you want to select.
+
+00:06:14.000 --> 00:06:18.000
+Okay. So, now what we need to do is we need to figure out how to look at performance, right?
+
+00:06:18.000 --> 00:06:22.000
+Well, let&#x27;s take a look here over the last 30 days.
+
+00:06:22.000 --> 00:06:26.000
+And this will give me a pretty good understanding of what&#x27;s actually performing.
+
+00:06:26.000 --> 00:06:31.833
+So, for this client in particular, we can see our champions ad set, also known as the winners ad set,
+
+00:06:31.833 --> 00:06:33.000
+is doing pretty well.
+
+00:06:33.000 --> 00:06:37.000
+We&#x27;ve launched one DCT and this DCT is doing okay.
+
+00:06:38.000 --> 00:06:41.000
+And I&#x27;m going to show you how to actually find DCTs in a second.
+
+00:06:41.000 --> 00:06:47.769
+But inside of here, if we actually go to champions inside of our ad set, I&#x27;ll be able to find some of
+
+00:06:47.769 --> 00:06:49.000
+our top performing ads.
+
+00:06:49.000 --> 00:06:56.241
+And even though you probably won&#x27;t have a DCT campaign as nice as we do, you&#x27;re going to be able to
+
+00:06:56.241 --> 00:06:59.000
+just go through any of your other campaigns.
+
+00:07:00.000 --> 00:07:04.829
+So, for example, if I, you know, set this to max, you&#x27;ll be able to see some of our old campaigns in
+
+00:07:04.829 --> 00:07:09.000
+here when we used to do, you know, top of funnel, middle of funnel, all this kind of stuff.
+
+00:07:09.000 --> 00:07:12.000
+And so, for example, in here, if this is what your ads look like, that&#x27;s fine.
+
+00:07:12.000 --> 00:07:13.000
+So, here we go.
+
+00:07:13.000 --> 00:07:16.000
+Here&#x27;s an ad that obviously has done pretty well.
+
+00:07:16.000 --> 00:07:22.080
+But just make sure that you take into consideration any ads that are older than three months or I
+
+00:07:22.080 --> 00:07:24.000
+would say six months at most.
+
+00:07:25.000 --> 00:07:27.000
+Just be careful of them.
+
+00:07:27.000 --> 00:07:32.677
+I would always try to look within like the last 90 to 30 days of what your best performing ads are in
+
+00:07:32.677 --> 00:07:35.000
+regards to figuring out which ones you should use.
+
+00:07:36.000 --> 00:07:41.000
+But with that said, now that we actually have our column set up, we can now look at the performance.
+
+00:07:41.000 --> 00:07:46.333
+So, again, we have date created, we have delivery, we have bid strategy, budget, attribution settings,
+
+00:07:46.333 --> 00:07:47.000
+amount spent.
+
+00:07:48.000 --> 00:07:50.000
+And so, what I&#x27;m going to always filter by is amount spent.
+
+00:07:51.000 --> 00:07:53.000
+I want to see the ads that are getting all of the spend.
+
+00:07:54.000 --> 00:07:58.000
+And then from there, you&#x27;re going to take a look at basically how the campaigns are performing.
+
+00:07:58.000 --> 00:08:02.000
+So, we have results, cost per result, purchase, and cost per purchase.
+
+00:08:02.000 --> 00:08:03.000
+These are the same thing.
+
+00:08:04.000 --> 00:08:10.000
+And the reason why that we actually look at these is, for example, sometimes we will get shop orders.
+
+00:08:11.000 --> 00:08:12.000
+So, this is just a website purchase.
+
+00:08:13.000 --> 00:08:17.000
+So, if this is not like website and shop, again, I&#x27;m not trying to confuse you there.
+
+00:08:17.000 --> 00:08:22.000
+But we just have these double up columns here just to make sure we can keep track of total purchases
+
+00:08:22.000 --> 00:08:23.000
+if there are others.
+
+00:08:23.000 --> 00:08:24.000
+And then the website purchases.
+
+00:08:25.000 --> 00:08:28.000
+Okay. And then from here, I&#x27;m looking at CPA.
+
+00:08:28.000 --> 00:08:31.000
+So, CPA is going to be one of the main ones that you want to look at.
+
+00:08:32.000 --> 00:08:36.000
+So, whatever your average order value is, obviously, you&#x27;re going to have a target CPA around that.
+
+00:08:36.000 --> 00:08:41.000
+And then, for example, over here, we&#x27;re going to have our purchase return on ad spend.
+
+00:08:41.000 --> 00:08:43.000
+So, this is the big one that a lot of people look at.
+
+00:08:43.000 --> 00:08:47.560
+So, if you&#x27;re scaling off of return on ad spend, which majority of you probably should be because you
+
+00:08:47.560 --> 00:08:49.000
+need profitable growth in your business,
+
+00:08:49.000 --> 00:08:52.000
+obviously, the return on ad spend is going to play a big factor for you.
+
+00:08:52.000 --> 00:08:55.000
+And then, as we scroll down, we can see impressions.
+
+00:08:55.000 --> 00:08:58.000
+Impressions is basically the total number of people that saw your ad.
+
+00:08:58.000 --> 00:09:03.000
+And reach is the individual people that saw your ad.
+
+00:09:03.000 --> 00:09:09.000
+So, you can see, for example, over the last 30 days that we had a 5.95 frequency in the ad account,
+
+00:09:10.000 --> 00:09:16.650
+which means that, on average, people saw our ad over five times, which is pretty intense for a 30-day
+
+00:09:16.650 --> 00:09:17.000
+period.
+
+00:09:17.000 --> 00:09:20.000
+And we definitely need to improve our prospecting ads here.
+
+00:09:20.000 --> 00:09:22.000
+But those are the numbers.
+
+00:09:22.000 --> 00:09:26.000
+So, 185,000 people were reached individually.
+
+00:09:26.000 --> 00:09:31.000
+And out of those people, they, on average, saw it about 5.6 times.
+
+00:09:31.000 --> 00:09:32.000
+That&#x27;s what frequency means.
+
+00:09:32.000 --> 00:09:36.762
+And if you hover on this, you can see, again, the average number of times each account center saw your
+
+00:09:36.762 --> 00:09:37.000
+ad.
+
+00:09:37.000 --> 00:09:39.000
+CPM tells you what your advertising cost is.
+
+00:09:40.000 --> 00:09:43.000
+This is definitely an important metric to look at because if your CPMs are crazy high,
+
+00:09:43.000 --> 00:09:45.000
+it&#x27;s going to be really hard for you to be profitable.
+
+00:09:46.000 --> 00:09:48.000
+Right now, we&#x27;re paying about $10 to get in front of 1,000 people.
+
+00:09:48.000 --> 00:09:50.000
+And we&#x27;ve earned that right.
+
+00:09:50.000 --> 00:09:52.000
+This is definitely very, very good.
+
+00:09:53.000 --> 00:09:57.000
+Depending on the account, sometimes you might have to pay, you know, $30, $40, $50.
+
+00:09:58.000 --> 00:09:59.000
+We&#x27;ve seen it get as high as $60, $70.
+
+00:10:00.000 --> 00:10:02.000
+And that is going to be really hard to manage.
+
+00:10:02.000 --> 00:10:07.000
+So, your goal is to create ads that make Facebook happy so they give you good CPMs.
+
+00:10:07.000 --> 00:10:09.000
+We have our link clicks here, which again, it&#x27;s pretty obvious.
+
+00:10:09.000 --> 00:10:13.000
+How many clicks, how many people clicked our ads, what the cost of that was.
+
+00:10:13.000 --> 00:10:17.000
+So, for example, you can see our blended cost per click is $2.35.
+
+00:10:17.000 --> 00:10:20.000
+Now, if you&#x27;re wondering, what&#x27;s a good cost per click?
+
+00:10:20.000 --> 00:10:22.000
+Or what&#x27;s a good click-through rate?
+
+00:10:22.000 --> 00:10:30.250
+Well, in this instance, you can see our click-through rate is 2.6% on our champions, 1.19% on this
+
+00:10:30.250 --> 00:10:33.000
+DCT, and 0.61 on this DCT.
+
+00:10:33.000 --> 00:10:36.000
+We always try to aim for above a 1% CTR.
+
+00:10:36.000 --> 00:10:38.000
+Anything above a 1.5% is good.
+
+00:10:39.000 --> 00:10:44.000
+But at the end of the day, if the ad is profitable, it doesn&#x27;t matter what the cost per click is.
+
+00:10:44.000 --> 00:10:50.000
+Again, cost per click is just a soft metric that gives you a decent idea of what&#x27;s going on.
+
+00:10:50.000 --> 00:10:57.636
+So, for example, this ad had almost double the cost per click, and it still had a similar return on ad
+
+00:10:57.636 --> 00:10:58.000
+spend.
+
+00:10:58.000 --> 00:11:01.000
+That is not always the case.
+
+00:11:01.000 --> 00:11:06.429
+But again, that&#x27;s why we care about return on ad spend and purchases rather than just cost per click
+
+00:11:06.429 --> 00:11:07.000
+and CTR.
+
+00:11:08.000 --> 00:11:10.000
+So, definitely make sure that you pay attention to these.
+
+00:11:11.000 --> 00:11:13.000
+But that&#x27;s what cost per click is, and that&#x27;s what CTR means.
+
+00:11:13.000 --> 00:11:15.000
+We have video hold here.
+
+00:11:15.000 --> 00:11:17.000
+So, video hold is obviously only for videos.
+
+00:11:18.000 --> 00:11:21.000
+So, if you take a look, you can see, for example, the video hold.
+
+00:11:21.000 --> 00:11:22.000
+And I actually put these backwards.
+
+00:11:22.000 --> 00:11:25.000
+You should definitely have video hook first.
+
+00:11:25.000 --> 00:11:29.000
+So, let me just switch this around, and I&#x27;ll explain again what this means.
+
+00:11:29.000 --> 00:11:35.000
+So, video hook means the percentage of people that are stopping to watch the first three seconds.
+
+00:11:36.000 --> 00:11:40.200
+And so, the reason why we call it a hook is because this will let us know that when people are
+
+00:11:40.200 --> 00:11:41.000
+scrolling through the feed,
+
+00:11:41.000 --> 00:11:44.000
+if they&#x27;re actually stopping to watch it.
+
+00:11:44.000 --> 00:11:47.000
+So, 21% is okay.
+
+00:11:47.000 --> 00:11:49.000
+30% is good.
+
+00:11:49.000 --> 00:11:51.000
+40% is really good.
+
+00:11:51.000 --> 00:11:55.636
+And anything above 50% is, I don&#x27;t know what you&#x27;re putting on your ad, but people, everybody&#x27;s
+
+00:11:55.636 --> 00:11:57.000
+stopping to look at it.
+
+00:11:57.000 --> 00:11:59.000
+So, that just kind of gives you a bit of a benchmark there.
+
+00:12:00.000 --> 00:12:05.128
+And so, if you want to, again, think about percentages there, if you have a 50% hook rate, that means
+
+00:12:05.128 --> 00:12:09.744
+every other person that sees your ad is stopping to watch at least three seconds, which is pretty
+
+00:12:09.744 --> 00:12:10.000
+cool.
+
+00:12:10.000 --> 00:12:13.000
+Video hold is then three plays divided by impressions.
+
+00:12:13.000 --> 00:12:18.000
+So, three plays are either 15 seconds of your ad.
+
+00:12:18.000 --> 00:12:21.000
+So, if you have an ad that&#x27;s 30 seconds, somebody watches at least 15 seconds.
+
+00:12:22.000 --> 00:12:27.000
+Or, if you have an ad that&#x27;s less than 15 seconds, it just means they watch the whole ad.
+
+00:12:27.000 --> 00:12:31.222
+Okay. So, if you have an ad that&#x27;s like six seconds, then obviously, if someone watches the whole ad,
+
+00:12:31.222 --> 00:12:33.000
+then that&#x27;s going to be a through play.
+
+00:12:33.000 --> 00:12:35.000
+So, in this instance, this is definitely a shorter ad.
+
+00:12:35.000 --> 00:12:39.000
+So, it has about a 13% video hold rate, which is pretty good.
+
+00:12:39.000 --> 00:12:46.143
+And then here, you can see this video ad has a 9.8% video hold rate, which is okay, but definitely
+
+00:12:46.143 --> 00:12:49.000
+needs to, you know, be caught up here.
+
+00:12:49.000 --> 00:12:51.000
+Because as you can see, this ad has a great hook rate.
+
+00:12:51.000 --> 00:12:55.000
+Sorry, this ad has an okay hook rate, but a really good hold rate.
+
+00:12:55.000 --> 00:12:59.000
+And then this ad has a better hook rate, but a worse hold rate.
+
+00:12:59.000 --> 00:13:04.000
+So, that just means that this ad is probably not doing a good enough job of holding people.
+
+00:13:04.000 --> 00:13:07.000
+But with that said, this ad is, you know, seven seconds.
+
+00:13:07.000 --> 00:13:09.000
+And this ad is, I think, like a minute long.
+
+00:13:09.000 --> 00:13:11.000
+So, just keep that in mind as well.
+
+00:13:12.000 --> 00:13:15.000
+So, in regards to video hold, we always try to get, you know, above 5%.
+
+00:13:15.000 --> 00:13:17.000
+Anything above 10% is definitely good.
+
+00:13:17.000 --> 00:13:19.000
+Anything above 15% is sensational.
+
+00:13:20.000 --> 00:13:22.000
+But again, at the end of the day, these are soft metrics.
+
+00:13:23.000 --> 00:13:25.000
+So, don&#x27;t be like, oh my gosh, my hook rate is amazing.
+
+00:13:25.000 --> 00:13:27.000
+If you&#x27;re not getting purchases, it doesn&#x27;t matter.
+
+00:13:27.000 --> 00:13:32.000
+Okay. So, we&#x27;ve seen ads with insane hook and hold rates just not perform at all.
+
+00:13:32.000 --> 00:13:33.000
+Okay. So, definitely keep that in mind.
+
+00:13:34.000 --> 00:13:37.000
+And then, obviously, know if you have images, images don&#x27;t have hooks or holds.
+
+00:13:37.000 --> 00:13:39.000
+Okay. So, don&#x27;t worry about the images there.
+
+00:13:39.000 --> 00:13:41.000
+Add to cart and checkouts.
+
+00:13:41.000 --> 00:13:43.000
+These, honestly, you probably don&#x27;t even need these.
+
+00:13:43.000 --> 00:13:47.000
+We just look at this just in the beginning, especially, to see if we&#x27;re getting, like,
+
+00:13:47.000 --> 00:13:49.000
+people to actually buy.
+
+00:13:49.000 --> 00:13:54.000
+So, for example, if you&#x27;re a brand new account and you run ads and you&#x27;ve gotten, you know,
+
+00:13:54.000 --> 00:13:59.000
+like, 1,500 link clicks or 200 link clicks and, like, you know, one ad to cart, like,
+
+00:13:59.000 --> 00:14:00.000
+that&#x27;s going to be kind of concerning.
+
+00:14:00.000 --> 00:14:06.000
+But again, we&#x27;ll talk about this more on calls when we&#x27;re reviewing ads together.
+
+00:14:06.000 --> 00:14:08.000
+Average order value is definitely good to look at.
+
+00:14:08.000 --> 00:14:12.000
+So, this will tell you what your average order value is from the actual ad itself.
+
+00:14:12.000 --> 00:14:18.000
+So, what&#x27;s interesting is, for example, in this ad, we&#x27;re showing a version of the hockey
+
+00:14:18.000 --> 00:14:19.000
+bag that is customized.
+
+00:14:19.000 --> 00:14:24.000
+So, we&#x27;ve noticed a lot more people are customizing their bag when they&#x27;re clicking this, which is
+
+00:14:24.000 --> 00:14:29.000
+why the average order value is a little bit higher compared to some of these ones that
+
+00:14:29.000 --> 00:14:30.000
+don&#x27;t have that, right?
+
+00:14:30.000 --> 00:14:34.000
+But, for example, here&#x27;s another winning ad down here that actually even has a higher average
+
+00:14:34.000 --> 00:14:37.000
+order value because people are probably buying a different variant, okay?
+
+00:14:37.000 --> 00:14:40.000
+So, looking at the different average order value is also something that&#x27;s very helpful
+
+00:14:40.000 --> 00:14:41.000
+to better understand.
+
+00:14:42.000 --> 00:14:46.000
+And then you can also look at your conversion rate here, which, again, is just how well the
+
+00:14:46.000 --> 00:14:47.000
+ad is converting.
+
+00:14:47.000 --> 00:14:52.000
+So, again, we have some ads that have lower conversion rates and really low cost per click.
+
+00:14:52.000 --> 00:14:56.000
+And we have some ads that have really high cost per click, but also have really high conversion
+
+00:14:56.000 --> 00:14:57.000
+rates.
+
+00:14:57.000 --> 00:14:59.000
+So, again, not all ads are built the same.
+
+00:14:59.000 --> 00:15:04.000
+So, for example, this ad has a 2.68% conversion rate and a $284 average order value.
+
+00:15:04.000 --> 00:15:08.000
+And this ad has a 2.1% and a $263 average order value, okay?
+
+00:15:08.000 --> 00:15:12.000
+So, you can see the difference between average order value and conversion rate there.
+
+00:15:12.000 --> 00:15:13.000
+Again, cost per initiate checkout.
+
+00:15:14.000 --> 00:15:15.000
+That should be over there. But, again, it doesn&#x27;t matter.
+
+00:15:15.000 --> 00:15:17.000
+You don&#x27;t really need to look at this stuff.
+
+00:15:18.000 --> 00:15:19.000
+And then engagement rate and quality ranking.
+
+00:15:19.000 --> 00:15:23.000
+It&#x27;s just helpful to better understand, like, how Facebook looks at your ads.
+
+00:15:23.000 --> 00:15:25.000
+But, again, this is another vanity metric.
+
+00:15:26.000 --> 00:15:29.273
+It doesn&#x27;t really matter. And then URL parameters are just, we have those there just to double check
+
+00:15:29.273 --> 00:15:30.000
+and make sure that
+
+00:15:30.000 --> 00:15:33.000
+we actually have URL parameters on all of our ads, okay?
+
+00:15:33.000 --> 00:15:39.000
+So, that is how you can view or see all the columns and see the ads that are performing
+
+00:15:39.000 --> 00:15:43.000
+the best. In my next video, I&#x27;m going to show you how to grab the post IDs from here.
+
+00:15:44.000 --> 00:15:46.000
+It&#x27;s actually a YouTube video. This is going to be pretty straightforward.
+
+00:15:46.000 --> 00:15:51.000
+But, one other thing that I do want to mention is how to view some performance.
+
+00:15:52.000 --> 00:15:54.000
+And I&#x27;ll have another video that talks about that.
+
+00:15:54.000 --> 00:15:58.000
+View the performance based on attribution settings, which, again, I have another video on that.
+
+00:15:58.000 --> 00:16:01.000
+But, for the most part, that&#x27;s how you set up your columns.
+
+00:16:01.000 --> 00:16:05.000
+That&#x27;s how you can see which ads, again, are getting the most amount of spend and are actually
+
+00:16:05.000 --> 00:16:10.000
+getting the best ROI or the best cost per acquisition, okay?
+
+00:16:10.000 --> 00:16:12.000
+So, that is how you set up columns.
+
+00:16:12.000 --> 00:16:13.000
+That&#x27;s how you view performance.
+
+00:16:13.000 --> 00:16:16.000
+And now, your goal is to watch the next post ID video.
+
+00:16:17.000 --> 00:16:21.000
+Take all of the post IDs that you have and put them or watch the post ID video.
+
+00:16:21.000 --> 00:16:22.000
+Find all of your winning ads.
+
+00:16:23.000 --> 00:16:24.000
+Put them in your winner&#x27;s ad set.
+
+00:16:24.000 --> 00:16:27.000
+And then, you are ready to start launching your DCTs.
+
+00:16:27.000 --> 00:16:32.000
+If you don&#x27;t have any winning ads, you don&#x27;t have to worry about the post ID video yet.
+
+00:16:32.000 --> 00:16:35.000
+You&#x27;re just going to move on to basically launching your DCTs, okay?
+
+00:16:35.000 --> 00:16:38.000
+So, if you don&#x27;t have any winning ads, you&#x27;re still going to create this ad set.
+
+00:16:38.000 --> 00:16:40.000
+But, obviously, you would just keep it empty.
+
+00:16:40.000 --> 00:16:41.000
+So, you would just like turn.
+
+00:16:41.000 --> 00:16:43.000
+You wouldn&#x27;t have any ads in the winner&#x27;s ad set.
+
+00:16:43.000 --> 00:16:47.000
+But, inside of here, you would obviously get ready to now launch your first DCT because
+
+00:16:47.000 --> 00:16:50.000
+you set it up to get ready to launch.
+
+00:16:50.000 --> 00:16:55.000
+So, once you have your DCT ready, you can actually go ahead and launch it and your account will
+
+00:16:55.000 --> 00:16:58.600
+be off and running. And then, obviously, for everybody else that has winning ads, you will then put
+
+00:16:58.600 --> 00:16:59.000
+your winners
+
+00:16:59.000 --> 00:17:04.000
+in here after you watch the next video and then launch your DCTs alongside that, okay?
+
+00:17:04.000 --> 00:17:08.000
+That is how to view performance, how to set up your columns and essentially know what is
+
+00:17:08.000 --> 00:17:09.000
+happening in the account.

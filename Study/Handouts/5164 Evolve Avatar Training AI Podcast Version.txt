@@ -1,0 +1,634 @@
+Evolve Avatar Training AI Podcast Version
+
+5.3  🆕 Evolve Avatar Training AI Podcast Version - 👣 Evolve Start Here · Evolve.docx
+
+00:00 --> 00:06
+
+Welcome back to the Deep Dive. So today we are tackling a mission that is, well, I think it's
+00:06 --> 00:11
+
+absolutely crucial for modern e-commerce, for marketing success. We're talking about how to
+00:11 --> 00:16
+
+build customer avatars that actually convert. We're trying to move past those, you know,
+00:16 --> 00:20
+
+those generalized profiles. The ones that just sit on a wall. Exactly. The ones you make once,
+00:20 --> 00:25
+
+you stick it on a wall for maybe a month and then you just, you ignore it. Precisely. And,
+00:25 --> 00:31
+
+you know, if you look at the source material on this, the core problem is so clear. Most of those
+00:31 --> 00:37
+
+traditional personas, whether you call them ICPs, target audiences, whatever, they're just too broad.
+00:37 --> 00:43
+
+Ghost profile. Ghost profiles. Exactly. They aren't actionable in a way that, um, that really
+00:43 --> 00:47
+
+drives ad performance. I think we've all been there. You define your target market as what women,
+00:47 --> 00:53
+
+25 to 45 interested in fitness. And then you just wonder why your ad costs are completely through
+00:53 --> 01:00
+
+the roof. That is the definition of a ghost profile. So our mission today is to turn those vague ideas
+01:00 --> 01:06
+
+into something concrete, something you can actually use. We're going to break down the core five
+01:06 --> 01:12
+
+categories that when you combine them the right way, they create this, uh, instant, powerful
+01:12 --> 01:16
+
+relatability. That moment. That's the moment. When the customer sees your ad and they think,
+01:17 --> 01:21
+
+wait, how do they know that about me? That connection right there, that's what drives trust. And,
+01:21 --> 01:26
+
+you know, at the end of the day, purchase intent. So we're swapping out the broad strokes for like
+01:26 --> 01:32
+
+high definition targeting. And you said it yourself, this specificity isn't just a nice to have. It's
+01:32 --> 01:37
+
+directly tied to lowering your costs and seriously increasing conversions. Let's start with that
+01:37 --> 01:42
+
+foundational definition that a customer avatar, it's just a highly specific group of people.
+01:42 --> 01:46
+
+They're unified by similar things and they are the most likely to buy your product. And that's the core.
+01:46 --> 01:51
+
+It is the absolute core of your creative strategy. If you get the avatar wrong, your messaging, your ads,
+01:52 --> 01:55
+
+they're going to miss the mark completely. It doesn't matter how great your product is.
+01:55 --> 02:01
+
+So what's so interesting now, especially in competitive e-commerce is that those broad avatars,
+02:01 --> 02:07
+
+the really obvious ones, they're actually the riskiest to target. Why are they failing now when
+02:07 --> 02:12
+
+maybe they worked 10 years ago? It's all about density and competition. I mean, everyone is targeting
+02:12 --> 02:17
+
+the same obvious groups. They're using the same tools, the same information. So if you try to target,
+02:17 --> 02:23
+
+say, young mothers looking for comfortable shoes, you're now competing against a thousand other brands
+02:23 --> 02:28
+
+doing the exact same thing. So how do you win then? Well, the sources say to win with a broad avatar
+02:28 --> 02:34
+
+like that, you need one of three things. Right. A genuinely new mechanism, completely new information
+02:34 --> 02:39
+
+that nobody else knows, or you just have to have the absolute best offer on the market. That sounds like
+02:39 --> 02:46
+
+an exhausting uphill battle. It is. It's a recipe for just burning capital. And this all leads directly to
+02:46 --> 02:51
+
+this critical shift we're seeing in platform targeting, especially on meta, on TikTok. The
+02:51 --> 02:57
+
+sources are really clear on this. Targeting success is now like 99% dependent on the actual created
+02:57 --> 03:02
+
+itself. Not the buttons you click in the ad manager. Not the audience selection buttons. No. The creative
+03:02 --> 03:07
+
+has to do all the heavy lifting of finding the right people. It has to resonate. So if I'm hearing you
+03:07 --> 03:12
+
+correctly, the whole game isn't about finding the audience with ad settings anymore. It's about
+03:12 --> 03:18
+
+defining the audience with the message itself. Exactly. The creative has to speak so clearly,
+03:18 --> 03:24
+
+so specifically to a certain type of person that the platform's algorithm is just forced to show it to
+03:24 --> 03:30
+
+more people just like them. The audience selection buttons are almost irrelevant compared to, you know,
+03:30 --> 03:36
+
+the first three seconds of your video. That's why that analogy of a relatable video or a meme just works
+03:36 --> 03:41
+
+so perfectly here. If you're scrolling and something stops you in your tracks, makes you laugh, and you text it
+03:41 --> 03:47
+
+to your friend saying, oh my god, this is me. This is so me. Yeah. The creator has successfully called out a super
+03:47 --> 03:53
+
+specific avatar. They didn't use your age or your job title. They just captured a specific internal
+03:53 --> 03:59
+
+experience. And that feeling of recognition, that's relevance. And relevance is what the platforms crave.
+03:59 --> 04:07
+
+The sources are so clear. The more your creative resonates with a specific, well-defined avatar, the lower your costs
+04:07 --> 04:11
+
+will be and the higher your conversions will climb. That's how you scale today.
+04:11 --> 04:13
+
+Okay. So specificity is key.
+04:13 --> 04:25
+
+Right. So let's talk about the scale. Avatars exist on a spectrum. You can be extremely specific, so niche that you might alienate everyone but one single person. We call that one Pepe.
+04:25 --> 04:27
+
+Which is probably too small to build a business on.
+04:28 --> 04:32
+
+Right. And then you have the other end, extremely broad. That's all Pepes and you're trying to talk to everyone.
+04:32 --> 04:39
+
+The sweet spot is, you know, always somewhere in the middle. Specific enough to resonate deeply, but broad enough that you have a real audience.
+04:39 --> 04:48
+
+What's really fascinating, though, is the non-linear complexity. When you start combining traits, it's not just a line from one to ten. You're talking about almost infinite combinations.
+04:49 --> 05:00
+
+And that complexity, that's the marketer's biggest advantage right now. Because there are infinite ways to combine these traits, there will always be untapped avatar combinations that your competitors haven't even thought of.
+05:00 --> 05:02
+
+They don't even know they exist.
+05:02 --> 05:03
+
+Exactly. These are your blue ocean.
+05:03 --> 05:13
+
+That makes a ton of sense. So if everyone's fighting over the obvious combinations, the stuff you get from census data, the real wins are in the, what, the psychological and behavioral overlaps.
+05:13 --> 05:28
+
+Yes. And to structure that, we use the core five categories. The whole method is about pulling from each of these five categories to build a resonant combination. And the order, the order we do this in is absolutely key to making it all work.
+05:28 --> 05:30
+
+All right. Let's get into it.
+05:30 --> 05:40
+
+So let's start with what is probably the most revolutionary mindset shift here. Effective avatars do not start with demographics. You must, must use demographics LST.
+05:40 --> 05:48
+
+Okay. That goes against pretty much every marketing textbook I've ever read, which always puts age and gender right at the top. So why is starting there so counterproductive?
+05:49 --> 05:57
+
+Because starting with logistics alienates people. It's based on these external characteristics that honestly, they just don't drive that internal need to buy something.
+05:57 --> 06:06
+
+Okay. A demographic like age 35, female, lives in Texas, that tells us nothing about why she would buy a $200 kitchen gadget.
+06:06 --> 06:13
+
+It forces you to ignore people whose pain point is identical just because they fall outside some arbitrary age range you picked.
+06:13 --> 06:21
+
+That is a fundamental shift. So before we get into the categories themselves, let's go over the rules of thumb for combining them.
+06:21 --> 06:29
+
+Okay. First, a really strong piece of advice from the sources. Avoid combining more than one primary desire in a single avatar. Keep that core drive singular.
+06:30 --> 06:36
+
+Second, the more categories you layer on top, the more specific and usually the more effective the avatar becomes.
+06:36 --> 06:39
+
+And the third rule is maybe the most critical one for anyone trying to scale.
+06:39 --> 06:46
+
+Right. The more broad your avatar, so the fewer categories you use, the better your product, your offer, your brand.
+06:46 --> 06:49
+
+And frankly, your marketing skill has to be to even compete.
+06:49 --> 06:50
+
+So the flip side of that coin is.
+06:50 --> 07:03
+
+Conversely, and this is where the power really hits home, the more specific your sub avatar is, the less innovative or groundbreaking your product or your offer needs to be to build that immediate trust and get conversions.
+07:03 --> 07:03
+
+Oh.
+07:04 --> 07:09
+
+Yeah. Specific messaging really earns you the right to be a little less polished in other areas.
+07:09 --> 07:11
+
+Okay. So let's start with category one.
+07:11 --> 07:22
+
+Category one must always be desires. This has to be the starting point because desires hold that emotional pull, that fundamental want or need that actually compels someone to make a purchase.
+07:22 --> 07:25
+
+If you don't know what they want, you can't sell to them.
+07:25 --> 07:31
+
+We hear about those big core desires, right? Like health, wealth, status. Are those too broad to start with?
+07:32 --> 07:42
+
+Way too broad. Those are the underlying human drivers for sure. But for initial avatar creation, we need surface level desires. We need the specific immediate outcome they're actually looking for.
+07:42 --> 07:43
+
+Can you give us an example of the difference?
+07:44 --> 07:58
+
+Sure. So if the core desire is health, the surface desire is I need to lose this specific 10 pounds of baby fat. If the core desire is control, the surface desire is I want my dog to stop pulling on the leash during our evening walks so I don't look bad.
+07:58 --> 08:06
+
+Ah, okay. The specificity makes it instantly actionable. And you've got that simple test for listeners, the desire checker.
+08:06 --> 08:06
+
+Right.
+08:06 --> 08:21
+
+Can you use the sentence, I want X or I need Y? So if someone is complaining their dental routine takes forever, the desire isn't health. It's I want to brush my teeth faster. If you can say it like that, you've found your starting point.
+08:21 --> 08:32
+
+Exactly. So the next layer after desire is experiences. These are situations people have gone through either in the past or right now. And experiences are so unifying because they bring people together who have been through the same thing.
+08:33 --> 08:38
+
+The sources break these down into two types. The first one is pretty straightforward. Situational experiences.
+08:39 --> 08:47
+
+Right. Situational experiences are just life events, current circumstances, like my bedroom faces east and gets blasted with sunlight at 530 in the morning.
+08:48 --> 08:48
+
+Yeah.
+08:48 --> 08:51
+
+Or I just had a baby and I am severely sleep deprived.
+08:51 --> 08:53
+
+External, shareable situation.
+08:53 --> 08:59
+
+Mm-hmm. And the second type, product-based experiences, that connects directly back to what the market is already doing.
+08:59 --> 09:00
+
+Right. What they've tried.
+09:00 --> 09:13
+
+Exactly. Product-based experiences speak to what solutions the customer has already tried and, importantly, failed with. For example, I tried two different brands of blackout curtains and I still woke up tired.
+09:13 --> 09:17
+
+Or I spent $80 on a dog harness and my dog still pulls.
+09:18 --> 09:22
+
+Yes. That is so powerful because it instantly separates your message from all the beginners.
+09:22 --> 09:22
+
+Yeah.
+09:23 --> 09:26
+
+It establishes you as the expert who understands their past failures.
+09:26 --> 09:38
+
+It acknowledges their journey. I mean, a generic ad for a new curtain might get ignored. But if you say, tired of wasting money on blackout curtains that still let light bleed through the sides, you've built instant credibility.
+09:38 --> 09:51
+
+And this is where we have to stress one key point. For building this core avatar, you must isolate the experience. Just focus on what happened. Don't assume the emotion or the behavior that came from it. Not yet.
+09:51 --> 10:06
+
+Let's use that cat example. If our core desire is broad, like wants cat to be healthy, and we layer in the experience cat is excessively licking its paws, leading to bald spots, that combination instantly creates a sub-avatar who knows exactly what you're talking about.
+10:07 --> 10:07
+
+Now you're getting it.
+10:07 --> 10:08
+
+Yes.
+10:08 --> 10:18
+
+So category three is emotions. This is how people feel about the desire or the experience. And emotions are arguably the most potent trigger because they often just bypass logical thinking completely.
+10:18 --> 10:29
+
+And you mentioned the classic split. Six universal primary emotions, fear, joy, sadness, versus the secondary emotions, which are more complex, like anxious, frustrated, or confident.
+10:29 --> 10:41
+
+Yeah. And when you find a secondary emotion, it's a signal to dig a little deeper. If someone feels anxious about their credit card debt, that anxiety is probably rooted in a primary emotion, most likely the fear of financial ruin.
+10:41 --> 10:47
+
+So you can use the secondary one in the ad copy, but knowing the primary one helps you craft the core appeal.
+10:47 --> 11:02
+
+Exactly. And this is where the real nuance in messaging comes from. Let's take two people with the same desire. One wants a six-pack and feels motivated and confident. The messaging to them is all about optimization, speed, getting there faster.
+11:02 --> 11:03
+
+Okay.
+11:03 --> 11:13
+
+But the other person who wants a six-pack but feels totally defeated or ashamed because they've failed so many times, that person requires a completely different tone.
+11:13 --> 11:16
+
+You have to be more supportive, acknowledge the failure without blaming them.
+11:16 --> 11:28
+
+You got it. Same with experience. If their dog is pulling and they feel embarrassed because people are watching them struggle, that's one avatar. But if the same dog is pulling and they feel scared that the dog will run into the street, that's a survival-based emotion.
+11:29 --> 11:33
+
+Two totally distinct avatars, defined by the feeling, not just the situation.
+11:33 --> 11:43
+
+Next up is behaviors and habits. These are the predictable patterns, the actions people develop in response to their desires, experiences, and emotions. They really reveal how someone approaches their life.
+11:44 --> 11:49
+
+This category seems to connect most strongly with a person's ego or their self-identity.
+11:49 --> 11:56
+
+Absolutely. When you successfully target a behavior, you are targeting who that person believes they are, their identity.
+11:56 --> 12:02
+
+If they see themselves as a meal prepper, they will respond to messaging that confirms that identity.
+12:02 --> 12:05
+
+So if you understand the behavior, you can almost predict their next move.
+12:06 --> 12:13
+
+You can basically tell them the future in your ads, which creates this almost uncanny sense of, wow, they get me.
+12:13 --> 12:18
+
+Let's run through some combinations. Take the experience of having kids who threw tantrums in public.
+12:18 --> 12:27
+
+The resulting behavior. This parent always brings a huge bag of snacks, water, toys, everything, even for a short trip to the store.
+12:27 --> 12:28
+
+So the marketing angle is,
+12:28 --> 12:34
+
+If you're the parent who can't leave the house without enough supplies for a three-day trek, then this product is for you.
+12:34 --> 12:35
+
+Yeah.
+12:35 --> 12:37
+
+You've instantly identified their preparation habit.
+12:37 --> 12:40
+
+Or a desire, wants to lose 20 pounds.
+12:40 --> 12:43
+
+The behavior is they already meal prep every single Sunday.
+12:43 --> 12:51
+
+Right. So the ad targets them by saying, if you still meal prep every Sunday, but haven't seen the results you want, then X.
+12:51 --> 12:54
+
+You're speaking directly to their established habit.
+12:54 --> 12:56
+
+And you said mental behaviors count too.
+12:56 --> 12:56
+
+For sure.
+12:57 --> 13:00
+
+If someone feels insecure about their skin, that's the emotion there.
+13:00 --> 13:05
+
+The behavior might be that they constantly order new skincare products, always searching.
+13:05 --> 13:09
+
+The ad could say, tired of filling your bathroom cabinet with products you only use twice.
+13:10 --> 13:11
+
+So the behavior checker is simple.
+13:12 --> 13:15
+
+Does this describe what the person does, physically or mentally?
+13:16 --> 13:21
+
+Overthinking every financial decision counts just as much as wakes up at 5 a.m. to meditate.
+13:21 --> 13:22
+
+Exactly.
+13:22 --> 13:24
+
+Which brings us finally to demographics.
+13:24 --> 13:26
+
+Static, factual things.
+13:26 --> 13:29
+
+Age, gender, employment, location.
+13:29 --> 13:32
+
+They are the least important for driving the motivation to buy.
+13:32 --> 13:34
+
+But they feel necessary sometimes, right?
+13:34 --> 13:36
+
+I mean, some products only apply to certain people.
+13:36 --> 13:39
+
+They are absolutely necessary for logistical reasons.
+13:39 --> 13:42
+
+And a lot of the time, they're implied by the other categories anyway.
+13:43 --> 13:49
+
+If your avatar's experience is caring for aging parents, you can safely assume an older average age.
+13:50 --> 13:51
+
+The crucial error is starting there.
+13:52 --> 13:53
+
+So when are they genuinely useful, then?
+13:54 --> 13:59
+
+They're useful for adding one extra layer of relatability, or like you said, logistical accuracy.
+13:59 --> 14:02
+
+Especially if the product has a physical limitation.
+14:02 --> 14:11
+
+A brand selling running gear might find their winning avatar, wants to run a marathon but fears knee injury, needs to be filtered by age 40 plus.
+14:11 --> 14:13
+
+Because the physical risk is just higher there.
+14:13 --> 14:16
+
+Let's go back to that great example of the two very different people.
+14:17 --> 14:20
+
+The 22-year-old woman and the 54-year-old man.
+14:20 --> 14:20
+
+Yes.
+14:21 --> 14:23
+
+They might share the same desire, finding a partner.
+14:24 --> 14:27
+
+Same experience, using dating sites and getting ghosted.
+14:27 --> 14:28
+
+Same daisian.
+14:28 --> 14:30
+
+Emotion, feeling defeated.
+14:31 --> 14:33
+
+Same behavior, constantly checking their phone.
+14:33 --> 14:36
+
+The only thing separating them is demographics, age and gender.
+14:36 --> 14:46
+
+And if you start your targeting with female, 20s, you needlessly cut out a huge pool of potential buyers whose underlying psychological pain, the real driver, is identical.
+14:46 --> 14:50
+
+Starting with the core four, make sure you maximize your market for the pain you solve.
+14:50 --> 14:51
+
+Okay, that makes perfect sense.
+14:51 --> 14:52
+
+But what about beliefs?
+14:52 --> 14:53
+
+That seems like a big one.
+14:53 --> 14:55
+
+That's a question that always comes up.
+14:56 --> 15:01
+
+Our sources concern that beliefs aren't a separate category because they're actually the result of combining the core five.
+15:01 --> 15:08
+
+So if you find a belief, you use it as a starting point to kind of reverse engineer the actionable avatar.
+15:08 --> 15:09
+
+Exactly.
+15:09 --> 15:10
+
+Let's take the belief.
+15:10 --> 15:13
+
+I believe I can't lose weight because my genetics are against me.
+15:14 --> 15:18
+
+That sounds powerful, but how do you target it?
+15:18 --> 15:19
+
+Right.
+15:19 --> 15:20
+
+You translate it.
+15:20 --> 15:22
+
+You ask, what happened to make them believe this?
+15:22 --> 15:25
+
+That's the experience trying and failing diets.
+15:25 --> 15:26
+
+How does this belief make them feel?
+15:27 --> 15:29
+
+That's the emotion, hopelessness, anger.
+15:29 --> 15:30
+
+What do they do because of it?
+15:30 --> 15:32
+
+The behavior crash, dieting every January.
+15:33 --> 15:40
+
+So that translation process gives you four distinct angles for your ads instead of just one general statement about genetics.
+15:40 --> 15:41
+
+That's the key to making it actionable.
+15:42 --> 15:47
+
+Now let's talk about scaling this because the number of avatars you should create really depends on where your business is at.
+15:47 --> 15:52
+
+Okay, so if a listener is just starting out, say, zero to 100k a month, what's the strategy?
+15:53 --> 15:54
+
+You have to be more specific to start.
+15:55 --> 16:06
+
+You focus intensely on one core avatar, preferably based on a really strong desire, and then you build out tons of sub-avatars around it by layering on experiences, emotions, behaviors.
+16:06 --> 16:09
+
+You earn the right to go broader later.
+16:09 --> 16:09
+
+You have to.
+16:10 --> 16:13
+
+Your goal is maximum resonance in a small, deep pool.
+16:13 --> 16:25
+
+So if my core is wants to lose 10 pounds, my sub-avatars could be wants to lose 10 pounds but feels defeated, or wants to lose 10 pounds in meal preps every Sunday, you go deep, not wide.
+16:25 --> 16:30
+
+Precisely. Now once you hit that million-plus-a-month level, the whole scope changes.
+16:30 --> 16:34
+
+You need to start expanding to maybe three, five, 10 solid core avatars.
+16:35 --> 16:39
+
+But this requires world-class execution and just tremendous volume.
+16:39 --> 16:42
+
+And that's where that example of comfort comes in, generating that staggering amount of content.
+16:42 --> 16:46
+
+Yes. They scaled by generating over 10,000 pieces of content a week.
+16:46 --> 16:46
+
+Why?
+16:47 --> 16:53
+
+Because at that level of ad spend, you need content that resonates with every single one of those microscopic sub-avatars you've defined.
+16:53 --> 16:55
+
+You're trying to maximize relatability at a massive scale.
+16:56 --> 17:06
+
+You're making sure that no matter the specific combination of desire, experience, emotion, and behavior, there's a piece of creative out there designed to read that specific customer's mind.
+17:07 --> 17:12
+
+It's a combination of deepening your psychological understanding and just massively increasing your personalized output.
+17:12 --> 17:13
+
+That really feels like the roadmap.
+17:14 --> 17:14
+
+It is.
+17:14 --> 17:15
+
+Wow.
+17:15 --> 17:19
+
+This has fundamentally redefined how I think we should all approach buyer profiles.
+17:19 --> 17:35
+
+So to quickly recap the core five, start with the Zires, layer on the unifying context of experiences, identify that driving force of emotions, look for the resulting predictable behaviors, and then finally use demographics to add logistical accuracy.
+17:35 --> 17:45
+
+The secret really is in the combinations. By creating these sub-avatars that are so specific they feel like they are literally reading the customer's mind, you get that powerful relevance.
+17:45 --> 17:50
+
+And that leads directly to lower costs and conversion rates that your competitors can only dream about.
+17:51 --> 17:59
+
+And as we learned, the more specific and insightful your avatar is, the less pressure there is on your product to be truly innovative right out of the gate.
+17:59 --> 18:15
+
+So consider this. If you could identify the single most unique ego-based behavior avatar in your market, a group that feels completely misunderstood by every other brand, how much worse or less innovative could your product actually be and still dominate that segment simply because your messaging was spot on?
+18:16 --> 18:20
+
+That's the true disruptive power of actionable avatars.

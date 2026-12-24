@@ -1,0 +1,874 @@
+WEBVTT
+
+00:00:00.000 --> 00:00:06.800
+In this video, I&#x27;m going to show you the exact workflow that we&#x27;ve now built for Song Ads
+
+00:00:06.800 --> 00:00:12.120
+inside Trenshas, how you use it, what to look for, how I use it.
+
+00:00:12.120 --> 00:00:16.600
+And I&#x27;m going to basically guide you through as simple as possible on what you need to
+
+00:00:16.600 --> 00:00:18.880
+look at and what you need to know.
+
+00:00:18.880 --> 00:00:20.440
+It&#x27;s actually pretty, pretty simple.
+
+00:00:20.440 --> 00:00:26.120
+So yeah, I mean, there&#x27;s not a lot to say, I will look in this direction because there
+
+00:00:26.120 --> 00:00:28.480
+is where my actual monitor is at.
+
+00:00:28.480 --> 00:00:31.040
+So we start in this page right here.
+
+00:00:31.040 --> 00:00:32.400
+It&#x27;s very simple.
+
+00:00:32.400 --> 00:00:37.040
+How you get, how you basically get here is by choosing your brand and going into the
+
+00:00:37.040 --> 00:00:40.000
+styles, then we&#x27;re going to choose songs.
+
+00:00:40.000 --> 00:00:41.800
+And you will end up in this display.
+
+00:00:41.800 --> 00:00:44.080
+And as you can see, we have five steps.
+
+00:00:44.080 --> 00:00:46.960
+So first of all, the song here, you upload it.
+
+00:00:46.960 --> 00:00:52.160
+This is, this system will listen to it and break it down, make the timestamps so everything
+
+00:00:52.160 --> 00:00:53.240
+is fine.
+
+00:00:53.240 --> 00:00:58.320
+Then you will decide the scenes, lock it in, do your plan and plan out like every scene
+
+00:00:58.320 --> 00:01:01.320
+so it comes out as crisp as possible.
+
+00:01:01.320 --> 00:01:05.080
+Then you will decide to look, basically refine your idea even more.
+
+00:01:05.080 --> 00:01:10.120
+You will generate the pictures, lock them in and based on that, you will then generate
+
+00:01:10.120 --> 00:01:14.400
+your video clips that then will match to your actual song.
+
+00:01:14.400 --> 00:01:16.800
+So we have two ways to start it.
+
+00:01:16.800 --> 00:01:19.080
+We have, I have the song already.
+
+00:01:19.080 --> 00:01:24.320
+So this is the way that I right now recommend it because to be honest, right now the let&#x27;s
+
+00:01:24.320 --> 00:01:28.080
+sooner write it is not like 100% done yet.
+
+00:01:28.080 --> 00:01:34.360
+And I hate to release it without it done, but it takes a bit more time and I want you guys
+
+00:01:34.360 --> 00:01:35.880
+to use it as soon as possible.
+
+00:01:35.880 --> 00:01:44.320
+So just generate for now the songs with soon itself because the dashboard is a bit better,
+
+00:01:44.320 --> 00:01:48.600
+but you can also like let&#x27;s sooner write it, how it works, very simple.
+
+00:01:48.600 --> 00:01:56.120
+You pick the type of song or it&#x27;s given a name, you choose your model, you place in your
+
+00:01:56.120 --> 00:02:00.120
+lyrics, you paste in your ideas and then you basically create the song.
+
+00:02:00.120 --> 00:02:05.800
+Why I recommend using Suno is because they have a really, really big library of songs
+
+00:02:05.800 --> 00:02:12.680
+that you can use as reference or as a, yeah, basically it&#x27;s a reference.
+
+00:02:12.680 --> 00:02:20.040
+So this makes things a lot easier and building this into like a third party app is a bit complicated.
+
+00:02:20.040 --> 00:02:22.120
+That&#x27;s why it will take a bit longer.
+
+00:02:22.120 --> 00:02:25.480
+And I can&#x27;t promise that this will be done 100%.
+
+00:02:25.480 --> 00:02:29.320
+So yeah, with that said, just if you want to have like the best quality and I&#x27;m going
+
+00:02:29.320 --> 00:02:33.200
+to be straightforward here, just use Suno and generate the song there.
+
+00:02:33.200 --> 00:02:37.320
+And from there you can drag and drop in your song into this specific thing.
+
+00:02:37.320 --> 00:02:40.320
+You can also like press on it and open a file.
+
+00:02:40.320 --> 00:02:44.400
+So let me just pause the video and pick out a song to actually generate it.
+
+00:02:44.400 --> 00:02:45.760
+All right, now I have the song ready.
+
+00:02:45.760 --> 00:02:49.760
+I&#x27;m going to drag and drop it from my other monitor into here.
+
+00:02:49.760 --> 00:02:54.680
+I&#x27;m going to pick a style in which I want the song to actually be animated in.
+
+00:02:54.680 --> 00:02:57.360
+For example, now I want to have the Disney style.
+
+00:02:57.360 --> 00:02:58.560
+So I&#x27;m going to pick this.
+
+00:02:58.560 --> 00:03:05.520
+I&#x27;m going to give it a name, old dog, young date because that&#x27;s the name of the song.
+
+00:03:05.520 --> 00:03:09.800
+Then we are going to paste in and this is optional, but I do highly recommend it.
+
+00:03:09.800 --> 00:03:13.320
+You&#x27;re going to paste in your actual lyrics that you have with the song.
+
+00:03:13.320 --> 00:03:14.840
+The reason for that is pretty simple.
+
+00:03:14.840 --> 00:03:22.080
+It just helps the system to like put in timestamps and cut your video like the best way possible.
+
+00:03:22.080 --> 00:03:27.160
+It&#x27;s also possible to do it like right from the song by just listening to it, but some
+
+00:03:27.160 --> 00:03:28.320
+arrows can sneak in.
+
+00:03:28.320 --> 00:03:34.320
+So I always recommend like just copy and paste in your lyrics and then your idea, like your
+
+00:03:34.320 --> 00:03:38.640
+general idea of what you want to achieve with the song, what you want to do.
+
+00:03:38.640 --> 00:03:44.360
+So I&#x27;m just going to, yep, about what the song is and how you do that.
+
+00:03:44.360 --> 00:03:45.360
+Pretty simple.
+
+00:03:45.360 --> 00:03:49.000
+You read this song, you listen to it, you understand what&#x27;s like the concept behind it.
+
+00:03:49.000 --> 00:03:50.640
+That&#x27;s the most important part.
+
+00:03:50.640 --> 00:03:54.320
+From there, you&#x27;re just going to like share your idea and what you want to do.
+
+00:03:54.320 --> 00:03:56.960
+So let me just do that.
+
+00:03:56.960 --> 00:04:06.840
+So this song is about a man in his 50s dating a woman in her early 30s and his problem is
+
+00:04:06.840 --> 00:04:13.680
+basically that because of his last marriage, he has performance issues.
+
+00:04:13.680 --> 00:04:21.000
+The whole ad plays in the 1980s on a rainy New York night, the outfits that they will
+
+00:04:21.000 --> 00:04:22.880
+be wearing are quite classy.
+
+00:04:22.880 --> 00:04:25.960
+They will be eating in a expensive restaurant.
+
+00:04:25.960 --> 00:04:30.640
+The man will be wearing a suit from the early 1980s.
+
+00:04:30.640 --> 00:04:33.200
+There will be a loose Italian suit.
+
+00:04:33.200 --> 00:04:39.160
+The woman will be quite attractive, has a hourglass figure and will be wearing a red dress.
+
+00:04:39.160 --> 00:04:42.480
+She will be blonde.
+
+00:04:42.480 --> 00:04:47.160
+And I think that&#x27;s pretty much it for the whole idea.
+
+00:04:47.160 --> 00:04:48.880
+Then you have everything filled out.
+
+00:04:48.880 --> 00:04:50.400
+You can use the song.
+
+00:04:50.400 --> 00:04:55.640
+Now what the system is going to do is just going to be basically listening to your song
+
+00:04:55.640 --> 00:04:59.200
+and understanding what&#x27;s actually happening.
+
+00:04:59.200 --> 00:05:04.760
+And from there, let me just skip because this usually takes about a minute or two to actually
+
+00:05:04.760 --> 00:05:08.560
+listen to the song or actually it&#x27;s gone a bit faster.
+
+00:05:08.560 --> 00:05:10.680
+So then you come to this page right here.
+
+00:05:10.680 --> 00:05:15.520
+And it may look like a lot, but actually this is very, very simple.
+
+00:05:15.520 --> 00:05:19.200
+So what this is, it is your scenes split into the song.
+
+00:05:19.200 --> 00:05:26.640
+So if I now listen to scene one, you can hear this is the start of the song and this is
+
+00:05:26.640 --> 00:05:28.040
+basically with every scene.
+
+00:05:28.040 --> 00:05:32.760
+So let me just like go towards this because this is where the music actually starts.
+
+00:05:32.760 --> 00:05:36.720
+And what you can see right here, pretty simple again, you can listen to the part of the song
+
+00:05:36.720 --> 00:05:40.000
+that this visual will be about that you are about to create.
+
+00:05:40.000 --> 00:05:50.920
+So for example, if I listen to this, if I would keep this scene now as it is, I would
+
+00:05:50.920 --> 00:05:57.360
+create a video that is seven seconds long and matches exactly what is being like set
+
+00:05:57.360 --> 00:05:59.320
+right here or saying.
+
+00:05:59.320 --> 00:06:02.000
+And then you obviously have the option to split.
+
+00:06:02.000 --> 00:06:05.760
+For example, now I always like to keep my pace a bit faster.
+
+00:06:05.760 --> 00:06:12.040
+So I can split it right here and then the scene moves down and the whole process repeats.
+
+00:06:12.040 --> 00:06:17.240
+So then you just make sure that your whole project is as dialed in as possible.
+
+00:06:17.240 --> 00:06:19.640
+The pacing is right just like you want to.
+
+00:06:19.640 --> 00:06:21.080
+And then you have a couple of ideas.
+
+00:06:21.080 --> 00:06:26.800
+So on screen basically means that you have a cinematic scene.
+
+00:06:26.800 --> 00:06:30.240
+So where just something happens, you guide to your through your ad.
+
+00:06:30.240 --> 00:06:33.000
+So nobody&#x27;s singing like nobody&#x27;s lip syncing.
+
+00:06:33.000 --> 00:06:36.640
+And there is mostly action happening.
+
+00:06:36.640 --> 00:06:39.480
+Singor on camera is a pretty self-explanatory.
+
+00:06:39.480 --> 00:06:43.960
+So the character will be lip syncing, will be singing like a musical.
+
+00:06:43.960 --> 00:06:51.400
+So the way that I split this is because I have usually a, I would say like a 30/70 split
+
+00:06:51.400 --> 00:06:56.200
+of the character actually singing and the character then like living his life or being
+
+00:06:56.200 --> 00:07:00.120
+in the ad just guiding the viewer through the whole process.
+
+00:07:00.120 --> 00:07:04.840
+So I usually decide right here like what is going to be by just like thinking about the
+
+00:07:04.840 --> 00:07:07.400
+whole ad and then I&#x27;m going to add my idea.
+
+00:07:07.400 --> 00:07:11.480
+So what I want to be like happening in the scene.
+
+00:07:11.480 --> 00:07:17.240
+For example, now we can say we see the man and the woman in a nice restaurant.
+
+00:07:17.240 --> 00:07:19.920
+He looks a bit nervous.
+
+00:07:19.920 --> 00:07:21.840
+He is wearing a nice suit.
+
+00:07:21.840 --> 00:07:26.160
+He&#x27;s sitting with the lady at a nice restaurant table.
+
+00:07:26.160 --> 00:07:27.360
+Wine is on the table.
+
+00:07:27.360 --> 00:07:30.800
+So now this is my idea.
+
+00:07:30.800 --> 00:07:34.120
+This is what I want to show in this specific scene.
+
+00:07:34.120 --> 00:07:38.320
+And I want to have, I want this to be cinematic.
+
+00:07:38.320 --> 00:07:43.320
+So I&#x27;m going to say we see them from the top.
+
+00:07:43.320 --> 00:07:45.040
+I think that&#x27;s just for the camera angle.
+
+00:07:45.040 --> 00:07:46.920
+We see them from the top that fits.
+
+00:07:46.920 --> 00:07:48.280
+And then I have a video idea.
+
+00:07:48.280 --> 00:07:53.040
+Kind of want to make a movement where the camera goes around them, but that&#x27;s going to be done
+
+00:07:53.040 --> 00:07:54.040
+later.
+
+00:07:54.040 --> 00:07:59.480
+And then we can go to the next scene either by just pressing on it or by pressing on next
+
+00:07:59.480 --> 00:08:00.480
+scene.
+
+00:08:00.480 --> 00:08:01.480
+Obviously you can also merge.
+
+00:08:01.480 --> 00:08:02.480
+You have two buttons.
+
+00:08:02.480 --> 00:08:08.400
+So you can merge with scene three, which is the one below or the one above.
+
+00:08:08.400 --> 00:08:11.040
+Or you can just like just drag and drop them in.
+
+00:08:11.040 --> 00:08:15.920
+For example, now if I split this, but I want to reverse it, I have these two scenes right
+
+00:08:15.920 --> 00:08:16.920
+here.
+
+00:08:16.920 --> 00:08:17.920
+Pull them up.
+
+00:08:17.920 --> 00:08:18.920
+Boom.
+
+00:08:18.920 --> 00:08:28.920
+I take a scene where I want to have the man actually singing.
+
+00:08:28.920 --> 00:08:31.960
+What would make sense here?
+
+00:08:31.960 --> 00:08:34.200
+Here I think that&#x27;s good.
+
+00:08:34.200 --> 00:08:39.480
+Here we see the man trying to open the condom wrapper.
+
+00:08:39.480 --> 00:08:44.320
+And he has like reading glasses on.
+
+00:08:44.320 --> 00:08:47.720
+We see the woman in the background and night and waiting.
+
+00:08:47.720 --> 00:08:53.160
+And he sings the part of the song into the camera while trying to get it open.
+
+00:08:53.160 --> 00:09:01.520
+And yeah, then you basically go on, you do this for every single scene until you&#x27;re done.
+
+00:09:01.520 --> 00:09:05.800
+And I always recommend to take your time here because this will just save you time at the
+
+00:09:05.800 --> 00:09:06.800
+end.
+
+00:09:06.800 --> 00:09:10.560
+Because if you just let the AI like decide scenes, some will be good.
+
+00:09:10.560 --> 00:09:12.240
+Some will be be made.
+
+00:09:12.240 --> 00:09:16.000
+Some will be bad because at the end of the day, this is just AI.
+
+00:09:16.000 --> 00:09:20.680
+And this gives you the opportunity to dial this in as much as possible.
+
+00:09:20.680 --> 00:09:22.120
+So I always take my time here.
+
+00:09:22.120 --> 00:09:26.400
+I always spend like 10, 15 minutes thinking what I want to show, what I want to add to
+
+00:09:26.400 --> 00:09:27.400
+do.
+
+00:09:27.400 --> 00:09:31.520
+I know it&#x27;s quite annoying at the start, but this is just like the part that will set you
+
+00:09:31.520 --> 00:09:36.200
+apart with people that just like want to do it as fast as possible.
+
+00:09:36.200 --> 00:09:38.720
+So I recommend take your time.
+
+00:09:38.720 --> 00:09:41.960
+But after that, we can press the button.
+
+00:09:41.960 --> 00:09:45.200
+We go to the next stage, which is basically planning.
+
+00:09:45.200 --> 00:09:48.880
+So the AI will ask you a bunch of questions about the ad.
+
+00:09:48.880 --> 00:09:52.040
+For example, now it is asking me who is it for?
+
+00:09:52.040 --> 00:09:59.880
+We can let the system decide or we just like type in or answer or we just pick one from
+
+00:09:59.880 --> 00:10:03.120
+the suggested answer.
+
+00:10:03.120 --> 00:10:05.280
+So I&#x27;m going to pick this one.
+
+00:10:05.280 --> 00:10:07.480
+Then you just go through the dial in process.
+
+00:10:07.480 --> 00:10:13.200
+And again, the more and the better context you can give to the AI, the better your output
+
+00:10:13.200 --> 00:10:14.280
+will be.
+
+00:10:14.280 --> 00:10:19.800
+So again, just take your time here because this is for like just showing purposes.
+
+00:10:19.800 --> 00:10:23.520
+I&#x27;m going to tap on you decide because I don&#x27;t want to waste your time.
+
+00:10:23.520 --> 00:10:24.880
+Just want to show you how it works.
+
+00:10:24.880 --> 00:10:27.000
+But I&#x27;m repeating myself.
+
+00:10:27.000 --> 00:10:29.120
+Take your time, really dial it in.
+
+00:10:29.120 --> 00:10:32.600
+And now ask me a question about the artist.
+
+00:10:32.600 --> 00:10:37.200
+So the man, if he performs, yes, the artist performs on camera.
+
+00:10:37.200 --> 00:10:40.760
+And then we can just go through the whole dial in process.
+
+00:10:40.760 --> 00:10:45.920
+And I&#x27;m just going to skip to the next part because depends on how much context you give
+
+00:10:45.920 --> 00:10:49.960
+him depends or that will decide how many questions he will ask you.
+
+00:10:49.960 --> 00:10:52.800
+So let me just skip to the next important part.
+
+00:10:52.800 --> 00:10:57.320
+So once you&#x27;re done with the questioning face, it will take you to the cast where it will
+
+00:10:57.320 --> 00:10:59.560
+create you images.
+
+00:10:59.560 --> 00:11:03.240
+And I know you see that I don&#x27;t have a key balance.
+
+00:11:03.240 --> 00:11:06.080
+So let me just stop that out real quick so we can proceed.
+
+00:11:06.080 --> 00:11:11.800
+Right now they generated, but I don&#x27;t like the man or his legs are basically too short.
+
+00:11:11.800 --> 00:11:22.680
+So I&#x27;m going to go and give feedback, make sure his legs are longer like a model.
+
+00:11:22.680 --> 00:11:26.800
+Then we will apply the feedback and wait a second.
+
+00:11:26.800 --> 00:11:31.600
+So while he&#x27;s redrawing or basically the feedback is applying, we can look at her.
+
+00:11:31.600 --> 00:11:32.600
+She looks good.
+
+00:11:32.600 --> 00:11:33.600
+I want to use her.
+
+00:11:33.600 --> 00:11:39.160
+And now you have basically two steps you can use her as this or what I always recommend
+
+00:11:39.160 --> 00:11:41.440
+is actually making a character sheet.
+
+00:11:41.440 --> 00:11:48.200
+So this just helps with character consistency later when actually generating all the scenes.
+
+00:11:48.200 --> 00:11:50.640
+So now actually he&#x27;s also done.
+
+00:11:50.640 --> 00:11:55.880
+So we can press on those two buttons and we will create two character sheets for each
+
+00:11:55.880 --> 00:11:57.760
+one of these characters.
+
+00:11:57.760 --> 00:12:02.680
+Obviously if the AI know missed a character, you can press on other character, describe
+
+00:12:02.680 --> 00:12:09.520
+it or give him or her a name, describe him or her and then it will basically generate
+
+00:12:09.520 --> 00:12:13.600
+you an image and you can just proceed just like I did from there.
+
+00:12:13.600 --> 00:12:17.280
+But now let&#x27;s wait a second until they are done as well.
+
+00:12:17.280 --> 00:12:23.320
+All right, so we can take a look, just press on it, wait until it loads.
+
+00:12:23.320 --> 00:12:24.320
+Looks perfect.
+
+00:12:24.320 --> 00:12:28.000
+We can look at her.
+
+00:12:28.000 --> 00:12:29.000
+Also looks good.
+
+00:12:29.000 --> 00:12:30.440
+And from here we can approve.
+
+00:12:30.440 --> 00:12:35.560
+And then again, it will just create you the normal storyboard with one little twist.
+
+00:12:35.560 --> 00:12:38.000
+And yeah, just let it always take like a minute.
+
+00:12:38.000 --> 00:12:39.840
+So let&#x27;s skip here as well.
+
+00:12:39.840 --> 00:12:41.560
+All right, so the storyboard is now done.
+
+00:12:41.560 --> 00:12:46.800
+It&#x27;s generating as you can see, it always takes a while for the system to like cut up
+
+00:12:46.800 --> 00:12:50.640
+your whole music and place the songs in the right column.
+
+00:12:50.640 --> 00:12:52.960
+So just wait until this is done.
+
+00:12:52.960 --> 00:12:56.200
+And once this is done, you can go ahead and generate the images.
+
+00:12:56.200 --> 00:12:57.200
+All right.
+
+00:12:57.200 --> 00:12:59.440
+Now that everything is done, it&#x27;s the same process.
+
+00:12:59.440 --> 00:13:04.800
+We can open all the scenes and we can just listen to like the parts again, just to remind
+
+00:13:04.800 --> 00:13:06.560
+ourselves like what is actually going on.
+
+00:13:06.560 --> 00:13:10.200
+So for example, these two scenes are the openings so they don&#x27;t have any words because
+
+00:13:10.200 --> 00:13:12.560
+this is just a starter of the song from here.
+
+00:13:12.560 --> 00:13:15.000
+We can take a look at this and listen.
+
+00:13:15.000 --> 00:13:19.480
+That&#x27;s perfect for this one.
+
+00:13:19.480 --> 00:13:25.280
+We can go ahead, generate two images, generate two images for this, this, this.
+
+00:13:25.280 --> 00:13:27.480
+And you get the gist, you just generate the images.
+
+00:13:27.480 --> 00:13:32.600
+You can also go here and generate all and then choose the amount of images you want to generate
+
+00:13:32.600 --> 00:13:33.600
+per scene.
+
+00:13:33.600 --> 00:13:34.600
+Makes it easier.
+
+00:13:34.600 --> 00:13:37.600
+I always do this because at the end you will still generate them.
+
+00:13:37.600 --> 00:13:43.720
+So once these are done, we can take a look and see how we actually going to animate them,
+
+00:13:43.720 --> 00:13:50.360
+which again is the process from before or how you are already used to it.
+
+00:13:50.360 --> 00:13:53.720
+But yeah, I&#x27;m still going to do it just to show you how it works and how it looks.
+
+00:13:53.720 --> 00:13:54.720
+All right.
+
+00:13:54.720 --> 00:13:55.720
+So the images are done.
+
+00:13:55.720 --> 00:13:56.720
+We can take a look at them.
+
+00:13:56.720 --> 00:13:59.000
+You can see the AI is a mistake.
+
+00:13:59.000 --> 00:14:00.160
+He&#x27;s not wearing the right suit.
+
+00:14:00.160 --> 00:14:10.240
+So I&#x27;m going to press on it and say, make sure he&#x27;s wearing the same suit as in the attached
+
+00:14:10.240 --> 00:14:12.240
+reference image.
+
+00:14:12.240 --> 00:14:15.080
+Boom, give feedback, make sure that it&#x27;s the same.
+
+00:14:15.080 --> 00:14:16.080
+Right.
+
+00:14:16.080 --> 00:14:17.080
+So now the image is fixed.
+
+00:14:17.080 --> 00:14:21.720
+And I was asking myself why all of the characters look sad and like depressed.
+
+00:14:21.720 --> 00:14:28.000
+And that&#x27;s a good example for you to not just skip the whole dialing process because one
+
+00:14:28.000 --> 00:14:30.640
+of the questions was, what is the mood?
+
+00:14:30.640 --> 00:14:32.520
+And I press on you the side.
+
+00:14:32.520 --> 00:14:37.320
+And what it did, it basically decided for itself that because he&#x27;s failing at the end
+
+00:14:37.320 --> 00:14:40.840
+or he basically doesn&#x27;t get his mission right.
+
+00:14:40.840 --> 00:14:41.840
+It&#x27;s a sad mood.
+
+00:14:41.840 --> 00:14:46.240
+So now all of the images don&#x27;t match the actual mood and what needs to be shown.
+
+00:14:46.240 --> 00:14:51.160
+So this is just a real life lesson for you to go through the dialing process.
+
+00:14:51.160 --> 00:14:52.480
+Look at the questions.
+
+00:14:52.480 --> 00:14:56.320
+Think before your answer and just make sure that it gets your idea right because I didn&#x27;t
+
+00:14:56.320 --> 00:14:58.280
+and now my images are wrong.
+
+00:14:58.280 --> 00:15:02.360
+But because this is just a test example for now, it&#x27;s fine.
+
+00:15:02.360 --> 00:15:08.520
+But now, for example, we have one scene where he should be singing and this is this one.
+
+00:15:08.520 --> 00:15:09.520
+I didn&#x27;t generate it.
+
+00:15:09.520 --> 00:15:10.520
+All right.
+
+00:15:10.520 --> 00:15:12.480
+So let me just generate this one as well.
+
+00:15:12.480 --> 00:15:17.480
+And then I&#x27;m going to show you how it actually looks like when you animate it and how I go
+
+00:15:17.480 --> 00:15:23.200
+about animating or doing this into videos, the process is actually very simple.
+
+00:15:23.200 --> 00:15:27.600
+I&#x27;m just going to show you with this right here.
+
+00:15:27.600 --> 00:15:33.640
+So for example, we can use the idea button, always use the idea button because again,
+
+00:15:33.640 --> 00:15:37.160
+if you don&#x27;t, you leave room for the eye to make mistakes.
+
+00:15:37.160 --> 00:15:44.760
+So now we see the couple having a nice dinner at the first frame.
+
+00:15:44.760 --> 00:15:49.440
+They look sad, but they turn happy very quick in the first second.
+
+00:15:49.440 --> 00:15:51.000
+They grab their wearing glasses.
+
+00:15:51.000 --> 00:16:01.800
+They cheers and the camera is turning in a anti-clockwise position like a cinematic
+
+00:16:01.800 --> 00:16:02.800
+movie shot.
+
+00:16:02.800 --> 00:16:04.240
+We don&#x27;t zoom in.
+
+00:16:04.240 --> 00:16:06.080
+All right.
+
+00:16:06.080 --> 00:16:10.760
+So this is now my idea and I&#x27;m going to generate this video now.
+
+00:16:10.760 --> 00:16:11.760
+All right.
+
+00:16:11.760 --> 00:16:12.760
+Now the video is done.
+
+00:16:12.760 --> 00:16:13.760
+Let&#x27;s take a look.
+
+00:16:13.760 --> 00:16:14.760
+All right.
+
+00:16:14.760 --> 00:16:15.760
+That&#x27;s pretty good.
+
+00:16:15.760 --> 00:16:18.760
+Let&#x27;s close the full screen.
+
+00:16:18.760 --> 00:16:25.160
+And that&#x27;s basically what you do as well for this.
+
+00:16:25.160 --> 00:16:36.920
+So we can see, I mean, yeah, this is pretty good.
+
+00:16:36.920 --> 00:16:42.880
+We see him struggling to open up the package in his hand while he&#x27;s singing into the camera,
+
+00:16:42.880 --> 00:16:48.400
+the woman in the background looks visibly annoyed like she&#x27;s waiting forever.
+
+00:16:48.400 --> 00:16:49.400
+Boom.
+
+00:16:49.400 --> 00:16:51.240
+Safe idea.
+
+00:16:51.240 --> 00:16:52.880
+Generate this one as well.
+
+00:16:52.880 --> 00:16:53.880
+And now we wait again.
+
+00:16:53.880 --> 00:16:54.880
+All right.
+
+00:16:54.880 --> 00:16:55.880
+So the video is done.
+
+00:16:55.880 --> 00:16:56.960
+We can first of all listen to this again.
+
+00:16:56.960 --> 00:17:04.320
+So by the time I got the fucking rapper open, just to see how it should sound like.
+
+00:17:04.320 --> 00:17:08.960
+And then we can by the time I got the fucking rapper open.
+
+00:17:08.960 --> 00:17:10.520
+All right.
+
+00:17:10.520 --> 00:17:12.520
+That&#x27;s basically a puzzle.
+
+00:17:12.520 --> 00:17:15.960
+I mean, it&#x27;s, it doesn&#x27;t get easier than that, I guess.
+
+00:17:15.960 --> 00:17:17.680
+And yeah, you do this for every scene.
+
+00:17:17.680 --> 00:17:20.760
+Like I said, add your ideas at your visual guidance.
+
+00:17:20.760 --> 00:17:22.040
+And that&#x27;s pretty much it.
+
+00:17:22.040 --> 00:17:25.640
+If you guys have like any feedback or anything that&#x27;s not working or you have any ideas,
+
+00:17:25.640 --> 00:17:28.880
+please reach out to me and just like, let me know your feedback what you think.
+
+00:17:28.880 --> 00:17:30.280
+And yeah, I mean, that&#x27;s pretty much it.
+
+00:17:30.280 --> 00:17:32.080
+I hope you guys enjoyed it.
+
+00:17:32.080 --> 00:17:33.160
+And see you guys in the next one.

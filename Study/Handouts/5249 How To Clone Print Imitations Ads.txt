@@ -1,0 +1,427 @@
+How To Clone Print Imitations Ads
+
+17.🆕 How To Clone Print Imitations Ads - 👣 Evolve · Evolve.docx
+
+00:00 --> 00:06
+
+in this video i'm gonna show you guys how to rip ads the right way okay and um show you guys how we
+00:06 --> 00:12
+
+actually are able to clone ads um to get outputs that are honestly pretty dialed and you can
+00:12 --> 00:17
+
+literally just download them and use them if you want um you might even be able to have a va do it
+00:17 --> 00:20
+
+obviously you're going to want to qa and scrub stuff um it's also going to show you some such
+00:20 --> 00:27
+
+here too where you literally have like ai generated doctors do not do this uh you guys are
+00:27 --> 00:32
+
+if you didn't watch the legal and compliance call watch it because i'm not going to show you guys
+00:32 --> 00:36
+
+how to catch a case just understand that with carepod specifically that's why it's showing
+00:36 --> 00:41
+
+doctors because we tell the ai that doctors are a big part of it um but the point of this is it's
+00:41 --> 00:45
+
+just going to give you some sauce for headlines if you guys are struggling with writing headlines or
+00:45 --> 00:51
+
+whatever it may be okay so first thing is is you need to create an inspo board so to show you guys
+00:51 --> 00:56
+
+how i've been doing this i have 20 ads here that are pretty vetted um i use this in combination with
+00:57 --> 01:02
+
+ad spy okay so i'm actually like validating ads so for example this one here from hollow 14 plus
+01:02 --> 01:06
+
+hours no swelling i know that that's a winning ad even though an atriot says it was running for like
+01:06 --> 01:11
+
+two days uh because it's it's fucking ripping over here and so it's really cool too is if you guys
+01:11 --> 01:16
+
+actually want headline inspo for static ads or for uh whatever it is you can actually scroll through
+01:16 --> 01:21
+
+and depending on the niche go look at some stuff here as well um so i need xl foot and xxl so it's like
+01:21 --> 01:26
+
+you know you could use this as a definition like this is a this is a fire avatar just so you guys
+01:26 --> 01:30
+
+know it's like how do you do avatar research well it's like somebody that has big calves and long
+01:30 --> 01:37
+
+legs right sick avatar to talk about who need xxl you know length kind of uh socks okay they're like
+01:37 --> 01:43
+
+big dudes right there's an avatar for you but um what you get what you're gonna do here you can use
+01:43 --> 01:48
+
+my board the links to be down below but you're gonna basically choose the ad that you want so i'm
+01:48 --> 01:53
+
+gonna go through and do this one i think this is kind of cool actually i might do um i do this one
+01:53 --> 01:58
+
+here with grunge so in their lunchbox means veggies without the fuss and so um there's gonna be a video
+01:58 --> 02:02
+
+out on my youtube that breaks a lot of the stuff down but what you're gonna need to do is you need
+02:02 --> 02:06
+
+to create a brand so you're gonna create a brand here and what you can do if you want if you're really
+02:06 --> 02:12
+
+lazy let's just search up a random brand i don't know what we can do let's maybe just do all right
+02:12 --> 02:18
+
+dope let's do hex cloud it says cloud seems dope no i don't want 25 bucks off okay i'm just gonna pop that in
+02:18 --> 02:24
+
+there click generate and then what's gonna do is gonna pull a logo brand name industry vertical and
+02:24 --> 02:28
+
+all this kind of but then what you want to do is you're gonna need to update the colors because
+02:28 --> 02:35
+
+clearly that's not the color uh so what i use is i use a tool here called um colorzilla and then i can
+02:35 --> 02:40
+
+pick a color from the page hover on this automatically copies it to my clipboard and then i go back and
+02:40 --> 02:46
+
+just paste that in um or maybe it doesn't there we go uh so now i have the hex flag color for fonts put
+02:46 --> 02:51
+
+whatever your fonts are in here actually don't know what fonts these guys use i do have another extension
+02:51 --> 02:58
+
+as well called what font and so if i have her on this it's canela don't even know if that def it's
+02:58 --> 03:04
+
+definitely not a google font no no um so whatever just use whatever you want um make sure you add there
+03:04 --> 03:09
+
+is a thing here that says like input your fonts and i could say like canela 300 but i don't know if that's
+03:09 --> 03:14
+
+going to do anything and there's tone of voice here as well but what i recommend that you guys do is you
+03:14 --> 03:19
+
+actually open a claude project instead okay and i gotta pause this just so i can pull up the project
+03:20 --> 03:25
+
+and so inside of claude we just create a project it's very very easy to create a project as well um
+03:25 --> 03:31
+
+you basically just go into projects here and create new and then i just pump this full of stuff okay so
+03:31 --> 03:38
+
+this is our market research doc let's just break through advertising pdf stainless steel uh lp research
+03:38 --> 03:42
+
+carepod desire breakdown this is our copy doc this is our brand voice brand manual guide
+03:43 --> 03:48
+
+literally everything that we need reviews feedback giveaway all that kind of stuff okay and then what
+03:48 --> 03:55
+
+i do is very simply i'm going to go in here and i'm just going to copy these questions so i'm going to
+03:55 --> 04:03
+
+say this here and i'm just going to copy that paste it in and say hey i need you to fill out and answer
+04:04 --> 04:17
+
+these questions to give another ai information on this on carepod in order to help it make high converting
+04:18 --> 04:23
+
+ads for facebook okay and then i'm just going to paste that like photo in i think already pasted it so cool
+04:23 --> 04:26
+
+um and although it is
+04:28 --> 04:42
+
+not shown i need some um one word descriptions for care pods tone of voice okay i'm gonna pop
+04:42 --> 04:47
+
+that in and then claus is gonna cook and do all the work so um this is gonna go through say based
+04:47 --> 04:50
+
+on my analysis here it is and if you guys don't have projects set up again you can upload your
+04:50 --> 04:55
+
+reviews upload all this other kind of shit and then this is what i would copy and i would paste
+04:55 --> 04:58
+
+this into these sections here now we're doing this for hex cloud specifically but again if you're
+04:58 --> 05:02
+
+doing your own brand that's how you can do it you're thinking to go ahead and click create brand
+05:02 --> 05:06
+
+and then once the brand is made you're good to go okay and so now i have hex cloud here and what's
+05:06 --> 05:11
+
+really dope about this too if you guys actually go back into the brand section over here you can
+05:11 --> 05:16
+
+actually uh link this to the ad account so i'm not going to click this but if i have the ad account
+05:16 --> 05:20
+
+here i would actually add the ad account as well um because there's going to be iterations and shit
+05:20 --> 05:24
+
+that you can do with asia as well asia is super dope um they're doing a lot of dope shit building
+05:24 --> 05:29
+
+their product so uh here what i would do is i would then you know maybe i want to do one for
+05:29 --> 05:33
+
+i don't know let's just do their hybrid cookware i guess whoopsie i got the this what font shit still
+05:33 --> 05:39
+
+on so let me just uh turn this off there we go uh let's go to hybrid cookware i guess maybe like
+05:39 --> 05:44
+
+the six piece cookware set and i'm just gonna grab fuck i'm gonna grab this product here and it doesn't
+05:44 --> 05:49
+
+really matter um but here this is basically where you're going to describe what you want it to do
+05:49 --> 05:55
+
+and so we do add brief inside of here and as this loads up it's gonna boom pop all this stuff in here
+05:55 --> 06:00
+
+looks like i didn't grab the images which is kind of annoying um but what we would do is we would go over
+06:00 --> 06:05
+
+here and we would just download these images usually it does it so i'm just going to save these images
+06:05 --> 06:09
+
+and then i'm gonna do this one as well because it's dope and then i'll do one more here as well so save
+06:09 --> 06:13
+
+and then maybe i'll do a lifestyle one because we need four so save let's go ahead and go back over here
+06:13 --> 06:17
+
+and let's add these images dope so now those are adding and then brand colors again uh we should
+06:17 --> 06:22
+
+have their color font i don't know why atria like kind of forgets it but um we got to go back and
+06:22 --> 06:26
+
+snipe this again looks like they actually have a red color as well so i'm not sure if they use it in
+06:26 --> 06:32
+
+their ads but again colorzilla is going to come to the come to the rescue here uh and we're going to do
+06:32 --> 06:38
+
+this color here this color sick okay so that's copied and then we're just gonna bop that in there
+06:38 --> 06:44
+
+okay and then headlines let's just you as i don't even know what they use i mean calibre looks cool
+06:44 --> 06:48
+
+so let's just use that uh and this one can be bold for the headline okay and you can see this is two
+06:48 --> 06:52
+
+by three ads so you can have it choose a ratio but this has two by three so we're gonna pick that
+06:52 --> 06:57
+
+and then click generate image ads and then literally atria is just gonna cook okay and so um i have some
+06:57 --> 07:03
+
+examples here for you guys as well of like what it actually looks like so if we get out of this i don't
+07:03 --> 07:07
+
+know how i got in here there we go you can see it's gonna make eight ads now this is based on a
+07:07 --> 07:12
+
+credit based system so um the credits themselves you guys are going to need to like upload on we
+07:12 --> 07:17
+
+have a shitload because we're partners with atria um so they're letting us kind of just print with
+07:17 --> 07:22
+
+this stuff but um this is how you can generate ads essentially so i'll pause this and then uh once
+07:22 --> 07:28
+
+the ads generated we'll run it back all right so that probably took like three minutes um and here
+07:28 --> 07:33
+
+you go now you got eight ads now some of these are trash some of them are pretty good honestly if you
+07:33 --> 07:38
+
+ask me like this one right here i think it's sick the secret is in the surface pretty badass right
+07:38 --> 07:43
+
+this one over here hybrid cooking made simple uh this one over here flawless results every time
+07:43 --> 07:49
+
+pretty solid um this one over here ultimate performance easy cleanup pretty decent right but
+07:49 --> 07:53
+
+the point of this is like it gives you guys inspo and like literally as hideous as some of these ads
+07:53 --> 07:59
+
+look if you guys literally just wanted to download like the top three like i would say my top three
+07:59 --> 08:05
+
+are probably this one here this one here and then this one i think these two are like pretty solid
+08:05 --> 08:10
+
+so one two three i might just download those three and put that as an ai batch and let it rip right
+08:10 --> 08:13
+
+you know it didn't really take me that long but most important thing here because you guys are
+08:13 --> 08:19
+
+involved let's actually leverage this for ideas so then go and research more on so what i might do here
+08:19 --> 08:25
+
+is i might take a look deeper into this like chef's cook easy home cooks too so maybe i might look at
+08:25 --> 08:29
+
+a little bit more research around like you know maybe an avatar around specific home cooks that
+08:29 --> 08:33
+
+like want to feel like they're cooking like gordon ramsay or cooking like the chefs in the restaurant
+08:33 --> 08:39
+
+and like we use this as a mechanism to make them like feel more professional as an example so it's like
+08:39 --> 08:43
+
+you can basically bring the restaurant home with these pans because it's like they actually elevate
+08:43 --> 08:47
+
+the cooking experience and make cooking easier or whatever it may be so like that's maybe something
+08:47 --> 08:51
+
+that i'll go do research on to try to see if that's an avatar worth going you know deeper into
+08:51 --> 08:55
+
+right meet the heroes of your kitchen another kind of interesting one kind of falls into that same thing
+08:55 --> 09:01
+
+right another thing that i might look at as well as like this easy cleanup angle about like how cleaning
+09:01 --> 09:05
+
+pans are such a pain in the ass but with hex clads technology it's super easy so i would just start
+09:05 --> 09:10
+
+going deeper into some of these things right and so that's kind of the whole goal and then also this
+09:10 --> 09:13
+
+can give you headlines where if you want to send this to your graphic designers they can just make the ad
+09:13 --> 09:19
+
+look better but literally this one here this one there and this one like three pretty clean simple ads
+09:19 --> 09:25
+
+that probably could do well you know what i mean and so at the end of the day this is how um our team
+09:25 --> 09:29
+
+is starting to just kind of like get some inspo from some of the ads and we didn't really give much
+09:29 --> 09:35
+
+context to atria like the actual um brand that we added the brand information we added is kind of trash
+09:35 --> 09:40
+
+right like you can go in and optimize this way better um obviously we're focusing on speed here and like
+09:40 --> 09:46
+
+trying to move fast and so overall you know what i would say is like did atria do a phenomenal job of you
+09:46 --> 09:52
+
+know maybe bringing this to life the same kind of idea with these not really because what i really
+09:52 --> 09:56
+
+like about this and i'll actually kind of break this down for you guys as well like i did in the video
+09:56 --> 10:01
+
+is like how we're showing the old mechanism up here of like stale wheat bread and fucking broccoli
+10:01 --> 10:05
+
+and just all this being a lunch kit and like the kids not touching it you can see the kids here
+10:05 --> 10:09
+
+are actually playing with the gummy bears and we're saying that hey we're calling calling out
+10:09 --> 10:13
+
+parents directly that grunts in their lunchbox means veggies without the fuss so it's like you
+10:13 --> 10:18
+
+don't actually get this coming home it's like a lot of times people send their kids to school with
+10:18 --> 10:22
+
+this lunchbox and it comes right back looking the same and so that might be an iteration that i would
+10:22 --> 10:27
+
+do even if i was grunts i'd be like you know for for those of you who send who's who's like lunch you
+10:27 --> 10:33
+
+send comes back the same or something like that right um use grunts instead right it's easy to carry
+10:33 --> 10:37
+
+it's 60 plus whole food ingredients 21 plus vitamins and minerals so you're going to make
+10:37 --> 10:43
+
+better iterations and better variations by actually doing your own learnings compared to ai right because
+10:43 --> 10:47
+
+as you can see this reference ad was meh um but i can show you another one as well i think if i go
+10:47 --> 10:50
+
+back into image ads here you can see i've done a few and this is another one that i actually really
+10:50 --> 10:55
+
+liked for care pod specifically you can see it did more ai generator doctors but it said 40 percent of
+10:55 --> 10:59
+
+humidifier owners don't clean theirs or like don't clean their humidifier this is another inspo
+10:59 --> 11:03
+
+from grunts that i really liked i was like damn that's dope and so like this actually gave
+11:03 --> 11:07
+
+me the idea to go do more research around like how many percentage of people actually don't clean
+11:07 --> 11:10
+
+their humidifiers because that is interesting and that's good people are probably going to be
+11:10 --> 11:14
+
+relatable with that be like yeah that's me you know like i don't i don't clean my humidifier either so
+11:14 --> 11:20
+
+uh this is how we're using atria to clone ads uh again the inspo board here will be for you guys
+11:20 --> 11:24
+
+um with the 20 plus ads that i validated there's also going to be a youtube video i might just throw
+11:24 --> 11:28
+
+in the program for you guys as well because it was a bit of a banger um but with all that said that's
+11:28 --> 11:32
+
+everything around the cloning and shout out to i don't know who said it but somebody mentioned like the
+11:33 --> 11:38
+
+feature was pretty pretty good and it definitely is like it's pretty solid to just kind of get some
+11:38 --> 11:43
+
+inspo um and get some ideas to go do more for the research on or even potentially just use right
+11:43 --> 11:48
+
+this is another one right here 24 hours pure hydration pretty solid ad right this was uh context
+11:48 --> 11:53
+
+from this holosox ad so uh pretty cool if you guys optimize this again the focus on it is speed
+11:53 --> 11:56
+
+um but this is the new clone tool instead of atria

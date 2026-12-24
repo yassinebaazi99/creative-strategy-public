@@ -1,0 +1,34 @@
+Action Item - Imitation
+
+Your first shot at making actual ads by imitating an existing batch. The goal is accurately recreating existing creatives, while still following the technicalities covered so far.
+LINKS
+Asset folder - each variation has its own asset folder.
+Static Ads Design Review Plugin
+WHERE TO FIND IT
+Open your My Static Ads Canvas file and go to the My Canvas page. When you completed Action Item I, the plugin unlocked a new section under The Backbone: II Imitation. You work in that section.
+- The top of the section is where you design.
+- The bottom holds the Reference: the 3 original ads you're recreating. They're images, so you can't copy and paste them. Use them as your visual guide.
+- A naming scheme for your files is on the section too.
+This is the batch layout from earlier in the module, and real clients work the same way. They show you an inspiration ad and ask you to make it for their brand.
+WHAT TO BUILD
+A batch of 3 statics, each one recreated as closely as you can manage:
+- V1: Pubity style
+- V2: Product hero
+- V3: Us vs Them
+Everything from Action Item I still applies: 1440 x 2560 px frames, the 1:1 and 4:5 safe zones, and clean layers.
+Tip: start from scratch on all 3. Make the frame, name it and build the safe zones yourself. Don't copy your Backbone batch in and tweak it. Doing it by hand is what builds the habit. Once it's second nature, copy and paste all you like.
+File naming
+- Name each static: Client - Style - Type - V#
+- Example: Keeps - Pubity style - IMIT - V1
+- If any static is named wrong, the plugin asks you to rename it before it reviews anything.
+HOW TO GRADE YOURSELF
+1. Select your 3 statics, right-click and choose Frame selection. Name the new frame exactly "II Imitation Batch".
+2. Select the batch frame, open the Static Ads Design Review plugin and click Review my selection.
+3. The plugin compares your batch with the original ads. It lists the requirements first: the batch name and the three ad types. Then it gives feedback for each variation, covering background, copy, visuals, contrast, gradients and so on.
+4. Fix what it flags, using the Reference ads to get each detail right, then review again.
+5. Once you pass every requirement, a Complete button appears. Click it. You've finished Action Item II, so go back to the program and keep going.
+A score of 100 means your batch matches the originals exactly. That's hard to do, so if you manage it, share it in the community.
+Note: the plugin only grades a batch you built yourself. Pasting in the original ads won't get you a score.
+Stuck? Ask in the community and we'll help.
+
+External links have been removed from this handout.

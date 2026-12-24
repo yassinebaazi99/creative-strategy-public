@@ -1,0 +1,385 @@
+WEBVTT
+
+00:00:00.000 --> 00:00:05.182
+All right, guys, so in this video, we&#x27;re going to talk about how to deal with ads that are
+
+00:00:05.182 --> 00:00:10.091
+overspending and going to take the account and or tank the account, I should say, and what precautions
+
+00:00:10.091 --> 00:00:12.000
+you can take when launching new ads.
+
+00:00:12.000 --> 00:00:20.060
+Now, it is a bit tedious, and the reason why is because Facebook rules are super fucking dumb, and I
+
+00:00:20.060 --> 00:00:28.119
+don&#x27;t know why, but right now, there really is no way to actually create a rule inside of Meta that
+
+00:00:28.119 --> 00:00:36.179
+allows you to basically go through and set an automatic kill trigger for ads that tank or take over a
+
+00:00:36.179 --> 00:00:39.000
+majority of spend and are below KPI.
+
+00:00:39.000 --> 00:00:45.440
+That is what we want to do in an ideal world, and so you can see we are starting to play with some
+
+00:00:45.440 --> 00:00:51.880
+more rules here, but the main thing is what we were trying to do is we were trying to set up a rule
+
+00:00:51.880 --> 00:00:53.000
+that is very simple.
+
+00:00:53.000 --> 00:00:59.500
+So this would just be called auto kill, and I&#x27;m showing you guys this in case there is somebody that
+
+00:00:59.500 --> 00:01:05.675
+wants to think or can see that this actually works, but basically, this will apply to all active ad
+
+00:01:05.675 --> 00:01:06.000
+sets.
+
+00:01:06.000 --> 00:01:11.250
+We&#x27;re going to turn off ad sets, and the conditions must match that basically the spend is greater
+
+00:01:11.250 --> 00:01:13.000
+than whatever threshold that you want.
+
+00:01:13.000 --> 00:01:18.895
+So for a lot of our brands, we are obviously spending a little bit more on ads, and so if we&#x27;re
+
+00:01:18.895 --> 00:01:25.351
+spending two or three or four or five or 10 or 15 or 20K a day, we&#x27;re probably going to say, okay, if
+
+00:01:25.351 --> 00:01:29.000
+an ad gets more than $500 or gets more than $1,000 in spend,
+
+00:01:30.000 --> 00:01:38.171
+and the cost per result or what we would say is our return on ad spend, so ROAS is less than, is
+
+00:01:38.171 --> 00:01:43.000
+smaller than a 1.2X, and so you could just put whatever it is.
+
+00:01:43.000 --> 00:01:48.750
+If you&#x27;re scaling at a 1.5, and you don&#x27;t want to see a ROAS less than one or whatever it is, you can
+
+00:01:48.750 --> 00:01:50.000
+adjust this however you want.
+
+00:01:50.000 --> 00:01:53.000
+Again, the spend threshold is based off of where you&#x27;re at.
+
+00:01:53.000 --> 00:01:57.800
+Obviously, if you&#x27;re spending like $200 or $300 per day, then you could just set it at like $150 per
+
+00:01:57.800 --> 00:01:59.000
+day as an example, right?
+
+00:01:59.000 --> 00:02:05.364
+And what you would do is you would basically say like, hey, the time range that we&#x27;re looking at here
+
+00:02:05.364 --> 00:02:06.000
+is this.
+
+00:02:07.000 --> 00:02:12.963
+So if the ad and the other rule that we need to add, so you would say like date or launched, I think,
+
+00:02:12.963 --> 00:02:14.000
+is time less edited.
+
+00:02:14.000 --> 00:02:15.000
+Let me just confirm which one it is.
+
+00:02:16.000 --> 00:02:22.000
+Yeah, so inside of here, we would say hours since creation is smaller than 24.
+
+00:02:22.000 --> 00:02:28.079
+So basically, if it&#x27;s a new ad that we launched in the last 24 hours, and the spend is greater than
+
+00:02:28.079 --> 00:02:33.000
+$500, and the ROAS is less than our target, then we will turn off this ad set.
+
+00:02:33.000 --> 00:02:37.080
+Now, the problem is, is when we create this, this is unfortunately something goes wrong while creating
+
+00:02:37.080 --> 00:02:39.000
+the rule, and it was not successfully created.
+
+00:02:39.000 --> 00:02:44.143
+It just says performance-related conditions are not available for this rule when actions turn off or
+
+00:02:44.143 --> 00:02:48.000
+turn on or soundifications about any ad sets that use CBO, okay?
+
+00:02:48.000 --> 00:02:49.000
+So this is super dumb.
+
+00:02:50.000 --> 00:02:51.000
+I don&#x27;t know why, but that&#x27;s just how it is.
+
+00:02:51.000 --> 00:02:52.000
+So what do we do?
+
+00:02:52.000 --> 00:02:56.577
+Well, what we can do instead, it&#x27;s a little bit tedious because obviously that rule would be
+
+00:02:56.577 --> 00:02:59.000
+fantastic, and that&#x27;s basically what we want to do.
+
+00:03:00.000 --> 00:03:03.000
+What we&#x27;re going to do is we&#x27;re just going to set maximum daily budgets.
+
+00:03:03.000 --> 00:03:07.312
+And so to give you an example of where this would come into place, I want you to take a look at this
+
+00:03:07.312 --> 00:03:09.000
+ad here that we actually launched on April 16th.
+
+00:03:09.000 --> 00:03:18.000
+So if we go to the 15th here, you can see in total we had spent about $972 on this ad, okay?
+
+00:03:18.000 --> 00:03:21.000
+So this ad picked up spend and just started absolutely ripping.
+
+00:03:21.000 --> 00:03:24.000
+And you can see our cost per click was $0.57.
+
+00:03:24.000 --> 00:03:27.000
+But the problem with this ad is it was way too clickbaity, okay?
+
+00:03:27.000 --> 00:03:31.000
+And so if you take a look at this, it says like, you know, click for sensitive info, see why.
+
+00:03:32.000 --> 00:03:35.800
+And then what was happening is people were clicking it, thinking it would like show the thing, but it
+
+00:03:35.800 --> 00:03:37.000
+just took them to the website.
+
+00:03:37.000 --> 00:03:40.000
+And we were also able to track this by adding customized columns.
+
+00:03:40.000 --> 00:03:44.000
+And so this is how you guys can see if you&#x27;re getting missed clicks for the wrong reason.
+
+00:03:44.000 --> 00:03:48.000
+You can go to link clicks, which we have, and then we can do landing page views.
+
+00:03:48.000 --> 00:03:50.000
+Now, landing page views aren&#x27;t always 100% accurate.
+
+00:03:51.000 --> 00:03:53.000
+But the point is, is you can, for example, just pull this down.
+
+00:03:54.000 --> 00:03:55.000
+I&#x27;m just going to save this for the time being.
+
+00:03:56.000 --> 00:04:01.714
+And you can see out of the 1,649 link clicks, we had 1,300 landing page views, which is still pretty
+
+00:04:01.714 --> 00:04:02.000
+decent.
+
+00:04:02.000 --> 00:04:07.000
+But 1,300 divided by 1,649 is about 78%.
+
+00:04:07.000 --> 00:04:13.667
+Now, if we compare that to our champions asset here, which you can see spent about $600, you can see
+
+00:04:13.667 --> 00:04:17.000
+we had 173 link clicks and 172 landing page views.
+
+00:04:17.000 --> 00:04:20.000
+Again, 4 and 4, 10 and 10, 18 and 19.
+
+00:04:20.000 --> 00:04:23.000
+This one was 5 and 7, 9 and 10, 18.
+
+00:04:23.000 --> 00:04:24.000
+Apparently, we had one more landing page view.
+
+00:04:25.000 --> 00:04:27.000
+More here as well, which shows you landing page views.
+
+00:04:27.000 --> 00:04:30.000
+But the point is, as you can see, we&#x27;re basically like 100% here.
+
+00:04:31.000 --> 00:04:33.000
+And this one was like 78%.
+
+00:04:33.000 --> 00:04:36.000
+So people were just saying, oh, shit, I didn&#x27;t mean to click on this.
+
+00:04:36.000 --> 00:04:41.000
+And what ended up happening is Facebook saw this as an ad that looked like it was going to crush.
+
+00:04:41.000 --> 00:04:45.000
+And you can see for these two days, I mean, look at this cost per click, 20 cents is absolutely nutty.
+
+00:04:45.000 --> 00:04:49.000
+And then again, you can take a look here, 1,900 to 3K.
+
+00:04:49.000 --> 00:04:51.000
+This has gotten even worse.
+
+00:04:51.000 --> 00:04:54.000
+So people were accidentally clicking this ad.
+
+00:04:54.000 --> 00:04:58.000
+And if you take a look at these two days, you can see this has a 0.26x return ad spend.
+
+00:04:59.000 --> 00:05:01.000
+So people were clearly clicking this for the wrong reason.
+
+00:05:02.000 --> 00:05:04.000
+And we blew basically $1,500 in budget here.
+
+00:05:05.000 --> 00:05:09.792
+So the point is, is that this was just a concept that we decided to try, but we had to kill this right
+
+00:05:09.792 --> 00:05:10.000
+away.
+
+00:05:10.000 --> 00:05:13.000
+Now, the solution to this is just to set maximum budget.
+
+00:05:13.000 --> 00:05:19.364
+So what you would do is you would go inside of here and inside of the spending limits, inside of here,
+
+00:05:19.364 --> 00:05:23.000
+you would edit this and you would click add set spending limit.
+
+00:05:23.000 --> 00:05:26.000
+And then you would put a daily maximum of whatever you want.
+
+00:05:26.000 --> 00:05:32.125
+So let&#x27;s just say, for example, you want to set a daily max of 500 for every single new creative that
+
+00:05:32.125 --> 00:05:38.250
+you test just to ensure that nothing, no matter what, like even if it&#x27;s a new winner, if it spends, if
+
+00:05:38.250 --> 00:05:40.000
+it takes up $500 in spend.
+
+00:05:40.000 --> 00:05:44.737
+And I&#x27;m just using the threshold of the 500 because I think for most people like who are spending, who
+
+00:05:44.737 --> 00:05:49.000
+need this rule that are spending 15, 20 or 30K a day, this is a pretty decent amount.
+
+00:05:49.000 --> 00:05:50.000
+If you want to give it more, you can.
+
+00:05:50.000 --> 00:05:55.000
+But what will happen is, is you&#x27;ll notice that this will suck up spend right away, right?
+
+00:05:55.000 --> 00:05:56.000
+Or it should suck up spend right away.
+
+00:05:57.000 --> 00:06:00.000
+And if you see it&#x27;s at a really good ROAS, then obviously the next day you can just remove it.
+
+00:06:01.000 --> 00:06:02.000
+This is definitely being safer than sorry.
+
+00:06:03.000 --> 00:06:06.810
+And if you don&#x27;t have this problem, I&#x27;m not trying to make you aware of a problem that is extremely
+
+00:06:06.810 --> 00:06:07.000
+scary.
+
+00:06:07.000 --> 00:06:12.200
+But the point is, is like if you&#x27;ve launched a batch of ads, you have a 20K per day budget and you
+
+00:06:12.200 --> 00:06:17.400
+launch them at midnight and you go to bed and then you wake up and you see an ad that has already
+
+00:06:17.400 --> 00:06:20.000
+spent like 4K or 3K of your 20K budget so far.
+
+00:06:20.000 --> 00:06:21.000
+And it&#x27;s, you know, just a shit ROAS.
+
+00:06:22.000 --> 00:06:25.000
+Then obviously, you know, this maximum daily budget can help you, right?
+
+00:06:25.000 --> 00:06:29.000
+If it&#x27;s happened one odd time, it&#x27;s not the end of the world.
+
+00:06:29.000 --> 00:06:33.000
+But the point is, is that you guys now have an option to add a daily max.
+
+00:06:33.000 --> 00:06:37.714
+If you guys are seeing that a lot of your ads are getting spend and not hitting KPI, this is just a
+
+00:06:37.714 --> 00:06:39.000
+way to do that very safely.
+
+00:06:39.000 --> 00:06:44.385
+And then, of course, if this ad is hitting the maximum and it&#x27;s doing well, then you can, of course,
+
+00:06:44.385 --> 00:06:46.000
+you know, take away the maximum.
+
+00:06:46.000 --> 00:06:52.000
+Or if, for example, you launch it and the first day or two, it&#x27;s not getting any spend, you can
+
+00:06:52.000 --> 00:06:55.000
+probably be safe to say that you can pull this.
+
+00:06:55.000 --> 00:06:57.000
+Maximum off of it.
+
+00:06:57.000 --> 00:06:58.000
+So you can go in and edit it.
+
+00:06:59.000 --> 00:07:03.000
+Now, you just have to be careful with it kind of reentering learning and all that kind of stuff.
+
+00:07:03.000 --> 00:07:08.182
+But the point is, is that&#x27;s how you can be a little bit safer with launching creatives that, again,
+
+00:07:08.182 --> 00:07:09.000
+can actually tank.
+
+00:07:10.000 --> 00:07:15.000
+Because, again, meta is optimizing a lot on the traffic here that this is driving.
+
+00:07:15.000 --> 00:07:20.000
+And as you can see, you know, we ended up turning it off on the 17th or on the 16th.
+
+00:07:20.000 --> 00:07:22.000
+And it obviously spent, you know, zero dollars.
+
+00:07:22.000 --> 00:07:28.000
+And so the point is, is that&#x27;s why or that is how you can handle ads overspending.
+
+00:07:28.000 --> 00:07:30.000
+And if you have any questions about this, let me know.
+
+00:07:31.000 --> 00:07:34.000
+And if you do actually end up finding a better way, please send us a ping in the chat.
+
+00:07:34.000 --> 00:07:40.000
+But this is for those of you who are struggling with ads overspending a lot and not hitting KPI.
+
+00:07:40.000 --> 00:07:42.000
+That is something that can happen.
+
+00:07:42.000 --> 00:07:46.080
+And we&#x27;ve also been seeing that people are getting bought in and people are spamming content or
+
+00:07:46.080 --> 00:07:48.000
+comments on people&#x27;s ads and stuff like that.
+
+00:07:48.000 --> 00:07:50.000
+And kind of fooling meta&#x27;s algorithm.
+
+00:07:50.000 --> 00:07:52.000
+Now, again, this is part of the strategy.
+
+00:07:52.000 --> 00:07:53.000
+It&#x27;s part of the game.
+
+00:07:54.000 --> 00:07:58.000
+But that is a way that you guys can protect yourself if this is happening to you quite often.

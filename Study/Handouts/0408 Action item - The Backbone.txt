@@ -1,0 +1,46 @@
+Action item - The Backbone
+
+Your first action item. Before you design real ads, you need the technical foundation every ad you build from now on will sit on: the right file size, safe zones, backgrounds, CTA buttons, file naming and a clean export. Most Bounty submissions that fail do so on these technical details, so we deal with them first.
+You'll build a batch of 3 statics and grade it yourself with our Figma plugin.
+LINKS
+My Static Ads Canvas (your workspace)
+Static Ads Design Review (the plugin)
+If you can't find either one through the Figma Community search, use these links.
+STEP 1: GET YOUR WORKSPACE
+1. In Figma, go to the home screen and open the Community tab.
+2. Search for "My Static Ads Canvas" and click Open in Figma. This makes your own copy, and you can rename it if you want.
+3. The file has 4 pages:
+Home: the cover page, which says what the file is for.
+My Canvas: where every Figma action item in this module gets built. This is where you do The Backbone.
+Swipe [link removed] ad breakdowns, with Atria links. Optional, but we recommend adding ads you find here, using the same structure. Unlock a card, duplicate it, then swap in the visual and your notes.
+Template Library: thousands of ad templates. You won't need it until later in the module.
+STEP 2: BUILD 3 STATICS ON THE MY CANVAS PAGE
+Each static uses a different background and a different CTA build.
+File setup (all 3)
+A 9:16 frame at 1440 x 2560 px.
+Safe zones: draw a 1440 x 1440 rectangle (the 1:1 zone) and a 1440 x 1800 rectangle (the 4:5 zone). Remove the fill, give each a bright red stroke at weight 5, and center both. Group them, name the group "Safe Zone" and lock it so it won't get in your way while you design.
+Use the eye icon to show or hide the safe zone. Hidden layers don't export, so you never have to delete it. That makes it easy to duplicate a finished static and start the next one.
+Backgrounds: V1: solid color fill | V2: gradient fill | V3: image fill (set to Fill)
+Headline (all 3) - The text "HEADLINE", centered, somewhere in the top 20% of the 1:1 safe zone. Placing it by eye is fine.
+CTA buttons (bottom 20% of the 1:1 safe zone)
+- V1: "SHOP NOW". Select the text, right-click and choose Frame selection, then add Auto Layout. Set the size to Hug, add padding, center the text and use no corner radius.
+- V2: "LEARN MORE". A regular frame with a slight corner radius and centered text.
+- V3: "GET STARTED". A rectangle and the text grouped together, with full corner radius and centered text.
+Tip: an Auto Layout button resizes itself to fit its text, so you can copy it into the next ad and just retype it.
+File naming
+- Name each static: Client - Type - V#
+- Type is IDEA, ITER (iteration) or IMIT (imitation).
+- Example: Keeps - IDEA - V1, Keeps - IDEA - V2, Keeps - IDEA - V3
+STEP 3: GRADE YOURSELF WITH THE PLUGIN
+1. Search the Community for "Static Ads Design Review" and save it to your account. You can also find it under Plugins & Widgets.
+2. Select all 3 statics, right-click and choose Frame selection. Name the new frame exactly "I Static Backbone". That frame is your batch.
+3. Select the batch frame, open the plugin and click Review my selection.
+4. You get a score out of 100 and feedback for each variation. Open View full feedback to see what each one is missing. The plugin reads your layer names, so each static has to be named correctly before it will review the batch.
+5. Fix what it flags and review again. Once you pass every requirement, a Complete button appears. Click it.
+HOW YOU KNOW YOU'RE DONE
+After you click Complete, a new section appears on your My Canvas page. That's the space for Action Item II. It stays empty for now. Go back to the program and keep watching until you reach the next action item.
+EXPORT
+Export isn't graded, but check it anyway. Hide the safe zone first, then make sure nothing is cropped and no stray lines show up in the exported file.
+Stuck? Ask in the community. Scoring 100 from scratch is hard, so if you manage it, share it.
+
+External links have been removed from this handout.

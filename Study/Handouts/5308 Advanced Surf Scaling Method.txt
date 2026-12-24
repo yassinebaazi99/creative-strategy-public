@@ -1,0 +1,487 @@
+Advanced Surf Scaling Method
+
+4.Advanced Surf Scaling Method - Evolve Start Here Evolve.docx
+
+00:00 --> 00:16
+
+Alright, so how are we able to scale to such big numbers? So here's an example sheet of what we do. So during big periods like Black Friday, because we aren't e-commerce brands, we run mainly through Facebook ads, we want to be scaling our ad span, right?
+00:16 --> 00:41
+
+And what this sheet is, is instead of just scaling, you know, like every day, during such a big period like Black Friday, where majority of sale comes from, we need to make sure that we make, you know, just really take advantage of this sale and make the most out of it. So in this case, we want to be scaling multiple times per day, instead of just like, you know, on a daily basis, since we know these period conversions are going to be much higher, people have much higher buying intent.
+00:41 --> 01:10
+
+So what this is, is it's a systematic way to do what we call sales scaling. And some of you guys already do that or might have heard of it. There's a strategic way to go about it that is much more data driven. Some people do it based off, you know, feeling, you look at accounts, but you need to make sure that you have everything planned out. Same thing for what we do on our creatives as well, although it's also the same thing, keeping it all planned out, when you have an actual team, makes everything much, much more efficient.
+01:10 --> 01:35
+
+And everyone makes the right decisions. So over here. So your team might be in different time zones. So first of all, you need to put your ad account time zone inside here. So let's say this account is in CST, right? And you are based in PST time zone, for example, or different cases, like for example, most of my clients are in the US, I'm based in Malaysia, you know.
+01:36 --> 01:42
+
+So let's say if you're the only one scaling, put it, make sure that you need to scale based on the ad account time zone.
+01:42 --> 01:54
+
+So why we want to scale an ad account time zone is because let's say if you scale based on, okay, although your ad account is in Singapore time zone, your account is in US.
+01:55 --> 02:02
+
+If you scale budget right before midnight for your ad account time zone, it's going to below the budget still.
+02:03 --> 02:12
+
+Although optimally, it's what's going to perform well in the US because your ad account follows the ad account time zone to adjust the budgets, which is why.
+02:12 --> 02:26
+
+So over here, ad account time zone is one thing, put your own local time zone and whatever is midnight time of your ad account is what we have here in, I know this like pinkish color.
+02:27 --> 02:36
+
+So we decide how often to surf scale, whether that is two or four hours, depending on how much you're currently spending, right?
+02:36 --> 02:38
+
+So I did write a post about it just to show you guys.
+02:39 --> 02:43
+
+So how do you decide when to surf scale?
+02:44 --> 02:49
+
+So when to surf scale is up to how much you're currently spending.
+02:49 --> 02:54
+
+If you're only spending like a $300 a day, you know, surf scaling every six hours is fine.
+02:54 --> 02:59
+
+And why you can't do it too often as well is because it needs time to optimize, right?
+02:59 --> 03:03
+
+Imagine if you had like a thousand purchases per hour, it's really, really easy to optimize.
+03:03 --> 03:11
+
+But if you're only doing like one an hour, even you've touched it multiple times a day, the algorithm is not able to optimize it for you.
+03:11 --> 03:14
+
+Which is why it's dependent on how much you're currently spending.
+03:15 --> 03:18
+
+So let's say you're spending, you know, a few hundred dollars a day.
+03:18 --> 03:20
+
+I would just do it every six hours.
+03:20 --> 03:23
+
+You're spending $5,000 a day, four hours is good.
+03:23 --> 03:27
+
+You know, you're spending like 500k per month, you know, 20k per day already.
+03:27 --> 03:29
+
+You can experiment four hours as well.
+03:30 --> 03:31
+
+You skip gaining way more.
+03:31 --> 03:33
+
+You know, let's say you're spending a million a month.
+03:33 --> 03:35
+
+You can potentially do every two hours.
+03:35 --> 03:37
+
+Every one hour is applicable as well.
+03:38 --> 03:41
+
+I mean, if you're spending close to 100k per day, you definitely can do one hour.
+03:42 --> 03:44
+
+That's what the periods are.
+03:44 --> 03:48
+
+Let's say for in this case, I want to do every two hours, right?
+03:49 --> 03:53
+
+Because if you're spending 40k per day right now, we decide, okay, two hours is pretty good.
+03:55 --> 03:58
+
+Let's say the ad account is in CST.
+03:58 --> 04:01
+
+And CST is two hours ahead of PST.
+04:01 --> 04:02
+
+Let's say I'm in PST.
+04:04 --> 04:04
+
+Okay.
+04:04 --> 04:08
+
+Ad account, which means 10am PST, right?
+04:08 --> 04:14
+
+Is, no, 10pm PST is midnight for my ad account.
+04:14 --> 04:18
+
+So 10pm my time, I need to make sure that I reset the budgets.
+04:18 --> 04:20
+
+If not, everything gets blown away.
+04:21 --> 04:21
+
+Okay.
+04:22 --> 04:34
+
+Then two hours after that, after 10pm for me, 2pm, two hours after ad account, which is 2am CST, and 12am my time zone PST.
+04:35 --> 04:35
+
+I will check.
+04:36 --> 04:39
+
+What is the performance for this specific period?
+04:39 --> 04:40
+
+Two hours.
+04:40 --> 04:40
+
+Okay.
+04:41 --> 04:42
+
+We want to check performance for every two hours.
+04:43 --> 04:44
+
+That's what the decision we're making on.
+04:44 --> 04:46
+
+Instead of every day, it's every period.
+04:46 --> 04:48
+
+Can I say this two hours?
+04:48 --> 04:49
+
+I put in some metrics.
+04:50 --> 04:51
+
+Shopify revenue.
+04:51 --> 04:57
+
+And during these two hours, my Shopify revenue, my meta revenue spend, other channel ads spend.
+04:57 --> 04:57
+
+Okay.
+04:58 --> 04:59
+
+My returns are this.
+04:59 --> 05:01
+
+My blended returns are this.
+05:01 --> 05:02
+
+Not good.
+05:02 --> 05:03
+
+I won't scale.
+05:03 --> 05:04
+
+Potentially, I will even scale down.
+05:05 --> 05:06
+
+Depends on the context.
+05:06 --> 05:08
+
+For this case, it's not spending a lot anyways.
+05:09 --> 05:09
+
+Why?
+05:09 --> 05:11
+
+Because it's like midnight.
+05:11 --> 05:12
+
+No one's awake.
+05:12 --> 05:13
+
+And it's not spending a whole lot.
+05:14 --> 05:17
+
+So I will decide maybe to be just remain the budget or reduce it.
+05:18 --> 05:19
+
+Next period comes.
+05:19 --> 05:19
+
+2am.
+05:20 --> 05:20
+
+Okay.
+05:20 --> 05:23
+
+What's the performance for up till 2am?
+05:23 --> 05:24
+
+Okay.
+05:24 --> 05:25
+
+I put in the total revenue.
+05:26 --> 05:26
+
+Okay.
+05:26 --> 05:27
+
+So I'm seeing.
+05:27 --> 05:29
+
+And then this sheet will auto-calculate for me.
+05:29 --> 05:29
+
+Okay.
+05:29 --> 05:30
+
+What is the performance this period?
+05:31 --> 05:32
+
+Forex meta revenue.
+05:32 --> 05:33
+
+Pretty good.
+05:33 --> 05:34
+
+Potentially, I can scale up.
+05:34 --> 05:35
+
+I'll double check my blended.
+05:36 --> 05:37
+
+My blended is still not looking good.
+05:37 --> 05:44
+
+And if you guys don't know what blended is, blended is basically your Shopify revenue to ad spend.
+05:44 --> 05:46
+
+So this is the most accurate one.
+05:47 --> 05:52
+
+Your Facebook ads or Google ads will have your own in-platform attribution.
+05:52 --> 05:53
+
+Not always the most accurate.
+05:54 --> 05:55
+
+Blended is the most important thing.
+05:55 --> 06:00
+
+That's basically what you will determine your P&L roughly based on.
+06:00 --> 06:00
+
+Okay.
+06:01 --> 06:02
+
+So next period, not good as well.
+06:02 --> 06:03
+
+This period, not bad.
+06:04 --> 06:04
+
+Okay.
+06:04 --> 06:05
+
+6am.
+06:05 --> 06:06
+
+Potentially, I'll scale up.
+06:07 --> 06:08
+
+8am comes.
+06:08 --> 06:08
+
+Okay.
+06:09 --> 06:10
+
+Meta returns, not very good.
+06:11 --> 06:12
+
+Potentially, I'll scale down.
+06:12 --> 06:13
+
+Next period comes.
+06:13 --> 06:13
+
+Okay.
+06:13 --> 06:14
+
+Really good.
+06:14 --> 06:16
+
+5x, I aim for a 2x.
+06:16 --> 06:19
+
+Instead of doing small increases like 20%, I can be more aggressive.
+06:19 --> 06:20
+
+Let's say on a double budget.
+06:20 --> 06:21
+
+Okay.
+06:21 --> 06:22
+
+Double budget here.
+06:22 --> 06:23
+
+Looking really good.
+06:23 --> 06:23
+
+Next period.
+06:24 --> 06:24
+
+5x again.
+06:24 --> 06:24
+
+Double.
+06:25 --> 06:26
+
+3.5, double.
+06:26 --> 06:27
+
+3.2, double.
+06:28 --> 06:32
+
+In this case, you would have spent a lot, lot more than what you originally started with.
+06:33 --> 06:37
+
+And you protected your returns because periods where there were slow sales, you didn't increase
+06:37 --> 06:39
+
+or you reduced the budget.
+06:39 --> 06:41
+
+This way, you make the most out of Black Friday.
+06:41 --> 06:42
+
+Performance is good.
+06:42 --> 06:43
+
+You steal much, much harder.
+06:43 --> 06:44
+
+If it's not, you protect the profits.
+06:45 --> 06:47
+
+End of day, the profits are the most important thing.
+06:47 --> 06:48
+
+So, we play it by ear.
+06:49 --> 06:52
+
+Some people like to subscribe based on feeling, based on historical data.
+06:53 --> 06:54
+
+But put that all out, right?
+06:54 --> 06:57
+
+We track everything to make sure we make the most out of it.
+06:57 --> 06:58
+
+Follow the data.
+06:59 --> 07:02
+
+So, after that, we will reset the budget the next day.
+07:03 --> 07:05
+
+What do I mean by resetting the budget?
+07:05 --> 07:06
+
+Okay.
+07:06 --> 07:10
+
+Let's say when you surf scale, I started off the day at 10k per day budget.
+07:11 --> 07:14
+
+But then I set it to 100k per day after all this doubling, right?
+07:15 --> 07:15
+
+Okay.
+07:15 --> 07:17
+
+But it won't spend the full 100k.
+07:17 --> 07:21
+
+It'll spend maybe like 50k because when you change it midday, you won't get the chance
+07:21 --> 07:23
+
+to spend the full budget.
+07:23 --> 07:28
+
+So, in this case, what I would do is I need to reset my budget.
+07:28 --> 07:32
+
+What I mean reset my budget, I just mean reduce it.
+07:33 --> 07:34
+
+It will set at 100k.
+07:34 --> 07:37
+
+If I don't reset it by midnight, what happens?
+07:37 --> 07:41
+
+The next day, it's going to spend 100k despite the final word, the next day.
+07:42 --> 07:45
+
+It's still going to spend 100k because that's what it started at, which could,
+07:45 --> 07:47
+
+potentially mean you blew your whole ad account.
+07:47 --> 07:48
+
+Not ideal.
+07:49 --> 07:50
+
+So, reduce the budget.
+07:51 --> 07:54
+
+So, what we will do usually is we take whatever you actually spent that day.
+07:54 --> 07:56
+
+Let's say you actually spent 24k.
+07:57 --> 07:58
+
+We will reduce that in half.
+07:59 --> 08:00
+
+It depends on the context.
+08:00 --> 08:01
+
+In general, that's the rule.
+08:01 --> 08:02
+
+Spend 24k.
+08:02 --> 08:03
+
+We half it.
+08:03 --> 08:04
+
+Performance is good.
+08:04 --> 08:05
+
+Okay.
+08:05 --> 08:05
+
+12k.
+08:05 --> 08:07
+
+That's the starting budget for the next day.
+08:07 --> 08:09
+
+Then we will scale it back up.
+08:09 --> 08:11
+
+Of course, there's a certain...
+08:11 --> 08:17
+
+If it said it really, really did well at 24k, potentially I can leave the budget as is.
+08:17 --> 08:18
+
+It did really well.
+08:18 --> 08:20
+
+Then the next day, I'll scale it up again.
+08:21 --> 08:22
+
+That's what we usually do.
+08:22 --> 08:26
+
+This is how we make the moves out of sales periods and protect our returns.
+08:26 --> 08:31
+
+And that's how we are scaling this Black Friday and how our students are scaling up to 100k per day.

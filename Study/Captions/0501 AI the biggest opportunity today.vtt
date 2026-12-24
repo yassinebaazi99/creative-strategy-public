@@ -1,0 +1,409 @@
+WEBVTT
+
+00:00:00.000 --> 00:00:10.000
+[Promotional introduction]
+
+00:00:10.160 --> 00:00:13.520
+Congrats, because you&#x27;re about to mess around with the most important,
+
+00:00:13.680 --> 00:00:18.120
+most in-demand skills that there is right now and not only in the econ space,
+
+00:00:18.440 --> 00:00:21.600
+but in almost every industry you can look into.
+
+00:00:21.720 --> 00:00:24.640
+And with that said, welcome to the AI ads masterclass.
+
+00:00:24.640 --> 00:00:28.320
+And before we get into the sauce, I wanted to record a short overview video
+
+00:00:28.600 --> 00:00:32.000
+where we&#x27;ll go through of what&#x27;s about to happen, what you will learn,
+
+00:00:32.120 --> 00:00:36.600
+why you will learn it and who you will become after implementing everything
+
+00:00:36.600 --> 00:00:39.400
+that I&#x27;m about to teach you. And before we start,
+
+00:00:39.560 --> 00:00:42.960
+I&#x27;m pretty sure that you have heard about AI nearly everywhere.
+
+00:00:43.440 --> 00:00:48.000
+Everywhere you listen, you see AI, you hear about AI and you probably have the
+
+00:00:48.000 --> 00:00:50.120
+feeling that you&#x27;re really late to the shit.
+
+00:00:50.240 --> 00:00:55.040
+And I&#x27;m here to tell you that you&#x27;re not because you are actually so fucking early.
+
+00:00:55.240 --> 00:01:00.640
+And that&#x27;s why I have brought this graph. It basically visualizes every person
+
+00:01:00.640 --> 00:01:04.360
+on the earth. Each dot you see is around 3.2 million people.
+
+00:01:04.720 --> 00:01:09.720
+And as you can see, most of the people are not utilizing AI.
+
+00:01:10.040 --> 00:01:15.560
+And what you will become or who you will become is 1% of that red dot you see.
+
+00:01:15.800 --> 00:01:20.400
+We see nearly 1.4 or 1.3 billion users or
+
+00:01:20.440 --> 00:01:26.320
+billion people only using free chatbots and of these 15 to 25
+
+00:01:26.680 --> 00:01:29.440
+are paying for AI like a normal chat,
+
+00:01:29.440 --> 00:01:34.960
+a plus subscription and only two to 5 million people are actually making money
+
+00:01:35.080 --> 00:01:37.160
+or building something meaningful with AI.
+
+00:01:37.360 --> 00:01:40.200
+And you will be one of these two to 5 million.
+
+00:01:40.400 --> 00:01:45.520
+And I guarantee you that by the end of this, you will be the 1% of these two to 5
+
+00:01:45.520 --> 00:01:48.480
+million people. And I don&#x27;t want to sound like a fucking guru,
+
+00:01:48.480 --> 00:01:51.440
+like a core seller, which is ironic because I&#x27;m sitting right here
+
+00:01:51.440 --> 00:01:54.440
+recording this course material, but it is the reality.
+
+00:01:54.720 --> 00:02:00.520
+And I can just tell you that this changed my life because what I&#x27;m about to show
+
+00:02:00.520 --> 00:02:04.840
+you will make your hands five times as valuable as they are right now.
+
+00:02:05.040 --> 00:02:08.640
+Just by learning and implementing this one simple skill.
+
+00:02:09.160 --> 00:02:13.080
+And by now, you probably know how to edit or how to create a static ad or at least
+
+00:02:13.080 --> 00:02:16.760
+I hope so if you didn&#x27;t watch the course material and just skip towards here,
+
+00:02:17.040 --> 00:02:18.960
+go back and watch it, trust me.
+
+00:02:19.160 --> 00:02:25.000
+And you probably understand how important and how meaningful this skill of AI is
+
+00:02:25.080 --> 00:02:26.360
+in today&#x27;s day and age.
+
+00:02:26.560 --> 00:02:29.280
+And you have most likely tried some sort of AI,
+
+00:02:29.480 --> 00:02:32.200
+whether it&#x27;s Claude or a Chetup T chat.
+
+00:02:32.280 --> 00:02:33.560
+But if you didn&#x27;t, it&#x27;s not a big.
+
+00:02:37.520 --> 00:02:42.160
+A problem because I will teach you from zero to 100 everything that you will need to know.
+
+00:02:42.280 --> 00:02:46.560
+But with that said, this chapter will be mainly about AI ads and AI content.
+
+00:02:46.760 --> 00:02:49.280
+But I promise you that by the end of it,
+
+00:02:49.400 --> 00:02:54.680
+you will also understand how an AI works, how to use it for basically everything you do.
+
+00:02:54.720 --> 00:02:58.560
+You will know how to think in AI and use it daily for everything you do.
+
+00:02:58.960 --> 00:03:03.560
+You will understand how to actually speak to an AI, how to prompt an AI because
+
+00:03:03.960 --> 00:03:06.120
+honestly, this is the most important part.
+
+00:03:06.120 --> 00:03:10.200
+This is the difference between a dude asking Claude or Chetup T for a fucking cooking
+
+00:03:10.200 --> 00:03:15.240
+recipe and a guy that is building multi million dollar businesses or multi million
+
+00:03:15.240 --> 00:03:20.160
+dollar systems for his clients, for himself, with the same tool that the guy is using
+
+00:03:20.160 --> 00:03:23.760
+it for a fucking asking cooking recipes or holy weather outside.
+
+00:03:24.000 --> 00:03:29.240
+And the one difference is how do you say I how to utilize it, how they speak to it.
+
+00:03:29.240 --> 00:03:32.520
+And most importantly, I will teach you how to generate your first AI image,
+
+00:03:32.520 --> 00:03:35.280
+your first AI video and your first AI ad.
+
+00:03:35.280 --> 00:03:39.080
+We will go through everything that you will need to know to create from AI
+
+00:03:39.080 --> 00:03:43.200
+you see to AI animations to fucking AI b-roll everything you want to know.
+
+00:03:43.320 --> 00:03:46.720
+You will know by the end of this whole module.
+
+00:03:46.800 --> 00:03:51.800
+And of course, I will teach you or one to one workflow that we use daily in the agency
+
+00:03:52.000 --> 00:03:56.560
+to generate our clients millions of dollars in revenue, monthly, basically.
+
+00:03:56.560 --> 00:04:01.680
+And you may ask yourself, who am I to sit right here and speak to you about all of
+
+00:04:01.680 --> 00:04:02.880
+this insane stuff.
+
+00:04:03.120 --> 00:04:08.920
+My name is Arthur and I&#x27;m a 22 year old video editor that basically started also
+
+00:04:09.080 --> 00:04:12.320
+like a video editor, but the last five to six months,
+
+00:04:12.360 --> 00:04:17.640
+I dedicated all of my free time to go really deep into this whole topic.
+
+00:04:17.800 --> 00:04:22.000
+And I eventually developed myself into a AI systems systems builder.
+
+00:04:22.400 --> 00:04:27.240
+And by today, I have managed to build workflows and systems that helped us in the
+
+00:04:27.240 --> 00:04:31.040
+agency to generate close to three million dollars in revenue for our clients.
+
+00:04:31.280 --> 00:04:36.920
+One of my ad spent or generated by itself around half a million dollars in USD.
+
+00:04:37.240 --> 00:04:41.840
+And across the last 60 days, I managed to generate one point five million dollars in revenue.
+
+00:04:42.520 --> 00:04:43.920
+Just using AI ads.
+
+00:04:44.040 --> 00:04:47.960
+And the funny part is that I basically started where you are at right now,
+
+00:04:47.960 --> 00:04:49.760
+maybe like one and a half years ago.
+
+00:04:49.840 --> 00:04:55.080
+And I promise you, if you take action, learn and implement all of the things that we
+
+00:04:55.080 --> 00:04:59.000
+are teaching you, there is no way that you&#x27;re about to lose.
+
+00:04:59.040 --> 00:05:03.160
+And by now, you may be asked yourself, why is AI such an important skill to have?
+
+00:05:03.360 --> 00:05:05.920
+Why is it so valuable to people?
+
+00:05:06.200 --> 00:05:12.280
+And I can tell you right now that the way that people are hiring is shifting as we
+
+00:05:12.280 --> 00:05:16.920
+speak, brands or clients are not only searching people that know how to edit an ad
+
+00:05:16.920 --> 00:05:20.960
+or how to write a copy, but they are searching people that bring systems or
+
+00:05:20.960 --> 00:05:22.000
+softwares with them.
+
+00:05:22.240 --> 00:05:26.200
+Like Alex Homosy said, the way that brands will hire talent is about to change
+
+00:05:26.200 --> 00:05:29.000
+wherever and it will change to the B.O.Y.S.
+
+00:05:29.200 --> 00:05:32.680
+system, which is basically bring your own system or bring your own software.
+
+00:05:32.960 --> 00:05:37.160
+And if you if you listen closely and understand the systems and the workflows
+
+00:05:37.160 --> 00:05:42.080
+that I&#x27;m about to show you, you will be an incredible amount of value for every
+
+00:05:42.080 --> 00:05:43.360
+brand that you will work with.
+
+00:05:43.560 --> 00:05:48.120
+So to sum it up, by the end of this module, you will be a person that knows how to
+
+00:05:48.120 --> 00:05:51.400
+use AI efficiently and basically every daily task you do.
+
+00:05:51.800 --> 00:05:55.680
+You will know how we make millions of dollars for our clients with our
+
+00:05:55.680 --> 00:05:57.360
+workflows for AI ads.
+
+00:05:57.400 --> 00:06:01.080
+You will know how to stay on top of the whole AI game because this shit is
+
+00:06:01.080 --> 00:06:06.480
+developing so incredibly fast and staying on top is basically a skill of its own.
+
+00:06:06.480 --> 00:06:10.560
+And I will teach you how I personally do it or how we in the agency do it.
+
+00:06:10.600 --> 00:06:16.080
+And most importantly, you won&#x27;t be person one that just uses AI for regular shit.
+
+00:06:16.160 --> 00:06:21.040
+And speaking of that, while working or going deep into AI, the last maybe half
+
+00:06:21.040 --> 00:06:24.960
+a year, I noticed that there are two types of people that learn and develop
+
+00:06:24.960 --> 00:06:27.960
+themselves in AI and only one of them truly wins.
+
+00:06:28.000 --> 00:06:29.760
+And the difference is actually very simple.
+
+00:06:30.040 --> 00:06:34.120
+So the first person learns AI, understands it and can use it
+
+00:06:34.120 --> 00:06:39.880
+proficiently, but he tries to do less work because he thinks, okay, AI helps me to
+
+00:06:39.880 --> 00:06:42.400
+do the same amount of volume in half the time.
+
+00:06:42.400 --> 00:06:48.440
+So he works now half the time.
+
+00:06:48.560 --> 00:06:52.920
+And with the other half the time that he has, he just spends it on fucking retarded
+
+00:06:52.920 --> 00:06:58.200
+shit. But the person who learns AI understands it and sees how much volume
+
+00:06:58.200 --> 00:07:02.440
+and how much value he can produce with it works twice as hard because he can not
+
+00:07:02.440 --> 00:07:05.280
+with his time do three times the amount of work.
+
+00:07:05.560 --> 00:07:10.720
+And the person that does more work will always outcompete the person that now
+
+00:07:10.800 --> 00:07:13.880
+basically tries to automate himself out of his work.
+
+00:07:13.880 --> 00:07:18.040
+And I want you to be the person that now using this technology, using this
+
+00:07:18.040 --> 00:07:22.840
+advantage to basically do as so much of incredible work as you can.
+
+00:07:22.880 --> 00:07:28.360
+And that is the honest bar for this whole section because AI at the end of the day,
+
+00:07:28.480 --> 00:07:31.880
+it is not a magic tool that you use that does shit for you.
+
+00:07:32.080 --> 00:07:36.440
+It&#x27;s an actual skill that you will learn on top of whatever you&#x27;re trying to do
+
+00:07:36.440 --> 00:07:38.200
+in life. And that&#x27;s the whole point.
+
+00:07:38.600 --> 00:07:41.280
+AI learning AI and getting good at it.
+
+00:07:41.480 --> 00:07:46.440
+It&#x27;s basically very easy, but actually developing yourself and staying on top
+
+00:07:46.440 --> 00:07:49.800
+of the game and always being the best is the real skill.
+
+00:07:49.880 --> 00:07:51.400
+And this is what I want to teach you.
+
+00:07:51.560 --> 00:07:53.200
+With that side, this program is built.
+
+00:07:53.200 --> 00:07:57.720
+So you have the highest chance of winning, but without being consistent and without
+
+00:07:57.720 --> 00:07:59.720
+taking action, you won&#x27;t get anywhere.
+
+00:07:59.920 --> 00:08:03.640
+And this is the whole difference, which makes this section way better than
+
+00:08:03.640 --> 00:08:06.680
+everything that there is on the market right now, because everybody is trying to
+
+00:08:06.680 --> 00:08:10.800
+teach you how to use today&#x27;s tool, but they don&#x27;t teach you how to think about
+
+00:08:10.800 --> 00:08:15.240
+the tools, how to use the new tools and how to learn yourself on how to implement
+
+00:08:15.240 --> 00:08:19.280
+the new tools that are coming out weekly by this time into your workflow.
+
+00:08:19.440 --> 00:08:25.360
+They always try to basically keep you addicted to their information, but nobody
+
+00:08:25.360 --> 00:08:27.440
+is teaching you what I&#x27;m about to teach you.
+
+00:08:27.480 --> 00:08:31.800
+And that is how to think for yourself and find things out for yourself.
+
+00:08:31.800 --> 00:08:36.000
+And of course, I will be always here to give you the news information and the
+
+00:08:36.000 --> 00:08:41.480
+news updates, but the whole skill is so you can do it yourself.
+
+00:08:41.520 --> 00:08:45.200
+And the next part will be the fundamentals that you will have to master to become
+
+00:08:45.200 --> 00:08:45.920
+that person.
+
+00:08:46.280 --> 00:08:51.360
+And one last thing that I want to say before you go on is that it is very, very
+
+00:08:51.360 --> 00:08:56.880
+important to really take notes, take action and most importantly, stay consistent.
+
+00:08:57.040 --> 00:09:02.720
+Because this will help you to out-compete everybody that is just watching all of
+
+00:09:02.720 --> 00:09:07.160
+this to feel like they&#x27;re doing something, but actually don&#x27;t do anything.
+
+00:09:07.360 --> 00:09:09.720
+With that said, I will see you guys in the next video.

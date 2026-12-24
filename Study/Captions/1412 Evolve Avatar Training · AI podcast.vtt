@@ -1,0 +1,967 @@
+WEBVTT
+
+00:00:00.000 --> 00:00:06.000
+Welcome back to the Deep Dive. So today we are tackling a mission that is, well, I think it&#x27;s
+
+00:00:06.000 --> 00:00:09.077
+absolutely crucial for modern e-commerce, for marketing success.
+
+00:00:09.077 --> 00:00:11.000
+We&#x27;re talking about how to
+
+00:00:11.000 --> 00:00:13.143
+build customer avatars that actually convert.
+
+00:00:13.143 --> 00:00:16.000
+We&#x27;re trying to move past those, you know,
+
+00:00:16.000 --> 00:00:18.588
+those generalized profiles. The ones that just sit on a wall.
+
+00:00:18.588 --> 00:00:20.000
+Exactly. The ones you make once,
+
+00:00:20.000 --> 00:00:24.474
+you stick it on a wall for maybe a month and then you just, you ignore it.
+
+00:00:24.474 --> 00:00:25.000
+Precisely. And,
+
+00:00:25.000 --> 00:00:30.100
+you know, if you look at the source material on this, the core problem is so clear.
+
+00:00:30.100 --> 00:00:31.000
+Most of those
+
+00:00:31.000 --> 00:00:37.000
+traditional personas, whether you call them ICPs, target audiences, whatever, they&#x27;re just too broad.
+
+00:00:37.000 --> 00:00:43.000
+Ghost profile. Ghost profiles. Exactly. They aren&#x27;t actionable in a way that, um, that really
+
+00:00:43.000 --> 00:00:45.118
+drives ad performance. I think we&#x27;ve all been there.
+
+00:00:45.118 --> 00:00:47.000
+You define your target market as what women,
+
+00:00:47.000 --> 00:00:53.000
+25 to 45 interested in fitness. And then you just wonder why your ad costs are completely through
+
+00:00:53.000 --> 00:00:56.500
+the roof. That is the definition of a ghost profile.
+
+00:00:56.500 --> 00:01:00.000
+So our mission today is to turn those vague ideas
+
+00:01:00.000 --> 00:01:03.000
+into something concrete, something you can actually use.
+
+00:01:03.000 --> 00:01:06.000
+We&#x27;re going to break down the core five
+
+00:01:06.000 --> 00:01:12.000
+categories that when you combine them the right way, they create this, uh, instant, powerful
+
+00:01:12.000 --> 00:01:13.600
+relatability. That moment. That&#x27;s the moment.
+
+00:01:13.600 --> 00:01:16.000
+When the customer sees your ad and they think,
+
+00:01:17.000 --> 00:01:20.765
+wait, how do they know that about me? That connection right there, that&#x27;s what drives trust.
+
+00:01:20.765 --> 00:01:21.000
+And,
+
+00:01:21.000 --> 00:01:23.632
+you know, at the end of the day, purchase intent.
+
+00:01:23.632 --> 00:01:26.000
+So we&#x27;re swapping out the broad strokes for like
+
+00:01:26.000 --> 00:01:31.647
+high definition targeting. And you said it yourself, this specificity isn&#x27;t just a nice to have.
+
+00:01:31.647 --> 00:01:32.000
+It&#x27;s
+
+00:01:32.000 --> 00:01:35.571
+directly tied to lowering your costs and seriously increasing conversions.
+
+00:01:35.571 --> 00:01:37.000
+Let&#x27;s start with that
+
+00:01:37.000 --> 00:01:42.000
+foundational definition that a customer avatar, it&#x27;s just a highly specific group of people.
+
+00:01:42.000 --> 00:01:45.158
+They&#x27;re unified by similar things and they are the most likely to buy your product.
+
+00:01:45.158 --> 00:01:46.000
+And that&#x27;s the core.
+
+00:01:46.000 --> 00:01:48.368
+It is the absolute core of your creative strategy.
+
+00:01:48.368 --> 00:01:51.000
+If you get the avatar wrong, your messaging, your ads,
+
+00:01:52.000 --> 00:01:55.000
+they&#x27;re going to miss the mark completely. It doesn&#x27;t matter how great your product is.
+
+00:01:55.000 --> 00:02:01.000
+So what&#x27;s so interesting now, especially in competitive e-commerce is that those broad avatars,
+
+00:02:01.000 --> 00:02:04.750
+the really obvious ones, they&#x27;re actually the riskiest to target.
+
+00:02:04.750 --> 00:02:07.000
+Why are they failing now when
+
+00:02:07.000 --> 00:02:10.529
+maybe they worked 10 years ago? It&#x27;s all about density and competition.
+
+00:02:10.529 --> 00:02:12.000
+I mean, everyone is targeting
+
+00:02:12.000 --> 00:02:15.333
+the same obvious groups. They&#x27;re using the same tools, the same information.
+
+00:02:15.333 --> 00:02:17.000
+So if you try to target,
+
+00:02:17.000 --> 00:02:23.000
+say, young mothers looking for comfortable shoes, you&#x27;re now competing against a thousand other brands
+
+00:02:23.000 --> 00:02:25.619
+doing the exact same thing. So how do you win then?
+
+00:02:25.619 --> 00:02:28.000
+Well, the sources say to win with a broad avatar
+
+00:02:28.000 --> 00:02:31.375
+like that, you need one of three things. Right.
+
+00:02:31.375 --> 00:02:34.000
+A genuinely new mechanism, completely new information
+
+00:02:34.000 --> 00:02:38.250
+that nobody else knows, or you just have to have the absolute best offer on the market.
+
+00:02:38.250 --> 00:02:39.000
+That sounds like
+
+00:02:39.000 --> 00:02:43.789
+an exhausting uphill battle. It is. It&#x27;s a recipe for just burning capital.
+
+00:02:43.789 --> 00:02:46.000
+And this all leads directly to
+
+00:02:46.000 --> 00:02:50.643
+this critical shift we&#x27;re seeing in platform targeting, especially on meta, on TikTok.
+
+00:02:50.643 --> 00:02:51.000
+The
+
+00:02:51.000 --> 00:02:57.000
+sources are really clear on this. Targeting success is now like 99% dependent on the actual created
+
+00:02:57.000 --> 00:02:59.778
+itself. Not the buttons you click in the ad manager.
+
+00:02:59.778 --> 00:03:02.000
+Not the audience selection buttons. No. The creative
+
+00:03:02.000 --> 00:03:04.857
+has to do all the heavy lifting of finding the right people.
+
+00:03:04.857 --> 00:03:07.000
+It has to resonate. So if I&#x27;m hearing you
+
+00:03:07.000 --> 00:03:11.333
+correctly, the whole game isn&#x27;t about finding the audience with ad settings anymore.
+
+00:03:11.333 --> 00:03:12.000
+It&#x27;s about
+
+00:03:12.000 --> 00:03:14.800
+defining the audience with the message itself.
+
+00:03:14.800 --> 00:03:18.000
+Exactly. The creative has to speak so clearly,
+
+00:03:18.000 --> 00:03:24.000
+so specifically to a certain type of person that the platform&#x27;s algorithm is just forced to show it to
+
+00:03:24.000 --> 00:03:29.625
+more people just like them. The audience selection buttons are almost irrelevant compared to, you
+
+00:03:29.625 --> 00:03:30.000
+know,
+
+00:03:30.000 --> 00:03:35.700
+the first three seconds of your video. That&#x27;s why that analogy of a relatable video or a meme just
+
+00:03:35.700 --> 00:03:36.000
+works
+
+00:03:36.000 --> 00:03:40.250
+so perfectly here. If you&#x27;re scrolling and something stops you in your tracks, makes you laugh, and
+
+00:03:40.250 --> 00:03:41.000
+you text it
+
+00:03:41.000 --> 00:03:43.609
+to your friend saying, oh my god, this is me.
+
+00:03:43.609 --> 00:03:47.000
+This is so me. Yeah. The creator has successfully called out a super
+
+00:03:47.000 --> 00:03:50.882
+specific avatar. They didn&#x27;t use your age or your job title.
+
+00:03:50.882 --> 00:03:53.000
+They just captured a specific internal
+
+00:03:53.000 --> 00:03:56.200
+experience. And that feeling of recognition, that&#x27;s relevance.
+
+00:03:56.200 --> 00:03:59.000
+And relevance is what the platforms crave.
+
+00:03:59.000 --> 00:04:05.737
+The sources are so clear. The more your creative resonates with a specific, well-defined avatar, the
+
+00:04:05.737 --> 00:04:07.000
+lower your costs
+
+00:04:07.000 --> 00:04:09.571
+will be and the higher your conversions will climb.
+
+00:04:09.571 --> 00:04:11.000
+That&#x27;s how you scale today.
+
+00:04:11.000 --> 00:04:13.000
+Okay. So specificity is key.
+
+00:04:13.000 --> 00:04:17.364
+Right. So let&#x27;s talk about the scale. Avatars exist on a spectrum.
+
+00:04:17.364 --> 00:04:23.182
+You can be extremely specific, so niche that you might alienate everyone but one single person.
+
+00:04:23.182 --> 00:04:25.000
+We call that one Pepe.
+
+00:04:25.000 --> 00:04:27.000
+Which is probably too small to build a business on.
+
+00:04:28.000 --> 00:04:30.000
+Right. And then you have the other end, extremely broad.
+
+00:04:30.000 --> 00:04:32.000
+That&#x27;s all Pepes and you&#x27;re trying to talk to everyone.
+
+00:04:32.000 --> 00:04:35.080
+The sweet spot is, you know, always somewhere in the middle.
+
+00:04:35.080 --> 00:04:39.000
+Specific enough to resonate deeply, but broad enough that you have a real audience.
+
+00:04:39.000 --> 00:04:41.571
+What&#x27;s really fascinating, though, is the non-linear complexity.
+
+00:04:41.571 --> 00:04:46.071
+When you start combining traits, it&#x27;s not just a line from one to ten.
+
+00:04:46.071 --> 00:04:48.000
+You&#x27;re talking about almost infinite combinations.
+
+00:04:49.000 --> 00:04:52.333
+And that complexity, that&#x27;s the marketer&#x27;s biggest advantage right now.
+
+00:04:52.333 --> 00:04:57.333
+Because there are infinite ways to combine these traits, there will always be untapped avatar
+
+00:04:57.333 --> 00:05:00.000
+combinations that your competitors haven&#x27;t even thought of.
+
+00:05:00.000 --> 00:05:02.000
+They don&#x27;t even know they exist.
+
+00:05:02.000 --> 00:05:03.000
+Exactly. These are your blue ocean.
+
+00:05:03.000 --> 00:05:08.455
+That makes a ton of sense. So if everyone&#x27;s fighting over the obvious combinations, the stuff you get
+
+00:05:08.455 --> 00:05:13.000
+from census data, the real wins are in the, what, the psychological and behavioral overlaps.
+
+00:05:13.000 --> 00:05:16.667
+Yes. And to structure that, we use the core five categories.
+
+00:05:16.667 --> 00:05:22.333
+The whole method is about pulling from each of these five categories to build a resonant combination.
+
+00:05:22.333 --> 00:05:28.000
+And the order, the order we do this in is absolutely key to making it all work.
+
+00:05:28.000 --> 00:05:30.000
+All right. Let&#x27;s get into it.
+
+00:05:30.000 --> 00:05:35.000
+So let&#x27;s start with what is probably the most revolutionary mindset shift here.
+
+00:05:35.000 --> 00:05:37.692
+Effective avatars do not start with demographics.
+
+00:05:37.692 --> 00:05:40.000
+You must, must use demographics LST.
+
+00:05:40.000 --> 00:05:44.690
+Okay. That goes against pretty much every marketing textbook I&#x27;ve ever read, which always puts age and
+
+00:05:44.690 --> 00:05:48.000
+gender right at the top. So why is starting there so counterproductive?
+
+00:05:49.000 --> 00:05:51.000
+Because starting with logistics alienates people.
+
+00:05:51.000 --> 00:05:56.000
+It&#x27;s based on these external characteristics that honestly, they just don&#x27;t drive that internal need
+
+00:05:56.000 --> 00:05:57.000
+to buy something.
+
+00:05:57.000 --> 00:06:04.435
+Okay. A demographic like age 35, female, lives in Texas, that tells us nothing about why she would buy
+
+00:06:04.435 --> 00:06:06.000
+a $200 kitchen gadget.
+
+00:06:06.000 --> 00:06:11.409
+It forces you to ignore people whose pain point is identical just because they fall outside some
+
+00:06:11.409 --> 00:06:13.000
+arbitrary age range you picked.
+
+00:06:13.000 --> 00:06:19.261
+That is a fundamental shift. So before we get into the categories themselves, let&#x27;s go over the rules
+
+00:06:19.261 --> 00:06:21.000
+of thumb for combining them.
+
+00:06:21.000 --> 00:06:24.259
+Okay. First, a really strong piece of advice from the sources.
+
+00:06:24.259 --> 00:06:27.519
+Avoid combining more than one primary desire in a single avatar.
+
+00:06:27.519 --> 00:06:29.000
+Keep that core drive singular.
+
+00:06:30.000 --> 00:06:35.368
+Second, the more categories you layer on top, the more specific and usually the more effective the
+
+00:06:35.368 --> 00:06:36.000
+avatar becomes.
+
+00:06:36.000 --> 00:06:39.000
+And the third rule is maybe the most critical one for anyone trying to scale.
+
+00:06:39.000 --> 00:06:44.950
+Right. The more broad your avatar, so the fewer categories you use, the better your product, your
+
+00:06:44.950 --> 00:06:46.000
+offer, your brand.
+
+00:06:46.000 --> 00:06:49.000
+And frankly, your marketing skill has to be to even compete.
+
+00:06:49.000 --> 00:06:50.000
+So the flip side of that coin is.
+
+00:06:50.000 --> 00:06:56.158
+Conversely, and this is where the power really hits home, the more specific your sub avatar is, the
+
+00:06:56.158 --> 00:07:01.974
+less innovative or groundbreaking your product or your offer needs to be to build that immediate trust
+
+00:07:01.974 --> 00:07:03.000
+and get conversions.
+
+00:07:03.000 --> 00:07:09.000
+Oh. Yeah. Specific messaging really earns you the right to be a little less polished in other areas.
+
+00:07:09.000 --> 00:07:11.000
+Okay. So let&#x27;s start with category one.
+
+00:07:11.000 --> 00:07:16.844
+Category one must always be desires. This has to be the starting point because desires hold that
+
+00:07:16.844 --> 00:07:22.000
+emotional pull, that fundamental want or need that actually compels someone to make a purchase.
+
+00:07:22.000 --> 00:07:25.000
+If you don&#x27;t know what they want, you can&#x27;t sell to them.
+
+00:07:25.000 --> 00:07:28.789
+We hear about those big core desires, right? Like health, wealth, status.
+
+00:07:28.789 --> 00:07:31.000
+Are those too broad to start with?
+
+00:07:32.000 --> 00:07:35.548
+Way too broad. Those are the underlying human drivers for sure.
+
+00:07:35.548 --> 00:07:38.774
+But for initial avatar creation, we need surface level desires.
+
+00:07:38.774 --> 00:07:42.000
+We need the specific immediate outcome they&#x27;re actually looking for.
+
+00:07:42.000 --> 00:07:43.000
+Can you give us an example of the difference?
+
+00:07:44.000 --> 00:07:49.654
+Sure. So if the core desire is health, the surface desire is I need to lose this specific 10 pounds of
+
+00:07:49.654 --> 00:07:55.308
+baby fat. If the core desire is control, the surface desire is I want my dog to stop pulling on the
+
+00:07:55.308 --> 00:07:58.000
+leash during our evening walks so I don&#x27;t look bad.
+
+00:07:58.000 --> 00:08:01.368
+Ah, okay. The specificity makes it instantly actionable.
+
+00:08:01.368 --> 00:08:06.000
+And you&#x27;ve got that simple test for listeners, the desire checker.
+
+00:08:06.000 --> 00:08:10.149
+Right. Can you use the sentence, I want X or I need Y?
+
+00:08:10.149 --> 00:08:14.617
+So if someone is complaining their dental routine takes forever, the desire isn&#x27;t health.
+
+00:08:14.617 --> 00:08:21.000
+It&#x27;s I want to brush my teeth faster. If you can say it like that, you&#x27;ve found your starting point.
+
+00:08:21.000 --> 00:08:23.475
+Exactly. So the next layer after desire is experiences.
+
+00:08:23.475 --> 00:08:27.325
+These are situations people have gone through either in the past or right now.
+
+00:08:27.325 --> 00:08:31.725
+And experiences are so unifying because they bring people together who have been through the same
+
+00:08:31.725 --> 00:08:32.000
+thing.
+
+00:08:33.000 --> 00:08:37.375
+The sources break these down into two types. The first one is pretty straightforward.
+
+00:08:37.375 --> 00:08:38.000
+Situational experiences.
+
+00:08:39.000 --> 00:08:43.667
+Right. Situational experiences are just life events, current circumstances, like my bedroom faces east
+
+00:08:43.667 --> 00:08:47.000
+and gets blasted with sunlight at 530 in the morning.
+
+00:08:48.000 --> 00:08:51.000
+Yeah. Or I just had a baby and I am severely sleep deprived.
+
+00:08:51.000 --> 00:08:53.000
+External, shareable situation.
+
+00:08:53.000 --> 00:08:58.000
+Mm-hmm. And the second type, product-based experiences, that connects directly back to what the market
+
+00:08:58.000 --> 00:08:59.000
+is already doing.
+
+00:08:59.000 --> 00:09:00.000
+Right. What they&#x27;ve tried.
+
+00:09:00.000 --> 00:09:05.281
+Exactly. Product-based experiences speak to what solutions the customer has already tried and,
+
+00:09:05.281 --> 00:09:11.781
+importantly, failed with. For example, I tried two different brands of blackout curtains and I still
+
+00:09:11.781 --> 00:09:13.000
+woke up tired.
+
+00:09:13.000 --> 00:09:17.000
+Or I spent $80 on a dog harness and my dog still pulls.
+
+00:09:18.000 --> 00:09:22.000
+Yes. That is so powerful because it instantly separates your message from all the beginners.
+
+00:09:22.000 --> 00:09:26.000
+Yeah. It establishes you as the expert who understands their past failures.
+
+00:09:26.000 --> 00:09:30.923
+It acknowledges their journey. I mean, a generic ad for a new curtain might get ignored.
+
+00:09:30.923 --> 00:09:36.462
+But if you say, tired of wasting money on blackout curtains that still let light bleed through the
+
+00:09:36.462 --> 00:09:38.000
+sides, you&#x27;ve built instant credibility.
+
+00:09:38.000 --> 00:09:41.667
+And this is where we have to stress one key point.
+
+00:09:41.667 --> 00:09:45.000
+For building this core avatar, you must isolate the experience.
+
+00:09:45.000 --> 00:09:50.333
+Just focus on what happened. Don&#x27;t assume the emotion or the behavior that came from it.
+
+00:09:50.333 --> 00:09:51.000
+Not yet.
+
+00:09:51.000 --> 00:09:57.848
+Let&#x27;s use that cat example. If our core desire is broad, like wants cat to be healthy, and we layer in
+
+00:09:57.848 --> 00:10:02.739
+the experience cat is excessively licking its paws, leading to bald spots, that combination instantly
+
+00:10:02.739 --> 00:10:06.000
+creates a sub-avatar who knows exactly what you&#x27;re talking about.
+
+00:10:07.000 --> 00:10:08.000
+Now you&#x27;re getting it. Yes.
+
+00:10:08.000 --> 00:10:13.000
+So category three is emotions. This is how people feel about the desire or the experience.
+
+00:10:13.000 --> 00:10:17.688
+And emotions are arguably the most potent trigger because they often just bypass logical thinking
+
+00:10:17.688 --> 00:10:18.000
+completely.
+
+00:10:18.000 --> 00:10:24.346
+And you mentioned the classic split. Six universal primary emotions, fear, joy, sadness, versus the
+
+00:10:24.346 --> 00:10:29.000
+secondary emotions, which are more complex, like anxious, frustrated, or confident.
+
+00:10:29.000 --> 00:10:33.683
+Yeah. And when you find a secondary emotion, it&#x27;s a signal to dig a little deeper.
+
+00:10:33.683 --> 00:10:38.659
+If someone feels anxious about their credit card debt, that anxiety is probably rooted in a primary
+
+00:10:38.659 --> 00:10:41.000
+emotion, most likely the fear of financial ruin.
+
+00:10:41.000 --> 00:10:46.727
+So you can use the secondary one in the ad copy, but knowing the primary one helps you craft the core
+
+00:10:46.727 --> 00:10:47.000
+appeal.
+
+00:10:47.000 --> 00:10:51.390
+Exactly. And this is where the real nuance in messaging comes from.
+
+00:10:51.390 --> 00:10:57.610
+Let&#x27;s take two people with the same desire. One wants a six-pack and feels motivated and confident.
+
+00:10:57.610 --> 00:11:02.000
+The messaging to them is all about optimization, speed, getting there faster.
+
+00:11:02.000 --> 00:11:03.000
+Okay.
+
+00:11:03.000 --> 00:11:09.296
+But the other person who wants a six-pack but feels totally defeated or ashamed because they&#x27;ve failed
+
+00:11:09.296 --> 00:11:13.000
+so many times, that person requires a completely different tone.
+
+00:11:13.000 --> 00:11:16.000
+You have to be more supportive, acknowledge the failure without blaming them.
+
+00:11:16.000 --> 00:11:20.596
+You got it. Same with experience. If their dog is pulling and they feel embarrassed because people are
+
+00:11:20.596 --> 00:11:25.191
+watching them struggle, that&#x27;s one avatar. But if the same dog is pulling and they feel scared that
+
+00:11:25.191 --> 00:11:28.000
+the dog will run into the street, that&#x27;s a survival-based emotion.
+
+00:11:29.000 --> 00:11:33.000
+Two totally distinct avatars, defined by the feeling, not just the situation.
+
+00:11:33.000 --> 00:11:38.161
+Next up is behaviors and habits. These are the predictable patterns, the actions people develop in
+
+00:11:38.161 --> 00:11:40.419
+response to their desires, experiences, and emotions.
+
+00:11:40.419 --> 00:11:43.000
+They really reveal how someone approaches their life.
+
+00:11:44.000 --> 00:11:49.000
+This category seems to connect most strongly with a person&#x27;s ego or their self-identity.
+
+00:11:49.000 --> 00:11:54.833
+Absolutely. When you successfully target a behavior, you are targeting who that person believes they
+
+00:11:54.833 --> 00:11:56.000
+are, their identity.
+
+00:11:56.000 --> 00:12:02.000
+If they see themselves as a meal prepper, they will respond to messaging that confirms that identity.
+
+00:12:02.000 --> 00:12:05.000
+So if you understand the behavior, you can almost predict their next move.
+
+00:12:06.000 --> 00:12:12.000
+You can basically tell them the future in your ads, which creates this almost uncanny sense of, wow,
+
+00:12:12.000 --> 00:12:13.000
+they get me.
+
+00:12:13.000 --> 00:12:18.000
+Let&#x27;s run through some combinations. Take the experience of having kids who threw tantrums in public.
+
+00:12:18.000 --> 00:12:24.261
+The resulting behavior. This parent always brings a huge bag of snacks, water, toys, everything, even
+
+00:12:24.261 --> 00:12:27.000
+for a short trip to the store.
+
+00:12:27.000 --> 00:12:28.000
+So the marketing angle is,
+
+00:12:28.000 --> 00:12:32.909
+If you&#x27;re the parent who can&#x27;t leave the house without enough supplies for a three-day trek, then this
+
+00:12:32.909 --> 00:12:34.000
+product is for you.
+
+00:12:34.000 --> 00:12:35.000
+Yeah.
+
+00:12:35.000 --> 00:12:37.000
+You&#x27;ve instantly identified their preparation habit.
+
+00:12:37.000 --> 00:12:40.000
+Or a desire, wants to lose 20 pounds.
+
+00:12:40.000 --> 00:12:43.000
+The behavior is they already meal prep every single Sunday.
+
+00:12:43.000 --> 00:12:49.333
+Right. So the ad targets them by saying, if you still meal prep every Sunday, but haven&#x27;t seen the
+
+00:12:49.333 --> 00:12:51.000
+results you want, then X.
+
+00:12:51.000 --> 00:12:54.000
+You&#x27;re speaking directly to their established habit.
+
+00:12:54.000 --> 00:12:56.000
+And you said mental behaviors count too.
+
+00:12:56.000 --> 00:13:00.000
+For sure. If someone feels insecure about their skin, that&#x27;s the emotion there.
+
+00:13:00.000 --> 00:13:05.000
+The behavior might be that they constantly order new skincare products, always searching.
+
+00:13:05.000 --> 00:13:09.000
+The ad could say, tired of filling your bathroom cabinet with products you only use twice.
+
+00:13:10.000 --> 00:13:11.000
+So the behavior checker is simple.
+
+00:13:12.000 --> 00:13:15.000
+Does this describe what the person does, physically or mentally?
+
+00:13:16.000 --> 00:13:20.375
+Overthinking every financial decision counts just as much as wakes up at 5 a.m.
+
+00:13:20.375 --> 00:13:21.000
+to meditate.
+
+00:13:21.000 --> 00:13:22.000
+Exactly.
+
+00:13:22.000 --> 00:13:24.000
+Which brings us finally to demographics.
+
+00:13:24.000 --> 00:13:26.000
+Static, factual things.
+
+00:13:26.000 --> 00:13:29.000
+Age, gender, employment, location.
+
+00:13:29.000 --> 00:13:32.000
+They are the least important for driving the motivation to buy.
+
+00:13:32.000 --> 00:13:34.000
+But they feel necessary sometimes, right?
+
+00:13:34.000 --> 00:13:36.000
+I mean, some products only apply to certain people.
+
+00:13:36.000 --> 00:13:39.000
+They are absolutely necessary for logistical reasons.
+
+00:13:39.000 --> 00:13:42.000
+And a lot of the time, they&#x27;re implied by the other categories anyway.
+
+00:13:43.000 --> 00:13:49.000
+If your avatar&#x27;s experience is caring for aging parents, you can safely assume an older average age.
+
+00:13:50.000 --> 00:13:51.000
+The crucial error is starting there.
+
+00:13:52.000 --> 00:13:53.000
+So when are they genuinely useful, then?
+
+00:13:54.000 --> 00:13:59.000
+They&#x27;re useful for adding one extra layer of relatability, or like you said, logistical accuracy.
+
+00:13:59.000 --> 00:14:02.000
+Especially if the product has a physical limitation.
+
+00:14:02.000 --> 00:14:08.000
+A brand selling running gear might find their winning avatar, wants to run a marathon but fears knee
+
+00:14:08.000 --> 00:14:11.000
+injury, needs to be filtered by age 40 plus.
+
+00:14:11.000 --> 00:14:13.000
+Because the physical risk is just higher there.
+
+00:14:13.000 --> 00:14:16.000
+Let&#x27;s go back to that great example of the two very different people.
+
+00:14:17.000 --> 00:14:20.000
+The 22-year-old woman and the 54-year-old man.
+
+00:14:20.000 --> 00:14:23.000
+Yes. They might share the same desire, finding a partner.
+
+00:14:24.000 --> 00:14:27.000
+Same experience, using dating sites and getting ghosted.
+
+00:14:27.000 --> 00:14:28.000
+Same daisian.
+
+00:14:28.000 --> 00:14:30.000
+Emotion, feeling defeated.
+
+00:14:31.000 --> 00:14:33.000
+Same behavior, constantly checking their phone.
+
+00:14:33.000 --> 00:14:36.000
+The only thing separating them is demographics, age and gender.
+
+00:14:36.000 --> 00:14:42.429
+And if you start your targeting with female, 20s, you needlessly cut out a huge pool of potential
+
+00:14:42.429 --> 00:14:46.000
+buyers whose underlying psychological pain, the real driver, is identical.
+
+00:14:46.000 --> 00:14:50.000
+Starting with the core four, make sure you maximize your market for the pain you solve.
+
+00:14:50.000 --> 00:14:51.000
+Okay, that makes perfect sense.
+
+00:14:51.000 --> 00:14:52.000
+But what about beliefs?
+
+00:14:52.000 --> 00:14:53.000
+That seems like a big one.
+
+00:14:53.000 --> 00:14:55.000
+That&#x27;s a question that always comes up.
+
+00:14:56.000 --> 00:14:59.947
+Our sources concern that beliefs aren&#x27;t a separate category because they&#x27;re actually the result of
+
+00:14:59.947 --> 00:15:01.000
+combining the core five.
+
+00:15:01.000 --> 00:15:07.667
+So if you find a belief, you use it as a starting point to kind of reverse engineer the actionable
+
+00:15:07.667 --> 00:15:08.000
+avatar.
+
+00:15:08.000 --> 00:15:09.000
+Exactly.
+
+00:15:09.000 --> 00:15:10.000
+Let&#x27;s take the belief.
+
+00:15:10.000 --> 00:15:13.000
+I believe I can&#x27;t lose weight because my genetics are against me.
+
+00:15:14.000 --> 00:15:18.000
+That sounds powerful, but how do you target it?
+
+00:15:18.000 --> 00:15:19.000
+Right.
+
+00:15:19.000 --> 00:15:20.000
+You translate it.
+
+00:15:20.000 --> 00:15:22.000
+You ask, what happened to make them believe this?
+
+00:15:22.000 --> 00:15:25.000
+That&#x27;s the experience trying and failing diets.
+
+00:15:25.000 --> 00:15:26.000
+How does this belief make them feel?
+
+00:15:27.000 --> 00:15:29.000
+That&#x27;s the emotion, hopelessness, anger.
+
+00:15:29.000 --> 00:15:30.000
+What do they do because of it?
+
+00:15:30.000 --> 00:15:32.000
+The behavior crash, dieting every January.
+
+00:15:33.000 --> 00:15:38.950
+So that translation process gives you four distinct angles for your ads instead of just one general
+
+00:15:38.950 --> 00:15:40.000
+statement about genetics.
+
+00:15:40.000 --> 00:15:41.000
+That&#x27;s the key to making it actionable.
+
+00:15:42.000 --> 00:15:45.864
+Now let&#x27;s talk about scaling this because the number of avatars you should create really depends on
+
+00:15:45.864 --> 00:15:47.000
+where your business is at.
+
+00:15:47.000 --> 00:15:52.000
+Okay, so if a listener is just starting out, say, zero to 100k a month, what&#x27;s the strategy?
+
+00:15:53.000 --> 00:15:54.000
+You have to be more specific to start.
+
+00:15:55.000 --> 00:16:01.600
+You focus intensely on one core avatar, preferably based on a really strong desire, and then you build
+
+00:16:01.600 --> 00:16:06.000
+out tons of sub-avatars around it by layering on experiences, emotions, behaviors.
+
+00:16:06.000 --> 00:16:09.000
+You earn the right to go broader later.
+
+00:16:09.000 --> 00:16:13.000
+You have to. Your goal is maximum resonance in a small, deep pool.
+
+00:16:13.000 --> 00:16:19.632
+So if my core is wants to lose 10 pounds, my sub-avatars could be wants to lose 10 pounds but feels
+
+00:16:19.632 --> 00:16:25.000
+defeated, or wants to lose 10 pounds in meal preps every Sunday, you go deep, not wide.
+
+00:16:25.000 --> 00:16:30.000
+Precisely. Now once you hit that million-plus-a-month level, the whole scope changes.
+
+00:16:30.000 --> 00:16:34.000
+You need to start expanding to maybe three, five, 10 solid core avatars.
+
+00:16:35.000 --> 00:16:39.000
+But this requires world-class execution and just tremendous volume.
+
+00:16:39.000 --> 00:16:42.000
+And that&#x27;s where that example of comfort comes in, generating that staggering amount of content.
+
+00:16:42.000 --> 00:16:46.000
+Yes. They scaled by generating over 10,000 pieces of content a week.
+
+00:16:46.000 --> 00:16:51.783
+Why? Because at that level of ad spend, you need content that resonates with every single one of those
+
+00:16:51.783 --> 00:16:53.000
+microscopic sub-avatars you&#x27;ve defined.
+
+00:16:53.000 --> 00:16:55.000
+You&#x27;re trying to maximize relatability at a massive scale.
+
+00:16:56.000 --> 00:17:00.828
+You&#x27;re making sure that no matter the specific combination of desire, experience, emotion, and
+
+00:17:00.828 --> 00:17:06.000
+behavior, there&#x27;s a piece of creative out there designed to read that specific customer&#x27;s mind.
+
+00:17:07.000 --> 00:17:11.333
+It&#x27;s a combination of deepening your psychological understanding and just massively increasing your
+
+00:17:11.333 --> 00:17:12.000
+personalized output.
+
+00:17:12.000 --> 00:17:13.000
+That really feels like the roadmap.
+
+00:17:14.000 --> 00:17:15.000
+It is. Wow.
+
+00:17:15.000 --> 00:17:19.000
+This has fundamentally redefined how I think we should all approach buyer profiles.
+
+00:17:19.000 --> 00:17:26.385
+So to quickly recap the core five, start with the Zires, layer on the unifying context of experiences,
+
+00:17:26.385 --> 00:17:32.128
+identify that driving force of emotions, look for the resulting predictable behaviors, and then
+
+00:17:32.128 --> 00:17:35.000
+finally use demographics to add logistical accuracy.
+
+00:17:35.000 --> 00:17:40.667
+The secret really is in the combinations. By creating these sub-avatars that are so specific they feel
+
+00:17:40.667 --> 00:17:45.000
+like they are literally reading the customer&#x27;s mind, you get that powerful relevance.
+
+00:17:45.000 --> 00:17:49.706
+And that leads directly to lower costs and conversion rates that your competitors can only dream
+
+00:17:49.706 --> 00:17:50.000
+about.
+
+00:17:51.000 --> 00:17:56.241
+And as we learned, the more specific and insightful your avatar is, the less pressure there is on your
+
+00:17:56.241 --> 00:17:59.000
+product to be truly innovative right out of the gate.
+
+00:17:59.000 --> 00:18:04.120
+So consider this. If you could identify the single most unique ego-based behavior avatar in your
+
+00:18:04.120 --> 00:18:09.240
+market, a group that feels completely misunderstood by every other brand, how much worse or less
+
+00:18:09.240 --> 00:18:13.720
+innovative could your product actually be and still dominate that segment simply because your
+
+00:18:13.720 --> 00:18:15.000
+messaging was spot on?
+
+00:18:16.000 --> 00:18:20.000
+That&#x27;s the true disruptive power of actionable avatars.

@@ -1,0 +1,811 @@
+WEBVTT
+
+00:00:00.000 --> 00:00:04.213
+Well, if you have just joined the Evolve program, then this is probably the first video that you&#x27;re
+
+00:00:04.213 --> 00:00:06.320
+watching and if you don&#x27;t know who I am,
+
+00:00:06.320 --> 00:00:11.192
+my name is Spencer. I am actually Sean&#x27;s partner and we together have built Evolve and unlike most
+
+00:00:11.192 --> 00:00:14.440
+program overviews, although I am going to walk you through the program,
+
+00:00:14.440 --> 00:00:20.966
+I want to start off by what to expect and I want to show you what can actually happen if you stick to
+
+00:00:20.966 --> 00:00:23.520
+the processes that we&#x27;re about to teach you and
+
+00:00:23.600 --> 00:00:29.635
+help you understand. Okay, because what happens in most courses is you learn some stuff and there&#x27;s
+
+00:00:29.635 --> 00:00:32.120
+not really any proof that it works.
+
+00:00:32.120 --> 00:00:36.160
+I mean, you see all these K-subties that we have on the front end, but how is this actually happening?
+
+00:00:36.160 --> 00:00:41.638
+Well, now that you&#x27;ve joined, I&#x27;m going to show you under the hood of exactly what is driving those
+
+00:00:41.638 --> 00:00:43.080
+insane numbers that you&#x27;re seeing.
+
+00:00:43.080 --> 00:00:48.590
+And it&#x27;s honestly quite simple because it&#x27;s all done inside of the ad accounts that we are going to
+
+00:00:48.590 --> 00:00:53.520
+show you how to build and we&#x27;re going to show you what actually makes these ad accounts
+
+00:00:53.520 --> 00:00:59.160
+convert and what makes them work because it&#x27;s not clicking buttons and by now you probably know that.
+
+00:00:59.160 --> 00:01:05.976
+And so what I want to show you first off is proof because here&#x27;s an example and although the
+
+00:01:05.976 --> 00:01:10.640
+screenshot looks fake, we actually somehow spent exactly $100,000 in a single day.
+
+00:01:10.640 --> 00:01:20.640
+This was Black Friday of last year. We spent $100,000 and returned $466,000 in a day.
+
+00:01:20.640 --> 00:01:24.240
+Now, how did we do that? Well, that&#x27;s everything that we&#x27;re going to cover in the program.
+
+00:01:24.240 --> 00:01:31.311
+But to go one step further, what most people are going to start to realize is that we are going to be
+
+00:01:31.311 --> 00:01:33.240
+making ads that can actually scale.
+
+00:01:33.240 --> 00:01:39.825
+And so to show you an example of this, I want you to see here that this brand actually the week before
+
+00:01:39.825 --> 00:01:41.920
+finding a winning ad for this client.
+
+00:01:41.920 --> 00:01:47.716
+We actually were spending $30,000 a week and we were getting a 2.19 extra on ad spend.
+
+00:01:47.716 --> 00:01:49.080
+Not so good, right?
+
+00:01:49.080 --> 00:01:55.508
+And if you fast forward to the week that I had pulled up, you can see that our spend had stayed the
+
+00:01:55.508 --> 00:01:55.800
+same.
+
+00:01:55.800 --> 00:02:01.640
+But the only thing that changed is we had found a new winning ad over here in DCT 137.
+
+00:02:01.640 --> 00:02:03.880
+And you don&#x27;t need to know what a DCT is right now.
+
+00:02:03.880 --> 00:02:05.560
+We&#x27;re going to help you understand and explain it.
+
+00:02:05.560 --> 00:02:10.430
+But you can see our champions as it over here also started performing because we took this new winning
+
+00:02:10.430 --> 00:02:12.480
+ad and we dripped it into the champions.
+
+00:02:12.480 --> 00:02:18.764
+Now, if you want to see something really cool, I&#x27;m going to show you how we then took that 31,000 and
+
+00:02:18.764 --> 00:02:20.560
+scaled it to $66,000 a week.
+
+00:02:20.560 --> 00:02:27.165
+And again, keep an eye on spend. We have a new winning creative number 138 at a 2.95 extra on ad
+
+00:02:27.165 --> 00:02:27.480
+spend.
+
+00:02:27.480 --> 00:02:35.768
+So this is the insane scale. We&#x27;re doubling budgets at $30,000, $30,000 a week to $66,000 a week at a
+
+00:02:35.768 --> 00:02:37.840
+3 extra on ad spend.
+
+00:02:37.840 --> 00:02:42.640
+And that&#x27;s done through our creatives that we&#x27;re going to show you how to make.
+
+00:02:42.640 --> 00:02:49.140
+Here is another example of a brand that during the week of or during this four week period of February
+
+00:02:49.140 --> 00:02:50.440
+25th to March 23rd,
+
+00:02:50.440 --> 00:02:56.920
+was spending $16,000 basically a month and getting back at 2.7, maybe a place where you&#x27;re at right
+
+00:02:56.920 --> 00:02:57.280
+now.
+
+00:02:57.280 --> 00:03:05.461
+And if you go and fast forward into the following four weeks, you can see we scaled that to $40,000 at
+
+00:03:05.461 --> 00:03:06.240
+a 3.26.
+
+00:03:06.240 --> 00:03:10.786
+So how are we scaling and increasing rise at the same time?
+
+00:03:10.786 --> 00:03:12.680
+It&#x27;s because of new creatives.
+
+00:03:12.680 --> 00:03:18.440
+You probably didn&#x27;t see that, but DCT number 52 did not exist before this period.
+
+00:03:18.440 --> 00:03:21.783
+If you take a look here, you can see it does not exist.
+
+00:03:21.783 --> 00:03:23.840
+We had just launched it. It spent $32.
+
+00:03:23.840 --> 00:03:29.684
+And if we go over again into the month where we actually started scaling, you can see it started
+
+00:03:29.684 --> 00:03:32.760
+taking all of the spend and it started absolutely crushing.
+
+00:03:32.760 --> 00:03:36.823
+That is a winning ad. Here is another example of a brand.
+
+00:03:36.823 --> 00:03:42.240
+June 16th to June 22nd, this brand was spending $100 a day in our new campaign.
+
+00:03:42.240 --> 00:03:44.683
+In total, they were spending a little bit more.
+
+00:03:44.683 --> 00:03:49.840
+But if we fast forward to one week later, watch the columns here, watch where the spend shifts to,
+
+00:03:49.840 --> 00:03:53.421
+you can see we then launched raw DCT number four.
+
+00:03:53.421 --> 00:03:57.360
+And instantly, we went from a 1.3 X to a 3.3.
+
+00:03:57.360 --> 00:04:05.082
+And if you actually fast forward to the next week, you can see we went from $100 a day at a 3.3 or
+
+00:04:05.082 --> 00:04:08.440
+$700 a week to 4K per week at a 3.55.
+
+00:04:08.440 --> 00:04:11.275
+Again, we are scaling well. It&#x27;s scaling our ROAS.
+
+00:04:11.275 --> 00:04:16.000
+It is a cheat code for printing money and fast forward to the next week.
+
+00:04:16.000 --> 00:04:20.992
+Now we&#x27;re spending $12,000 at a 2.5. How are we doing this?
+
+00:04:20.992 --> 00:04:24.320
+Again, it&#x27;s all done through winning ad creatives.
+
+00:04:24.320 --> 00:04:32.698
+We went from $100 or $700 per week at a 1.3 to $12,000 per week at a 2.5.
+
+00:04:32.698 --> 00:04:34.560
+That is winning creative.
+
+00:04:34.560 --> 00:04:40.582
+And if you need another example, here is a brand that was spending basically 10K per day, January
+
+00:04:40.582 --> 00:04:45.600
+22nd, actually to confirm they were spending a lot more because we have multiple accounts,
+
+00:04:45.600 --> 00:04:49.700
+which is another thing that we&#x27;ll be able to talk to you guys about with.
+
+00:04:49.700 --> 00:04:55.167
+But to give you context of where they were at before, they were doing $124,000 a month when we met
+
+00:04:55.167 --> 00:04:55.440
+them.
+
+00:04:55.440 --> 00:05:00.062
+They were spending $50,000 a month on Facebook ads and doing pretty well.
+
+00:05:00.062 --> 00:05:05.040
+And to show you this, here is their actual logo here on Triple Well.
+
+00:05:05.040 --> 00:05:12.027
+Now I&#x27;m going to go now into the day where we actually went from spending $10,000 a day to $16,000 a
+
+00:05:12.027 --> 00:05:12.360
+day.
+
+00:05:12.360 --> 00:05:15.490
+But you actually got a little bit more than that.
+
+00:05:15.490 --> 00:05:19.560
+And we had now scaled them to doing $47,000 a day in sales.
+
+00:05:19.560 --> 00:05:22.711
+And again, to show you, this is the exact same brand.
+
+00:05:22.711 --> 00:05:27.867
+You can see the number four over there. This was all done with winning creatives, winning offers, and
+
+00:05:27.867 --> 00:05:28.440
+winning pages.
+
+00:05:28.440 --> 00:05:33.184
+And that&#x27;s exactly what we&#x27;re going to show you guys how to do and evolve.
+
+00:05:33.184 --> 00:05:39.826
+And so this is a method that time and time and time again is working to scale brands and do massive,
+
+00:05:39.826 --> 00:05:42.040
+massive days and literally illegally print money.
+
+00:05:42.040 --> 00:05:46.869
+Or illegally, legally print money. Okay. And so if you are overwhelmed right now or feel like you&#x27;re
+
+00:05:46.869 --> 00:05:52.503
+about to get overwhelmed by the amount of models that are in there, I want you to know to just trust
+
+00:05:52.503 --> 00:05:53.040
+the process.
+
+00:05:53.040 --> 00:05:55.993
+And we actually have organized things in a very smooth way.
+
+00:05:55.993 --> 00:06:02.167
+But I want to start by showing you that this is possible and you are going to be able to find ads that
+
+00:06:02.167 --> 00:06:05.120
+help you scale your ad account and also scale your efficiency.
+
+00:06:05.120 --> 00:06:10.726
+And so if we are now to jump into the program, the first thing that I want you to show here, or first
+
+00:06:10.726 --> 00:06:15.600
+thing I want to show you here, is that we actually have a winning ads document that I just finished.
+
+00:06:15.600 --> 00:06:18.410
+This is a brand new document for you to go through.
+
+00:06:18.410 --> 00:06:23.775
+And there&#x27;s a video that will explain this. And what I need you to understand is that I don&#x27;t want you
+
+00:06:23.775 --> 00:06:26.840
+to just come in here and start copying all of these ads.
+
+00:06:26.840 --> 00:06:33.538
+Okay. What I want you to do is I want you to go through this document and I want you to start to learn
+
+00:06:33.538 --> 00:06:38.840
+what a winning ad looks like because that is exactly what we&#x27;re going to train you how to do.
+
+00:06:38.840 --> 00:06:41.524
+We&#x27;re going to show you exactly how to make winning ads.
+
+00:06:41.524 --> 00:06:46.404
+Like that is the entire goal of this program because if you can make more winning ads, you will make
+
+00:06:46.404 --> 00:06:48.600
+more money. It is a very, very simple game.
+
+00:06:48.600 --> 00:06:54.350
+And so to show you an overview of how this is going to work, the first thing that we&#x27;re going to do is
+
+00:06:54.350 --> 00:06:59.350
+we&#x27;re going to go back to school. Okay, we&#x27;re going to go back and start to understand some of the
+
+00:06:59.350 --> 00:07:02.600
+psychology behind the marketing fundamentals and things that actually make your ads work.
+
+00:07:02.600 --> 00:07:05.503
+Okay. And if you&#x27;ve heard some of these before, I don&#x27;t care.
+
+00:07:05.503 --> 00:07:10.100
+I would highly, highly recommend that no matter where you are as a marketer, you need to go through
+
+00:07:10.100 --> 00:07:14.697
+and watch these modules. And if you already know it, then great, you will be reminded, or maybe it&#x27;ll
+
+00:07:14.697 --> 00:07:17.600
+actually hit different because I have explained them in a different way.
+
+00:07:17.600 --> 00:07:20.734
+And a way that is just kind of dumbed down for me to understand.
+
+00:07:20.734 --> 00:07:24.093
+Okay. And so the first thing that you&#x27;re going to learn is why ads work.
+
+00:07:24.093 --> 00:07:28.570
+Okay, before you can make winning ads. First of all, you need to know what a winning ad looks like,
+
+00:07:28.570 --> 00:07:32.600
+which is why this document is here for you just to give you a fresh perspective on ads.
+
+00:07:32.600 --> 00:07:36.332
+And what&#x27;s really cool about this is you&#x27;re going to look at that document like, yeah, I don&#x27;t really
+
+00:07:36.332 --> 00:07:40.064
+know what&#x27;s going on. And then you&#x27;re going to go through this entire program and you&#x27;re going to be
+
+00:07:40.064 --> 00:07:43.600
+like, oh, I get it. Okay. And so here is where you&#x27;re going to learn why ads work.
+
+00:07:43.600 --> 00:07:48.232
+The next piece and the most important piece here is the what ads to make section.
+
+00:07:48.232 --> 00:07:51.126
+This is the research section that you need to do.
+
+00:07:51.126 --> 00:07:54.600
+There is no way around this. You have to do the research.
+
+00:07:54.600 --> 00:07:58.955
+And you&#x27;ll notice that there&#x27;s action items here and there&#x27;s action steps that you need to take after
+
+00:07:58.955 --> 00:08:03.552
+every single module that you watch. You need to click into the action item and follow the action item
+
+00:08:03.552 --> 00:08:07.665
+that I&#x27;m telling you to take because if you don&#x27;t, you are not going to learn anything.
+
+00:08:07.665 --> 00:08:09.600
+You&#x27;re just going to go through this course.
+
+00:08:09.600 --> 00:08:13.213
+You&#x27;re going to basically mentally masturbate and you&#x27;re going to feel like you&#x27;re making your making
+
+00:08:13.213 --> 00:08:15.697
+progress. But if you&#x27;re not taking any action, you&#x27;re not growing.
+
+00:08:15.697 --> 00:08:16.600
+You&#x27;re not doing anything.
+
+00:08:16.600 --> 00:08:19.877
+So you need to make sure that you take action after every single step.
+
+00:08:19.877 --> 00:08:25.026
+So when you watch a module or two modules together, it don&#x27;t even show for watch two in a row is when
+
+00:08:25.026 --> 00:08:27.600
+they&#x27;re like this and then go into the action item step.
+
+00:08:27.600 --> 00:08:31.236
+You are going to actually apply the things that you&#x27;re learning and it&#x27;s going to stick.
+
+00:08:31.236 --> 00:08:35.327
+That is the difference between why people actually scale and evolve and why right now we&#x27;re the number
+
+00:08:35.327 --> 00:08:37.600
+one community because we actually tell you to do shit.
+
+00:08:37.600 --> 00:08:40.547
+We don&#x27;t tell you to just sit back and watch a bunch of videos.
+
+00:08:40.547 --> 00:08:44.758
+We&#x27;re telling you to take action because the only time you ever grow and the only time you ever evolve
+
+00:08:44.758 --> 00:08:45.600
+is by taking action.
+
+00:08:45.600 --> 00:08:50.000
+And so what you&#x27;re going to do is go through this research process because now that you understand
+
+00:08:50.000 --> 00:08:55.378
+what to look for and you understand why ads make, you need to go and do research to figure out who the
+
+00:08:55.378 --> 00:08:56.600
+heck are you selling to.
+
+00:08:56.600 --> 00:09:02.964
+Why are you selling it to them and how can you go and obsess and learn more about them, about your
+
+00:09:02.964 --> 00:09:06.600
+competitors and about your product to be able to create incredible ads.
+
+00:09:06.600 --> 00:09:09.600
+Now the next step in here is content generation.
+
+00:09:09.600 --> 00:09:15.600
+If you do not have any content, you&#x27;re likely going to need to go and create some content.
+
+00:09:15.600 --> 00:09:21.188
+And so this is our entire product seating and paid campaign process that we use inside of Incense and
+
+00:09:21.188 --> 00:09:25.600
+this entire thing will help you understand how to actually set up an Incense campaign.
+
+00:09:25.600 --> 00:09:28.697
+Now just be warned that content or Incense is an extra fee.
+
+00:09:28.697 --> 00:09:33.600
+But if you don&#x27;t have any content at all, you need some kind of engine to get content going.
+
+00:09:33.600 --> 00:09:39.962
+Now if you feel like you have a good catalog or a good, you know, dry full of content, you are, you do
+
+00:09:39.962 --> 00:09:45.217
+have my permission to skip over this and go into how to make ads because setting up and generating
+
+00:09:45.217 --> 00:09:46.600
+content can take some time.
+
+00:09:46.600 --> 00:09:51.850
+But the most important thing for you to understand is that if you do not have any content at all and
+
+00:09:51.850 --> 00:09:56.600
+you do not have a consistent system to get new content into your business, you are going to struggle.
+
+00:09:56.600 --> 00:10:02.314
+Okay, because it doesn&#x27;t matter if you have zero winning ads or if you have a hundred winning ads, you
+
+00:10:02.314 --> 00:10:04.600
+need content in your business at all times.
+
+00:10:04.600 --> 00:10:10.680
+The hack to actually scaling and growing an e-comm is just having abundance of content to be able to
+
+00:10:10.680 --> 00:10:12.600
+create any ideas that you have.
+
+00:10:12.600 --> 00:10:16.767
+Okay. And so if you don&#x27;t have any content, highly recommend you go through this to set up some kind
+
+00:10:16.767 --> 00:10:17.600
+of a content engine.
+
+00:10:17.600 --> 00:10:22.576
+If you&#x27;re super like tight on budget and you can&#x27;t afford a platform like incense, then you can just
+
+00:10:22.576 --> 00:10:27.290
+start manually reaching out. But again, this program or this module here or this folder will help you
+
+00:10:27.290 --> 00:10:28.600
+understand how to do that.
+
+00:10:28.600 --> 00:10:33.091
+The next thing on here is how to make ads. And so this is now the most important thing.
+
+00:10:33.091 --> 00:10:38.055
+Now that you have all of your research, you have all of your content and you know why ads work, you&#x27;re
+
+00:10:38.055 --> 00:10:41.600
+now going to go through and add ideas to what we call our growth guide.
+
+00:10:41.600 --> 00:10:45.284
+Again, there&#x27;s going to be action items here for you to follow and then you&#x27;re going to go through and
+
+00:10:45.284 --> 00:10:48.600
+you&#x27;re going to fill out this growth guide and you&#x27;re going to start coming up with ad ideas.
+
+00:10:48.600 --> 00:10:54.200
+If you&#x27;re going to start writing briefs for your editors or if you don&#x27;t have editors writing briefs
+
+00:10:54.200 --> 00:11:00.422
+for yourself and then you&#x27;re going to turn those ideas into ads and you&#x27;re going to then have a system
+
+00:11:00.422 --> 00:11:02.600
+for generating ads over and over again.
+
+00:11:02.600 --> 00:11:03.600
+Okay.
+
+00:11:03.600 --> 00:11:07.800
+From there, we&#x27;re then going to show you how to if you don&#x27;t have your ad account set up, which you
+
+00:11:07.800 --> 00:11:11.800
+should, we&#x27;re going to show you how to set up the ad account, but I would recommend that you guys
+
+00:11:11.800 --> 00:11:15.600
+check these out of how to see ads performance and our columns and the metrics that we look at.
+
+00:11:15.600 --> 00:11:18.019
+But then we&#x27;re going to show you how to actually test the ads.
+
+00:11:18.019 --> 00:11:21.740
+Okay. Now this is super important as well, because so many of you have beliefs on media buying and you
+
+00:11:21.740 --> 00:11:23.600
+think one way is dumb or one way is whatever.
+
+00:11:23.600 --> 00:11:26.730
+I want you guys to go through this and just try this.
+
+00:11:26.730 --> 00:11:29.861
+Okay. Because this by far is the most efficient way to scale.
+
+00:11:29.861 --> 00:11:34.817
+And we&#x27;ve tested this and you can see this video is actually in draft because we&#x27;re just wrapping it
+
+00:11:34.817 --> 00:11:35.600
+up right now.
+
+00:11:35.600 --> 00:11:41.055
+But this is going to show you actual proof of why our method is better than what most people would
+
+00:11:41.055 --> 00:11:44.600
+recommend, especially if you&#x27;re spending above $1000 or $2000 a day on ads.
+
+00:11:44.600 --> 00:11:49.972
+And what I want to show you here is that this entire system is so easy to follow that you&#x27;re just
+
+00:11:49.972 --> 00:11:55.344
+basically going to need to set up your, like you&#x27;re not going to have to focus on any kind of media
+
+00:11:55.344 --> 00:11:55.600
+buying.
+
+00:11:55.600 --> 00:11:59.754
+You just get to focus on creatives because at the end of the day, that&#x27;s what Ashley drives
+
+00:11:59.754 --> 00:12:01.600
+performance inside of meta in 2025 and beyond.
+
+00:12:01.600 --> 00:12:04.600
+And so here is how you&#x27;re going to see how to run the ads.
+
+00:12:04.600 --> 00:12:08.200
+There&#x27;s also for people who are a little bit more advanced, how to actually do white listed ads.
+
+00:12:08.200 --> 00:12:11.600
+This is a hack, especially if you have creators of how to set up white listed ads.
+
+00:12:11.600 --> 00:12:14.831
+But if you don&#x27;t know what that is and you don&#x27;t have any creators that don&#x27;t worry about it, you can
+
+00:12:14.831 --> 00:12:15.600
+come back to that later.
+
+00:12:15.600 --> 00:12:20.600
+The next thing on here is how to analyze the data and how to actually scale.
+
+00:12:20.600 --> 00:12:25.600
+So we&#x27;ll show you how to set proper KPIs. We&#x27;ll show you how to actually understand attribution.
+
+00:12:25.600 --> 00:12:27.267
+I don&#x27;t care if you think you&#x27;re doing your attribution.
+
+00:12:27.267 --> 00:12:28.600
+We&#x27;ll explain a little bit further for you.
+
+00:12:28.600 --> 00:12:32.600
+And then from there, we&#x27;re also going to show you our scaling process and our scaling protocol.
+
+00:12:32.600 --> 00:12:37.360
+And then most importantly, we&#x27;re going to show you how to actually analyze your ads and understand
+
+00:12:37.360 --> 00:12:39.600
+what is working in complete the feedback loop.
+
+00:12:39.600 --> 00:12:45.543
+I also show you literal videos and images and ads of our clients, of what we&#x27;re doing for them and how
+
+00:12:45.543 --> 00:12:50.355
+we create iterations and variations, how to ask specific questions to yourself and to your team when
+
+00:12:50.355 --> 00:12:54.600
+your ads aren&#x27;t working, how to do learnings on losing ads and on winning ads.
+
+00:12:54.600 --> 00:12:59.708
+And I want you to go through this and understand that this right here, if you go through all of this
+
+00:12:59.708 --> 00:13:03.600
+and then just breeze through this, you are going to this is a waste of time.
+
+00:13:03.600 --> 00:13:09.600
+Okay, this data section, this feedback loop section is the only way to make progress and evolve.
+
+00:13:09.600 --> 00:13:14.165
+Okay, you&#x27;ll see down here, we have a few other things like how to run and scale promos, how to be
+
+00:13:14.165 --> 00:13:14.600
+more productive.
+
+00:13:14.600 --> 00:13:17.600
+So if you&#x27;re really struggling with productivity, I&#x27;d highly recommend checking out some of these
+
+00:13:17.600 --> 00:13:18.600
+modules in here as well.
+
+00:13:18.600 --> 00:13:21.171
+There&#x27;s going to be more breakdown of winning ads.
+
+00:13:21.171 --> 00:13:24.600
+There&#x27;s going to be some how Sean would scale X brand videos.
+
+00:13:24.600 --> 00:13:29.743
+There&#x27;s bonuses in here with like how to use offers and how to actually scale the figures claim
+
+00:13:29.743 --> 00:13:30.600
+refunds, translate text.
+
+00:13:30.600 --> 00:13:35.215
+There&#x27;s two four strategies. There&#x27;s a bunch of other things down here, but I want you to see this as
+
+00:13:35.215 --> 00:13:36.600
+a system for you to scale.
+
+00:13:36.600 --> 00:13:40.600
+And the system is very, very simple. First, you do the research.
+
+00:13:40.600 --> 00:13:43.517
+Once you do the research, you then generate the content.
+
+00:13:43.517 --> 00:13:47.600
+If you already have content generation on demand, then it would be very simple.
+
+00:13:47.600 --> 00:13:54.267
+It would be do your research, do the execution, test them, analyze the data, and then go back and do
+
+00:13:54.267 --> 00:13:55.600
+it all over again.
+
+00:13:55.600 --> 00:14:00.100
+So research, execution, testing, data, go back and do it over again.
+
+00:14:00.100 --> 00:14:01.600
+Research testing or research,
+
+00:14:01.600 --> 00:14:04.267
+research, execution, testing, data, do it over again.
+
+00:14:04.267 --> 00:14:08.600
+And you&#x27;re just going to create this loop where you do not stop.
+
+00:14:08.600 --> 00:14:12.886
+And if you feel like you have a lot of research, then I would recommend that research is not something
+
+00:14:12.886 --> 00:14:14.600
+you just do once and then forget about.
+
+00:14:14.600 --> 00:14:19.373
+You should always be doing research, but you can also have a bit of a short and feedback loop as well,
+
+00:14:19.373 --> 00:14:23.918
+especially if you&#x27;ve been doing a lot of research, but you feel like you just need to focus more on
+
+00:14:23.918 --> 00:14:24.600
+iteration or variation.
+
+00:14:24.600 --> 00:14:28.489
+So you would do execution, testing, data, back to execution.
+
+00:14:28.489 --> 00:14:31.600
+Test it again, get data, back to execution.
+
+00:14:31.600 --> 00:14:36.944
+And these are loops that you&#x27;re going to go through because when you go through these loops and you
+
+00:14:36.944 --> 00:14:40.600
+actually think about what you&#x27;re doing, you execute it at a high level.
+
+00:14:40.600 --> 00:14:46.747
+And then most importantly, you analyze the data to figure out whether it was good or whether it was
+
+00:14:46.747 --> 00:14:51.600
+bad and you completely shed yourself of your ego and you only focus on performance.
+
+00:14:51.600 --> 00:14:57.600
+That is how you end up scaling brands, spending over $100,000 a day at a four-act return announcement.
+
+00:14:57.600 --> 00:15:02.933
+And so this is super important for you guys to understand that all of these results that you guys are
+
+00:15:02.933 --> 00:15:05.600
+seeing here, this growth that you&#x27;re seeing for our brands.
+
+00:15:05.600 --> 00:15:09.995
+And there&#x27;s more that I wish I could show you, but some of them ask now because of what evolve has
+
+00:15:09.995 --> 00:15:14.600
+become to not be shown, but at the end of the day, I show you guys as much as I possibly can.
+
+00:15:14.600 --> 00:15:21.600
+But I need you to understand that if you come into this system, that can happen for you.
+
+00:15:21.600 --> 00:15:27.949
+And so no matter what goes on, whether you are in a place right now where you&#x27;re kind of just starting
+
+00:15:27.949 --> 00:15:34.298
+out and you have no idea about ads at all, or you think you&#x27;re an expert, just have a white belt
+
+00:15:34.298 --> 00:15:34.600
+mentality.
+
+00:15:34.600 --> 00:15:40.365
+Come in here, open and ready to learn and ready to try the system and execute it at a high level
+
+00:15:40.365 --> 00:15:46.129
+because we know that this works. And this is the exact same system that we use at our agency to be
+
+00:15:46.129 --> 00:15:48.600
+able to scale brands to over $800,000 a day.
+
+00:15:48.600 --> 00:15:52.600
+Okay, so if you are excited, if you&#x27;re pumped up to get through evolve, I hope you are.
+
+00:15:52.600 --> 00:15:57.290
+There are hopefully, there&#x27;s hopefully a clear path for you now moving forward to understand how this
+
+00:15:57.290 --> 00:16:00.600
+works and what models you need to go through and work through.
+
+00:16:00.600 --> 00:16:03.600
+But with all that said, thank you so much for joining Evolve.
+
+00:16:03.600 --> 00:16:08.850
+I am absolutely pumped to see how I can&#x27;t, like, I just can&#x27;t wait to see the Dubs channel because the
+
+00:16:08.850 --> 00:16:13.600
+Dubs channel is why we do evolve is just seeing people in there, throwing up screenshots of doing 100K
+
+00:16:13.600 --> 00:16:17.600
+days or saying, &quot;Hey, I&#x27;ve increased 40% in the first month,&quot; or whatever it may be.
+
+00:16:17.600 --> 00:16:22.733
+But even if you come in here in the first month, and something happens, that is a W because as long as
+
+00:16:22.733 --> 00:16:24.600
+you&#x27;re taking action on this, you&#x27;re getting better.
+
+00:16:24.600 --> 00:16:30.029
+And the final thing that I want to leave you with, it&#x27;s an oxymormosis saying, &quot;But your work will
+
+00:16:30.029 --> 00:16:32.600
+work more on you than you work on it.&quot;
+
+00:16:32.600 --> 00:16:38.538
+Okay, and what that means is, is that by you going through this and learning this stuff, number one,
+
+00:16:38.538 --> 00:16:44.475
+and then actioning it, number two, the person that you become from doing hard things, and if you feel
+
+00:16:44.475 --> 00:16:49.788
+uncomfortable and like, &quot;Gosh, I don&#x27;t know what I&#x27;m doing,&quot; or &quot;I feel overwhelmed,&quot; lean into it
+
+00:16:49.788 --> 00:16:52.600
+because that is the sign that you are growing.
+
+00:16:52.600 --> 00:16:58.230
+And if you just relax, remember to breathe a little bit, take some time away, don&#x27;t just know like
+
+00:16:58.230 --> 00:17:00.600
+this for 18 hours straight every single day.
+
+00:17:00.600 --> 00:17:05.439
+I mean, obviously you can grind, I want you to grind, but give your brain some space to process, and
+
+00:17:05.439 --> 00:17:10.519
+then you&#x27;ll notice that some of these hard things when you come back at it the next day, and then the
+
+00:17:10.519 --> 00:17:15.358
+next day, and then the next day, and then the next day, and you stay consistent, you end up getting
+
+00:17:15.358 --> 00:17:15.600
+it.
+
+00:17:15.600 --> 00:17:21.126
+And all of a sudden, boom, you crack a winning ad, you&#x27;re off, you&#x27;re scaling, and I can see you in
+
+00:17:21.126 --> 00:17:25.600
+the Dubs channel posting about it, and everybody&#x27;s going to be raging about how sick it is.
+
+00:17:25.600 --> 00:17:30.972
+So I can&#x27;t wait for you to get there. Again, thank you for being involved, and I am so excited for
+
+00:17:30.972 --> 00:17:36.344
+you, and I just hope that you enjoy, and you&#x27;re going to hear enough of me talk, so I&#x27;ll leave it
+
+00:17:36.344 --> 00:17:36.600
+there.
+
+00:17:36.600 --> 00:17:39.782
+And again, thank you for jumping in involved and trusting us with your growth.
+
+00:17:39.782 --> 00:17:41.600
+I can&#x27;t wait to see you crush it.
